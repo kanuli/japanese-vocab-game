@@ -2,13 +2,13 @@
   "version": 1,
   "signatureVersion": 2,
   "status": "error",
-  "checkedAt": "2026-11-23T11:17:14Z",
+  "checkedAt": "2026-11-30T12:19:51Z",
   "sourceCount": 10,
   "reachableCount": 8,
   "changedSources": [],
   "errors": [
-    "jmdict-distribution",
-    "jmdict-ng"
+    "jlpt-levels",
+    "jlpt-samples"
   ],
   "teacherReviewRequired": false,
   "policy": "TEACHER_ROBOT_MAINTENANCE.md",
@@ -25,13 +25,13 @@
         "mocktest"
       ],
       "purpose": "Official competence descriptions and level framing",
-      "reachable": true,
-      "bytes": 20714,
-      "semanticChars": 4347,
+      "reachable": false,
+      "bytes": 0,
+      "semanticChars": 0,
       "signatureVersion": 2,
-      "sha256": "1a458907fb1995d5a78532e817d1dd4effdad0e24dae874ab98e42af712dc185",
+      "sha256": null,
       "changed": false,
-      "error": null
+      "error": "curl: (28) Connection timed out after 30001 milliseconds"
     },
     {
       "id": "jlpt-samples",
@@ -46,13 +46,13 @@
         "mocktest"
       ],
       "purpose": "Official item types and sample-test structure",
-      "reachable": true,
-      "bytes": 14812,
-      "semanticChars": 846,
+      "reachable": false,
+      "bytes": 0,
+      "semanticChars": 0,
       "signatureVersion": 2,
-      "sha256": "374a2a2aea028e6de5eb5e5c0c665e5b331e83d9a4b8b7167e0f4a9d9e713c2d",
+      "sha256": null,
       "changed": false,
-      "error": null
+      "error": "curl: (28) Connection timed out after 30002 milliseconds"
     },
     {
       "id": "jf-standard",
@@ -146,13 +146,13 @@
         "pronunciation"
       ],
       "purpose": "Daily dictionary updates, spellings, readings, senses and JMdict NG availability",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 112866,
+      "semanticChars": 78356,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "b7c7974908715c8855fcb315865778fd1e4a212b8a94eca0e2cb3724184fc431",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30001 milliseconds"
+      "error": null
     },
     {
       "id": "jmdict-ng",
@@ -166,13 +166,13 @@
         "pronunciation"
       ],
       "purpose": "Track schema changes relevant to lexical import and future pitch-accent fields",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 14343,
+      "semanticChars": 8799,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "1b73eb2a7201f9274b086426ddb2011e0baa1f3c82c4ed8a9fcbc459f6711bc6",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30001 milliseconds"
+      "error": null
     },
     {
       "id": "bccwj2",
