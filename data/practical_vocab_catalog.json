@@ -976,6 +976,657 @@
           "disposition": "phrase_only"
         }
       ]
+    },
+    {
+      "id": "housing",
+      "label": "租屋・家居",
+      "items": [
+        {
+          "display": "賃貸契約",
+          "reading": "ちんたいけいやく"
+        },
+        {
+          "display": "賃貸物件",
+          "reading": "ちんたいぶっけん"
+        },
+        {
+          "display": "敷金",
+          "reading": "しききん"
+        },
+        {
+          "display": "礼金",
+          "reading": "れいきん"
+        },
+        {
+          "display": "更新料",
+          "reading": "こうしんりょう"
+        },
+        {
+          "display": "仲介手数料",
+          "reading": "ちゅうかいてすうりょう"
+        },
+        {
+          "display": "保証人",
+          "reading": "ほしょうにん"
+        },
+        {
+          "display": "連帯保証人",
+          "reading": "れんたいほしょうにん"
+        },
+        {
+          "display": "家賃保証会社",
+          "reading": "やちんほしょうがいしゃ"
+        },
+        {
+          "display": "共益費",
+          "reading": "きょうえきひ"
+        },
+        {
+          "display": "管理費",
+          "reading": "かんりひ"
+        },
+        {
+          "display": "原状回復",
+          "reading": "げんじょうかいふく"
+        },
+        {
+          "display": "退去立会い",
+          "reading": "たいきょたちあい"
+        },
+        {
+          "display": "入居日",
+          "reading": "にゅうきょび"
+        },
+        {
+          "display": "退去日",
+          "reading": "たいきょび"
+        },
+        {
+          "display": "間取り図",
+          "reading": "まどりず"
+        },
+        {
+          "display": "給湯器",
+          "reading": "きゅうとうき"
+        },
+        {
+          "display": "水漏れ",
+          "reading": "みずもれ"
+        },
+        {
+          "display": "漏電",
+          "reading": "ろうでん"
+        },
+        {
+          "display": "騒音",
+          "reading": "そうおん"
+        },
+        {
+          "display": "鍵交換",
+          "reading": "かぎこうかん"
+        },
+        {
+          "display": "宅配ボックス",
+          "reading": "たくはいボックス"
+        },
+        {
+          "display": "集合住宅",
+          "reading": "しゅうごうじゅうたく"
+        },
+        {
+          "display": "家具付き",
+          "reading": "かぐつき"
+        },
+        {
+          "display": "火災保険",
+          "reading": "かさいほけん"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "銀行・保險・繳費",
+      "items": [
+        {
+          "display": "普通預金",
+          "reading": "ふつうよきん"
+        },
+        {
+          "display": "定期預金",
+          "reading": "ていきよきん"
+        },
+        {
+          "display": "預金残高",
+          "reading": "よきんざんだか"
+        },
+        {
+          "display": "残高照会",
+          "reading": "ざんだかしょうかい"
+        },
+        {
+          "display": "暗証番号",
+          "reading": "あんしょうばんごう"
+        },
+        {
+          "display": "引き落とし",
+          "reading": "ひきおとし",
+          "variants": [
+            "引落し"
+          ]
+        },
+        {
+          "display": "自動引き落とし",
+          "reading": "じどうひきおとし"
+        },
+        {
+          "display": "振込先",
+          "reading": "ふりこみさき",
+          "variants": [
+            "振り込み先"
+          ]
+        },
+        {
+          "display": "振込限度額",
+          "reading": "ふりこみげんどがく"
+        },
+        {
+          "display": "送金手数料",
+          "reading": "そうきんてすうりょう"
+        },
+        {
+          "display": "外貨両替",
+          "reading": "がいかりょうがえ"
+        },
+        {
+          "display": "両替所",
+          "reading": "りょうがえじょ"
+        },
+        {
+          "display": "利用明細",
+          "reading": "りようめいさい"
+        },
+        {
+          "display": "請求書",
+          "reading": "せいきゅうしょ"
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん"
+        },
+        {
+          "display": "分割払い",
+          "reading": "ぶんかつばらい"
+        },
+        {
+          "display": "一括払い",
+          "reading": "いっかつばらい"
+        },
+        {
+          "display": "年会費",
+          "reading": "ねんかいひ"
+        },
+        {
+          "display": "保険料",
+          "reading": "ほけんりょう"
+        },
+        {
+          "display": "保険金",
+          "reading": "ほけんきん"
+        },
+        {
+          "display": "免責金額",
+          "reading": "めんせききんがく"
+        },
+        {
+          "display": "自動更新",
+          "reading": "じどうこうしん"
+        },
+        {
+          "display": "解約手数料",
+          "reading": "かいやくてすうりょう"
+        },
+        {
+          "display": "納付書",
+          "reading": "のうふしょ"
+        },
+        {
+          "display": "督促状",
+          "reading": "とくそくじょう"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "label": "防災・緊急",
+      "items": [
+        {
+          "display": "避難経路",
+          "reading": "ひなんけいろ"
+        },
+        {
+          "display": "避難指示",
+          "reading": "ひなんしじ"
+        },
+        {
+          "display": "避難場所",
+          "reading": "ひなんばしょ"
+        },
+        {
+          "display": "指定避難所",
+          "reading": "していひなんじょ"
+        },
+        {
+          "display": "緊急地震速報",
+          "reading": "きんきゅうじしんそくほう"
+        },
+        {
+          "display": "津波警報",
+          "reading": "つなみけいほう"
+        },
+        {
+          "display": "大雨警報",
+          "reading": "おおあめけいほう"
+        },
+        {
+          "display": "洪水警報",
+          "reading": "こうずいけいほう"
+        },
+        {
+          "display": "土砂災害",
+          "reading": "どしゃさいがい"
+        },
+        {
+          "display": "浸水",
+          "reading": "しんすい"
+        },
+        {
+          "display": "断水",
+          "reading": "だんすい"
+        },
+        {
+          "display": "停電",
+          "reading": "ていでん"
+        },
+        {
+          "display": "非常食",
+          "reading": "ひじょうしょく"
+        },
+        {
+          "display": "備蓄品",
+          "reading": "びちくひん"
+        },
+        {
+          "display": "非常持出袋",
+          "reading": "ひじょうもちだしぶくろ",
+          "variants": [
+            "非常持ち出し袋"
+          ]
+        },
+        {
+          "display": "消火器",
+          "reading": "しょうかき"
+        },
+        {
+          "display": "火災報知器",
+          "reading": "かさいほうちき"
+        },
+        {
+          "display": "救命胴衣",
+          "reading": "きゅうめいどうい"
+        },
+        {
+          "display": "応急手当",
+          "reading": "おうきゅうてあて"
+        },
+        {
+          "display": "救急箱",
+          "reading": "きゅうきゅうばこ"
+        },
+        {
+          "display": "安否確認",
+          "reading": "あんぴかくにん"
+        },
+        {
+          "display": "災害伝言ダイヤル",
+          "reading": "さいがいでんごんダイヤル"
+        },
+        {
+          "display": "通報先",
+          "reading": "つうほうさき"
+        },
+        {
+          "display": "落とし物",
+          "reading": "おとしもの",
+          "variants": [
+            "落し物"
+          ]
+        },
+        {
+          "display": "遺失届",
+          "reading": "いしつとどけ"
+        }
+      ]
+    },
+    {
+      "id": "postal",
+      "label": "郵便・物流",
+      "items": [
+        {
+          "display": "郵便番号",
+          "reading": "ゆうびんばんごう"
+        },
+        {
+          "display": "宛先",
+          "reading": "あてさき"
+        },
+        {
+          "display": "差出人",
+          "reading": "さしだしにん"
+        },
+        {
+          "display": "受取人",
+          "reading": "うけとりにん"
+        },
+        {
+          "display": "不在票",
+          "reading": "ふざいひょう"
+        },
+        {
+          "display": "再配達",
+          "reading": "さいはいたつ"
+        },
+        {
+          "display": "配達日時",
+          "reading": "はいたつにちじ"
+        },
+        {
+          "display": "時間指定",
+          "reading": "じかんしてい"
+        },
+        {
+          "display": "追跡番号",
+          "reading": "ついせきばんごう"
+        },
+        {
+          "display": "配送状況",
+          "reading": "はいそうじょうきょう"
+        },
+        {
+          "display": "宅配便",
+          "reading": "たくはいびん"
+        },
+        {
+          "display": "着払い",
+          "reading": "ちゃくばらい"
+        },
+        {
+          "display": "元払い",
+          "reading": "もとばらい"
+        },
+        {
+          "display": "代金引換",
+          "reading": "だいきんひきかえ",
+          "variants": [
+            "代金引き換え"
+          ]
+        },
+        {
+          "display": "書留",
+          "reading": "かきとめ"
+        },
+        {
+          "display": "簡易書留",
+          "reading": "かんいかきとめ"
+        },
+        {
+          "display": "速達",
+          "reading": "そくたつ"
+        },
+        {
+          "display": "国際郵便",
+          "reading": "こくさいゆうびん"
+        },
+        {
+          "display": "航空便",
+          "reading": "こうくうびん"
+        },
+        {
+          "display": "船便",
+          "reading": "ふなびん"
+        },
+        {
+          "display": "郵便局留め",
+          "reading": "ゆうびんきょくどめ"
+        },
+        {
+          "display": "転送届",
+          "reading": "てんそうとどけ"
+        },
+        {
+          "display": "荷物追跡",
+          "reading": "にもつついせき"
+        },
+        {
+          "display": "梱包材",
+          "reading": "こんぽうざい"
+        },
+        {
+          "display": "受領印",
+          "reading": "じゅりょういん"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "label": "通訊・數碼",
+      "items": [
+        {
+          "display": "携帯電話番号",
+          "reading": "けいたいでんわばんごう"
+        },
+        {
+          "display": "通信料金",
+          "reading": "つうしんりょうきん"
+        },
+        {
+          "display": "通信速度",
+          "reading": "つうしんそくど"
+        },
+        {
+          "display": "通信制限",
+          "reading": "つうしんせいげん"
+        },
+        {
+          "display": "通信障害",
+          "reading": "つうしんしょうがい"
+        },
+        {
+          "display": "機種変更",
+          "reading": "きしゅへんこう"
+        },
+        {
+          "display": "契約更新",
+          "reading": "けいやくこうしん"
+        },
+        {
+          "display": "本人認証",
+          "reading": "ほんにんにんしょう"
+        },
+        {
+          "display": "二段階認証",
+          "reading": "にだんかいにんしょう"
+        },
+        {
+          "display": "認証コード",
+          "reading": "にんしょうコード"
+        },
+        {
+          "display": "確認メール",
+          "reading": "かくにんメール"
+        },
+        {
+          "display": "迷惑メール",
+          "reading": "めいわくメール"
+        },
+        {
+          "display": "迷惑電話",
+          "reading": "めいわくでんわ"
+        },
+        {
+          "display": "着信拒否",
+          "reading": "ちゃくしんきょひ"
+        },
+        {
+          "display": "留守番電話",
+          "reading": "るすばんでんわ"
+        },
+        {
+          "display": "音声通話",
+          "reading": "おんせいつうわ"
+        },
+        {
+          "display": "画面共有",
+          "reading": "がめんきょうゆう"
+        },
+        {
+          "display": "位置情報",
+          "reading": "いちじょうほう"
+        },
+        {
+          "display": "個人情報",
+          "reading": "こじんじょうほう"
+        },
+        {
+          "display": "利用規約",
+          "reading": "りようきやく"
+        },
+        {
+          "display": "初期設定",
+          "reading": "しょきせってい"
+        },
+        {
+          "display": "設定画面",
+          "reading": "せっていがめん"
+        },
+        {
+          "display": "自動接続",
+          "reading": "じどうせつぞく"
+        },
+        {
+          "display": "接続不良",
+          "reading": "せつぞくふりょう"
+        },
+        {
+          "display": "故障受付",
+          "reading": "こしょううけつけ"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "學校・教育",
+      "items": [
+        {
+          "display": "入学願書",
+          "reading": "にゅうがくがんしょ"
+        },
+        {
+          "display": "入学手続き",
+          "reading": "にゅうがくてつづき"
+        },
+        {
+          "display": "受験票",
+          "reading": "じゅけんひょう"
+        },
+        {
+          "display": "受験料",
+          "reading": "じゅけんりょう"
+        },
+        {
+          "display": "合格通知",
+          "reading": "ごうかくつうち"
+        },
+        {
+          "display": "在学証明書",
+          "reading": "ざいがくしょうめいしょ"
+        },
+        {
+          "display": "卒業証明書",
+          "reading": "そつぎょうしょうめいしょ"
+        },
+        {
+          "display": "成績証明書",
+          "reading": "せいせきしょうめいしょ"
+        },
+        {
+          "display": "授業料",
+          "reading": "じゅぎょうりょう"
+        },
+        {
+          "display": "教材費",
+          "reading": "きょうざいひ"
+        },
+        {
+          "display": "奨学金",
+          "reading": "しょうがくきん"
+        },
+        {
+          "display": "時間割",
+          "reading": "じかんわり"
+        },
+        {
+          "display": "履修登録",
+          "reading": "りしゅうとうろく"
+        },
+        {
+          "display": "出席確認",
+          "reading": "しゅっせきかくにん"
+        },
+        {
+          "display": "欠席連絡",
+          "reading": "けっせきれんらく"
+        },
+        {
+          "display": "提出期限",
+          "reading": "ていしゅつきげん"
+        },
+        {
+          "display": "課題提出",
+          "reading": "かだいていしゅつ"
+        },
+        {
+          "display": "補講",
+          "reading": "ほこう"
+        },
+        {
+          "display": "追試",
+          "reading": "ついし"
+        },
+        {
+          "display": "再試験",
+          "reading": "さいしけん"
+        },
+        {
+          "display": "面談",
+          "reading": "めんだん"
+        },
+        {
+          "display": "保護者会",
+          "reading": "ほごしゃかい"
+        },
+        {
+          "display": "学習計画",
+          "reading": "がくしゅうけいかく"
+        },
+        {
+          "display": "進路相談",
+          "reading": "しんろそうだん"
+        },
+        {
+          "display": "修了証",
+          "reading": "しゅうりょうしょう"
+        }
+      ]
     }
   ],
   "approvedBatch": [

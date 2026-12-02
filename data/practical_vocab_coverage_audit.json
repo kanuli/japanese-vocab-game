@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v1",
+  "version": "20261203-practical-scene-v2",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10518,
@@ -8,20 +8,21 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 148
+    "data/vocab_common_fixups.js": 284
   },
-  "uniqueInventoryKeys": 32641,
+  "uniqueInventoryKeys": 32777,
   "totals": {
-    "total": 210,
-    "exact": 68,
-    "variant": 2,
+    "total": 360,
+    "exact": 237,
+    "variant": 4,
     "reading_review": 0,
-    "missing": 140
+    "missing": 115,
+    "phrase_only": 4
   },
-  "uniqueCandidateKeys": 209,
+  "uniqueCandidateKeys": 359,
   "approvedBatch": {
-    "expected": 77,
-    "passed": 77,
+    "expected": 213,
+    "passed": 213,
     "failed": []
   },
   "groups": [
@@ -30,10 +31,11 @@
       "label": "旅行・空港",
       "counts": {
         "total": 25,
-        "exact": 6,
-        "variant": 0,
+        "exact": 24,
+        "variant": 1,
         "reading_review": 0,
-        "missing": 19
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -47,62 +49,102 @@
         {
           "display": "往復航空券",
           "reading": "おうふくこうくうけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "片道航空券",
           "reading": "かたみちこうくうけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "搭乗手続き",
           "reading": "とうじょうてつづき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "搭乗締切",
           "reading": "とうじょうしめきり",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "搭乗開始",
           "reading": "とうじょうかいし",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "搭乗時刻",
           "reading": "とうじょうじこく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "機内持ち込み",
           "reading": "きないもちこみ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "機内持込手荷物",
           "reading": "きないもちこみてにもつ",
-          "status": "missing"
+          "variants": [
+            "機内持ち込み手荷物"
+          ],
+          "status": "variant",
+          "matchedVariant": "機内持ち込み手荷物",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "預け手荷物",
           "reading": "あずけてにもつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "手荷物受取",
           "reading": "てにもつうけとり",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "手荷物引換証",
           "reading": "てにもつひきかえしょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "超過手荷物",
           "reading": "ちょうかてにもつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "乗り継ぎ",
@@ -151,37 +193,58 @@
         {
           "display": "出国手続き",
           "reading": "しゅっこくてつづき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "到着予定時刻",
           "reading": "とうちゃくよていじこく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "出発予定時刻",
           "reading": "しゅっぱつよていじこく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "機内食",
           "reading": "きないしょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "非常口座席",
           "reading": "ひじょうぐちざせき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "通路側",
           "reading": "つうろがわ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "窓側",
           "reading": "まどがわ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -190,10 +253,11 @@
       "label": "住宿・ホテル",
       "counts": {
         "total": 25,
-        "exact": 4,
-        "variant": 0,
+        "exact": 22,
+        "variant": 1,
         "reading_review": 0,
-        "missing": 21
+        "missing": 0,
+        "phrase_only": 2
       },
       "items": [
         {
@@ -207,17 +271,26 @@
         {
           "display": "予約番号",
           "reading": "よやくばんごう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "予約確認",
           "reading": "よやくかくにん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "予約変更",
           "reading": "よやくへんこう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "予約取消",
@@ -225,67 +298,103 @@
           "variants": [
             "予約取り消し"
           ],
-          "status": "missing"
+          "status": "variant",
+          "matchedVariant": "予約取り消し",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "キャンセル料",
           "reading": "キャンセルりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "宿泊予約",
           "reading": "しゅくはくよやく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "宿泊料金",
           "reading": "しゅくはくりょうきん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "朝食付き",
           "reading": "ちょうしょくつき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "朝食なし",
           "reading": "ちょうしょくなし",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "一泊二食付き",
           "reading": "いっぱくにしょくつき",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "禁煙室",
           "reading": "きんえんしつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "喫煙室",
           "reading": "きつえんしつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "客室清掃",
           "reading": "きゃくしつせいそう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "荷物預かり",
           "reading": "にもつあずかり",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "フロント係",
           "reading": "フロントがかり",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "大浴場",
           "reading": "だいよくじょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "露天風呂",
@@ -298,7 +407,10 @@
         {
           "display": "貸切風呂",
           "reading": "かしきりぶろ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "門限",
@@ -319,22 +431,34 @@
         {
           "display": "延泊",
           "reading": "えんぱく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "宿泊税",
           "reading": "しゅくはくぜい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "入湯税",
           "reading": "にゅうとうぜい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "ルームキー",
           "reading": "ルームキー",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -343,10 +467,11 @@
       "label": "購物・消費",
       "counts": {
         "total": 25,
-        "exact": 12,
+        "exact": 25,
         "variant": 0,
         "reading_review": 0,
-        "missing": 13
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -376,7 +501,10 @@
         {
           "display": "販売価格",
           "reading": "はんばいかかく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "割引券",
@@ -389,7 +517,10 @@
         {
           "display": "割引率",
           "reading": "わりびきりつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "返品",
@@ -402,12 +533,18 @@
         {
           "display": "返品交換",
           "reading": "へんぴんこうかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "返金手続き",
           "reading": "へんきんてつづき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "支払方法",
@@ -423,12 +560,18 @@
         {
           "display": "現金払い",
           "reading": "げんきんばらい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "カード払い",
           "reading": "カードばらい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "電子決済",
@@ -441,17 +584,26 @@
         {
           "display": "キャッシュレス決済",
           "reading": "キャッシュレスけっさい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "保証書",
           "reading": "ほしょうしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "保証期間",
           "reading": "ほしょうきかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "取扱説明書",
@@ -459,12 +611,18 @@
           "variants": [
             "取り扱い説明書"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "在庫切れ",
           "reading": "ざいこぎれ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "品切れ",
@@ -480,12 +638,18 @@
           "variants": [
             "取寄せ"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "試着室",
           "reading": "しちゃくしつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "試着",
@@ -526,10 +690,11 @@
       "label": "職場・勞動",
       "counts": {
         "total": 25,
-        "exact": 4,
+        "exact": 25,
         "variant": 0,
         "reading_review": 0,
-        "missing": 21
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -543,17 +708,26 @@
         {
           "display": "雇用契約",
           "reading": "こようけいやく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "労働契約",
           "reading": "ろうどうけいやく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "雇用契約書",
           "reading": "こようけいやくしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "労働条件",
@@ -566,7 +740,10 @@
         {
           "display": "就業規則",
           "reading": "しゅうぎょうきそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "勤務時間",
@@ -579,47 +756,74 @@
         {
           "display": "所定労働時間",
           "reading": "しょていろうどうじかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "時間外労働",
           "reading": "じかんがいろうどう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "残業代",
           "reading": "ざんぎょうだい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "有給休暇",
           "reading": "ゆうきゅうきゅうか",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "年次有給休暇",
           "reading": "ねんじゆうきゅうきゅうか",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "欠勤届",
           "reading": "けっきんとどけ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "給与明細",
           "reading": "きゅうよめいさい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "基本給",
           "reading": "きほんきゅう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "通勤手当",
           "reading": "つうきんてあて",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "交通費",
@@ -632,42 +836,66 @@
         {
           "display": "試用期間",
           "reading": "しようきかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "契約社員",
           "reading": "けいやくしゃいん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "派遣社員",
           "reading": "はけんしゃいん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "正社員",
           "reading": "せいしゃいん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "求人票",
           "reading": "きゅうじんひょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "職務経歴書",
           "reading": "しょくむけいれきしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "雇用保険",
           "reading": "こようほけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "離職票",
           "reading": "りしょくひょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -676,10 +904,11 @@
       "label": "醫療・藥局",
       "counts": {
         "total": 30,
-        "exact": 15,
+        "exact": 29,
         "variant": 1,
         "reading_review": 0,
-        "missing": 14
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -693,7 +922,10 @@
         {
           "display": "再診",
           "reading": "さいしん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "受診",
@@ -706,22 +938,34 @@
         {
           "display": "診察券",
           "reading": "しんさつけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "問診票",
           "reading": "もんしんひょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "診療科",
           "reading": "しんりょうか",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "診療時間",
           "reading": "しんりょうじかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "診療所",
@@ -745,17 +989,26 @@
         {
           "display": "調剤薬局",
           "reading": "ちょうざいやっきょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "お薬手帳",
           "reading": "おくすりてちょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "市販薬",
           "reading": "しはんやく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "服用",
@@ -784,17 +1037,26 @@
         {
           "display": "アレルギー反応",
           "reading": "アレルギーはんのう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "健康保険証",
           "reading": "けんこうほけんしょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "救急外来",
           "reading": "きゅうきゅうがいらい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "救急車",
@@ -815,7 +1077,10 @@
         {
           "display": "尿検査",
           "reading": "にょうけんさ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "体温計",
@@ -844,7 +1109,10 @@
         {
           "display": "湿布薬",
           "reading": "しっぷやく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "食前",
@@ -865,7 +1133,10 @@
         {
           "display": "空腹時",
           "reading": "くうふくじ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "息切れ",
@@ -894,10 +1165,11 @@
       "label": "交通・鐵路",
       "counts": {
         "total": 30,
-        "exact": 12,
+        "exact": 30,
         "variant": 0,
         "reading_review": 0,
-        "missing": 18
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -911,7 +1183,10 @@
         {
           "display": "特急券",
           "reading": "とっきゅうけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "指定席",
@@ -932,12 +1207,18 @@
         {
           "display": "優先席",
           "reading": "ゆうせんせき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "指定席券",
           "reading": "していせきけん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "改札口",
@@ -950,7 +1231,10 @@
         {
           "display": "自動改札機",
           "reading": "じどうかいさつき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "券売機",
@@ -963,7 +1247,10 @@
         {
           "display": "精算機",
           "reading": "せいさんき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "乗越精算",
@@ -971,22 +1258,34 @@
           "variants": [
             "乗り越し精算"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "乗車口",
           "reading": "じょうしゃぐち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "降車口",
           "reading": "こうしゃぐち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "始発駅",
           "reading": "しはつえき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "終着駅",
@@ -1007,17 +1306,26 @@
         {
           "display": "運行情報",
           "reading": "うんこうじょうほう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "運転見合わせ",
           "reading": "うんてんみあわせ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "運転再開",
           "reading": "うんてんさいかい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "振替輸送",
@@ -1025,12 +1333,18 @@
           "variants": [
             "振り替え輸送"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "遅延証明書",
           "reading": "ちえんしょうめいしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "時刻表",
@@ -1059,12 +1373,18 @@
         {
           "display": "乗車料金",
           "reading": "じょうしゃりょうきん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "交通系ICカード",
           "reading": "こうつうけいアイシーカード",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "路線図",
@@ -1077,12 +1397,18 @@
         {
           "display": "車内放送",
           "reading": "しゃないほうそう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "整列乗車",
           "reading": "せいれつじょうしゃ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "乗り場",
@@ -1102,10 +1428,11 @@
       "label": "公共服務・居住",
       "counts": {
         "total": 25,
-        "exact": 7,
+        "exact": 25,
         "variant": 0,
         "reading_review": 0,
-        "missing": 18
+        "missing": 0,
+        "phrase_only": 0
       },
       "items": [
         {
@@ -1119,22 +1446,34 @@
         {
           "display": "住民登録",
           "reading": "じゅうみんとうろく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "転入届",
           "reading": "てんにゅうとどけ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "転出届",
           "reading": "てんしゅつとどけ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "転居届",
           "reading": "てんきょとどけ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "在留資格",
@@ -1147,12 +1486,18 @@
         {
           "display": "在留期間",
           "reading": "ざいりゅうきかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "在留期間更新",
           "reading": "ざいりゅうきかんこうしん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "在留カード",
@@ -1173,7 +1518,10 @@
         {
           "display": "本人確認書類",
           "reading": "ほんにんかくにんしょるい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "身分証明書",
@@ -1186,22 +1534,34 @@
         {
           "display": "印鑑登録",
           "reading": "いんかんとうろく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "申請書",
           "reading": "しんせいしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "銀行口座",
           "reading": "ぎんこうこうざ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "口座開設",
           "reading": "こうざかいせつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "口座振替",
@@ -1209,7 +1569,10 @@
           "variants": [
             "口座振り替え"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "振込手数料",
@@ -1217,7 +1580,10 @@
           "variants": [
             "振り込み手数料"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "公共料金",
@@ -1241,27 +1607,42 @@
           "variants": [
             "粗大ゴミ"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "ごみ収集日",
           "reading": "ごみしゅうしゅうび",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "分別収集",
           "reading": "ぶんべつしゅうしゅう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "避難所",
           "reading": "ひなんじょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "緊急連絡先",
           "reading": "きんきゅうれんらくさき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -1270,10 +1651,11 @@
       "label": "飲食・餐廳",
       "counts": {
         "total": 25,
-        "exact": 8,
+        "exact": 22,
         "variant": 1,
         "reading_review": 0,
-        "missing": 16
+        "missing": 0,
+        "phrase_only": 2
       },
       "items": [
         {
@@ -1287,17 +1669,26 @@
         {
           "display": "食券機",
           "reading": "しょっけんき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "注文票",
           "reading": "ちゅうもんひょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "食べ放題",
           "reading": "たべほうだい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "飲み放題",
@@ -1310,7 +1701,10 @@
         {
           "display": "お通し",
           "reading": "おとおし",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "付き出し",
@@ -1343,7 +1737,10 @@
         {
           "display": "小盛り",
           "reading": "こもり",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "持ち帰り",
@@ -1359,12 +1756,18 @@
         {
           "display": "店内飲食",
           "reading": "てんないいんしょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "食物アレルギー",
           "reading": "しょくもつアレルギー",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "原材料",
@@ -1377,7 +1780,10 @@
         {
           "display": "原材料表示",
           "reading": "げんざいりょうひょうじ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "食品添加物",
@@ -1390,7 +1796,10 @@
         {
           "display": "消費期限",
           "reading": "しょうひきげん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "賞味期限",
@@ -1403,36 +1812,1008 @@
         {
           "display": "予約席",
           "reading": "よやくせき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "相席",
           "reading": "あいせき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "お冷",
           "reading": "おひや",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "取り皿",
           "reading": "とりざら",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "会計別々",
           "reading": "かいけいべつべつ",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "個別会計",
           "reading": "こべつかいけい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "食後の飲み物",
           "reading": "しょくごののみもの",
+          "disposition": "phrase_only",
+          "status": "phrase_only"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "租屋・家居",
+      "counts": {
+        "total": 25,
+        "exact": 5,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 20,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "賃貸契約",
+          "reading": "ちんたいけいやく",
+          "status": "missing"
+        },
+        {
+          "display": "賃貸物件",
+          "reading": "ちんたいぶっけん",
+          "status": "missing"
+        },
+        {
+          "display": "敷金",
+          "reading": "しききん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "礼金",
+          "reading": "れいきん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "更新料",
+          "reading": "こうしんりょう",
+          "status": "missing"
+        },
+        {
+          "display": "仲介手数料",
+          "reading": "ちゅうかいてすうりょう",
+          "status": "missing"
+        },
+        {
+          "display": "保証人",
+          "reading": "ほしょうにん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "連帯保証人",
+          "reading": "れんたいほしょうにん",
+          "status": "missing"
+        },
+        {
+          "display": "家賃保証会社",
+          "reading": "やちんほしょうがいしゃ",
+          "status": "missing"
+        },
+        {
+          "display": "共益費",
+          "reading": "きょうえきひ",
+          "status": "missing"
+        },
+        {
+          "display": "管理費",
+          "reading": "かんりひ",
+          "status": "missing"
+        },
+        {
+          "display": "原状回復",
+          "reading": "げんじょうかいふく",
+          "status": "missing"
+        },
+        {
+          "display": "退去立会い",
+          "reading": "たいきょたちあい",
+          "status": "missing"
+        },
+        {
+          "display": "入居日",
+          "reading": "にゅうきょび",
+          "status": "missing"
+        },
+        {
+          "display": "退去日",
+          "reading": "たいきょび",
+          "status": "missing"
+        },
+        {
+          "display": "間取り図",
+          "reading": "まどりず",
+          "status": "missing"
+        },
+        {
+          "display": "給湯器",
+          "reading": "きゅうとうき",
+          "status": "missing"
+        },
+        {
+          "display": "水漏れ",
+          "reading": "みずもれ",
+          "status": "missing"
+        },
+        {
+          "display": "漏電",
+          "reading": "ろうでん",
+          "status": "missing"
+        },
+        {
+          "display": "騒音",
+          "reading": "そうおん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "鍵交換",
+          "reading": "かぎこうかん",
+          "status": "missing"
+        },
+        {
+          "display": "宅配ボックス",
+          "reading": "たくはいボックス",
+          "status": "missing"
+        },
+        {
+          "display": "集合住宅",
+          "reading": "しゅうごうじゅうたく",
+          "status": "missing"
+        },
+        {
+          "display": "家具付き",
+          "reading": "かぐつき",
+          "status": "missing"
+        },
+        {
+          "display": "火災保険",
+          "reading": "かさいほけん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "銀行・保險・繳費",
+      "counts": {
+        "total": 25,
+        "exact": 8,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 17,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "普通預金",
+          "reading": "ふつうよきん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "定期預金",
+          "reading": "ていきよきん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "預金残高",
+          "reading": "よきんざんだか",
+          "status": "missing"
+        },
+        {
+          "display": "残高照会",
+          "reading": "ざんだかしょうかい",
+          "status": "missing"
+        },
+        {
+          "display": "暗証番号",
+          "reading": "あんしょうばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "引き落とし",
+          "reading": "ひきおとし",
+          "variants": [
+            "引落し"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "自動引き落とし",
+          "reading": "じどうひきおとし",
+          "status": "missing"
+        },
+        {
+          "display": "振込先",
+          "reading": "ふりこみさき",
+          "variants": [
+            "振り込み先"
+          ],
+          "status": "missing"
+        },
+        {
+          "display": "振込限度額",
+          "reading": "ふりこみげんどがく",
+          "status": "missing"
+        },
+        {
+          "display": "送金手数料",
+          "reading": "そうきんてすうりょう",
+          "status": "missing"
+        },
+        {
+          "display": "外貨両替",
+          "reading": "がいかりょうがえ",
+          "status": "missing"
+        },
+        {
+          "display": "両替所",
+          "reading": "りょうがえじょ",
+          "status": "missing"
+        },
+        {
+          "display": "利用明細",
+          "reading": "りようめいさい",
+          "status": "missing"
+        },
+        {
+          "display": "請求書",
+          "reading": "せいきゅうしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん",
+          "status": "missing"
+        },
+        {
+          "display": "分割払い",
+          "reading": "ぶんかつばらい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "一括払い",
+          "reading": "いっかつばらい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "年会費",
+          "reading": "ねんかいひ",
+          "status": "missing"
+        },
+        {
+          "display": "保険料",
+          "reading": "ほけんりょう",
+          "status": "missing"
+        },
+        {
+          "display": "保険金",
+          "reading": "ほけんきん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "免責金額",
+          "reading": "めんせききんがく",
+          "status": "missing"
+        },
+        {
+          "display": "自動更新",
+          "reading": "じどうこうしん",
+          "status": "missing"
+        },
+        {
+          "display": "解約手数料",
+          "reading": "かいやくてすうりょう",
+          "status": "missing"
+        },
+        {
+          "display": "納付書",
+          "reading": "のうふしょ",
+          "status": "missing"
+        },
+        {
+          "display": "督促状",
+          "reading": "とくそくじょう",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "label": "防災・緊急",
+      "counts": {
+        "total": 25,
+        "exact": 6,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 19,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "避難経路",
+          "reading": "ひなんけいろ",
+          "status": "missing"
+        },
+        {
+          "display": "避難指示",
+          "reading": "ひなんしじ",
+          "status": "missing"
+        },
+        {
+          "display": "避難場所",
+          "reading": "ひなんばしょ",
+          "status": "missing"
+        },
+        {
+          "display": "指定避難所",
+          "reading": "していひなんじょ",
+          "status": "missing"
+        },
+        {
+          "display": "緊急地震速報",
+          "reading": "きんきゅうじしんそくほう",
+          "status": "missing"
+        },
+        {
+          "display": "津波警報",
+          "reading": "つなみけいほう",
+          "status": "missing"
+        },
+        {
+          "display": "大雨警報",
+          "reading": "おおあめけいほう",
+          "status": "missing"
+        },
+        {
+          "display": "洪水警報",
+          "reading": "こうずいけいほう",
+          "status": "missing"
+        },
+        {
+          "display": "土砂災害",
+          "reading": "どしゃさいがい",
+          "status": "missing"
+        },
+        {
+          "display": "浸水",
+          "reading": "しんすい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "断水",
+          "reading": "だんすい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "停電",
+          "reading": "ていでん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "非常食",
+          "reading": "ひじょうしょく",
+          "status": "missing"
+        },
+        {
+          "display": "備蓄品",
+          "reading": "びちくひん",
+          "status": "missing"
+        },
+        {
+          "display": "非常持出袋",
+          "reading": "ひじょうもちだしぶくろ",
+          "variants": [
+            "非常持ち出し袋"
+          ],
+          "status": "missing"
+        },
+        {
+          "display": "消火器",
+          "reading": "しょうかき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "火災報知器",
+          "reading": "かさいほうちき",
+          "status": "missing"
+        },
+        {
+          "display": "救命胴衣",
+          "reading": "きゅうめいどうい",
+          "status": "missing"
+        },
+        {
+          "display": "応急手当",
+          "reading": "おうきゅうてあて",
+          "status": "missing"
+        },
+        {
+          "display": "救急箱",
+          "reading": "きゅうきゅうばこ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "安否確認",
+          "reading": "あんぴかくにん",
+          "status": "missing"
+        },
+        {
+          "display": "災害伝言ダイヤル",
+          "reading": "さいがいでんごんダイヤル",
+          "status": "missing"
+        },
+        {
+          "display": "通報先",
+          "reading": "つうほうさき",
+          "status": "missing"
+        },
+        {
+          "display": "落とし物",
+          "reading": "おとしもの",
+          "variants": [
+            "落し物"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "遺失届",
+          "reading": "いしつとどけ",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "postal",
+      "label": "郵便・物流",
+      "counts": {
+        "total": 25,
+        "exact": 8,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 17,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "郵便番号",
+          "reading": "ゆうびんばんごう",
+          "status": "missing"
+        },
+        {
+          "display": "宛先",
+          "reading": "あてさき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "差出人",
+          "reading": "さしだしにん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "受取人",
+          "reading": "うけとりにん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "不在票",
+          "reading": "ふざいひょう",
+          "status": "missing"
+        },
+        {
+          "display": "再配達",
+          "reading": "さいはいたつ",
+          "status": "missing"
+        },
+        {
+          "display": "配達日時",
+          "reading": "はいたつにちじ",
+          "status": "missing"
+        },
+        {
+          "display": "時間指定",
+          "reading": "じかんしてい",
+          "status": "missing"
+        },
+        {
+          "display": "追跡番号",
+          "reading": "ついせきばんごう",
+          "status": "missing"
+        },
+        {
+          "display": "配送状況",
+          "reading": "はいそうじょうきょう",
+          "status": "missing"
+        },
+        {
+          "display": "宅配便",
+          "reading": "たくはいびん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "着払い",
+          "reading": "ちゃくばらい",
+          "status": "missing"
+        },
+        {
+          "display": "元払い",
+          "reading": "もとばらい",
+          "status": "missing"
+        },
+        {
+          "display": "代金引換",
+          "reading": "だいきんひきかえ",
+          "variants": [
+            "代金引き換え"
+          ],
+          "status": "missing"
+        },
+        {
+          "display": "書留",
+          "reading": "かきとめ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "簡易書留",
+          "reading": "かんいかきとめ",
+          "status": "missing"
+        },
+        {
+          "display": "速達",
+          "reading": "そくたつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "国際郵便",
+          "reading": "こくさいゆうびん",
+          "status": "missing"
+        },
+        {
+          "display": "航空便",
+          "reading": "こうくうびん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "船便",
+          "reading": "ふなびん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "郵便局留め",
+          "reading": "ゆうびんきょくどめ",
+          "status": "missing"
+        },
+        {
+          "display": "転送届",
+          "reading": "てんそうとどけ",
+          "status": "missing"
+        },
+        {
+          "display": "荷物追跡",
+          "reading": "にもつついせき",
+          "status": "missing"
+        },
+        {
+          "display": "梱包材",
+          "reading": "こんぽうざい",
+          "status": "missing"
+        },
+        {
+          "display": "受領印",
+          "reading": "じゅりょういん",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "label": "通訊・數碼",
+      "counts": {
+        "total": 25,
+        "exact": 3,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 22,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "携帯電話番号",
+          "reading": "けいたいでんわばんごう",
+          "status": "missing"
+        },
+        {
+          "display": "通信料金",
+          "reading": "つうしんりょうきん",
+          "status": "missing"
+        },
+        {
+          "display": "通信速度",
+          "reading": "つうしんそくど",
+          "status": "missing"
+        },
+        {
+          "display": "通信制限",
+          "reading": "つうしんせいげん",
+          "status": "missing"
+        },
+        {
+          "display": "通信障害",
+          "reading": "つうしんしょうがい",
+          "status": "missing"
+        },
+        {
+          "display": "機種変更",
+          "reading": "きしゅへんこう",
+          "status": "missing"
+        },
+        {
+          "display": "契約更新",
+          "reading": "けいやくこうしん",
+          "status": "missing"
+        },
+        {
+          "display": "本人認証",
+          "reading": "ほんにんにんしょう",
+          "status": "missing"
+        },
+        {
+          "display": "二段階認証",
+          "reading": "にだんかいにんしょう",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "認証コード",
+          "reading": "にんしょうコード",
+          "status": "missing"
+        },
+        {
+          "display": "確認メール",
+          "reading": "かくにんメール",
+          "status": "missing"
+        },
+        {
+          "display": "迷惑メール",
+          "reading": "めいわくメール",
+          "status": "missing"
+        },
+        {
+          "display": "迷惑電話",
+          "reading": "めいわくでんわ",
+          "status": "missing"
+        },
+        {
+          "display": "着信拒否",
+          "reading": "ちゃくしんきょひ",
+          "status": "missing"
+        },
+        {
+          "display": "留守番電話",
+          "reading": "るすばんでんわ",
+          "status": "missing"
+        },
+        {
+          "display": "音声通話",
+          "reading": "おんせいつうわ",
+          "status": "missing"
+        },
+        {
+          "display": "画面共有",
+          "reading": "がめんきょうゆう",
+          "status": "missing"
+        },
+        {
+          "display": "位置情報",
+          "reading": "いちじょうほう",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "個人情報",
+          "reading": "こじんじょうほう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js",
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "利用規約",
+          "reading": "りようきやく",
+          "status": "missing"
+        },
+        {
+          "display": "初期設定",
+          "reading": "しょきせってい",
+          "status": "missing"
+        },
+        {
+          "display": "設定画面",
+          "reading": "せっていがめん",
+          "status": "missing"
+        },
+        {
+          "display": "自動接続",
+          "reading": "じどうせつぞく",
+          "status": "missing"
+        },
+        {
+          "display": "接続不良",
+          "reading": "せつぞくふりょう",
+          "status": "missing"
+        },
+        {
+          "display": "故障受付",
+          "reading": "こしょううけつけ",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "學校・教育",
+      "counts": {
+        "total": 25,
+        "exact": 5,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 20,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "入学願書",
+          "reading": "にゅうがくがんしょ",
+          "status": "missing"
+        },
+        {
+          "display": "入学手続き",
+          "reading": "にゅうがくてつづき",
+          "status": "missing"
+        },
+        {
+          "display": "受験票",
+          "reading": "じゅけんひょう",
+          "status": "missing"
+        },
+        {
+          "display": "受験料",
+          "reading": "じゅけんりょう",
+          "status": "missing"
+        },
+        {
+          "display": "合格通知",
+          "reading": "ごうかくつうち",
+          "status": "missing"
+        },
+        {
+          "display": "在学証明書",
+          "reading": "ざいがくしょうめいしょ",
+          "status": "missing"
+        },
+        {
+          "display": "卒業証明書",
+          "reading": "そつぎょうしょうめいしょ",
+          "status": "missing"
+        },
+        {
+          "display": "成績証明書",
+          "reading": "せいせきしょうめいしょ",
+          "status": "missing"
+        },
+        {
+          "display": "授業料",
+          "reading": "じゅぎょうりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "教材費",
+          "reading": "きょうざいひ",
+          "status": "missing"
+        },
+        {
+          "display": "奨学金",
+          "reading": "しょうがくきん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "時間割",
+          "reading": "じかんわり",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "履修登録",
+          "reading": "りしゅうとうろく",
+          "status": "missing"
+        },
+        {
+          "display": "出席確認",
+          "reading": "しゅっせきかくにん",
+          "status": "missing"
+        },
+        {
+          "display": "欠席連絡",
+          "reading": "けっせきれんらく",
+          "status": "missing"
+        },
+        {
+          "display": "提出期限",
+          "reading": "ていしゅつきげん",
+          "status": "missing"
+        },
+        {
+          "display": "課題提出",
+          "reading": "かだいていしゅつ",
+          "status": "missing"
+        },
+        {
+          "display": "補講",
+          "reading": "ほこう",
+          "status": "missing"
+        },
+        {
+          "display": "追試",
+          "reading": "ついし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "再試験",
+          "reading": "さいしけん",
+          "status": "missing"
+        },
+        {
+          "display": "面談",
+          "reading": "めんだん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "保護者会",
+          "reading": "ほごしゃかい",
+          "status": "missing"
+        },
+        {
+          "display": "学習計画",
+          "reading": "がくしゅうけいかく",
+          "status": "missing"
+        },
+        {
+          "display": "進路相談",
+          "reading": "しんろそうだん",
+          "status": "missing"
+        },
+        {
+          "display": "修了証",
+          "reading": "しゅうりょうしょう",
           "status": "missing"
         }
       ]
