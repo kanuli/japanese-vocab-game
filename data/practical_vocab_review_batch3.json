@@ -1,0 +1,1531 @@
+{
+  "version": "20261203-practical-review-batch3",
+  "baseCommit": "fd9478ea3e4ffbfe0f247869bfa7d341ae8b8749",
+  "scope": "115 previous missing candidates; independent linguistic review, not individual external dictionary attestation",
+  "counts": {
+    "reviewed": 115,
+    "approved": 115,
+    "phraseOnly": 0
+  },
+  "items": [
+    {
+      "group": "housing",
+      "original": "賃貸契約",
+      "display": "賃貸契約",
+      "reading": "ちんたいけいやく",
+      "meaning": "租賃合約",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-214"
+    },
+    {
+      "group": "housing",
+      "original": "賃貸物件",
+      "display": "賃貸物件",
+      "reading": "ちんたいぶっけん",
+      "meaning": "出租物業",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-215"
+    },
+    {
+      "group": "housing",
+      "original": "更新料",
+      "display": "更新料",
+      "reading": "こうしんりょう",
+      "meaning": "續約費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-216"
+    },
+    {
+      "group": "housing",
+      "original": "仲介手数料",
+      "display": "仲介手数料",
+      "reading": "ちゅうかいてすうりょう",
+      "meaning": "中介手續費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-217"
+    },
+    {
+      "group": "housing",
+      "original": "連帯保証人",
+      "display": "連帯保証人",
+      "reading": "れんたいほしょうにん",
+      "meaning": "連帶保證人",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-218"
+    },
+    {
+      "group": "housing",
+      "original": "家賃保証会社",
+      "display": "家賃保証会社",
+      "reading": "やちんほしょうがいしゃ",
+      "meaning": "租金擔保公司",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-219"
+    },
+    {
+      "group": "housing",
+      "original": "共益費",
+      "display": "共益費",
+      "reading": "きょうえきひ",
+      "meaning": "共用設施費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-220"
+    },
+    {
+      "group": "housing",
+      "original": "管理費",
+      "display": "管理費",
+      "reading": "かんりひ",
+      "meaning": "管理費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-221"
+    },
+    {
+      "group": "housing",
+      "original": "原状回復",
+      "display": "原状回復",
+      "reading": "げんじょうかいふく",
+      "meaning": "恢復原狀",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-222"
+    },
+    {
+      "group": "housing",
+      "original": "退去立会い",
+      "display": "退去立会い",
+      "reading": "たいきょたちあい",
+      "meaning": "退租時共同查驗房屋狀況",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-223"
+    },
+    {
+      "group": "housing",
+      "original": "入居日",
+      "display": "入居日",
+      "reading": "にゅうきょび",
+      "meaning": "入住日期",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-224"
+    },
+    {
+      "group": "housing",
+      "original": "退去日",
+      "display": "退去日",
+      "reading": "たいきょび",
+      "meaning": "遷出日期",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-225"
+    },
+    {
+      "group": "housing",
+      "original": "間取り図",
+      "display": "間取り図",
+      "reading": "まどりず",
+      "meaning": "間隔平面圖",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-226"
+    },
+    {
+      "group": "housing",
+      "original": "給湯器",
+      "display": "給湯器",
+      "reading": "きゅうとうき",
+      "meaning": "熱水器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-227"
+    },
+    {
+      "group": "housing",
+      "original": "水漏れ",
+      "display": "水漏れ",
+      "reading": "みずもれ",
+      "meaning": "漏水",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-228"
+    },
+    {
+      "group": "housing",
+      "original": "漏電",
+      "display": "漏電",
+      "reading": "ろうでん",
+      "meaning": "漏電",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-229"
+    },
+    {
+      "group": "housing",
+      "original": "鍵交換",
+      "display": "鍵交換",
+      "reading": "かぎこうかん",
+      "meaning": "更換門鎖或鑰匙",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-230"
+    },
+    {
+      "group": "housing",
+      "original": "宅配ボックス",
+      "display": "宅配ボックス",
+      "reading": "たくはいボックス",
+      "meaning": "快遞收件箱",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-231"
+    },
+    {
+      "group": "housing",
+      "original": "集合住宅",
+      "display": "集合住宅",
+      "reading": "しゅうごうじゅうたく",
+      "meaning": "集合住宅；多戶住宅",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-232"
+    },
+    {
+      "group": "housing",
+      "original": "家具付き",
+      "display": "家具付き",
+      "reading": "かぐつき",
+      "meaning": "附家具",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-233"
+    },
+    {
+      "group": "finance",
+      "original": "預金残高",
+      "display": "預金残高",
+      "reading": "よきんざんだか",
+      "meaning": "存款餘額",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-234"
+    },
+    {
+      "group": "finance",
+      "original": "残高照会",
+      "display": "残高照会",
+      "reading": "ざんだかしょうかい",
+      "meaning": "查詢帳戶餘額",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-235"
+    },
+    {
+      "group": "finance",
+      "original": "自動引き落とし",
+      "display": "自動引き落とし",
+      "reading": "じどうひきおとし",
+      "meaning": "自動扣帳",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-236"
+    },
+    {
+      "group": "finance",
+      "original": "振込先",
+      "display": "振込先",
+      "reading": "ふりこみさき",
+      "meaning": "轉帳收款帳戶或對象",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-237"
+    },
+    {
+      "group": "finance",
+      "original": "振込限度額",
+      "display": "振込限度額",
+      "reading": "ふりこみげんどがく",
+      "meaning": "轉帳限額",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-238"
+    },
+    {
+      "group": "finance",
+      "original": "送金手数料",
+      "display": "送金手数料",
+      "reading": "そうきんてすうりょう",
+      "meaning": "匯款手續費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-239"
+    },
+    {
+      "group": "finance",
+      "original": "外貨両替",
+      "display": "外貨両替",
+      "reading": "がいかりょうがえ",
+      "meaning": "外幣兌換",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-240"
+    },
+    {
+      "group": "finance",
+      "original": "両替所",
+      "display": "両替所",
+      "reading": "りょうがえじょ",
+      "meaning": "兌換店；貨幣兌換處",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-241"
+    },
+    {
+      "group": "finance",
+      "original": "利用明細",
+      "display": "利用明細",
+      "reading": "りようめいさい",
+      "meaning": "使用明細；交易明細",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-242"
+    },
+    {
+      "group": "finance",
+      "original": "支払期限",
+      "display": "支払期限",
+      "reading": "しはらいきげん",
+      "meaning": "付款期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-243"
+    },
+    {
+      "group": "finance",
+      "original": "年会費",
+      "display": "年会費",
+      "reading": "ねんかいひ",
+      "meaning": "年費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-244"
+    },
+    {
+      "group": "finance",
+      "original": "保険料",
+      "display": "保険料",
+      "reading": "ほけんりょう",
+      "meaning": "保費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-245"
+    },
+    {
+      "group": "finance",
+      "original": "免責金額",
+      "display": "免責金額",
+      "reading": "めんせききんがく",
+      "meaning": "自負額；保險免賠額",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-246"
+    },
+    {
+      "group": "finance",
+      "original": "自動更新",
+      "display": "自動更新",
+      "reading": "じどうこうしん",
+      "meaning": "自動續期；自動更新",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-247"
+    },
+    {
+      "group": "finance",
+      "original": "解約手数料",
+      "display": "解約手数料",
+      "reading": "かいやくてすうりょう",
+      "meaning": "解約手續費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-248"
+    },
+    {
+      "group": "finance",
+      "original": "納付書",
+      "display": "納付書",
+      "reading": "のうふしょ",
+      "meaning": "繳款單",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-249"
+    },
+    {
+      "group": "finance",
+      "original": "督促状",
+      "display": "督促状",
+      "reading": "とくそくじょう",
+      "meaning": "催繳通知書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-250"
+    },
+    {
+      "group": "emergency",
+      "original": "避難経路",
+      "display": "避難経路",
+      "reading": "ひなんけいろ",
+      "meaning": "疏散路線",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-251"
+    },
+    {
+      "group": "emergency",
+      "original": "避難指示",
+      "display": "避難指示",
+      "reading": "ひなんしじ",
+      "meaning": "避難指示；撤離指示",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-252"
+    },
+    {
+      "group": "emergency",
+      "original": "避難場所",
+      "display": "避難場所",
+      "reading": "ひなんばしょ",
+      "meaning": "避難地點",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-253"
+    },
+    {
+      "group": "emergency",
+      "original": "指定避難所",
+      "display": "指定避難所",
+      "reading": "していひなんじょ",
+      "meaning": "指定避難所",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-254"
+    },
+    {
+      "group": "emergency",
+      "original": "緊急地震速報",
+      "display": "緊急地震速報",
+      "reading": "きんきゅうじしんそくほう",
+      "meaning": "緊急地震速報",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-255"
+    },
+    {
+      "group": "emergency",
+      "original": "津波警報",
+      "display": "津波警報",
+      "reading": "つなみけいほう",
+      "meaning": "海嘯警報",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-256"
+    },
+    {
+      "group": "emergency",
+      "original": "大雨警報",
+      "display": "大雨警報",
+      "reading": "おおあめけいほう",
+      "meaning": "大雨警報",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-257"
+    },
+    {
+      "group": "emergency",
+      "original": "洪水警報",
+      "display": "洪水警報",
+      "reading": "こうずいけいほう",
+      "meaning": "洪水警報",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-258"
+    },
+    {
+      "group": "emergency",
+      "original": "土砂災害",
+      "display": "土砂災害",
+      "reading": "どしゃさいがい",
+      "meaning": "山泥傾瀉等土砂災害",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-259"
+    },
+    {
+      "group": "emergency",
+      "original": "非常食",
+      "display": "非常食",
+      "reading": "ひじょうしょく",
+      "meaning": "應急食品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-260"
+    },
+    {
+      "group": "emergency",
+      "original": "備蓄品",
+      "display": "備蓄品",
+      "reading": "びちくひん",
+      "meaning": "儲備物資",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-261"
+    },
+    {
+      "group": "emergency",
+      "original": "非常持出袋",
+      "display": "非常持ち出し袋",
+      "reading": "ひじょうもちだしぶくろ",
+      "meaning": "緊急撤離用應急物資袋",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-262"
+    },
+    {
+      "group": "emergency",
+      "original": "火災報知器",
+      "display": "火災報知器",
+      "reading": "かさいほうちき",
+      "meaning": "火警警報器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-263"
+    },
+    {
+      "group": "emergency",
+      "original": "救命胴衣",
+      "display": "救命胴衣",
+      "reading": "きゅうめいどうい",
+      "meaning": "救生衣",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-264"
+    },
+    {
+      "group": "emergency",
+      "original": "応急手当",
+      "display": "応急手当",
+      "reading": "おうきゅうてあて",
+      "meaning": "急救；初步處理",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-265"
+    },
+    {
+      "group": "emergency",
+      "original": "安否確認",
+      "display": "安否確認",
+      "reading": "あんぴかくにん",
+      "meaning": "確認人員平安與否",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-266"
+    },
+    {
+      "group": "emergency",
+      "original": "災害伝言ダイヤル",
+      "display": "災害伝言ダイヤル",
+      "reading": "さいがいでんごんダイヤル",
+      "meaning": "災害留言電話服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-267"
+    },
+    {
+      "group": "emergency",
+      "original": "通報先",
+      "display": "通報先",
+      "reading": "つうほうさき",
+      "meaning": "通報聯絡對象或機構",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-268"
+    },
+    {
+      "group": "emergency",
+      "original": "遺失届",
+      "display": "遺失届",
+      "reading": "いしつとどけ",
+      "meaning": "遺失物申報書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-269"
+    },
+    {
+      "group": "postal",
+      "original": "郵便番号",
+      "display": "郵便番号",
+      "reading": "ゆうびんばんごう",
+      "meaning": "郵政編碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-270"
+    },
+    {
+      "group": "postal",
+      "original": "不在票",
+      "display": "不在票",
+      "reading": "ふざいひょう",
+      "meaning": "收件人不在時留下的投遞通知單",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-271"
+    },
+    {
+      "group": "postal",
+      "original": "再配達",
+      "display": "再配達",
+      "reading": "さいはいたつ",
+      "meaning": "再次派送",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-272"
+    },
+    {
+      "group": "postal",
+      "original": "配達日時",
+      "display": "配達日時",
+      "reading": "はいたつにちじ",
+      "meaning": "派送日期及時間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-273"
+    },
+    {
+      "group": "postal",
+      "original": "時間指定",
+      "display": "時間指定",
+      "reading": "じかんしてい",
+      "meaning": "指定時間",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-274"
+    },
+    {
+      "group": "postal",
+      "original": "追跡番号",
+      "display": "追跡番号",
+      "reading": "ついせきばんごう",
+      "meaning": "物流追蹤編號",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-275"
+    },
+    {
+      "group": "postal",
+      "original": "配送状況",
+      "display": "配送状況",
+      "reading": "はいそうじょうきょう",
+      "meaning": "配送狀態",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-276"
+    },
+    {
+      "group": "postal",
+      "original": "着払い",
+      "display": "着払い",
+      "reading": "ちゃくばらい",
+      "meaning": "運費到付",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-277"
+    },
+    {
+      "group": "postal",
+      "original": "元払い",
+      "display": "元払い",
+      "reading": "もとばらい",
+      "meaning": "寄件人預付運費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-278"
+    },
+    {
+      "group": "postal",
+      "original": "代金引換",
+      "display": "代金引換",
+      "reading": "だいきんひきかえ",
+      "meaning": "貨到付款",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-279"
+    },
+    {
+      "group": "postal",
+      "original": "簡易書留",
+      "display": "簡易書留",
+      "reading": "かんいかきとめ",
+      "meaning": "簡易掛號郵件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-280"
+    },
+    {
+      "group": "postal",
+      "original": "国際郵便",
+      "display": "国際郵便",
+      "reading": "こくさいゆうびん",
+      "meaning": "國際郵件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-281"
+    },
+    {
+      "group": "postal",
+      "original": "郵便局留め",
+      "display": "郵便局留め",
+      "reading": "ゆうびんきょくどめ",
+      "meaning": "郵局留置待領服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-282"
+    },
+    {
+      "group": "postal",
+      "original": "転送届",
+      "display": "転送届",
+      "reading": "てんそうとどけ",
+      "meaning": "郵件轉寄申請表",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-283"
+    },
+    {
+      "group": "postal",
+      "original": "荷物追跡",
+      "display": "荷物追跡",
+      "reading": "にもつついせき",
+      "meaning": "包裹追蹤",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-284"
+    },
+    {
+      "group": "postal",
+      "original": "梱包材",
+      "display": "梱包材",
+      "reading": "こんぽうざい",
+      "meaning": "包裝材料",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-285"
+    },
+    {
+      "group": "postal",
+      "original": "受領印",
+      "display": "受領印",
+      "reading": "じゅりょういん",
+      "meaning": "簽收印章",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-286"
+    },
+    {
+      "group": "digital",
+      "original": "携帯電話番号",
+      "display": "携帯電話番号",
+      "reading": "けいたいでんわばんごう",
+      "meaning": "手提電話號碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-287"
+    },
+    {
+      "group": "digital",
+      "original": "通信料金",
+      "display": "通信料金",
+      "reading": "つうしんりょうきん",
+      "meaning": "通訊費用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-288"
+    },
+    {
+      "group": "digital",
+      "original": "通信速度",
+      "display": "通信速度",
+      "reading": "つうしんそくど",
+      "meaning": "通訊速度",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-289"
+    },
+    {
+      "group": "digital",
+      "original": "通信制限",
+      "display": "通信制限",
+      "reading": "つうしんせいげん",
+      "meaning": "通訊用量或速度限制",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-290"
+    },
+    {
+      "group": "digital",
+      "original": "通信障害",
+      "display": "通信障害",
+      "reading": "つうしんしょうがい",
+      "meaning": "通訊故障",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-291"
+    },
+    {
+      "group": "digital",
+      "original": "機種変更",
+      "display": "機種変更",
+      "reading": "きしゅへんこう",
+      "meaning": "更換手機型號或裝置",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-292"
+    },
+    {
+      "group": "digital",
+      "original": "契約更新",
+      "display": "契約更新",
+      "reading": "けいやくこうしん",
+      "meaning": "合約續期",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-293"
+    },
+    {
+      "group": "digital",
+      "original": "本人認証",
+      "display": "本人認証",
+      "reading": "ほんにんにんしょう",
+      "meaning": "核實本人身分；身分認證",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-294"
+    },
+    {
+      "group": "digital",
+      "original": "認証コード",
+      "display": "認証コード",
+      "reading": "にんしょうコード",
+      "meaning": "驗證碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-295"
+    },
+    {
+      "group": "digital",
+      "original": "確認メール",
+      "display": "確認メール",
+      "reading": "かくにんメール",
+      "meaning": "確認電郵",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-296"
+    },
+    {
+      "group": "digital",
+      "original": "迷惑メール",
+      "display": "迷惑メール",
+      "reading": "めいわくメール",
+      "meaning": "垃圾電郵；騷擾電郵",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-297"
+    },
+    {
+      "group": "digital",
+      "original": "迷惑電話",
+      "display": "迷惑電話",
+      "reading": "めいわくでんわ",
+      "meaning": "騷擾電話",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-298"
+    },
+    {
+      "group": "digital",
+      "original": "着信拒否",
+      "display": "着信拒否",
+      "reading": "ちゃくしんきょひ",
+      "meaning": "拒絕來電；封鎖來電",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-299"
+    },
+    {
+      "group": "digital",
+      "original": "留守番電話",
+      "display": "留守番電話",
+      "reading": "るすばんでんわ",
+      "meaning": "電話留言服務；電話答錄機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-300"
+    },
+    {
+      "group": "digital",
+      "original": "音声通話",
+      "display": "音声通話",
+      "reading": "おんせいつうわ",
+      "meaning": "語音通話",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-301"
+    },
+    {
+      "group": "digital",
+      "original": "画面共有",
+      "display": "画面共有",
+      "reading": "がめんきょうゆう",
+      "meaning": "畫面分享",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-302"
+    },
+    {
+      "group": "digital",
+      "original": "利用規約",
+      "display": "利用規約",
+      "reading": "りようきやく",
+      "meaning": "使用條款",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-303"
+    },
+    {
+      "group": "digital",
+      "original": "初期設定",
+      "display": "初期設定",
+      "reading": "しょきせってい",
+      "meaning": "初始設定",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-304"
+    },
+    {
+      "group": "digital",
+      "original": "設定画面",
+      "display": "設定画面",
+      "reading": "せっていがめん",
+      "meaning": "設定畫面",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-305"
+    },
+    {
+      "group": "digital",
+      "original": "自動接続",
+      "display": "自動接続",
+      "reading": "じどうせつぞく",
+      "meaning": "自動連線",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-306"
+    },
+    {
+      "group": "digital",
+      "original": "接続不良",
+      "display": "接続不良",
+      "reading": "せつぞくふりょう",
+      "meaning": "連線不良",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-307"
+    },
+    {
+      "group": "digital",
+      "original": "故障受付",
+      "display": "故障受付",
+      "reading": "こしょううけつけ",
+      "meaning": "故障報修受理服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-308"
+    },
+    {
+      "group": "education",
+      "original": "入学願書",
+      "display": "入学願書",
+      "reading": "にゅうがくがんしょ",
+      "meaning": "入學申請表",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-309"
+    },
+    {
+      "group": "education",
+      "original": "入学手続き",
+      "display": "入学手続き",
+      "reading": "にゅうがくてつづき",
+      "meaning": "入學手續",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-310"
+    },
+    {
+      "group": "education",
+      "original": "受験票",
+      "display": "受験票",
+      "reading": "じゅけんひょう",
+      "meaning": "准考證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-311"
+    },
+    {
+      "group": "education",
+      "original": "受験料",
+      "display": "受験料",
+      "reading": "じゅけんりょう",
+      "meaning": "考試報名費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-312"
+    },
+    {
+      "group": "education",
+      "original": "合格通知",
+      "display": "合格通知",
+      "reading": "ごうかくつうち",
+      "meaning": "合格通知；錄取通知",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-313"
+    },
+    {
+      "group": "education",
+      "original": "在学証明書",
+      "display": "在学証明書",
+      "reading": "ざいがくしょうめいしょ",
+      "meaning": "在學證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-314"
+    },
+    {
+      "group": "education",
+      "original": "卒業証明書",
+      "display": "卒業証明書",
+      "reading": "そつぎょうしょうめいしょ",
+      "meaning": "畢業證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-315"
+    },
+    {
+      "group": "education",
+      "original": "成績証明書",
+      "display": "成績証明書",
+      "reading": "せいせきしょうめいしょ",
+      "meaning": "成績證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-316"
+    },
+    {
+      "group": "education",
+      "original": "教材費",
+      "display": "教材費",
+      "reading": "きょうざいひ",
+      "meaning": "教材費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-317"
+    },
+    {
+      "group": "education",
+      "original": "履修登録",
+      "display": "履修登録",
+      "reading": "りしゅうとうろく",
+      "meaning": "選課登記",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-318"
+    },
+    {
+      "group": "education",
+      "original": "出席確認",
+      "display": "出席確認",
+      "reading": "しゅっせきかくにん",
+      "meaning": "確認出席情況",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-319"
+    },
+    {
+      "group": "education",
+      "original": "欠席連絡",
+      "display": "欠席連絡",
+      "reading": "けっせきれんらく",
+      "meaning": "缺席通知",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-320"
+    },
+    {
+      "group": "education",
+      "original": "提出期限",
+      "display": "提出期限",
+      "reading": "ていしゅつきげん",
+      "meaning": "提交期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-321"
+    },
+    {
+      "group": "education",
+      "original": "課題提出",
+      "display": "課題提出",
+      "reading": "かだいていしゅつ",
+      "meaning": "提交課業",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-322"
+    },
+    {
+      "group": "education",
+      "original": "補講",
+      "display": "補講",
+      "reading": "ほこう",
+      "meaning": "補課",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-323"
+    },
+    {
+      "group": "education",
+      "original": "再試験",
+      "display": "再試験",
+      "reading": "さいしけん",
+      "meaning": "重新考試；重考",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-324"
+    },
+    {
+      "group": "education",
+      "original": "保護者会",
+      "display": "保護者会",
+      "reading": "ほごしゃかい",
+      "meaning": "家長會",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-325"
+    },
+    {
+      "group": "education",
+      "original": "学習計画",
+      "display": "学習計画",
+      "reading": "がくしゅうけいかく",
+      "meaning": "學習計劃",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-326"
+    },
+    {
+      "group": "education",
+      "original": "進路相談",
+      "display": "進路相談",
+      "reading": "しんろそうだん",
+      "meaning": "升學或就業方向諮詢",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-327"
+    },
+    {
+      "group": "education",
+      "original": "修了証",
+      "display": "修了証",
+      "reading": "しゅうりょうしょう",
+      "meaning": "課程修畢證書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-328"
+    }
+  ]
+}

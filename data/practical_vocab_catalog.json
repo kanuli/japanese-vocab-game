@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v2",
+  "version": "20261203-practical-scene-v3",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -2694,6 +2694,581 @@
       "id": "reviewed-practical-20261203-213",
       "display": "個別会計",
       "reading": "こべつかいけい"
+    },
+    {
+      "id": "reviewed-practical-20261203-214",
+      "display": "賃貸契約",
+      "reading": "ちんたいけいやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-215",
+      "display": "賃貸物件",
+      "reading": "ちんたいぶっけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-216",
+      "display": "更新料",
+      "reading": "こうしんりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-217",
+      "display": "仲介手数料",
+      "reading": "ちゅうかいてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-218",
+      "display": "連帯保証人",
+      "reading": "れんたいほしょうにん"
+    },
+    {
+      "id": "reviewed-practical-20261203-219",
+      "display": "家賃保証会社",
+      "reading": "やちんほしょうがいしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-220",
+      "display": "共益費",
+      "reading": "きょうえきひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-221",
+      "display": "管理費",
+      "reading": "かんりひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-222",
+      "display": "原状回復",
+      "reading": "げんじょうかいふく"
+    },
+    {
+      "id": "reviewed-practical-20261203-223",
+      "display": "退去立会い",
+      "reading": "たいきょたちあい"
+    },
+    {
+      "id": "reviewed-practical-20261203-224",
+      "display": "入居日",
+      "reading": "にゅうきょび"
+    },
+    {
+      "id": "reviewed-practical-20261203-225",
+      "display": "退去日",
+      "reading": "たいきょび"
+    },
+    {
+      "id": "reviewed-practical-20261203-226",
+      "display": "間取り図",
+      "reading": "まどりず"
+    },
+    {
+      "id": "reviewed-practical-20261203-227",
+      "display": "給湯器",
+      "reading": "きゅうとうき"
+    },
+    {
+      "id": "reviewed-practical-20261203-228",
+      "display": "水漏れ",
+      "reading": "みずもれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-229",
+      "display": "漏電",
+      "reading": "ろうでん"
+    },
+    {
+      "id": "reviewed-practical-20261203-230",
+      "display": "鍵交換",
+      "reading": "かぎこうかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-231",
+      "display": "宅配ボックス",
+      "reading": "たくはいボックス"
+    },
+    {
+      "id": "reviewed-practical-20261203-232",
+      "display": "集合住宅",
+      "reading": "しゅうごうじゅうたく"
+    },
+    {
+      "id": "reviewed-practical-20261203-233",
+      "display": "家具付き",
+      "reading": "かぐつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-234",
+      "display": "預金残高",
+      "reading": "よきんざんだか"
+    },
+    {
+      "id": "reviewed-practical-20261203-235",
+      "display": "残高照会",
+      "reading": "ざんだかしょうかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-236",
+      "display": "自動引き落とし",
+      "reading": "じどうひきおとし"
+    },
+    {
+      "id": "reviewed-practical-20261203-237",
+      "display": "振込先",
+      "reading": "ふりこみさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-238",
+      "display": "振込限度額",
+      "reading": "ふりこみげんどがく"
+    },
+    {
+      "id": "reviewed-practical-20261203-239",
+      "display": "送金手数料",
+      "reading": "そうきんてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-240",
+      "display": "外貨両替",
+      "reading": "がいかりょうがえ"
+    },
+    {
+      "id": "reviewed-practical-20261203-241",
+      "display": "両替所",
+      "reading": "りょうがえじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-242",
+      "display": "利用明細",
+      "reading": "りようめいさい"
+    },
+    {
+      "id": "reviewed-practical-20261203-243",
+      "display": "支払期限",
+      "reading": "しはらいきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-244",
+      "display": "年会費",
+      "reading": "ねんかいひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-245",
+      "display": "保険料",
+      "reading": "ほけんりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-246",
+      "display": "免責金額",
+      "reading": "めんせききんがく"
+    },
+    {
+      "id": "reviewed-practical-20261203-247",
+      "display": "自動更新",
+      "reading": "じどうこうしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-248",
+      "display": "解約手数料",
+      "reading": "かいやくてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-249",
+      "display": "納付書",
+      "reading": "のうふしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-250",
+      "display": "督促状",
+      "reading": "とくそくじょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-251",
+      "display": "避難経路",
+      "reading": "ひなんけいろ"
+    },
+    {
+      "id": "reviewed-practical-20261203-252",
+      "display": "避難指示",
+      "reading": "ひなんしじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-253",
+      "display": "避難場所",
+      "reading": "ひなんばしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-254",
+      "display": "指定避難所",
+      "reading": "していひなんじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-255",
+      "display": "緊急地震速報",
+      "reading": "きんきゅうじしんそくほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-256",
+      "display": "津波警報",
+      "reading": "つなみけいほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-257",
+      "display": "大雨警報",
+      "reading": "おおあめけいほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-258",
+      "display": "洪水警報",
+      "reading": "こうずいけいほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-259",
+      "display": "土砂災害",
+      "reading": "どしゃさいがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-260",
+      "display": "非常食",
+      "reading": "ひじょうしょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-261",
+      "display": "備蓄品",
+      "reading": "びちくひん"
+    },
+    {
+      "id": "reviewed-practical-20261203-262",
+      "display": "非常持ち出し袋",
+      "reading": "ひじょうもちだしぶくろ"
+    },
+    {
+      "id": "reviewed-practical-20261203-263",
+      "display": "火災報知器",
+      "reading": "かさいほうちき"
+    },
+    {
+      "id": "reviewed-practical-20261203-264",
+      "display": "救命胴衣",
+      "reading": "きゅうめいどうい"
+    },
+    {
+      "id": "reviewed-practical-20261203-265",
+      "display": "応急手当",
+      "reading": "おうきゅうてあて"
+    },
+    {
+      "id": "reviewed-practical-20261203-266",
+      "display": "安否確認",
+      "reading": "あんぴかくにん"
+    },
+    {
+      "id": "reviewed-practical-20261203-267",
+      "display": "災害伝言ダイヤル",
+      "reading": "さいがいでんごんダイヤル"
+    },
+    {
+      "id": "reviewed-practical-20261203-268",
+      "display": "通報先",
+      "reading": "つうほうさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-269",
+      "display": "遺失届",
+      "reading": "いしつとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-270",
+      "display": "郵便番号",
+      "reading": "ゆうびんばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-271",
+      "display": "不在票",
+      "reading": "ふざいひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-272",
+      "display": "再配達",
+      "reading": "さいはいたつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-273",
+      "display": "配達日時",
+      "reading": "はいたつにちじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-274",
+      "display": "時間指定",
+      "reading": "じかんしてい"
+    },
+    {
+      "id": "reviewed-practical-20261203-275",
+      "display": "追跡番号",
+      "reading": "ついせきばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-276",
+      "display": "配送状況",
+      "reading": "はいそうじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-277",
+      "display": "着払い",
+      "reading": "ちゃくばらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-278",
+      "display": "元払い",
+      "reading": "もとばらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-279",
+      "display": "代金引換",
+      "reading": "だいきんひきかえ"
+    },
+    {
+      "id": "reviewed-practical-20261203-280",
+      "display": "簡易書留",
+      "reading": "かんいかきとめ"
+    },
+    {
+      "id": "reviewed-practical-20261203-281",
+      "display": "国際郵便",
+      "reading": "こくさいゆうびん"
+    },
+    {
+      "id": "reviewed-practical-20261203-282",
+      "display": "郵便局留め",
+      "reading": "ゆうびんきょくどめ"
+    },
+    {
+      "id": "reviewed-practical-20261203-283",
+      "display": "転送届",
+      "reading": "てんそうとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-284",
+      "display": "荷物追跡",
+      "reading": "にもつついせき"
+    },
+    {
+      "id": "reviewed-practical-20261203-285",
+      "display": "梱包材",
+      "reading": "こんぽうざい"
+    },
+    {
+      "id": "reviewed-practical-20261203-286",
+      "display": "受領印",
+      "reading": "じゅりょういん"
+    },
+    {
+      "id": "reviewed-practical-20261203-287",
+      "display": "携帯電話番号",
+      "reading": "けいたいでんわばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-288",
+      "display": "通信料金",
+      "reading": "つうしんりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-289",
+      "display": "通信速度",
+      "reading": "つうしんそくど"
+    },
+    {
+      "id": "reviewed-practical-20261203-290",
+      "display": "通信制限",
+      "reading": "つうしんせいげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-291",
+      "display": "通信障害",
+      "reading": "つうしんしょうがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-292",
+      "display": "機種変更",
+      "reading": "きしゅへんこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-293",
+      "display": "契約更新",
+      "reading": "けいやくこうしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-294",
+      "display": "本人認証",
+      "reading": "ほんにんにんしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-295",
+      "display": "認証コード",
+      "reading": "にんしょうコード"
+    },
+    {
+      "id": "reviewed-practical-20261203-296",
+      "display": "確認メール",
+      "reading": "かくにんメール"
+    },
+    {
+      "id": "reviewed-practical-20261203-297",
+      "display": "迷惑メール",
+      "reading": "めいわくメール"
+    },
+    {
+      "id": "reviewed-practical-20261203-298",
+      "display": "迷惑電話",
+      "reading": "めいわくでんわ"
+    },
+    {
+      "id": "reviewed-practical-20261203-299",
+      "display": "着信拒否",
+      "reading": "ちゃくしんきょひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-300",
+      "display": "留守番電話",
+      "reading": "るすばんでんわ"
+    },
+    {
+      "id": "reviewed-practical-20261203-301",
+      "display": "音声通話",
+      "reading": "おんせいつうわ"
+    },
+    {
+      "id": "reviewed-practical-20261203-302",
+      "display": "画面共有",
+      "reading": "がめんきょうゆう"
+    },
+    {
+      "id": "reviewed-practical-20261203-303",
+      "display": "利用規約",
+      "reading": "りようきやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-304",
+      "display": "初期設定",
+      "reading": "しょきせってい"
+    },
+    {
+      "id": "reviewed-practical-20261203-305",
+      "display": "設定画面",
+      "reading": "せっていがめん"
+    },
+    {
+      "id": "reviewed-practical-20261203-306",
+      "display": "自動接続",
+      "reading": "じどうせつぞく"
+    },
+    {
+      "id": "reviewed-practical-20261203-307",
+      "display": "接続不良",
+      "reading": "せつぞくふりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-308",
+      "display": "故障受付",
+      "reading": "こしょううけつけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-309",
+      "display": "入学願書",
+      "reading": "にゅうがくがんしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-310",
+      "display": "入学手続き",
+      "reading": "にゅうがくてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-311",
+      "display": "受験票",
+      "reading": "じゅけんひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-312",
+      "display": "受験料",
+      "reading": "じゅけんりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-313",
+      "display": "合格通知",
+      "reading": "ごうかくつうち"
+    },
+    {
+      "id": "reviewed-practical-20261203-314",
+      "display": "在学証明書",
+      "reading": "ざいがくしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-315",
+      "display": "卒業証明書",
+      "reading": "そつぎょうしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-316",
+      "display": "成績証明書",
+      "reading": "せいせきしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-317",
+      "display": "教材費",
+      "reading": "きょうざいひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-318",
+      "display": "履修登録",
+      "reading": "りしゅうとうろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-319",
+      "display": "出席確認",
+      "reading": "しゅっせきかくにん"
+    },
+    {
+      "id": "reviewed-practical-20261203-320",
+      "display": "欠席連絡",
+      "reading": "けっせきれんらく"
+    },
+    {
+      "id": "reviewed-practical-20261203-321",
+      "display": "提出期限",
+      "reading": "ていしゅつきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-322",
+      "display": "課題提出",
+      "reading": "かだいていしゅつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-323",
+      "display": "補講",
+      "reading": "ほこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-324",
+      "display": "再試験",
+      "reading": "さいしけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-325",
+      "display": "保護者会",
+      "reading": "ほごしゃかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-326",
+      "display": "学習計画",
+      "reading": "がくしゅうけいかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-327",
+      "display": "進路相談",
+      "reading": "しんろそうだん"
+    },
+    {
+      "id": "reviewed-practical-20261203-328",
+      "display": "修了証",
+      "reading": "しゅうりょうしょう"
     }
   ]
 }
