@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v1",
+  "version": "20261203-practical-scene-v2",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -21,6 +21,18 @@
     {
       "name": "国土交通省 航空機搭乗前の保安検査",
       "url": "https://www.mlit.go.jp/koku/15_bf_000007.html"
+    },
+    {
+      "name": "ANA 国内線手荷物",
+      "url": "https://www.ana.co.jp/ja/jp/guide/boarding-procedures/baggage/domestic/"
+    },
+    {
+      "name": "厚生労働省 労働条件・職場環境",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/chushoukigyou/joken_kankyou_rule.html"
+    },
+    {
+      "name": "出入国在留管理庁 生活・就労ガイドブック",
+      "url": "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"
     }
   ],
   "groups": [
@@ -62,7 +74,10 @@
         },
         {
           "display": "機内持込手荷物",
-          "reading": "きないもちこみてにもつ"
+          "reading": "きないもちこみてにもつ",
+          "variants": [
+            "機内持ち込み手荷物"
+          ]
         },
         {
           "display": "預け手荷物",
@@ -179,11 +194,13 @@
         },
         {
           "display": "朝食なし",
-          "reading": "ちょうしょくなし"
+          "reading": "ちょうしょくなし",
+          "disposition": "phrase_only"
         },
         {
           "display": "一泊二食付き",
-          "reading": "いっぱくにしょくつき"
+          "reading": "いっぱくにしょくつき",
+          "disposition": "phrase_only"
         },
         {
           "display": "禁煙室",
@@ -946,7 +963,8 @@
         },
         {
           "display": "会計別々",
-          "reading": "かいけいべつべつ"
+          "reading": "かいけいべつべつ",
+          "disposition": "phrase_only"
         },
         {
           "display": "個別会計",
@@ -954,7 +972,8 @@
         },
         {
           "display": "食後の飲み物",
-          "reading": "しょくごののみもの"
+          "reading": "しょくごののみもの",
+          "disposition": "phrase_only"
         }
       ]
     }
@@ -1344,6 +1363,686 @@
       "id": "reviewed-practical-20261203-077",
       "display": "退職手当",
       "reading": "たいしょくてあて"
+    },
+    {
+      "id": "reviewed-practical-20261203-078",
+      "display": "往復航空券",
+      "reading": "おうふくこうくうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-079",
+      "display": "片道航空券",
+      "reading": "かたみちこうくうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-080",
+      "display": "搭乗手続き",
+      "reading": "とうじょうてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-081",
+      "display": "搭乗締切",
+      "reading": "とうじょうしめきり"
+    },
+    {
+      "id": "reviewed-practical-20261203-082",
+      "display": "搭乗開始",
+      "reading": "とうじょうかいし"
+    },
+    {
+      "id": "reviewed-practical-20261203-083",
+      "display": "搭乗時刻",
+      "reading": "とうじょうじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-084",
+      "display": "機内持ち込み",
+      "reading": "きないもちこみ"
+    },
+    {
+      "id": "reviewed-practical-20261203-085",
+      "display": "機内持ち込み手荷物",
+      "reading": "きないもちこみてにもつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-086",
+      "display": "預け手荷物",
+      "reading": "あずけてにもつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-087",
+      "display": "手荷物受取",
+      "reading": "てにもつうけとり"
+    },
+    {
+      "id": "reviewed-practical-20261203-088",
+      "display": "手荷物引換証",
+      "reading": "てにもつひきかえしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-089",
+      "display": "超過手荷物",
+      "reading": "ちょうかてにもつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-090",
+      "display": "出国手続き",
+      "reading": "しゅっこくてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-091",
+      "display": "到着予定時刻",
+      "reading": "とうちゃくよていじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-092",
+      "display": "出発予定時刻",
+      "reading": "しゅっぱつよていじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-093",
+      "display": "機内食",
+      "reading": "きないしょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-094",
+      "display": "非常口座席",
+      "reading": "ひじょうぐちざせき"
+    },
+    {
+      "id": "reviewed-practical-20261203-095",
+      "display": "通路側",
+      "reading": "つうろがわ"
+    },
+    {
+      "id": "reviewed-practical-20261203-096",
+      "display": "窓側",
+      "reading": "まどがわ"
+    },
+    {
+      "id": "reviewed-practical-20261203-097",
+      "display": "予約番号",
+      "reading": "よやくばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-098",
+      "display": "予約確認",
+      "reading": "よやくかくにん"
+    },
+    {
+      "id": "reviewed-practical-20261203-099",
+      "display": "予約変更",
+      "reading": "よやくへんこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-100",
+      "display": "予約取り消し",
+      "reading": "よやくとりけし"
+    },
+    {
+      "id": "reviewed-practical-20261203-101",
+      "display": "キャンセル料",
+      "reading": "キャンセルりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-102",
+      "display": "宿泊予約",
+      "reading": "しゅくはくよやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-103",
+      "display": "宿泊料金",
+      "reading": "しゅくはくりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-104",
+      "display": "朝食付き",
+      "reading": "ちょうしょくつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-105",
+      "display": "禁煙室",
+      "reading": "きんえんしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-106",
+      "display": "喫煙室",
+      "reading": "きつえんしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-107",
+      "display": "客室清掃",
+      "reading": "きゃくしつせいそう"
+    },
+    {
+      "id": "reviewed-practical-20261203-108",
+      "display": "荷物預かり",
+      "reading": "にもつあずかり"
+    },
+    {
+      "id": "reviewed-practical-20261203-109",
+      "display": "フロント係",
+      "reading": "フロントがかり"
+    },
+    {
+      "id": "reviewed-practical-20261203-110",
+      "display": "大浴場",
+      "reading": "だいよくじょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-111",
+      "display": "貸切風呂",
+      "reading": "かしきりぶろ"
+    },
+    {
+      "id": "reviewed-practical-20261203-112",
+      "display": "延泊",
+      "reading": "えんぱく"
+    },
+    {
+      "id": "reviewed-practical-20261203-113",
+      "display": "宿泊税",
+      "reading": "しゅくはくぜい"
+    },
+    {
+      "id": "reviewed-practical-20261203-114",
+      "display": "入湯税",
+      "reading": "にゅうとうぜい"
+    },
+    {
+      "id": "reviewed-practical-20261203-115",
+      "display": "ルームキー",
+      "reading": "ルームキー"
+    },
+    {
+      "id": "reviewed-practical-20261203-116",
+      "display": "販売価格",
+      "reading": "はんばいかかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-117",
+      "display": "割引率",
+      "reading": "わりびきりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-118",
+      "display": "返品交換",
+      "reading": "へんぴんこうかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-119",
+      "display": "返金手続き",
+      "reading": "へんきんてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-120",
+      "display": "現金払い",
+      "reading": "げんきんばらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-121",
+      "display": "カード払い",
+      "reading": "カードばらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-122",
+      "display": "キャッシュレス決済",
+      "reading": "キャッシュレスけっさい"
+    },
+    {
+      "id": "reviewed-practical-20261203-123",
+      "display": "保証書",
+      "reading": "ほしょうしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-124",
+      "display": "保証期間",
+      "reading": "ほしょうきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-125",
+      "display": "取扱説明書",
+      "reading": "とりあつかいせつめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-126",
+      "display": "在庫切れ",
+      "reading": "ざいこぎれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-127",
+      "display": "取り寄せ",
+      "reading": "とりよせ"
+    },
+    {
+      "id": "reviewed-practical-20261203-128",
+      "display": "試着室",
+      "reading": "しちゃくしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-129",
+      "display": "雇用契約",
+      "reading": "こようけいやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-130",
+      "display": "労働契約",
+      "reading": "ろうどうけいやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-131",
+      "display": "雇用契約書",
+      "reading": "こようけいやくしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-132",
+      "display": "就業規則",
+      "reading": "しゅうぎょうきそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-133",
+      "display": "所定労働時間",
+      "reading": "しょていろうどうじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-134",
+      "display": "時間外労働",
+      "reading": "じかんがいろうどう"
+    },
+    {
+      "id": "reviewed-practical-20261203-135",
+      "display": "残業代",
+      "reading": "ざんぎょうだい"
+    },
+    {
+      "id": "reviewed-practical-20261203-136",
+      "display": "有給休暇",
+      "reading": "ゆうきゅうきゅうか"
+    },
+    {
+      "id": "reviewed-practical-20261203-137",
+      "display": "年次有給休暇",
+      "reading": "ねんじゆうきゅうきゅうか"
+    },
+    {
+      "id": "reviewed-practical-20261203-138",
+      "display": "欠勤届",
+      "reading": "けっきんとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-139",
+      "display": "給与明細",
+      "reading": "きゅうよめいさい"
+    },
+    {
+      "id": "reviewed-practical-20261203-140",
+      "display": "基本給",
+      "reading": "きほんきゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-141",
+      "display": "通勤手当",
+      "reading": "つうきんてあて"
+    },
+    {
+      "id": "reviewed-practical-20261203-142",
+      "display": "試用期間",
+      "reading": "しようきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-143",
+      "display": "契約社員",
+      "reading": "けいやくしゃいん"
+    },
+    {
+      "id": "reviewed-practical-20261203-144",
+      "display": "派遣社員",
+      "reading": "はけんしゃいん"
+    },
+    {
+      "id": "reviewed-practical-20261203-145",
+      "display": "正社員",
+      "reading": "せいしゃいん"
+    },
+    {
+      "id": "reviewed-practical-20261203-146",
+      "display": "求人票",
+      "reading": "きゅうじんひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-147",
+      "display": "職務経歴書",
+      "reading": "しょくむけいれきしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-148",
+      "display": "雇用保険",
+      "reading": "こようほけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-149",
+      "display": "離職票",
+      "reading": "りしょくひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-150",
+      "display": "再診",
+      "reading": "さいしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-151",
+      "display": "診察券",
+      "reading": "しんさつけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-152",
+      "display": "問診票",
+      "reading": "もんしんひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-153",
+      "display": "診療科",
+      "reading": "しんりょうか"
+    },
+    {
+      "id": "reviewed-practical-20261203-154",
+      "display": "診療時間",
+      "reading": "しんりょうじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-155",
+      "display": "調剤薬局",
+      "reading": "ちょうざいやっきょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-156",
+      "display": "お薬手帳",
+      "reading": "おくすりてちょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-157",
+      "display": "市販薬",
+      "reading": "しはんやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-158",
+      "display": "アレルギー反応",
+      "reading": "アレルギーはんのう"
+    },
+    {
+      "id": "reviewed-practical-20261203-159",
+      "display": "健康保険証",
+      "reading": "けんこうほけんしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-160",
+      "display": "救急外来",
+      "reading": "きゅうきゅうがいらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-161",
+      "display": "尿検査",
+      "reading": "にょうけんさ"
+    },
+    {
+      "id": "reviewed-practical-20261203-162",
+      "display": "湿布薬",
+      "reading": "しっぷやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-163",
+      "display": "空腹時",
+      "reading": "くうふくじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-164",
+      "display": "特急券",
+      "reading": "とっきゅうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-165",
+      "display": "優先席",
+      "reading": "ゆうせんせき"
+    },
+    {
+      "id": "reviewed-practical-20261203-166",
+      "display": "指定席券",
+      "reading": "していせきけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-167",
+      "display": "自動改札機",
+      "reading": "じどうかいさつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-168",
+      "display": "精算機",
+      "reading": "せいさんき"
+    },
+    {
+      "id": "reviewed-practical-20261203-169",
+      "display": "乗越精算",
+      "reading": "のりこしせいさん"
+    },
+    {
+      "id": "reviewed-practical-20261203-170",
+      "display": "乗車口",
+      "reading": "じょうしゃぐち"
+    },
+    {
+      "id": "reviewed-practical-20261203-171",
+      "display": "降車口",
+      "reading": "こうしゃぐち"
+    },
+    {
+      "id": "reviewed-practical-20261203-172",
+      "display": "始発駅",
+      "reading": "しはつえき"
+    },
+    {
+      "id": "reviewed-practical-20261203-173",
+      "display": "運行情報",
+      "reading": "うんこうじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-174",
+      "display": "運転見合わせ",
+      "reading": "うんてんみあわせ"
+    },
+    {
+      "id": "reviewed-practical-20261203-175",
+      "display": "運転再開",
+      "reading": "うんてんさいかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-176",
+      "display": "振替輸送",
+      "reading": "ふりかえゆそう"
+    },
+    {
+      "id": "reviewed-practical-20261203-177",
+      "display": "遅延証明書",
+      "reading": "ちえんしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-178",
+      "display": "乗車料金",
+      "reading": "じょうしゃりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-179",
+      "display": "交通系ICカード",
+      "reading": "こうつうけいアイシーカード"
+    },
+    {
+      "id": "reviewed-practical-20261203-180",
+      "display": "車内放送",
+      "reading": "しゃないほうそう"
+    },
+    {
+      "id": "reviewed-practical-20261203-181",
+      "display": "整列乗車",
+      "reading": "せいれつじょうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-182",
+      "display": "住民登録",
+      "reading": "じゅうみんとうろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-183",
+      "display": "転入届",
+      "reading": "てんにゅうとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-184",
+      "display": "転出届",
+      "reading": "てんしゅつとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-185",
+      "display": "転居届",
+      "reading": "てんきょとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-186",
+      "display": "在留期間",
+      "reading": "ざいりゅうきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-187",
+      "display": "在留期間更新",
+      "reading": "ざいりゅうきかんこうしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-188",
+      "display": "本人確認書類",
+      "reading": "ほんにんかくにんしょるい"
+    },
+    {
+      "id": "reviewed-practical-20261203-189",
+      "display": "印鑑登録",
+      "reading": "いんかんとうろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-190",
+      "display": "申請書",
+      "reading": "しんせいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-191",
+      "display": "銀行口座",
+      "reading": "ぎんこうこうざ"
+    },
+    {
+      "id": "reviewed-practical-20261203-192",
+      "display": "口座開設",
+      "reading": "こうざかいせつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-193",
+      "display": "口座振替",
+      "reading": "こうざふりかえ"
+    },
+    {
+      "id": "reviewed-practical-20261203-194",
+      "display": "振込手数料",
+      "reading": "ふりこみてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-195",
+      "display": "粗大ごみ",
+      "reading": "そだいごみ"
+    },
+    {
+      "id": "reviewed-practical-20261203-196",
+      "display": "ごみ収集日",
+      "reading": "ごみしゅうしゅうび"
+    },
+    {
+      "id": "reviewed-practical-20261203-197",
+      "display": "分別収集",
+      "reading": "ぶんべつしゅうしゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-198",
+      "display": "避難所",
+      "reading": "ひなんじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-199",
+      "display": "緊急連絡先",
+      "reading": "きんきゅうれんらくさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-200",
+      "display": "食券機",
+      "reading": "しょっけんき"
+    },
+    {
+      "id": "reviewed-practical-20261203-201",
+      "display": "注文票",
+      "reading": "ちゅうもんひょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-202",
+      "display": "食べ放題",
+      "reading": "たべほうだい"
+    },
+    {
+      "id": "reviewed-practical-20261203-203",
+      "display": "お通し",
+      "reading": "おとおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-204",
+      "display": "小盛り",
+      "reading": "こもり"
+    },
+    {
+      "id": "reviewed-practical-20261203-205",
+      "display": "店内飲食",
+      "reading": "てんないいんしょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-206",
+      "display": "食物アレルギー",
+      "reading": "しょくもつアレルギー"
+    },
+    {
+      "id": "reviewed-practical-20261203-207",
+      "display": "原材料表示",
+      "reading": "げんざいりょうひょうじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-208",
+      "display": "消費期限",
+      "reading": "しょうひきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-209",
+      "display": "予約席",
+      "reading": "よやくせき"
+    },
+    {
+      "id": "reviewed-practical-20261203-210",
+      "display": "相席",
+      "reading": "あいせき"
+    },
+    {
+      "id": "reviewed-practical-20261203-211",
+      "display": "お冷",
+      "reading": "おひや"
+    },
+    {
+      "id": "reviewed-practical-20261203-212",
+      "display": "取り皿",
+      "reading": "とりざら"
+    },
+    {
+      "id": "reviewed-practical-20261203-213",
+      "display": "個別会計",
+      "reading": "こべつかいけい"
     }
   ]
 }
