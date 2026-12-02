@@ -1,0 +1,41 @@
+name: Audit practical-scene vocabulary coverage
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/practical_vocab_catalog.json'
+      - 'data/practical_vocab_coverage_audit.json'
+      - 'data/vocab_core_verified.js'
+      - 'data/advanced_vocab.js'
+      - 'advanced_words_curated.js'
+      - 'data/coverage_*_manual.js'
+      - 'data/vocab_common_fixups.js'
+      - 'tools/audit_practical_vocab_coverage.js'
+      - 'tests/practical-vocab.test.js'
+      - 'wordlist-pos.js'
+      - 'wordlist-conjugation.js'
+      - '.github/workflows/audit-practical-vocab-coverage.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  practical-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify approved vocabulary and multi-POS
+        run: node tests/practical-vocab.test.js
+      - name: Generate read-only scene coverage review
+        run: node tools/audit_practical_vocab_coverage.js --write
+      - uses: actions/upload-artifact@v4
+        with:
+          name: practical-vocabulary-coverage-report
+          path: data/practical_vocab_coverage_audit.json
+          if-no-files-found: error
