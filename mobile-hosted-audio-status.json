@@ -1,9 +1,9 @@
 {
   "version": 2,
   "status": "success",
-  "checkedAt": "2026-12-01T22:04:04Z",
-  "runId": "46754586942",
-  "headSha": "7b1d528c5e0dd7cb45e402251fc4da8231c00b99",
+  "checkedAt": "2026-12-02T18:11:33Z",
+  "runId": "46936133621",
+  "headSha": "0376a0b4cb534b655494d2643fb8687f444cfe98",
   "target": "mobile hosted audio stack",
   "checks": [
     "static-hosted-audio",
