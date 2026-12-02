@@ -1,12 +1,12 @@
 {
   "version": 3,
-  "status": "ok",
+  "status": "error",
   "statusSource": "health-status branch (not GitHub Pages source)",
-  "checkedAt": "2026-12-01T22:33:16Z",
-  "runId": 46760651913,
-  "auditedSha": "1d57c8cef30bdad7eb8fbc52fe10f62fda5284d2",
-  "liveSha": "1d57c8cef30bdad7eb8fbc52fe10f62fda5284d2",
-  "deploymentAligned": true,
+  "checkedAt": "2026-12-02T18:02:38Z",
+  "runId": 46935375632,
+  "auditedSha": "6773304c0c030768930c1fb4592ec238e0e8481a",
+  "liveSha": null,
+  "deploymentAligned": false,
   "pages": 11,
   "conversation": {
     "scenes": 61,
@@ -32,11 +32,11 @@
     "static": true,
     "data": true,
     "browser": true,
-    "live": true,
+    "live": false,
     "browserLocal": true,
-    "liveStatic": true,
-    "liveBrowser": true,
-    "revisionStillCurrent": true
+    "liveStatic": false,
+    "liveBrowser": false,
+    "revisionStillCurrent": false
   },
   "scope": {
     "liveBrowserRuntime": true,
