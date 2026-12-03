@@ -1,6 +1,6 @@
 {
   "version": "20261003-common-dictionary-entryid-v1",
-  "generated": "2026-12-03T07:13:07.736589+00:00",
+  "generated": "2026-12-03T08:44:07.827774+00:00",
   "status": "review_required",
   "scope": "Tomoshi/JMdict entries marked common, compared to complete runtime teacher audit at JMdict entry-ID level",
   "policy": {
@@ -10,38 +10,25 @@
     "meaning": "Traditional Chinese meaning must resolve through Tomoshi zh-TW for the same JMdict entry ID."
   },
   "counts": {
-    "runtimeRows": 33137,
+    "runtimeRows": 33364,
     "dictionaryEntries": 217506,
     "commonDictionaryEntries": 30162,
-    "coveredCommonEntryIds": 30040,
-    "missingCommonEntryIdsRaw": 122,
-    "reviewableMissingCommonEntries": 122,
+    "coveredCommonEntryIds": 30043,
+    "missingCommonEntryIdsRaw": 119,
+    "reviewableMissingCommonEntries": 119,
     "missingWithoutUsableZhTw": 0,
     "missingRejectedByJapaneseShape": 0,
     "P1": 0,
-    "P2": 1,
-    "P3": 121
+    "P2": 0,
+    "P3": 119
   },
   "runtimeResolution": {
-    "runtimeRows": 33137,
-    "exactResolvedRows": 32163,
-    "ambiguousRowsConservativelyCovered": 780,
-    "unresolvedRuntimeRows": 194
+    "runtimeRows": 33364,
+    "exactResolvedRows": 32160,
+    "ambiguousRowsConservativelyCovered": 779,
+    "unresolvedRuntimeRows": 425
   },
   "candidates": [
-    {
-      "entryId": "1522360",
-      "reading": "ほんがん",
-      "display": "本願",
-      "meaning": "宿願；夙願；（佛教）阿彌陀佛的本願；彌陀誓願",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 5270,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P2"
-    },
     {
       "entryId": "1533050",
       "reading": "めん",
@@ -56,19 +43,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1266340",
-      "reading": "よびすて",
-      "display": "呼び捨て",
-      "meaning": "直呼其名（不加「さん」「ちゃん」等後綴，被視為不禮貌）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 17378,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "2397590",
       "reading": "パー",
       "display": "パー",
@@ -77,19 +51,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 26075,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2871629",
-      "reading": "マーボー",
-      "display": "麻婆",
-      "meaning": "麻婆（菜餚風格）；絞肉加豆瓣醬炒製調味的菜餚（如麻婆茄子）（飲食、烹飪）；麻婆豆腐（豆腐加絞肉的辣味四川菜）（飲食、烹飪；縮稱）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 26502,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
