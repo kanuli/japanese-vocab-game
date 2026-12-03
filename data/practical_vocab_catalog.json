@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v5",
+  "version": "20261203-practical-scene-v6",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -33,6 +33,14 @@
     {
       "name": "出入国在留管理庁 生活・就労ガイドブック",
       "url": "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"
+    },
+    {
+      "name": "出入国在留管理庁 在留・再入国手続",
+      "url": "https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html"
+    },
+    {
+      "name": "情報処理推進機構 個人情報漏えい時の対処",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html"
     }
   ],
   "groups": [
@@ -3062,6 +3070,642 @@
           ]
         }
       ]
+    },
+    {
+      "id": "immigration_residency",
+      "label": "入境・在留・簽證",
+      "items": [
+        {
+          "display": "在留カード",
+          "reading": "ざいりゅうカード"
+        },
+        {
+          "display": "在留資格",
+          "reading": "ざいりゅうしかく"
+        },
+        {
+          "display": "在留期間",
+          "reading": "ざいりゅうきかん"
+        },
+        {
+          "display": "在留期限",
+          "reading": "ざいりゅうきげん"
+        },
+        {
+          "display": "在留期間更新",
+          "reading": "ざいりゅうきかんこうしん"
+        },
+        {
+          "display": "在留資格変更",
+          "reading": "ざいりゅうしかくへんこう"
+        },
+        {
+          "display": "在留資格認定証明書",
+          "reading": "ざいりゅうしかくにんていしょうめいしょ"
+        },
+        {
+          "display": "在留カード番号",
+          "reading": "ざいりゅうカードばんごう"
+        },
+        {
+          "display": "在留カード更新",
+          "reading": "ざいりゅうカードこうしん"
+        },
+        {
+          "display": "再入国許可",
+          "reading": "さいにゅうこくきょか"
+        },
+        {
+          "display": "みなし再入国許可",
+          "reading": "みなしさいにゅうこくきょか"
+        },
+        {
+          "display": "資格外活動許可",
+          "reading": "しかくがいかつどうきょか"
+        },
+        {
+          "display": "就労資格",
+          "reading": "しゅうろうしかく"
+        },
+        {
+          "display": "就労資格証明書",
+          "reading": "しゅうろうしかくしょうめいしょ"
+        },
+        {
+          "display": "短期滞在",
+          "reading": "たんきたいざい"
+        },
+        {
+          "display": "長期滞在",
+          "reading": "ちょうきたいざい"
+        },
+        {
+          "display": "滞在目的",
+          "reading": "たいざいもくてき"
+        },
+        {
+          "display": "入国目的",
+          "reading": "にゅうこくもくてき"
+        },
+        {
+          "display": "滞在先",
+          "reading": "たいざいさき"
+        },
+        {
+          "display": "旅券番号",
+          "reading": "りょけんばんごう"
+        },
+        {
+          "display": "査証免除",
+          "reading": "さしょうめんじょ"
+        },
+        {
+          "display": "上陸許可",
+          "reading": "じょうりくきょか"
+        },
+        {
+          "display": "在留申請",
+          "reading": "ざいりゅうしんせい"
+        },
+        {
+          "display": "出入国記録",
+          "reading": "しゅつにゅうこくきろく"
+        },
+        {
+          "display": "永住許可",
+          "reading": "えいじゅうきょか"
+        }
+      ]
+    },
+    {
+      "id": "consumer_protection",
+      "label": "消費者保障・合約",
+      "items": [
+        {
+          "display": "クーリング・オフ",
+          "reading": "クーリング・オフ"
+        },
+        {
+          "display": "契約解除",
+          "reading": "けいやくかいじょ"
+        },
+        {
+          "display": "解約手数料",
+          "reading": "かいやくてすうりょう"
+        },
+        {
+          "display": "違約金",
+          "reading": "いやくきん"
+        },
+        {
+          "display": "自動更新",
+          "reading": "じどうこうしん"
+        },
+        {
+          "display": "定期購入",
+          "reading": "ていきこうにゅう"
+        },
+        {
+          "display": "初回限定",
+          "reading": "しょかいげんてい"
+        },
+        {
+          "display": "返金保証",
+          "reading": "へんきんほしょう"
+        },
+        {
+          "display": "返金手続き",
+          "reading": "へんきんてつづき"
+        },
+        {
+          "display": "返品送料",
+          "reading": "へんぴんそうりょう"
+        },
+        {
+          "display": "返品期限",
+          "reading": "へんぴんきげん"
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん"
+        },
+        {
+          "display": "保証対象",
+          "reading": "ほしょうたいしょう"
+        },
+        {
+          "display": "メーカー保証",
+          "reading": "メーカーほしょう"
+        },
+        {
+          "display": "延長保証",
+          "reading": "えんちょうほしょう"
+        },
+        {
+          "display": "利用規約",
+          "reading": "りようきやく"
+        },
+        {
+          "display": "特定商取引法",
+          "reading": "とくていしょうとりひきほう"
+        },
+        {
+          "display": "消費生活センター",
+          "reading": "しょうひせいかつセンター"
+        },
+        {
+          "display": "不当請求",
+          "reading": "ふとうせいきゅう"
+        },
+        {
+          "display": "架空請求",
+          "reading": "かくうせいきゅう"
+        },
+        {
+          "display": "請求明細",
+          "reading": "せいきゅうめいさい"
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん"
+        },
+        {
+          "display": "支払方法",
+          "reading": "しはらいほうほう"
+        },
+        {
+          "display": "未払い料金",
+          "reading": "みはらいりょうきん"
+        },
+        {
+          "display": "解約申請",
+          "reading": "かいやくしんせい"
+        }
+      ]
+    },
+    {
+      "id": "digital_safety",
+      "label": "資訊安全・帳戶",
+      "items": [
+        {
+          "display": "二段階認証",
+          "reading": "にだんかいにんしょう"
+        },
+        {
+          "display": "二要素認証",
+          "reading": "にようそにんしょう"
+        },
+        {
+          "display": "多要素認証",
+          "reading": "たようそにんしょう"
+        },
+        {
+          "display": "認証コード",
+          "reading": "にんしょうコード"
+        },
+        {
+          "display": "ワンタイムパスワード",
+          "reading": "ワンタイムパスワード"
+        },
+        {
+          "display": "パスキー",
+          "reading": "パスキー"
+        },
+        {
+          "display": "不正アクセス",
+          "reading": "ふせいアクセス"
+        },
+        {
+          "display": "不正ログイン",
+          "reading": "ふせいログイン"
+        },
+        {
+          "display": "個人情報漏えい",
+          "reading": "こじんじょうほうろうえい"
+        },
+        {
+          "display": "迷惑メール",
+          "reading": "めいわくメール"
+        },
+        {
+          "display": "フィッシング詐欺",
+          "reading": "フィッシングさぎ"
+        },
+        {
+          "display": "アカウント凍結",
+          "reading": "アカウントとうけつ"
+        },
+        {
+          "display": "アカウント復旧",
+          "reading": "アカウントふっきゅう"
+        },
+        {
+          "display": "ログイン履歴",
+          "reading": "ログインりれき"
+        },
+        {
+          "display": "通知設定",
+          "reading": "つうちせってい"
+        },
+        {
+          "display": "自動保存",
+          "reading": "じどうほぞん"
+        },
+        {
+          "display": "暗号化",
+          "reading": "あんごうか"
+        },
+        {
+          "display": "端末認証",
+          "reading": "たんまつにんしょう"
+        },
+        {
+          "display": "バックアップコード",
+          "reading": "バックアップコード"
+        },
+        {
+          "display": "利用端末",
+          "reading": "りようたんまつ"
+        },
+        {
+          "display": "接続履歴",
+          "reading": "せつぞくりれき"
+        },
+        {
+          "display": "利用制限",
+          "reading": "りようせいげん"
+        },
+        {
+          "display": "パスワード再設定",
+          "reading": "パスワードさいせってい"
+        },
+        {
+          "display": "セキュリティ更新",
+          "reading": "セキュリティこうしん"
+        },
+        {
+          "display": "偽サイト",
+          "reading": "にせサイト"
+        }
+      ]
+    },
+    {
+      "id": "cooking_kitchen",
+      "label": "料理・食材・廚房",
+      "items": [
+        {
+          "display": "食器洗い機",
+          "reading": "しょっきあらいき"
+        },
+        {
+          "display": "食器用スポンジ",
+          "reading": "しょっきようスポンジ"
+        },
+        {
+          "display": "まな板",
+          "reading": "まないた"
+        },
+        {
+          "display": "包丁",
+          "reading": "ほうちょう"
+        },
+        {
+          "display": "菜箸",
+          "reading": "さいばし"
+        },
+        {
+          "display": "計量カップ",
+          "reading": "けいりょうカップ"
+        },
+        {
+          "display": "計量スプーン",
+          "reading": "けいりょうスプーン"
+        },
+        {
+          "display": "調理器具",
+          "reading": "ちょうりきぐ"
+        },
+        {
+          "display": "調味料",
+          "reading": "ちょうみりょう"
+        },
+        {
+          "display": "賞味期限",
+          "reading": "しょうみきげん"
+        },
+        {
+          "display": "消費期限",
+          "reading": "しょうひきげん"
+        },
+        {
+          "display": "冷凍保存",
+          "reading": "れいとうほぞん"
+        },
+        {
+          "display": "冷蔵保存",
+          "reading": "れいぞうほぞん"
+        },
+        {
+          "display": "下ごしらえ",
+          "reading": "したごしらえ"
+        },
+        {
+          "display": "弱火",
+          "reading": "よわび"
+        },
+        {
+          "display": "中火",
+          "reading": "ちゅうび"
+        },
+        {
+          "display": "強火",
+          "reading": "つよび"
+        },
+        {
+          "display": "とろ火",
+          "reading": "とろび"
+        },
+        {
+          "display": "湯せん",
+          "reading": "ゆせん"
+        },
+        {
+          "display": "蒸し焼き",
+          "reading": "むしやき"
+        },
+        {
+          "display": "水切り",
+          "reading": "みずきり"
+        },
+        {
+          "display": "油切り",
+          "reading": "あぶらきり"
+        },
+        {
+          "display": "味付け",
+          "reading": "あじつけ"
+        },
+        {
+          "display": "作り置き",
+          "reading": "つくりおき"
+        },
+        {
+          "display": "再加熱",
+          "reading": "さいかねつ"
+        }
+      ]
+    },
+    {
+      "id": "tourism_navigation",
+      "label": "觀光・路線・導覽",
+      "items": [
+        {
+          "display": "観光案内所",
+          "reading": "かんこうあんないじょ"
+        },
+        {
+          "display": "観光地図",
+          "reading": "かんこうちず"
+        },
+        {
+          "display": "観光バス",
+          "reading": "かんこうバス"
+        },
+        {
+          "display": "周遊券",
+          "reading": "しゅうゆうけん"
+        },
+        {
+          "display": "一日乗車券",
+          "reading": "いちにちじょうしゃけん"
+        },
+        {
+          "display": "乗り放題",
+          "reading": "のりほうだい"
+        },
+        {
+          "display": "乗り換え案内",
+          "reading": "のりかえあんない"
+        },
+        {
+          "display": "時刻表",
+          "reading": "じこくひょう"
+        },
+        {
+          "display": "終電",
+          "reading": "しゅうでん"
+        },
+        {
+          "display": "始発",
+          "reading": "しはつ"
+        },
+        {
+          "display": "最寄り駅",
+          "reading": "もよりえき"
+        },
+        {
+          "display": "バス停",
+          "reading": "バスてい"
+        },
+        {
+          "display": "駅前広場",
+          "reading": "えきまえひろば"
+        },
+        {
+          "display": "待ち合わせ場所",
+          "reading": "まちあわせばしょ"
+        },
+        {
+          "display": "集合時間",
+          "reading": "しゅうごうじかん"
+        },
+        {
+          "display": "解散場所",
+          "reading": "かいさんばしょ"
+        },
+        {
+          "display": "入場制限",
+          "reading": "にゅうじょうせいげん"
+        },
+        {
+          "display": "休館日",
+          "reading": "きゅうかんび"
+        },
+        {
+          "display": "定休日",
+          "reading": "ていきゅうび"
+        },
+        {
+          "display": "受付時間",
+          "reading": "うけつけじかん"
+        },
+        {
+          "display": "撮影禁止",
+          "reading": "さつえいきんし"
+        },
+        {
+          "display": "立入禁止",
+          "reading": "たちいりきんし"
+        },
+        {
+          "display": "多言語案内",
+          "reading": "たげんごあんない"
+        },
+        {
+          "display": "音声ガイド",
+          "reading": "おんせいガイド"
+        },
+        {
+          "display": "手荷物預かり所",
+          "reading": "てにもつあずかりじょ"
+        }
+      ]
+    },
+    {
+      "id": "community_facilities",
+      "label": "公共設施・社區服務",
+      "items": [
+        {
+          "display": "公民館",
+          "reading": "こうみんかん"
+        },
+        {
+          "display": "市民センター",
+          "reading": "しみんセンター"
+        },
+        {
+          "display": "図書館カード",
+          "reading": "としょかんカード"
+        },
+        {
+          "display": "貸出期限",
+          "reading": "かしだしきげん"
+        },
+        {
+          "display": "返却期限",
+          "reading": "へんきゃくきげん"
+        },
+        {
+          "display": "予約図書",
+          "reading": "よやくとしょ"
+        },
+        {
+          "display": "自習室",
+          "reading": "じしゅうしつ"
+        },
+        {
+          "display": "多目的室",
+          "reading": "たもくてきしつ"
+        },
+        {
+          "display": "授乳室",
+          "reading": "じゅにゅうしつ"
+        },
+        {
+          "display": "おむつ交換台",
+          "reading": "おむつこうかんだい"
+        },
+        {
+          "display": "バリアフリー",
+          "reading": "バリアフリー"
+        },
+        {
+          "display": "車椅子対応",
+          "reading": "くるまいすたいおう"
+        },
+        {
+          "display": "多目的トイレ",
+          "reading": "たもくてきトイレ"
+        },
+        {
+          "display": "忘れ物センター",
+          "reading": "わすれものセンター"
+        },
+        {
+          "display": "紛失届",
+          "reading": "ふんしつとどけ"
+        },
+        {
+          "display": "拾得物",
+          "reading": "しゅうとくぶつ"
+        },
+        {
+          "display": "防犯カメラ",
+          "reading": "ぼうはんカメラ"
+        },
+        {
+          "display": "交番",
+          "reading": "こうばん"
+        },
+        {
+          "display": "相談窓口",
+          "reading": "そうだんまどぐち"
+        },
+        {
+          "display": "開庁時間",
+          "reading": "かいちょうじかん"
+        },
+        {
+          "display": "窓口番号",
+          "reading": "まどぐちばんごう"
+        },
+        {
+          "display": "整理番号",
+          "reading": "せいりばんごう"
+        },
+        {
+          "display": "呼出番号",
+          "reading": "よびだしばんごう"
+        },
+        {
+          "display": "申請書類",
+          "reading": "しんせいしょるい"
+        },
+        {
+          "display": "本人確認書類",
+          "reading": "ほんにんかくにんしょるい"
+        }
+      ]
     }
   ],
   "approvedBatch": [
@@ -5854,6 +6498,541 @@
       "id": "reviewed-practical-20261203-558",
       "display": "猫砂",
       "reading": "ねこすな"
+    },
+    {
+      "id": "reviewed-practical-20261203-559",
+      "display": "在留期限",
+      "reading": "ざいりゅうきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-560",
+      "display": "在留資格変更",
+      "reading": "ざいりゅうしかくへんこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-561",
+      "display": "在留資格認定証明書",
+      "reading": "ざいりゅうしかくにんていしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-562",
+      "display": "在留カード番号",
+      "reading": "ざいりゅうカードばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-563",
+      "display": "在留カード更新",
+      "reading": "ざいりゅうカードこうしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-564",
+      "display": "再入国許可",
+      "reading": "さいにゅうこくきょか"
+    },
+    {
+      "id": "reviewed-practical-20261203-565",
+      "display": "みなし再入国許可",
+      "reading": "みなしさいにゅうこくきょか"
+    },
+    {
+      "id": "reviewed-practical-20261203-566",
+      "display": "資格外活動許可",
+      "reading": "しかくがいかつどうきょか"
+    },
+    {
+      "id": "reviewed-practical-20261203-567",
+      "display": "就労資格",
+      "reading": "しゅうろうしかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-568",
+      "display": "就労資格証明書",
+      "reading": "しゅうろうしかくしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-569",
+      "display": "短期滞在",
+      "reading": "たんきたいざい"
+    },
+    {
+      "id": "reviewed-practical-20261203-570",
+      "display": "長期滞在",
+      "reading": "ちょうきたいざい"
+    },
+    {
+      "id": "reviewed-practical-20261203-571",
+      "display": "滞在目的",
+      "reading": "たいざいもくてき"
+    },
+    {
+      "id": "reviewed-practical-20261203-572",
+      "display": "入国目的",
+      "reading": "にゅうこくもくてき"
+    },
+    {
+      "id": "reviewed-practical-20261203-573",
+      "display": "滞在先",
+      "reading": "たいざいさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-574",
+      "display": "旅券番号",
+      "reading": "りょけんばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-575",
+      "display": "査証免除",
+      "reading": "さしょうめんじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-576",
+      "display": "上陸許可",
+      "reading": "じょうりくきょか"
+    },
+    {
+      "id": "reviewed-practical-20261203-577",
+      "display": "在留申請",
+      "reading": "ざいりゅうしんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-578",
+      "display": "出入国記録",
+      "reading": "しゅつにゅうこくきろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-579",
+      "display": "永住許可",
+      "reading": "えいじゅうきょか"
+    },
+    {
+      "id": "reviewed-practical-20261203-580",
+      "display": "クーリング・オフ",
+      "reading": "クーリング・オフ"
+    },
+    {
+      "id": "reviewed-practical-20261203-581",
+      "display": "契約解除",
+      "reading": "けいやくかいじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-582",
+      "display": "違約金",
+      "reading": "いやくきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-583",
+      "display": "定期購入",
+      "reading": "ていきこうにゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-584",
+      "display": "初回限定",
+      "reading": "しょかいげんてい"
+    },
+    {
+      "id": "reviewed-practical-20261203-585",
+      "display": "返金保証",
+      "reading": "へんきんほしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-586",
+      "display": "返品送料",
+      "reading": "へんぴんそうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-587",
+      "display": "返品期限",
+      "reading": "へんぴんきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-588",
+      "display": "保証対象",
+      "reading": "ほしょうたいしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-589",
+      "display": "メーカー保証",
+      "reading": "メーカーほしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-590",
+      "display": "延長保証",
+      "reading": "えんちょうほしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-591",
+      "display": "特定商取引法",
+      "reading": "とくていしょうとりひきほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-592",
+      "display": "消費生活センター",
+      "reading": "しょうひせいかつセンター"
+    },
+    {
+      "id": "reviewed-practical-20261203-593",
+      "display": "不当請求",
+      "reading": "ふとうせいきゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-594",
+      "display": "架空請求",
+      "reading": "かくうせいきゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-595",
+      "display": "請求明細",
+      "reading": "せいきゅうめいさい"
+    },
+    {
+      "id": "reviewed-practical-20261203-596",
+      "display": "未払い料金",
+      "reading": "みはらいりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-597",
+      "display": "解約申請",
+      "reading": "かいやくしんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-598",
+      "display": "二要素認証",
+      "reading": "にようそにんしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-599",
+      "display": "多要素認証",
+      "reading": "たようそにんしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-600",
+      "display": "ワンタイムパスワード",
+      "reading": "ワンタイムパスワード"
+    },
+    {
+      "id": "reviewed-practical-20261203-601",
+      "display": "パスキー",
+      "reading": "パスキー"
+    },
+    {
+      "id": "reviewed-practical-20261203-602",
+      "display": "不正ログイン",
+      "reading": "ふせいログイン"
+    },
+    {
+      "id": "reviewed-practical-20261203-603",
+      "display": "個人情報漏えい",
+      "reading": "こじんじょうほうろうえい"
+    },
+    {
+      "id": "reviewed-practical-20261203-604",
+      "display": "アカウント凍結",
+      "reading": "アカウントとうけつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-605",
+      "display": "アカウント復旧",
+      "reading": "アカウントふっきゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-606",
+      "display": "ログイン履歴",
+      "reading": "ログインりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-607",
+      "display": "通知設定",
+      "reading": "つうちせってい"
+    },
+    {
+      "id": "reviewed-practical-20261203-608",
+      "display": "自動保存",
+      "reading": "じどうほぞん"
+    },
+    {
+      "id": "reviewed-practical-20261203-609",
+      "display": "端末認証",
+      "reading": "たんまつにんしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-610",
+      "display": "バックアップコード",
+      "reading": "バックアップコード"
+    },
+    {
+      "id": "reviewed-practical-20261203-611",
+      "display": "利用端末",
+      "reading": "りようたんまつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-612",
+      "display": "接続履歴",
+      "reading": "せつぞくりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-613",
+      "display": "利用制限",
+      "reading": "りようせいげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-614",
+      "display": "パスワード再設定",
+      "reading": "パスワードさいせってい"
+    },
+    {
+      "id": "reviewed-practical-20261203-615",
+      "display": "セキュリティ更新",
+      "reading": "セキュリティこうしん"
+    },
+    {
+      "id": "reviewed-practical-20261203-616",
+      "display": "偽サイト",
+      "reading": "にせサイト"
+    },
+    {
+      "id": "reviewed-practical-20261203-617",
+      "display": "食器洗い機",
+      "reading": "しょっきあらいき"
+    },
+    {
+      "id": "reviewed-practical-20261203-618",
+      "display": "食器用スポンジ",
+      "reading": "しょっきようスポンジ"
+    },
+    {
+      "id": "reviewed-practical-20261203-619",
+      "display": "菜箸",
+      "reading": "さいばし"
+    },
+    {
+      "id": "reviewed-practical-20261203-620",
+      "display": "計量カップ",
+      "reading": "けいりょうカップ"
+    },
+    {
+      "id": "reviewed-practical-20261203-621",
+      "display": "計量スプーン",
+      "reading": "けいりょうスプーン"
+    },
+    {
+      "id": "reviewed-practical-20261203-622",
+      "display": "調理器具",
+      "reading": "ちょうりきぐ"
+    },
+    {
+      "id": "reviewed-practical-20261203-623",
+      "display": "冷凍保存",
+      "reading": "れいとうほぞん"
+    },
+    {
+      "id": "reviewed-practical-20261203-624",
+      "display": "冷蔵保存",
+      "reading": "れいぞうほぞん"
+    },
+    {
+      "id": "reviewed-practical-20261203-625",
+      "display": "下ごしらえ",
+      "reading": "したごしらえ"
+    },
+    {
+      "id": "reviewed-practical-20261203-626",
+      "display": "とろ火",
+      "reading": "とろび"
+    },
+    {
+      "id": "reviewed-practical-20261203-627",
+      "display": "湯せん",
+      "reading": "ゆせん"
+    },
+    {
+      "id": "reviewed-practical-20261203-628",
+      "display": "蒸し焼き",
+      "reading": "むしやき"
+    },
+    {
+      "id": "reviewed-practical-20261203-629",
+      "display": "油切り",
+      "reading": "あぶらきり"
+    },
+    {
+      "id": "reviewed-practical-20261203-630",
+      "display": "作り置き",
+      "reading": "つくりおき"
+    },
+    {
+      "id": "reviewed-practical-20261203-631",
+      "display": "再加熱",
+      "reading": "さいかねつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-632",
+      "display": "観光地図",
+      "reading": "かんこうちず"
+    },
+    {
+      "id": "reviewed-practical-20261203-633",
+      "display": "観光バス",
+      "reading": "かんこうバス"
+    },
+    {
+      "id": "reviewed-practical-20261203-634",
+      "display": "周遊券",
+      "reading": "しゅうゆうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-635",
+      "display": "一日乗車券",
+      "reading": "いちにちじょうしゃけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-636",
+      "display": "乗り放題",
+      "reading": "のりほうだい"
+    },
+    {
+      "id": "reviewed-practical-20261203-637",
+      "display": "最寄り駅",
+      "reading": "もよりえき"
+    },
+    {
+      "id": "reviewed-practical-20261203-638",
+      "display": "駅前広場",
+      "reading": "えきまえひろば"
+    },
+    {
+      "id": "reviewed-practical-20261203-639",
+      "display": "集合時間",
+      "reading": "しゅうごうじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-640",
+      "display": "解散場所",
+      "reading": "かいさんばしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-641",
+      "display": "休館日",
+      "reading": "きゅうかんび"
+    },
+    {
+      "id": "reviewed-practical-20261203-642",
+      "display": "受付時間",
+      "reading": "うけつけじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-643",
+      "display": "多言語案内",
+      "reading": "たげんごあんない"
+    },
+    {
+      "id": "reviewed-practical-20261203-644",
+      "display": "音声ガイド",
+      "reading": "おんせいガイド"
+    },
+    {
+      "id": "reviewed-practical-20261203-645",
+      "display": "手荷物預かり所",
+      "reading": "てにもつあずかりじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-646",
+      "display": "市民センター",
+      "reading": "しみんセンター"
+    },
+    {
+      "id": "reviewed-practical-20261203-647",
+      "display": "図書館カード",
+      "reading": "としょかんカード"
+    },
+    {
+      "id": "reviewed-practical-20261203-648",
+      "display": "貸出期限",
+      "reading": "かしだしきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-649",
+      "display": "返却期限",
+      "reading": "へんきゃくきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-650",
+      "display": "予約図書",
+      "reading": "よやくとしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-651",
+      "display": "自習室",
+      "reading": "じしゅうしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-652",
+      "display": "多目的室",
+      "reading": "たもくてきしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-653",
+      "display": "おむつ交換台",
+      "reading": "おむつこうかんだい"
+    },
+    {
+      "id": "reviewed-practical-20261203-654",
+      "display": "バリアフリー",
+      "reading": "バリアフリー"
+    },
+    {
+      "id": "reviewed-practical-20261203-655",
+      "display": "車椅子対応",
+      "reading": "くるまいすたいおう"
+    },
+    {
+      "id": "reviewed-practical-20261203-656",
+      "display": "多目的トイレ",
+      "reading": "たもくてきトイレ"
+    },
+    {
+      "id": "reviewed-practical-20261203-657",
+      "display": "忘れ物センター",
+      "reading": "わすれものセンター"
+    },
+    {
+      "id": "reviewed-practical-20261203-658",
+      "display": "紛失届",
+      "reading": "ふんしつとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-659",
+      "display": "拾得物",
+      "reading": "しゅうとくぶつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-660",
+      "display": "相談窓口",
+      "reading": "そうだんまどぐち"
+    },
+    {
+      "id": "reviewed-practical-20261203-661",
+      "display": "開庁時間",
+      "reading": "かいちょうじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-662",
+      "display": "窓口番号",
+      "reading": "まどぐちばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-663",
+      "display": "整理番号",
+      "reading": "せいりばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-664",
+      "display": "呼出番号",
+      "reading": "よびだしばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-665",
+      "display": "申請書類",
+      "reading": "しんせいしょるい"
     }
   ]
 }
