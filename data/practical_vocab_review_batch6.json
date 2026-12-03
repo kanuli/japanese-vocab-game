@@ -1,1406 +1,2107 @@
 {
   "version": "20261203-practical-review-batch6",
-  "staging": true,
+  "staging": false,
   "baseVersion": "20261203-practical-scene-v5",
-  "scope": "150 curated words in six independent practical scenes; Traditional Chinese meanings, reading, POS and estimated JLPT pre-reviewed. Exact existing-source matching still required before admission.",
+  "scope": "150 independent practical-scene candidates; Traditional Chinese meanings and readings reviewed. Level labels are estimated study bands, not official JLPT levels. Audio not required for textual vocabulary approval.",
   "references": [
     "https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html",
     "https://www.moj.go.jp/isa/immigration/procedures/minashisainyukoku_00001.html",
     "https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html"
   ],
-  "groups": [
+  "counts": {
+    "reviewed": 150,
+    "approved": 107,
+    "alreadyCovered": 43,
+    "phraseOnly": 0,
+    "readingReview": 0
+  },
+  "items": [
     {
-      "id": "immigration_residency",
-      "label": "入境・在留・簽證",
-      "items": [
-        {
-          "display": "在留カード",
-          "reading": "ざいりゅうカード",
-          "meaning": "在留卡；外國人居留證件",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留資格",
-          "reading": "ざいりゅうしかく",
-          "meaning": "在留資格；居留身分",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留期間",
-          "reading": "ざいりゅうきかん",
-          "meaning": "獲准在留的期間",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留期限",
-          "reading": "ざいりゅうきげん",
-          "meaning": "在留期限；居留有效期限",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留期間更新",
-          "reading": "ざいりゅうきかんこうしん",
-          "meaning": "更新在留期間；延長居留期限",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留資格変更",
-          "reading": "ざいりゅうしかくへんこう",
-          "meaning": "變更在留資格",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留資格認定証明書",
-          "reading": "ざいりゅうしかくにんていしょうめいしょ",
-          "meaning": "在留資格認定證明書",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留カード番号",
-          "reading": "ざいりゅうカードばんごう",
-          "meaning": "在留卡號碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留カード更新",
-          "reading": "ざいりゅうカードこうしん",
-          "meaning": "在留卡更新",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "再入国許可",
-          "reading": "さいにゅうこくきょか",
-          "meaning": "再入境許可",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "みなし再入国許可",
-          "reading": "みなしさいにゅうこくきょか",
-          "meaning": "視為再入境許可；免另行辦理一般再入境許可的制度",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "資格外活動許可",
-          "reading": "しかくがいかつどうきょか",
-          "meaning": "資格外活動許可；在留身分外從事有酬活動的許可",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "就労資格",
-          "reading": "しゅうろうしかく",
-          "meaning": "工作資格；就業資格",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "就労資格証明書",
-          "reading": "しゅうろうしかくしょうめいしょ",
-          "meaning": "就業資格證明書",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "短期滞在",
-          "reading": "たんきたいざい",
-          "meaning": "短期逗留",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "長期滞在",
-          "reading": "ちょうきたいざい",
-          "meaning": "長期逗留",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "滞在目的",
-          "reading": "たいざいもくてき",
-          "meaning": "逗留目的",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "入国目的",
-          "reading": "にゅうこくもくてき",
-          "meaning": "入境目的",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "滞在先",
-          "reading": "たいざいさき",
-          "meaning": "逗留地址；住宿地點",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "旅券番号",
-          "reading": "りょけんばんごう",
-          "meaning": "護照號碼",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "査証免除",
-          "reading": "さしょうめんじょ",
-          "meaning": "免簽證",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "上陸許可",
-          "reading": "じょうりくきょか",
-          "meaning": "准許入境日本的上陸許可",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "在留申請",
-          "reading": "ざいりゅうしんせい",
-          "meaning": "在留相關申請",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "出入国記録",
-          "reading": "しゅつにゅうこくきろく",
-          "meaning": "出入境紀錄",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "永住許可",
-          "reading": "えいじゅうきょか",
-          "meaning": "永久居留許可",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        }
+      "group": "immigration_residency",
+      "original": "在留カード",
+      "display": "在留カード",
+      "reading": "ざいりゅうカード",
+      "meaning": "在留卡；外國人居留證件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     },
     {
-      "id": "consumer_protection",
-      "label": "消費者保障・合約",
-      "items": [
-        {
-          "display": "クーリング・オフ",
-          "reading": "クーリング・オフ",
-          "meaning": "冷靜期解約；法定撤銷交易的制度",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "契約解除",
-          "reading": "けいやくかいじょ",
-          "meaning": "解除合約",
-          "level": "N2",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "解約手数料",
-          "reading": "かいやくてすうりょう",
-          "meaning": "取消合約手續費",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "違約金",
-          "reading": "いやくきん",
-          "meaning": "違約金",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "自動更新",
-          "reading": "じどうこうしん",
-          "meaning": "自動續約；自動更新",
-          "level": "N3",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "定期購入",
-          "reading": "ていきこうにゅう",
-          "meaning": "定期訂購；定期購買",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "初回限定",
-          "reading": "しょかいげんてい",
-          "meaning": "限首次購買或使用",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "返金保証",
-          "reading": "へんきんほしょう",
-          "meaning": "退款保證",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "返金手続き",
-          "reading": "へんきんてつづき",
-          "meaning": "退款手續",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "返品送料",
-          "reading": "へんぴんそうりょう",
-          "meaning": "退貨運費",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "返品期限",
-          "reading": "へんぴんきげん",
-          "meaning": "退貨期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "保証期間",
-          "reading": "ほしょうきかん",
-          "meaning": "保養期；保固期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "保証対象",
-          "reading": "ほしょうたいしょう",
-          "meaning": "保養範圍；受保障的項目",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "メーカー保証",
-          "reading": "メーカーほしょう",
-          "meaning": "製造商保養；原廠保固",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "延長保証",
-          "reading": "えんちょうほしょう",
-          "meaning": "延長保養服務",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "利用規約",
-          "reading": "りようきやく",
-          "meaning": "服務條款；使用規則",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "特定商取引法",
-          "reading": "とくていしょうとりひきほう",
-          "meaning": "日本《特定商業交易法》",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "消費生活センター",
-          "reading": "しょうひせいかつセンター",
-          "meaning": "日本消費生活諮詢中心",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "不当請求",
-          "reading": "ふとうせいきゅう",
-          "meaning": "不當收費要求",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "架空請求",
-          "reading": "かくうせいきゅう",
-          "meaning": "虛構帳單；詐騙性收費要求",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "請求明細",
-          "reading": "せいきゅうめいさい",
-          "meaning": "收費明細；帳單明細",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "支払期限",
-          "reading": "しはらいきげん",
-          "meaning": "付款期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "支払方法",
-          "reading": "しはらいほうほう",
-          "meaning": "付款方式",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "未払い料金",
-          "reading": "みはらいりょうきん",
-          "meaning": "尚未繳付的費用",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "解約申請",
-          "reading": "かいやくしんせい",
-          "meaning": "取消服務或合約的申請",
-          "level": "N2",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        }
+      "group": "immigration_residency",
+      "original": "在留資格",
+      "display": "在留資格",
+      "reading": "ざいりゅうしかく",
+      "meaning": "在留資格；居留身分",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     },
     {
-      "id": "digital_safety",
-      "label": "資訊安全・帳戶",
-      "items": [
-        {
-          "display": "二段階認証",
-          "reading": "にだんかいにんしょう",
-          "meaning": "兩步驟驗證",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "二要素認証",
-          "reading": "にようそにんしょう",
-          "meaning": "雙因素驗證",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "多要素認証",
-          "reading": "たようそにんしょう",
-          "meaning": "多因素驗證",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "認証コード",
-          "reading": "にんしょうコード",
-          "meaning": "驗證碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "ワンタイムパスワード",
-          "reading": "ワンタイムパスワード",
-          "meaning": "一次性密碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "パスキー",
-          "reading": "パスキー",
-          "meaning": "通行密鑰；免密碼登入憑證",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "不正アクセス",
-          "reading": "ふせいアクセス",
-          "meaning": "未經授權存取；非法登入系統",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "不正ログイン",
-          "reading": "ふせいログイン",
-          "meaning": "非法登入；帳戶遭未授權登入",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "個人情報漏えい",
-          "reading": "こじんじょうほうろうえい",
-          "meaning": "個人資料外洩",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "迷惑メール",
-          "reading": "めいわくメール",
-          "meaning": "垃圾郵件；騷擾電郵",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "フィッシング詐欺",
-          "reading": "フィッシングさぎ",
-          "meaning": "網絡釣魚詐騙",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "アカウント凍結",
-          "reading": "アカウントとうけつ",
-          "meaning": "凍結帳戶",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "アカウント復旧",
-          "reading": "アカウントふっきゅう",
-          "meaning": "恢復帳戶存取權",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "ログイン履歴",
-          "reading": "ログインりれき",
-          "meaning": "登入紀錄",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "通知設定",
-          "reading": "つうちせってい",
-          "meaning": "通知設定",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "自動保存",
-          "reading": "じどうほぞん",
-          "meaning": "自動儲存",
-          "level": "N3",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "暗号化",
-          "reading": "あんごうか",
-          "meaning": "加密；將資料轉為加密形式",
-          "level": "N2",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "端末認証",
-          "reading": "たんまつにんしょう",
-          "meaning": "裝置認證",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "バックアップコード",
-          "reading": "バックアップコード",
-          "meaning": "備用驗證碼；復原碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "利用端末",
-          "reading": "りようたんまつ",
-          "meaning": "使用中的裝置",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "接続履歴",
-          "reading": "せつぞくりれき",
-          "meaning": "連線紀錄",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "利用制限",
-          "reading": "りようせいげん",
-          "meaning": "使用限制",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "パスワード再設定",
-          "reading": "パスワードさいせってい",
-          "meaning": "重新設定密碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "セキュリティ更新",
-          "reading": "セキュリティこうしん",
-          "meaning": "安全性更新",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "偽サイト",
-          "reading": "にせサイト",
-          "meaning": "假網站；仿冒網站",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        }
+      "group": "immigration_residency",
+      "original": "在留期間",
+      "display": "在留期間",
+      "reading": "ざいりゅうきかん",
+      "meaning": "獲准在留的期間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     },
     {
-      "id": "cooking_kitchen",
-      "label": "料理・食材・廚房",
-      "items": [
-        {
-          "display": "食器洗い機",
-          "reading": "しょっきあらいき",
-          "meaning": "洗碗碟機",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "食器用スポンジ",
-          "reading": "しょっきようスポンジ",
-          "meaning": "洗碗用海綿",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "まな板",
-          "reading": "まないた",
-          "meaning": "砧板",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "包丁",
-          "reading": "ほうちょう",
-          "meaning": "菜刀；廚刀",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "菜箸",
-          "reading": "さいばし",
-          "meaning": "烹調用長筷子",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "計量カップ",
-          "reading": "けいりょうカップ",
-          "meaning": "量杯",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "計量スプーン",
-          "reading": "けいりょうスプーン",
-          "meaning": "量匙",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "調理器具",
-          "reading": "ちょうりきぐ",
-          "meaning": "烹調器具",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "調味料",
-          "reading": "ちょうみりょう",
-          "meaning": "調味料",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "賞味期限",
-          "reading": "しょうみきげん",
-          "meaning": "最佳食用日期；賞味期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "消費期限",
-          "reading": "しょうひきげん",
-          "meaning": "安全食用期限；消費期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "冷凍保存",
-          "reading": "れいとうほぞん",
-          "meaning": "冷凍保存",
-          "level": "N3",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "冷蔵保存",
-          "reading": "れいぞうほぞん",
-          "meaning": "冷藏保存",
-          "level": "N3",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        },
-        {
-          "display": "下ごしらえ",
-          "reading": "したごしらえ",
-          "meaning": "烹調前的食材準備",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "弱火",
-          "reading": "よわび",
-          "meaning": "小火",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "中火",
-          "reading": "ちゅうび",
-          "meaning": "中火",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "強火",
-          "reading": "つよび",
-          "meaning": "大火",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "とろ火",
-          "reading": "とろび",
-          "meaning": "微火；文火",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "湯せん",
-          "reading": "ゆせん",
-          "meaning": "隔水加熱",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "蒸し焼き",
-          "reading": "むしやき",
-          "meaning": "蓋鍋以蒸氣與熱力燜煎",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "水切り",
-          "reading": "みずきり",
-          "meaning": "瀝乾水分",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "油切り",
-          "reading": "あぶらきり",
-          "meaning": "瀝去多餘油分",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "味付け",
-          "reading": "あじつけ",
-          "meaning": "調味；調整味道",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "作り置き",
-          "reading": "つくりおき",
-          "meaning": "預先做好的備餐；提前煮好留用",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "再加熱",
-          "reading": "さいかねつ",
-          "meaning": "重新加熱",
-          "level": "N3",
-          "pos": [
-            "名詞",
-            "動詞（第3類）"
-          ]
-        }
+      "group": "immigration_residency",
+      "original": "在留期限",
+      "display": "在留期限",
+      "reading": "ざいりゅうきげん",
+      "meaning": "在留期限；居留有效期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-559"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "在留期間更新",
+      "display": "在留期間更新",
+      "reading": "ざいりゅうきかんこうしん",
+      "meaning": "更新在留期間；延長居留期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     },
     {
-      "id": "tourism_navigation",
-      "label": "觀光・路線・導覽",
-      "items": [
-        {
-          "display": "観光案内所",
-          "reading": "かんこうあんないじょ",
-          "meaning": "旅遊詢問處；觀光資訊中心",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "観光地図",
-          "reading": "かんこうちず",
-          "meaning": "旅遊地圖",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "観光バス",
-          "reading": "かんこうバス",
-          "meaning": "觀光巴士",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "周遊券",
-          "reading": "しゅうゆうけん",
-          "meaning": "區域周遊票券",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "一日乗車券",
-          "reading": "いちにちじょうしゃけん",
-          "meaning": "一日乘車票",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "乗り放題",
-          "reading": "のりほうだい",
-          "meaning": "不限次數乘搭；任搭",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "乗り換え案内",
-          "reading": "のりかえあんない",
-          "meaning": "轉乘路線指引",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "時刻表",
-          "reading": "じこくひょう",
-          "meaning": "時刻表",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "終電",
-          "reading": "しゅうでん",
-          "meaning": "尾班電車",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "始発",
-          "reading": "しはつ",
-          "meaning": "頭班車；首班車",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "最寄り駅",
-          "reading": "もよりえき",
-          "meaning": "最近的車站",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "バス停",
-          "reading": "バスてい",
-          "meaning": "巴士站",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "駅前広場",
-          "reading": "えきまえひろば",
-          "meaning": "車站前廣場",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "待ち合わせ場所",
-          "reading": "まちあわせばしょ",
-          "meaning": "相約等候的地點",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "集合時間",
-          "reading": "しゅうごうじかん",
-          "meaning": "集合時間",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "解散場所",
-          "reading": "かいさんばしょ",
-          "meaning": "解散地點",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "入場制限",
-          "reading": "にゅうじょうせいげん",
-          "meaning": "限制入場",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "休館日",
-          "reading": "きゅうかんび",
-          "meaning": "休館日",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "定休日",
-          "reading": "ていきゅうび",
-          "meaning": "固定休息日；定休日",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "受付時間",
-          "reading": "うけつけじかん",
-          "meaning": "受理時間；接待時段",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "撮影禁止",
-          "reading": "さつえいきんし",
-          "meaning": "禁止拍攝",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "立入禁止",
-          "reading": "たちいりきんし",
-          "meaning": "禁止進入",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "多言語案内",
-          "reading": "たげんごあんない",
-          "meaning": "多語言導覽指引",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "音声ガイド",
-          "reading": "おんせいガイド",
-          "meaning": "語音導覽",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "手荷物預かり所",
-          "reading": "てにもつあずかりじょ",
-          "meaning": "行李寄存處",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        }
+      "group": "immigration_residency",
+      "original": "在留資格変更",
+      "display": "在留資格変更",
+      "reading": "ざいりゅうしかくへんこう",
+      "meaning": "變更在留資格",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-560"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "在留資格認定証明書",
+      "display": "在留資格認定証明書",
+      "reading": "ざいりゅうしかくにんていしょうめいしょ",
+      "meaning": "在留資格認定證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-561"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "在留カード番号",
+      "display": "在留カード番号",
+      "reading": "ざいりゅうカードばんごう",
+      "meaning": "在留卡號碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-562"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "在留カード更新",
+      "display": "在留カード更新",
+      "reading": "ざいりゅうカードこうしん",
+      "meaning": "在留卡更新",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-563"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "再入国許可",
+      "display": "再入国許可",
+      "reading": "さいにゅうこくきょか",
+      "meaning": "再入境許可",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-564"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "みなし再入国許可",
+      "display": "みなし再入国許可",
+      "reading": "みなしさいにゅうこくきょか",
+      "meaning": "視為再入境許可；免另行辦理一般再入境許可的制度",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-565"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "資格外活動許可",
+      "display": "資格外活動許可",
+      "reading": "しかくがいかつどうきょか",
+      "meaning": "資格外活動許可；在留身分外從事有酬活動的許可",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-566"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "就労資格",
+      "display": "就労資格",
+      "reading": "しゅうろうしかく",
+      "meaning": "工作資格；就業資格",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-567"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "就労資格証明書",
+      "display": "就労資格証明書",
+      "reading": "しゅうろうしかくしょうめいしょ",
+      "meaning": "就業資格證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-568"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "短期滞在",
+      "display": "短期滞在",
+      "reading": "たんきたいざい",
+      "meaning": "短期逗留",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-569"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "長期滞在",
+      "display": "長期滞在",
+      "reading": "ちょうきたいざい",
+      "meaning": "長期逗留",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-570"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "滞在目的",
+      "display": "滞在目的",
+      "reading": "たいざいもくてき",
+      "meaning": "逗留目的",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-571"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "入国目的",
+      "display": "入国目的",
+      "reading": "にゅうこくもくてき",
+      "meaning": "入境目的",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-572"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "滞在先",
+      "display": "滞在先",
+      "reading": "たいざいさき",
+      "meaning": "逗留地址；住宿地點",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-573"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "旅券番号",
+      "display": "旅券番号",
+      "reading": "りょけんばんごう",
+      "meaning": "護照號碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-574"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "査証免除",
+      "display": "査証免除",
+      "reading": "さしょうめんじょ",
+      "meaning": "免簽證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-575"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "上陸許可",
+      "display": "上陸許可",
+      "reading": "じょうりくきょか",
+      "meaning": "准許入境日本的上陸許可",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-576"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "在留申請",
+      "display": "在留申請",
+      "reading": "ざいりゅうしんせい",
+      "meaning": "在留相關申請",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-577"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "出入国記録",
+      "display": "出入国記録",
+      "reading": "しゅつにゅうこくきろく",
+      "meaning": "出入境紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-578"
+    },
+    {
+      "group": "immigration_residency",
+      "original": "永住許可",
+      "display": "永住許可",
+      "reading": "えいじゅうきょか",
+      "meaning": "永久居留許可",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-579"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "クーリング・オフ",
+      "display": "クーリング・オフ",
+      "reading": "クーリング・オフ",
+      "meaning": "冷靜期解約；法定撤銷交易的制度",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-580"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "契約解除",
+      "display": "契約解除",
+      "reading": "けいやくかいじょ",
+      "meaning": "解除合約",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-581"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "解約手数料",
+      "display": "解約手数料",
+      "reading": "かいやくてすうりょう",
+      "meaning": "取消合約手續費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     },
     {
-      "id": "community_facilities",
-      "label": "公共設施・社區服務",
-      "items": [
-        {
-          "display": "公民館",
-          "reading": "こうみんかん",
-          "meaning": "公民館；社區活動設施",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "市民センター",
-          "reading": "しみんセンター",
-          "meaning": "市民中心；社區服務中心",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "図書館カード",
-          "reading": "としょかんカード",
-          "meaning": "圖書館借閱證",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "貸出期限",
-          "reading": "かしだしきげん",
-          "meaning": "借閱到期日",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "返却期限",
-          "reading": "へんきゃくきげん",
-          "meaning": "歸還期限",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "予約図書",
-          "reading": "よやくとしょ",
-          "meaning": "已預約的圖書",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "自習室",
-          "reading": "じしゅうしつ",
-          "meaning": "自修室",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "多目的室",
-          "reading": "たもくてきしつ",
-          "meaning": "多用途活動室",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "授乳室",
-          "reading": "じゅにゅうしつ",
-          "meaning": "哺乳室",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "おむつ交換台",
-          "reading": "おむつこうかんだい",
-          "meaning": "嬰兒換尿片枱",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "バリアフリー",
-          "reading": "バリアフリー",
-          "meaning": "無障礙設計；無障礙環境",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "車椅子対応",
-          "reading": "くるまいすたいおう",
-          "meaning": "設施可供輪椅使用",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "多目的トイレ",
-          "reading": "たもくてきトイレ",
-          "meaning": "多用途無障礙洗手間",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "忘れ物センター",
-          "reading": "わすれものセンター",
-          "meaning": "失物招領中心",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "紛失届",
-          "reading": "ふんしつとどけ",
-          "meaning": "遺失申報；失物報告",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "拾得物",
-          "reading": "しゅうとくぶつ",
-          "meaning": "拾獲物品",
-          "level": "N2",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "防犯カメラ",
-          "reading": "ぼうはんカメラ",
-          "meaning": "閉路電視；保安攝影機",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "交番",
-          "reading": "こうばん",
-          "meaning": "警察派出所；警崗",
-          "level": "N4",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "相談窓口",
-          "reading": "そうだんまどぐち",
-          "meaning": "諮詢服務窗口",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "開庁時間",
-          "reading": "かいちょうじかん",
-          "meaning": "政府機關辦公時間",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "窓口番号",
-          "reading": "まどぐちばんごう",
-          "meaning": "服務櫃位號碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "整理番号",
-          "reading": "せいりばんごう",
-          "meaning": "輪候編號",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "呼出番号",
-          "reading": "よびだしばんごう",
-          "meaning": "叫號號碼",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "申請書類",
-          "reading": "しんせいしょるい",
-          "meaning": "申請文件",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        },
-        {
-          "display": "本人確認書類",
-          "reading": "ほんにんかくにんしょるい",
-          "meaning": "身分核實文件",
-          "level": "N3",
-          "pos": [
-            "名詞"
-          ]
-        }
+      "group": "consumer_protection",
+      "original": "違約金",
+      "display": "違約金",
+      "reading": "いやくきん",
+      "meaning": "違約金",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-582"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "自動更新",
+      "display": "自動更新",
+      "reading": "じどうこうしん",
+      "meaning": "自動續約；自動更新",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "定期購入",
+      "display": "定期購入",
+      "reading": "ていきこうにゅう",
+      "meaning": "定期訂購；定期購買",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-583"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "初回限定",
+      "display": "初回限定",
+      "reading": "しょかいげんてい",
+      "meaning": "限首次購買或使用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-584"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "返金保証",
+      "display": "返金保証",
+      "reading": "へんきんほしょう",
+      "meaning": "退款保證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-585"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "返金手続き",
+      "display": "返金手続き",
+      "reading": "へんきんてつづき",
+      "meaning": "退款手續",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "返品送料",
+      "display": "返品送料",
+      "reading": "へんぴんそうりょう",
+      "meaning": "退貨運費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-586"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "返品期限",
+      "display": "返品期限",
+      "reading": "へんぴんきげん",
+      "meaning": "退貨期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-587"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "保証期間",
+      "display": "保証期間",
+      "reading": "ほしょうきかん",
+      "meaning": "保養期；保固期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "保証対象",
+      "display": "保証対象",
+      "reading": "ほしょうたいしょう",
+      "meaning": "保養範圍；受保障的項目",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-588"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "メーカー保証",
+      "display": "メーカー保証",
+      "reading": "メーカーほしょう",
+      "meaning": "製造商保養；原廠保固",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-589"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "延長保証",
+      "display": "延長保証",
+      "reading": "えんちょうほしょう",
+      "meaning": "延長保養服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-590"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "利用規約",
+      "display": "利用規約",
+      "reading": "りようきやく",
+      "meaning": "服務條款；使用規則",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "特定商取引法",
+      "display": "特定商取引法",
+      "reading": "とくていしょうとりひきほう",
+      "meaning": "日本《特定商業交易法》",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-591"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "消費生活センター",
+      "display": "消費生活センター",
+      "reading": "しょうひせいかつセンター",
+      "meaning": "日本消費生活諮詢中心",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-592"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "不当請求",
+      "display": "不当請求",
+      "reading": "ふとうせいきゅう",
+      "meaning": "不當收費要求",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-593"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "架空請求",
+      "display": "架空請求",
+      "reading": "かくうせいきゅう",
+      "meaning": "虛構帳單；詐騙性收費要求",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-594"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "請求明細",
+      "display": "請求明細",
+      "reading": "せいきゅうめいさい",
+      "meaning": "收費明細；帳單明細",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-595"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "支払期限",
+      "display": "支払期限",
+      "reading": "しはらいきげん",
+      "meaning": "付款期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "支払方法",
+      "display": "支払方法",
+      "reading": "しはらいほうほう",
+      "meaning": "付款方式",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "consumer_protection",
+      "original": "未払い料金",
+      "display": "未払い料金",
+      "reading": "みはらいりょうきん",
+      "meaning": "尚未繳付的費用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-596"
+    },
+    {
+      "group": "consumer_protection",
+      "original": "解約申請",
+      "display": "解約申請",
+      "reading": "かいやくしんせい",
+      "meaning": "取消服務或合約的申請",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-597"
+    },
+    {
+      "group": "digital_safety",
+      "original": "二段階認証",
+      "display": "二段階認証",
+      "reading": "にだんかいにんしょう",
+      "meaning": "兩步驟驗證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "advanced_words_curated.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "二要素認証",
+      "display": "二要素認証",
+      "reading": "にようそにんしょう",
+      "meaning": "雙因素驗證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-598"
+    },
+    {
+      "group": "digital_safety",
+      "original": "多要素認証",
+      "display": "多要素認証",
+      "reading": "たようそにんしょう",
+      "meaning": "多因素驗證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-599"
+    },
+    {
+      "group": "digital_safety",
+      "original": "認証コード",
+      "display": "認証コード",
+      "reading": "にんしょうコード",
+      "meaning": "驗證碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "ワンタイムパスワード",
+      "display": "ワンタイムパスワード",
+      "reading": "ワンタイムパスワード",
+      "meaning": "一次性密碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-600"
+    },
+    {
+      "group": "digital_safety",
+      "original": "パスキー",
+      "display": "パスキー",
+      "reading": "パスキー",
+      "meaning": "通行密鑰；免密碼登入憑證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-601"
+    },
+    {
+      "group": "digital_safety",
+      "original": "不正アクセス",
+      "display": "不正アクセス",
+      "reading": "ふせいアクセス",
+      "meaning": "未經授權存取；非法登入系統",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "advanced_words_curated.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "不正ログイン",
+      "display": "不正ログイン",
+      "reading": "ふせいログイン",
+      "meaning": "非法登入；帳戶遭未授權登入",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-602"
+    },
+    {
+      "group": "digital_safety",
+      "original": "個人情報漏えい",
+      "display": "個人情報漏えい",
+      "reading": "こじんじょうほうろうえい",
+      "meaning": "個人資料外洩",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-603"
+    },
+    {
+      "group": "digital_safety",
+      "original": "迷惑メール",
+      "display": "迷惑メール",
+      "reading": "めいわくメール",
+      "meaning": "垃圾郵件；騷擾電郵",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "フィッシング詐欺",
+      "display": "フィッシング詐欺",
+      "reading": "フィッシングさぎ",
+      "meaning": "網絡釣魚詐騙",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "advanced_words_curated.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "アカウント凍結",
+      "display": "アカウント凍結",
+      "reading": "アカウントとうけつ",
+      "meaning": "凍結帳戶",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-604"
+    },
+    {
+      "group": "digital_safety",
+      "original": "アカウント復旧",
+      "display": "アカウント復旧",
+      "reading": "アカウントふっきゅう",
+      "meaning": "恢復帳戶存取權",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-605"
+    },
+    {
+      "group": "digital_safety",
+      "original": "ログイン履歴",
+      "display": "ログイン履歴",
+      "reading": "ログインりれき",
+      "meaning": "登入紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-606"
+    },
+    {
+      "group": "digital_safety",
+      "original": "通知設定",
+      "display": "通知設定",
+      "reading": "つうちせってい",
+      "meaning": "通知設定",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-607"
+    },
+    {
+      "group": "digital_safety",
+      "original": "自動保存",
+      "display": "自動保存",
+      "reading": "じどうほぞん",
+      "meaning": "自動儲存",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-608"
+    },
+    {
+      "group": "digital_safety",
+      "original": "暗号化",
+      "display": "暗号化",
+      "reading": "あんごうか",
+      "meaning": "加密；將資料轉為加密形式",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "advanced_words_curated.js"
+      ]
+    },
+    {
+      "group": "digital_safety",
+      "original": "端末認証",
+      "display": "端末認証",
+      "reading": "たんまつにんしょう",
+      "meaning": "裝置認證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-609"
+    },
+    {
+      "group": "digital_safety",
+      "original": "バックアップコード",
+      "display": "バックアップコード",
+      "reading": "バックアップコード",
+      "meaning": "備用驗證碼；復原碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-610"
+    },
+    {
+      "group": "digital_safety",
+      "original": "利用端末",
+      "display": "利用端末",
+      "reading": "りようたんまつ",
+      "meaning": "使用中的裝置",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-611"
+    },
+    {
+      "group": "digital_safety",
+      "original": "接続履歴",
+      "display": "接続履歴",
+      "reading": "せつぞくりれき",
+      "meaning": "連線紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-612"
+    },
+    {
+      "group": "digital_safety",
+      "original": "利用制限",
+      "display": "利用制限",
+      "reading": "りようせいげん",
+      "meaning": "使用限制",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-613"
+    },
+    {
+      "group": "digital_safety",
+      "original": "パスワード再設定",
+      "display": "パスワード再設定",
+      "reading": "パスワードさいせってい",
+      "meaning": "重新設定密碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-614"
+    },
+    {
+      "group": "digital_safety",
+      "original": "セキュリティ更新",
+      "display": "セキュリティ更新",
+      "reading": "セキュリティこうしん",
+      "meaning": "安全性更新",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-615"
+    },
+    {
+      "group": "digital_safety",
+      "original": "偽サイト",
+      "display": "偽サイト",
+      "reading": "にせサイト",
+      "meaning": "假網站；仿冒網站",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-616"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "食器洗い機",
+      "display": "食器洗い機",
+      "reading": "しょっきあらいき",
+      "meaning": "洗碗碟機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-617"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "食器用スポンジ",
+      "display": "食器用スポンジ",
+      "reading": "しょっきようスポンジ",
+      "meaning": "洗碗用海綿",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-618"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "まな板",
+      "display": "まな板",
+      "reading": "まないた",
+      "meaning": "砧板",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "包丁",
+      "display": "包丁",
+      "reading": "ほうちょう",
+      "meaning": "菜刀；廚刀",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "菜箸",
+      "display": "菜箸",
+      "reading": "さいばし",
+      "meaning": "烹調用長筷子",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-619"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "計量カップ",
+      "display": "計量カップ",
+      "reading": "けいりょうカップ",
+      "meaning": "量杯",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-620"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "計量スプーン",
+      "display": "計量スプーン",
+      "reading": "けいりょうスプーン",
+      "meaning": "量匙",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-621"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "調理器具",
+      "display": "調理器具",
+      "reading": "ちょうりきぐ",
+      "meaning": "烹調器具",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-622"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "調味料",
+      "display": "調味料",
+      "reading": "ちょうみりょう",
+      "meaning": "調味料",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "賞味期限",
+      "display": "賞味期限",
+      "reading": "しょうみきげん",
+      "meaning": "最佳食用日期；賞味期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "消費期限",
+      "display": "消費期限",
+      "reading": "しょうひきげん",
+      "meaning": "安全食用期限；消費期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "冷凍保存",
+      "display": "冷凍保存",
+      "reading": "れいとうほぞん",
+      "meaning": "冷凍保存",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-623"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "冷蔵保存",
+      "display": "冷蔵保存",
+      "reading": "れいぞうほぞん",
+      "meaning": "冷藏保存",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-624"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "下ごしらえ",
+      "display": "下ごしらえ",
+      "reading": "したごしらえ",
+      "meaning": "烹調前的食材準備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-625"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "弱火",
+      "display": "弱火",
+      "reading": "よわび",
+      "meaning": "小火",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "中火",
+      "display": "中火",
+      "reading": "ちゅうび",
+      "meaning": "中火",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "強火",
+      "display": "強火",
+      "reading": "つよび",
+      "meaning": "大火",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "とろ火",
+      "display": "とろ火",
+      "reading": "とろび",
+      "meaning": "微火；文火",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-626"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "湯せん",
+      "display": "湯せん",
+      "reading": "ゆせん",
+      "meaning": "隔水加熱",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-627"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "蒸し焼き",
+      "display": "蒸し焼き",
+      "reading": "むしやき",
+      "meaning": "蓋鍋以蒸氣與熱力燜煎",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-628"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "水切り",
+      "display": "水切り",
+      "reading": "みずきり",
+      "meaning": "瀝乾水分",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "油切り",
+      "display": "油切り",
+      "reading": "あぶらきり",
+      "meaning": "瀝去多餘油分",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-629"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "味付け",
+      "display": "味付け",
+      "reading": "あじつけ",
+      "meaning": "調味；調整味道",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "作り置き",
+      "display": "作り置き",
+      "reading": "つくりおき",
+      "meaning": "預先做好的備餐；提前煮好留用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-630"
+    },
+    {
+      "group": "cooking_kitchen",
+      "original": "再加熱",
+      "display": "再加熱",
+      "reading": "さいかねつ",
+      "meaning": "重新加熱",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-631"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "観光案内所",
+      "display": "観光案内所",
+      "reading": "かんこうあんないじょ",
+      "meaning": "旅遊詢問處；觀光資訊中心",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "観光地図",
+      "display": "観光地図",
+      "reading": "かんこうちず",
+      "meaning": "旅遊地圖",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-632"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "観光バス",
+      "display": "観光バス",
+      "reading": "かんこうバス",
+      "meaning": "觀光巴士",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-633"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "周遊券",
+      "display": "周遊券",
+      "reading": "しゅうゆうけん",
+      "meaning": "區域周遊票券",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-634"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "一日乗車券",
+      "display": "一日乗車券",
+      "reading": "いちにちじょうしゃけん",
+      "meaning": "一日乘車票",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-635"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "乗り放題",
+      "display": "乗り放題",
+      "reading": "のりほうだい",
+      "meaning": "不限次數乘搭；任搭",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-636"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "乗り換え案内",
+      "display": "乗り換え案内",
+      "reading": "のりかえあんない",
+      "meaning": "轉乘路線指引",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "時刻表",
+      "display": "時刻表",
+      "reading": "じこくひょう",
+      "meaning": "時刻表",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "終電",
+      "display": "終電",
+      "reading": "しゅうでん",
+      "meaning": "尾班電車",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "始発",
+      "display": "始発",
+      "reading": "しはつ",
+      "meaning": "頭班車；首班車",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "最寄り駅",
+      "display": "最寄り駅",
+      "reading": "もよりえき",
+      "meaning": "最近的車站",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-637"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "バス停",
+      "display": "バス停",
+      "reading": "バスてい",
+      "meaning": "巴士站",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js",
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "駅前広場",
+      "display": "駅前広場",
+      "reading": "えきまえひろば",
+      "meaning": "車站前廣場",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-638"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "待ち合わせ場所",
+      "display": "待ち合わせ場所",
+      "reading": "まちあわせばしょ",
+      "meaning": "相約等候的地點",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "集合時間",
+      "display": "集合時間",
+      "reading": "しゅうごうじかん",
+      "meaning": "集合時間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-639"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "解散場所",
+      "display": "解散場所",
+      "reading": "かいさんばしょ",
+      "meaning": "解散地點",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-640"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "入場制限",
+      "display": "入場制限",
+      "reading": "にゅうじょうせいげん",
+      "meaning": "限制入場",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "休館日",
+      "display": "休館日",
+      "reading": "きゅうかんび",
+      "meaning": "休館日",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-641"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "定休日",
+      "display": "定休日",
+      "reading": "ていきゅうび",
+      "meaning": "固定休息日；定休日",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "受付時間",
+      "display": "受付時間",
+      "reading": "うけつけじかん",
+      "meaning": "受理時間；接待時段",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-642"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "撮影禁止",
+      "display": "撮影禁止",
+      "reading": "さつえいきんし",
+      "meaning": "禁止拍攝",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "立入禁止",
+      "display": "立入禁止",
+      "reading": "たちいりきんし",
+      "meaning": "禁止進入",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "多言語案内",
+      "display": "多言語案内",
+      "reading": "たげんごあんない",
+      "meaning": "多語言導覽指引",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-643"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "音声ガイド",
+      "display": "音声ガイド",
+      "reading": "おんせいガイド",
+      "meaning": "語音導覽",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-644"
+    },
+    {
+      "group": "tourism_navigation",
+      "original": "手荷物預かり所",
+      "display": "手荷物預かり所",
+      "reading": "てにもつあずかりじょ",
+      "meaning": "行李寄存處",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-645"
+    },
+    {
+      "group": "community_facilities",
+      "original": "公民館",
+      "display": "公民館",
+      "reading": "こうみんかん",
+      "meaning": "公民館；社區活動設施",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "community_facilities",
+      "original": "市民センター",
+      "display": "市民センター",
+      "reading": "しみんセンター",
+      "meaning": "市民中心；社區服務中心",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-646"
+    },
+    {
+      "group": "community_facilities",
+      "original": "図書館カード",
+      "display": "図書館カード",
+      "reading": "としょかんカード",
+      "meaning": "圖書館借閱證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-647"
+    },
+    {
+      "group": "community_facilities",
+      "original": "貸出期限",
+      "display": "貸出期限",
+      "reading": "かしだしきげん",
+      "meaning": "借閱到期日",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-648"
+    },
+    {
+      "group": "community_facilities",
+      "original": "返却期限",
+      "display": "返却期限",
+      "reading": "へんきゃくきげん",
+      "meaning": "歸還期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-649"
+    },
+    {
+      "group": "community_facilities",
+      "original": "予約図書",
+      "display": "予約図書",
+      "reading": "よやくとしょ",
+      "meaning": "已預約的圖書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-650"
+    },
+    {
+      "group": "community_facilities",
+      "original": "自習室",
+      "display": "自習室",
+      "reading": "じしゅうしつ",
+      "meaning": "自修室",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-651"
+    },
+    {
+      "group": "community_facilities",
+      "original": "多目的室",
+      "display": "多目的室",
+      "reading": "たもくてきしつ",
+      "meaning": "多用途活動室",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-652"
+    },
+    {
+      "group": "community_facilities",
+      "original": "授乳室",
+      "display": "授乳室",
+      "reading": "じゅにゅうしつ",
+      "meaning": "哺乳室",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "community_facilities",
+      "original": "おむつ交換台",
+      "display": "おむつ交換台",
+      "reading": "おむつこうかんだい",
+      "meaning": "嬰兒換尿片枱",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-653"
+    },
+    {
+      "group": "community_facilities",
+      "original": "バリアフリー",
+      "display": "バリアフリー",
+      "reading": "バリアフリー",
+      "meaning": "無障礙設計；無障礙環境",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-654"
+    },
+    {
+      "group": "community_facilities",
+      "original": "車椅子対応",
+      "display": "車椅子対応",
+      "reading": "くるまいすたいおう",
+      "meaning": "設施可供輪椅使用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-655"
+    },
+    {
+      "group": "community_facilities",
+      "original": "多目的トイレ",
+      "display": "多目的トイレ",
+      "reading": "たもくてきトイレ",
+      "meaning": "多用途無障礙洗手間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-656"
+    },
+    {
+      "group": "community_facilities",
+      "original": "忘れ物センター",
+      "display": "忘れ物センター",
+      "reading": "わすれものセンター",
+      "meaning": "失物招領中心",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-657"
+    },
+    {
+      "group": "community_facilities",
+      "original": "紛失届",
+      "display": "紛失届",
+      "reading": "ふんしつとどけ",
+      "meaning": "遺失申報；失物報告",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-658"
+    },
+    {
+      "group": "community_facilities",
+      "original": "拾得物",
+      "display": "拾得物",
+      "reading": "しゅうとくぶつ",
+      "meaning": "拾獲物品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-659"
+    },
+    {
+      "group": "community_facilities",
+      "original": "防犯カメラ",
+      "display": "防犯カメラ",
+      "reading": "ぼうはんカメラ",
+      "meaning": "閉路電視；保安攝影機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "community_facilities",
+      "original": "交番",
+      "display": "交番",
+      "reading": "こうばん",
+      "meaning": "警察派出所；警崗",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "community_facilities",
+      "original": "相談窓口",
+      "display": "相談窓口",
+      "reading": "そうだんまどぐち",
+      "meaning": "諮詢服務窗口",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-660"
+    },
+    {
+      "group": "community_facilities",
+      "original": "開庁時間",
+      "display": "開庁時間",
+      "reading": "かいちょうじかん",
+      "meaning": "政府機關辦公時間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-661"
+    },
+    {
+      "group": "community_facilities",
+      "original": "窓口番号",
+      "display": "窓口番号",
+      "reading": "まどぐちばんごう",
+      "meaning": "服務櫃位號碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-662"
+    },
+    {
+      "group": "community_facilities",
+      "original": "整理番号",
+      "display": "整理番号",
+      "reading": "せいりばんごう",
+      "meaning": "輪候編號",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-663"
+    },
+    {
+      "group": "community_facilities",
+      "original": "呼出番号",
+      "display": "呼出番号",
+      "reading": "よびだしばんごう",
+      "meaning": "叫號號碼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-664"
+    },
+    {
+      "group": "community_facilities",
+      "original": "申請書類",
+      "display": "申請書類",
+      "reading": "しんせいしょるい",
+      "meaning": "申請文件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-665"
+    },
+    {
+      "group": "community_facilities",
+      "original": "本人確認書類",
+      "display": "本人確認書類",
+      "reading": "ほんにんかくにんしょるい",
+      "meaning": "身分核實文件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
       ]
     }
   ]
