@@ -1,0 +1,76 @@
+{
+  "baseCommit": "7fb79e350c72db54ecdd4336a917b558339977a5",
+  "policy": "Unsupported estimated N1 forbidden; provisional N2 without claiming official or direct-source evidence. No changes to reading, meaning, POS or ID.",
+  "corrections": [
+    {
+      "id": "reviewed-practical-20261203-450",
+      "reading": "きゅうはいすいせつび",
+      "display": "給排水設備",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-452",
+      "reading": "はいえんせつび",
+      "display": "排煙設備",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-466",
+      "reading": "ぎゃくしべん",
+      "display": "逆止弁",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-470",
+      "reading": "しゅんこうず",
+      "display": "竣工図",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-474",
+      "reading": "よぼうほぜん",
+      "display": "予防保全",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-475",
+      "reading": "じごほぜん",
+      "display": "事後保全",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-487",
+      "reading": "ぜつえんていこう",
+      "display": "絶縁抵抗",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-488",
+      "reading": "ろうでんしゃだんき",
+      "display": "漏電遮断器",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-502",
+      "reading": "せんじょうこうすいたい",
+      "display": "線状降水帯",
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "id": "reviewed-practical-20261203-438",
+      "reading": "りんぎしょ",
+      "display": "稟議書",
+      "from": "N1",
+      "to": "N2"
+    }
+  ]
+}

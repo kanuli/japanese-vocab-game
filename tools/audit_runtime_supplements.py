@@ -89,16 +89,39 @@ def parse_r_file(path: Path) -> list[dict]:
 
 def parse_common_fixups() -> list[dict]:
     text = COMMON_FIXUPS.read_text(encoding="utf-8")
-    pat = re.compile(
-        r"\{id:'[^']*',level:'(N[1-5])',reading:'([^']+)',kanji:'([^']*)',"
-        r"displayWord:'([^']*)',meaning:'([^']*)'"
-    )
     out = []
-    for level, reading, kanji, display, meaning in pat.findall(text):
-        out.append({"reading": reading, "display": display or kanji or reading,
-                    "meaning": meaning, "original_level": level, "source": "vocab_common_fixups"})
+    seen_ids = set()
+    for line in text.splitlines():
+        line = line.strip().rstrip(",")
+        if line.startswith('{"id"'):
+            row = json.loads(line)
+        elif line.startswith("{id:"):
+            # Existing legacy object literals: quoted fields are deliberately
+            # parsed without executing JavaScript.
+            row = {}
+            for name in ("id", "level", "reading", "kanji", "displayWord", "meaning"):
+                match = re.search(r"\b" + name + r":'((?:\\.|[^'\\])*)'", line)
+                if match:
+                    row[name] = match.group(1)
+        else:
+            continue
+        ident = row.get("id")
+        level = row.get("level")
+        reading = row.get("reading")
+        display = row.get("kanji") or row.get("displayWord") or reading
+        meaning = row.get("meaning")
+        if not ident or ident in seen_ids or level not in VALID or not reading or not display or not meaning:
+            raise RuntimeError(f"invalid/duplicate fixup row: {ident}")
+        seen_ids.add(ident)
+        out.append({"reading": reading, "display": display, "meaning": meaning,
+                    "original_level": level, "source": "vocab_common_fixups"})
     if not out:
         raise RuntimeError("cannot parse vocab_common_fixups.js")
+    # The separately maintained admission ledger is the independent count gate.
+    catalog = json.loads((ROOT / "data/practical_vocab_catalog.json").read_text(encoding="utf-8"))
+    missing = {x["id"] for x in catalog["approvedBatch"]} - seen_ids
+    if missing:
+        raise RuntimeError(f"approved practical fixups not parsed: {sorted(missing)[:20]}")
     return out
 
 
