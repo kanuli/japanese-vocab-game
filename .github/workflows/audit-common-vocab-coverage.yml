@@ -3,15 +3,12 @@ name: Audit common dictionary vocabulary coverage
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Rebuild audited vocabulary data"]
+    workflows: ["Reconcile canonical teacher runtime ledger"]
     types: [completed]
   push:
     branches: [main]
     paths:
       - tools/audit_common_dictionary_coverage.py
-      - data/vocab_common_fixups.js
-      - data/jlpt_teacher_audit.tsv
-      - data/vocab_teacher_runtime_overlay.js
       - .github/workflows/audit-common-vocab-coverage.yml
 
 permissions:
@@ -55,6 +52,17 @@ jobs:
           assert d['counts']['runtimeRows']>=32000,d['counts']
           assert d['counts']['commonDictionaryEntries']>0,d['counts']
           assert isinstance(d.get('candidates'),list)
+          import csv
+          with Path('data/jlpt_teacher_audit.tsv').open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f,delimiter='\t'))
+          assert d['counts']['runtimeRows']==len(rows), 'stale common coverage audit'
+          review=Path('data/reviewed_common_admission_20261203.json')
+          if review.exists():
+            m=json.loads(review.read_text(encoding='utf-8'))
+            assert len(m['items'])==119
+            ids={x['entryId'] for x in m['items']}
+            assert not ids & {x['entryId'] for x in d['candidates']}, 'reviewed P3 decisions still unresolved'
+            assert d['counts']['reviewedAdmissionIdsPresent']==sum(x['decision']!='excluded' for x in m['items']), 'approved P3 runtime keys missing'
           print('COMMON DICTIONARY COVERAGE AUDIT PASS',json.dumps(d['counts'],ensure_ascii=False))
           PY
       - name: Commit coverage report

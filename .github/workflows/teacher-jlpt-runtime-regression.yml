@@ -5,18 +5,11 @@ on:
   schedule:
     - cron: '12 4 * * *'
   workflow_run:
-    workflows: ['Teacher audit artifact consistency']
+    workflows: ['Teacher audit artifact consistency', 'Reconcile canonical teacher runtime ledger']
     types: [completed]
   push:
     branches: [main]
     paths:
-      - '.github/workflows/teacher-jlpt-runtime-regression.yml'
-      - 'data/advanced_vocab.js'
-      - 'data/vocab_core_verified.js'
-      - 'data/jlpt_teacher_audit.tsv'
-      - 'data/vocab_audit.json'
-      - 'data/vocab_common_fixups.js'
-      - 'data/vocab_external_crosscheck.js'
       - 'advanced_words.js'
       - 'core_vocab_fetch_patch.js'
       - 'large_vocab_loader.js'
@@ -32,6 +25,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
 
       - name: Verify committed teacher audit artifact
         run: |

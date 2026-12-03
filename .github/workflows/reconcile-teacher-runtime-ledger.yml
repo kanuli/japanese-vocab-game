@@ -7,14 +7,13 @@ on:
       - tools/capture_teacher_runtime.cjs
       - tools/reconcile_teacher_runtime_ledger.py
       - .github/workflows/reconcile-teacher-runtime-ledger.yml
-      - data/vocab_common_fixups.js
   workflow_run:
     workflows: ["Rebuild audited vocabulary data"]
     types: [completed]
 permissions:
   contents: write
 concurrency:
-  group: reconcile-canonical-teacher-runtime
+  group: canonical-vocabulary-writer
   cancel-in-progress: false
 jobs:
   reconcile:

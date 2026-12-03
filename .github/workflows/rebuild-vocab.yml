@@ -40,12 +40,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: canonical-vocabulary-writer
+  cancel-in-progress: false
+
 jobs:
   rebuild:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -217,8 +224,26 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/jlpt_teacher_manual_review.tsv data/advanced_vocab.js data/vocab_core_verified.js data/vocab_audit.json data/jlpt_teacher_audit.tsv data/vocab_teacher_runtime_overlay.js data/jlpt_teacher_review_queue.tsv data/jlpt_teacher_review_queue.json
           git commit -m "Rebuild v5 source-lineage teacher-audited JLPT data"
-          git pull --rebase origin main
-          git push
+          # Refuse stale source changes; allow ordinary report-only commits.
+          source_revision=$(git rev-parse HEAD^)
+          git fetch origin main
+          changed=$(git diff --name-only "$source_revision" origin/main)
+          unsafe=$(printf '%s\n' "$changed" | grep -vE '^(|mobile-hosted-audio-status\.json|targeted-ui-audit-status\.json|v5-vocab-runtime-audit-status\.json|data/vocab_common_coverage_audit\.json)
+      - name: Report candidate-only rebuild blockers without publication
+        if: failure()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('data/vocab_audit.json')
+          if p.exists():
+              d=json.loads(p.read_text(encoding='utf-8'))
+              print('REBUILD BLOCKERS',json.dumps({'coreUnresolvedAll':d.get('coreUnresolvedAll',[]),'fatalIssues':d.get('fatalIssues',[]),'coreAudit':d.get('coreAudit',{})},ensure_ascii=False))
+          PY
+ || true)
+          if [ -n "$unsafe" ]; then printf 'Source revision changed; refusing stale rebuild:\n%s\n' "$unsafe"; exit 1; fi
+          git rebase origin/main || { git rebase --abort; exit 1; }
+          git push origin HEAD:main
 
       - name: Report candidate-only rebuild blockers without publication
         if: failure()
