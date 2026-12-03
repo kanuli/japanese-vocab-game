@@ -1,9 +1,9 @@
 {
   "status": "audio-generation-pending",
   "scope": "actual browser canonical exact keys versus ready hosted word catalogs; no reading-only fallback counted; NAS/audio bytes not independently checked",
-  "runtimeRows": 33250,
-  "supertonic3MissingKeys": 723,
-  "voicevoxMissingKeys": 12925,
+  "runtimeRows": 33335,
+  "supertonic3MissingKeys": 806,
+  "voicevoxMissingKeys": 13008,
   "items": [
     {
       "key": "ああ|吁",
@@ -61994,6 +61994,15 @@
       ]
     },
     {
+      "key": "でこ|凸",
+      "reading": "でこ",
+      "display": "凸",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "でございます|で御座います",
       "reading": "でございます",
       "display": "で御座います",
@@ -95800,9 +95809,27 @@
       ]
     },
     {
+      "key": "アボリジニ|アボリジニ",
+      "reading": "アボリジニ",
+      "display": "アボリジニ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アボート|アボート",
       "reading": "アボート",
       "display": "アボート",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アマルガム|アマルガム",
+      "reading": "アマルガム",
+      "display": "アマルガム",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -95813,6 +95840,15 @@
       "reading": "アミューズメント",
       "display": "アミューズメント",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アムネスティ|アムネスティ",
+      "reading": "アムネスティ",
+      "display": "アムネスティ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -95866,6 +95902,33 @@
       ]
     },
     {
+      "key": "アラウンド|アラウンド",
+      "reading": "アラウンド",
+      "display": "アラウンド",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アラー|アラー",
+      "reading": "アラー",
+      "display": "アラー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アリストクラシー|アリストクラシー",
+      "reading": "アリストクラシー",
+      "display": "アリストクラシー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アルちゅう|アル中",
       "reading": "アルちゅう",
       "display": "アル中",
@@ -95890,10 +95953,37 @@
       ]
     },
     {
+      "key": "アルコーブ|アルコーブ",
+      "reading": "アルコーブ",
+      "display": "アルコーブ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アルゴリズミック|アルゴリズミック",
+      "reading": "アルゴリズミック",
+      "display": "アルゴリズミック",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アルツハイマー|アルツハイマー",
       "reading": "アルツハイマー",
       "display": "アルツハイマー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アルバトロス|アルバトロス",
+      "reading": "アルバトロス",
+      "display": "アルバトロス",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -95922,10 +96012,28 @@
       ]
     },
     {
+      "key": "アルブミン|アルブミン",
+      "reading": "アルブミン",
+      "display": "アルブミン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アルプス|アルプス",
       "reading": "アルプス",
       "display": "アルプス",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アルマジロ|アルマジロ",
+      "reading": "アルマジロ",
+      "display": "アルマジロ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -95957,6 +96065,15 @@
       ]
     },
     {
+      "key": "アレキサンドライト|アレキサンドライト",
+      "reading": "アレキサンドライト",
+      "display": "アレキサンドライト",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アレルギーはんのう|アレルギー反応",
       "reading": "アレルギーはんのう",
       "display": "アレルギー反応",
@@ -95974,6 +96091,24 @@
       ]
     },
     {
+      "key": "アングロサクソン|アングロサクソン",
+      "reading": "アングロサクソン",
+      "display": "アングロサクソン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アンタイドローン|アンタイドローン",
+      "reading": "アンタイドローン",
+      "display": "アンタイドローン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アンダー|アンダー",
       "reading": "アンダー",
       "display": "アンダー",
@@ -95982,10 +96117,28 @@
       ]
     },
     {
+      "key": "アンダーパー|アンダーパー",
+      "reading": "アンダーパー",
+      "display": "アンダーパー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "アンチ|アンチ",
       "reading": "アンチ",
       "display": "アンチ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アンチテーゼ|アンチテーゼ",
+      "reading": "アンチテーゼ",
+      "display": "アンチテーゼ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96025,6 +96178,15 @@
       "key": "アンペア|アンペア",
       "reading": "アンペア",
       "display": "アンペア",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アンモナイト|アンモナイト",
+      "reading": "アンモナイト",
+      "display": "アンモナイト",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -96135,6 +96297,15 @@
       ]
     },
     {
+      "key": "イコン|イコン",
+      "reading": "イコン",
+      "display": "イコン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "イスラエル|以色列",
       "reading": "イスラエル",
       "display": "以色列",
@@ -96155,6 +96326,15 @@
       "reading": "イット",
       "display": "イット",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "イド|イド",
+      "reading": "イド",
+      "display": "イド",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96192,6 +96372,15 @@
       ]
     },
     {
+      "key": "インスティテューション|インスティテューション",
+      "reading": "インスティテューション",
+      "display": "インスティテューション",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "インター|インター",
       "reading": "インター",
       "display": "インター",
@@ -96204,6 +96393,15 @@
       "reading": "インダストリアル",
       "display": "インダストリアル",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "インダストリー|インダストリー",
+      "reading": "インダストリー",
+      "display": "インダストリー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96291,6 +96489,42 @@
       ]
     },
     {
+      "key": "イースタングリップ|イースタングリップ",
+      "reading": "イースタングリップ",
+      "display": "イースタングリップ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "イーブン|イーブン",
+      "reading": "イーブン",
+      "display": "イーブン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "イーブンパー|イーブンパー",
+      "reading": "イーブンパー",
+      "display": "イーブンパー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウィリー|ウィリー",
+      "reading": "ウィリー",
+      "display": "ウィリー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ウィンター|ウィンター",
       "reading": "ウィンター",
       "display": "ウィンター",
@@ -96336,6 +96570,24 @@
       "reading": "ウィークリー",
       "display": "ウィークリー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウイニングショット|ウイニングショット",
+      "reading": "ウイニングショット",
+      "display": "ウイニングショット",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウイニングボール|ウイニングボール",
+      "reading": "ウイニングボール",
+      "display": "ウイニングボール",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96424,6 +96676,15 @@
       ]
     },
     {
+      "key": "ウェーバー|ウェーバー",
+      "reading": "ウェーバー",
+      "display": "ウェーバー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ウォッチング|ウォッチング",
       "reading": "ウォッチング",
       "display": "ウォッチング",
@@ -96440,6 +96701,42 @@
       ]
     },
     {
+      "key": "ウォーカソン|ウォーカソン",
+      "reading": "ウォーカソン",
+      "display": "ウォーカソン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウォークスルー|ウォークスルー",
+      "reading": "ウォークスルー",
+      "display": "ウォークスルー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウォーターカラー|ウォーターカラー",
+      "reading": "ウォーターカラー",
+      "display": "ウォーターカラー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウォールナット|ウォールナット",
+      "reading": "ウォールナット",
+      "display": "ウォールナット",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ウクライナ|宇克蘭",
       "reading": "ウクライナ",
       "display": "宇克蘭",
@@ -96452,6 +96749,15 @@
       "reading": "ウッド",
       "display": "ウッド",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ウムラウト|ウムラウト",
+      "reading": "ウムラウト",
+      "display": "ウムラウト",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96481,6 +96787,24 @@
       ]
     },
     {
+      "key": "エアバス|エアバス",
+      "reading": "エアバス",
+      "display": "エアバス",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エアライフル|エアライフル",
+      "reading": "エアライフル",
+      "display": "エアライフル",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "エイズ|AIDS",
       "reading": "エイズ",
       "display": "AIDS",
@@ -96497,10 +96821,37 @@
       ]
     },
     {
+      "key": "エキセントリック|エキセントリック",
+      "reading": "エキセントリック",
+      "display": "エキセントリック",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "エクアドル|厄瓜多",
       "reading": "エクアドル",
       "display": "厄瓜多",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エクソシスト|エクソシスト",
+      "reading": "エクソシスト",
+      "display": "エクソシスト",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エコノミックアニマル|エコノミックアニマル",
+      "reading": "エコノミックアニマル",
+      "display": "エコノミックアニマル",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96526,6 +96877,15 @@
       "reading": "エス",
       "display": "S",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エスキモー|エスキモー",
+      "reading": "エスキモー",
+      "display": "エスキモー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96558,6 +96918,24 @@
       "reading": "エスニック",
       "display": "エスニック",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エスペラント|エスペラント",
+      "reading": "エスペラント",
+      "display": "エスペラント",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エチレン|エチレン",
+      "reading": "エチレン",
+      "display": "エチレン",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96610,10 +96988,46 @@
       ]
     },
     {
+      "key": "エバンジェリスト|エバンジェリスト",
+      "reading": "エバンジェリスト",
+      "display": "エバンジェリスト",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エマージェンシー|エマージェンシー",
+      "reading": "エマージェンシー",
+      "display": "エマージェンシー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "エムピースリー|MP3",
       "reading": "エムピースリー",
       "display": "MP3",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エリスロポエチン|エリスロポエチン",
+      "reading": "エリスロポエチン",
+      "display": "エリスロポエチン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エルビウム|エルビウム",
+      "reading": "エルビウム",
+      "display": "エルビウム",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96650,6 +97064,15 @@
       ]
     },
     {
+      "key": "エレジー|エレジー",
+      "reading": "エレジー",
+      "display": "エレジー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "エロ|エロ",
       "reading": "エロ",
       "display": "エロ",
@@ -96666,9 +97089,36 @@
       ]
     },
     {
+      "key": "エンカウンター|エンカウンター",
+      "reading": "エンカウンター",
+      "display": "エンカウンター",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "エンターテイナー|エンターテイナー",
       "reading": "エンターテイナー",
       "display": "エンターテイナー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エンダイブ|エンダイブ",
+      "reading": "エンダイブ",
+      "display": "エンダイブ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エンディアン|エンディアン",
+      "reading": "エンディアン",
+      "display": "エンディアン",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -96687,6 +97137,42 @@
       "reading": "エンド",
       "display": "エンド",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エンドライン|エンドライン",
+      "reading": "エンドライン",
+      "display": "エンドライン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エンバシー|エンバシー",
+      "reading": "エンバシー",
+      "display": "エンバシー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エンペラー|エンペラー",
+      "reading": "エンペラー",
+      "display": "エンペラー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "エーカー|エーカー",
+      "reading": "エーカー",
+      "display": "エーカー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96939,6 +97425,15 @@
       ]
     },
     {
+      "key": "カイザー|カイザー",
+      "reading": "カイザー",
+      "display": "カイザー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "カイト|カイト",
       "reading": "カイト",
       "display": "カイト",
@@ -97023,6 +97518,15 @@
       "reading": "カッと",
       "display": "カッと",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "カテドラル|カテドラル",
+      "reading": "カテドラル",
+      "display": "カテドラル",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -97128,6 +97632,15 @@
       "reading": "カロライナ",
       "display": "カロライナ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "カンカン|カンカン",
+      "reading": "カンカン",
+      "display": "カンカン",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -97257,6 +97770,15 @@
       "reading": "ガリレオ",
       "display": "ガリレオ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ガリー|ガリー",
+      "reading": "ガリー",
+      "display": "ガリー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -97469,6 +97991,15 @@
       "reading": "キル",
       "display": "キル",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "キルビメーター|キルビメーター",
+      "reading": "キルビメーター",
+      "display": "キルビメーター",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -97702,6 +98233,15 @@
       "reading": "クレディビリティーギャップ",
       "display": "クレディビリティーギャップ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "クレムリン|クレムリン",
+      "reading": "クレムリン",
+      "display": "クレムリン",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -98244,6 +98784,15 @@
       ]
     },
     {
+      "key": "ゴロ|ゴロ",
+      "reading": "ゴロ",
+      "display": "ゴロ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ゴーサイン|GOサイン",
       "reading": "ゴーサイン",
       "display": "GOサイン",
@@ -98305,6 +98854,15 @@
       "reading": "サクセス",
       "display": "サクセス",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "サターン|サターン",
+      "reading": "サターン",
+      "display": "サターン",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -98473,6 +99031,15 @@
       "reading": "シェイプアップ",
       "display": "シェイプアップ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "シェルパ|シェルパ",
+      "reading": "シェルパ",
+      "display": "シェルパ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -98909,6 +99476,15 @@
       ]
     },
     {
+      "key": "ジュピター|ジュピター",
+      "reading": "ジュピター",
+      "display": "ジュピター",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ジュリー|ジュリー",
       "reading": "ジュリー",
       "display": "ジュリー",
@@ -99270,6 +99846,15 @@
       ]
     },
     {
+      "key": "セリウム|セリウム",
+      "reading": "セリウム",
+      "display": "セリウム",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "セルビア|塞爾維",
       "reading": "セルビア",
       "display": "塞爾維",
@@ -99382,6 +99967,15 @@
       ]
     },
     {
+      "key": "タリウム|タリウム",
+      "reading": "タリウム",
+      "display": "タリウム",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ターボ|ターボ",
       "reading": "ターボ",
       "display": "ターボ",
@@ -99418,6 +100012,15 @@
       "reading": "ダカ",
       "display": "ダカ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ダッチワイフ|ダッチワイフ",
+      "reading": "ダッチワイフ",
+      "display": "ダッチワイフ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -99899,6 +100502,15 @@
       "reading": "トレーナー",
       "display": "トレーナー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "トロイカ|トロイカ",
+      "reading": "トロイカ",
+      "display": "トロイカ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -100950,6 +101562,15 @@
       ]
     },
     {
+      "key": "パー|パー",
+      "reading": "パー",
+      "display": "パー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "パーカッション|パーカッション",
       "reading": "パーカッション",
       "display": "パーカッション",
@@ -101147,6 +101768,15 @@
       "reading": "ビレッジ",
       "display": "ビレッジ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ビロード|天鵞絨",
+      "reading": "ビロード",
+      "display": "天鵞絨",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -102187,6 +102817,15 @@
       ]
     },
     {
+      "key": "ヘラクレス|ヘラクレス",
+      "reading": "ヘラクレス",
+      "display": "ヘラクレス",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ヘラルド|ヘラルド",
       "reading": "ヘラルド",
       "display": "ヘラルド",
@@ -102231,6 +102870,15 @@
       "reading": "ヘルツェゴビナ",
       "display": "ヘルツェゴビナ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ベガ|ベガ",
+      "reading": "ベガ",
+      "display": "ベガ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -102416,6 +103064,15 @@
       "reading": "ペルー",
       "display": "秘露",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ペレストロイカ|ペレストロイカ",
+      "reading": "ペレストロイカ",
+      "display": "ペレストロイカ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -102807,6 +103464,15 @@
       ]
     },
     {
+      "key": "マティーニ|マティーニ",
+      "reading": "マティーニ",
+      "display": "マティーニ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "マトリックス|マトリックス",
       "reading": "マトリックス",
       "display": "マトリックス",
@@ -102840,6 +103506,15 @@
       ]
     },
     {
+      "key": "マハラジャ|マハラジャ",
+      "reading": "マハラジャ",
+      "display": "マハラジャ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ママさん|ママさん",
       "reading": "ママさん",
       "display": "ママさん",
@@ -102852,6 +103527,15 @@
       "reading": "マリファナ",
       "display": "マリファナ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "マリンスノー|マリンスノー",
+      "reading": "マリンスノー",
+      "display": "マリンスノー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -102932,6 +103616,15 @@
       "reading": "マーカー",
       "display": "マーカー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "マーキュリー|マーキュリー",
+      "reading": "マーキュリー",
+      "display": "マーキュリー",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -103121,6 +103814,15 @@
       ]
     },
     {
+      "key": "メインテーブル|メインテーブル",
+      "reading": "メインテーブル",
+      "display": "メインテーブル",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "メキシコ|墨西哥",
       "reading": "メキシコ",
       "display": "墨西哥",
@@ -103133,6 +103835,15 @@
       "reading": "メゾン",
       "display": "メゾン",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "メタセコイア|メタセコイア",
+      "reading": "メタセコイア",
+      "display": "メタセコイア",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -103788,6 +104499,15 @@
       ]
     },
     {
+      "key": "ルミネッセンス|ルミネッセンス",
+      "reading": "ルミネッセンス",
+      "display": "ルミネッセンス",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ルームキー|ルームキー",
       "reading": "ルームキー",
       "display": "ルームキー",
@@ -103882,6 +104602,15 @@
       "reading": "レモン",
       "display": "檸檬",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "レーキ|レーキ",
+      "reading": "レーキ",
+      "display": "レーキ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -104032,6 +104761,15 @@
       ]
     },
     {
+      "key": "ワニス|ワニス",
+      "reading": "ワニス",
+      "display": "ワニス",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ワラビー|ワラビー",
       "reading": "ワラビー",
       "display": "ワラビー",
@@ -104125,6 +104863,15 @@
       "reading": "ワーカー",
       "display": "ワーカー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ヴィーナス|ヴィーナス",
+      "reading": "ヴィーナス",
+      "display": "ヴィーナス",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     }
