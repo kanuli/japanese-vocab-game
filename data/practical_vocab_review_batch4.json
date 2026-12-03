@@ -1,0 +1,1970 @@
+{
+  "version": "20261203-practical-review-batch4",
+  "baseCommit": "de0b718f68cc000ed49e10637536a0bedc8edd85",
+  "scope": "Reconstructed 150 candidates from six previously identified scenes; original uncommitted 115-item list unavailable. Independent linguistic review, not individual external dictionary attestation.",
+  "counts": {
+    "reviewed": 150,
+    "approved": 119,
+    "alreadyCovered": 31,
+    "phraseOnly": 0
+  },
+  "before": [
+    {
+      "group": "health_sport",
+      "label": "健康・運動",
+      "exact": 6,
+      "variant": 0,
+      "missing": 19,
+      "reading_review": 0
+    },
+    {
+      "group": "driving",
+      "label": "自動車・駕駛",
+      "exact": 4,
+      "variant": 0,
+      "missing": 21,
+      "reading_review": 0
+    },
+    {
+      "group": "household",
+      "label": "家務・日用品",
+      "exact": 7,
+      "variant": 0,
+      "missing": 18,
+      "reading_review": 0
+    },
+    {
+      "group": "family_care",
+      "label": "家庭・育兒・照護",
+      "exact": 5,
+      "variant": 0,
+      "missing": 20,
+      "reading_review": 0
+    },
+    {
+      "group": "culture_leisure",
+      "label": "文化・休閒・活動",
+      "exact": 4,
+      "variant": 1,
+      "missing": 20,
+      "reading_review": 0
+    },
+    {
+      "group": "office_business",
+      "label": "辦公室・商務",
+      "exact": 4,
+      "variant": 0,
+      "missing": 21,
+      "reading_review": 0
+    }
+  ],
+  "items": [
+    {
+      "group": "health_sport",
+      "original": "定期検診",
+      "display": "定期検診",
+      "reading": "ていきけんしん",
+      "meaning": "定期健康檢查",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-329"
+    },
+    {
+      "group": "health_sport",
+      "original": "血圧計",
+      "display": "血圧計",
+      "reading": "けつあつけい",
+      "meaning": "血壓計",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-330"
+    },
+    {
+      "group": "health_sport",
+      "original": "体脂肪率",
+      "display": "体脂肪率",
+      "reading": "たいしぼうりつ",
+      "meaning": "體脂肪率",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-331"
+    },
+    {
+      "group": "health_sport",
+      "original": "基礎代謝",
+      "display": "基礎代謝",
+      "reading": "きそたいしゃ",
+      "meaning": "基礎代謝",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-332"
+    },
+    {
+      "group": "health_sport",
+      "original": "有酸素運動",
+      "display": "有酸素運動",
+      "reading": "ゆうさんそうんどう",
+      "meaning": "有氧運動",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-333"
+    },
+    {
+      "group": "health_sport",
+      "original": "無酸素運動",
+      "display": "無酸素運動",
+      "reading": "むさんそうんどう",
+      "meaning": "無氧運動",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-334"
+    },
+    {
+      "group": "health_sport",
+      "original": "筋力トレーニング",
+      "display": "筋力トレーニング",
+      "reading": "きんりょくトレーニング",
+      "meaning": "肌力訓練",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-335"
+    },
+    {
+      "group": "health_sport",
+      "original": "筋肉痛",
+      "display": "筋肉痛",
+      "reading": "きんにくつう",
+      "meaning": "肌肉痠痛",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-336"
+    },
+    {
+      "group": "health_sport",
+      "original": "準備運動",
+      "display": "準備運動",
+      "reading": "じゅんびうんどう",
+      "meaning": "熱身運動",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-337"
+    },
+    {
+      "group": "health_sport",
+      "original": "整理運動",
+      "display": "整理運動",
+      "reading": "せいりうんどう",
+      "meaning": "運動後緩和運動；收操",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-338"
+    },
+    {
+      "group": "health_sport",
+      "original": "水分補給",
+      "display": "水分補給",
+      "reading": "すいぶんほきゅう",
+      "meaning": "補充水分",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-339"
+    },
+    {
+      "group": "health_sport",
+      "original": "熱中症",
+      "display": "熱中症",
+      "reading": "ねっちゅうしょう",
+      "meaning": "中暑；熱傷害",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-340"
+    },
+    {
+      "group": "health_sport",
+      "original": "脱水症状",
+      "display": "脱水症状",
+      "reading": "だっすいしょうじょう",
+      "meaning": "脫水症狀",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-341"
+    },
+    {
+      "group": "health_sport",
+      "original": "疲労回復",
+      "display": "疲労回復",
+      "reading": "ひろうかいふく",
+      "meaning": "消除疲勞；恢復體力",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-342"
+    },
+    {
+      "group": "health_sport",
+      "original": "最大心拍数",
+      "display": "最大心拍数",
+      "reading": "さいだいしんぱくすう",
+      "meaning": "最大心率",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-343"
+    },
+    {
+      "group": "health_sport",
+      "original": "走行距離",
+      "display": "走行距離",
+      "reading": "そうこうきょり",
+      "meaning": "行進距離；行車或跑步距離",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-344"
+    },
+    {
+      "group": "health_sport",
+      "original": "制限時間",
+      "display": "制限時間",
+      "reading": "せいげんじかん",
+      "meaning": "時間限制",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-345"
+    },
+    {
+      "group": "health_sport",
+      "original": "給水所",
+      "display": "給水所",
+      "reading": "きゅうすいじょ",
+      "meaning": "供水站；補水站",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-346"
+    },
+    {
+      "group": "health_sport",
+      "original": "体調管理",
+      "display": "体調管理",
+      "reading": "たいちょうかんり",
+      "meaning": "身體狀況管理",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-347"
+    },
+    {
+      "group": "health_sport",
+      "original": "健康診断",
+      "display": "健康診断",
+      "reading": "けんこうしんだん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "health_sport",
+      "original": "体温計",
+      "display": "体温計",
+      "reading": "たいおんけい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "health_sport",
+      "original": "心拍数",
+      "display": "心拍数",
+      "reading": "しんぱくすう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "health_sport",
+      "original": "完走",
+      "display": "完走",
+      "reading": "かんそう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "health_sport",
+      "original": "捻挫",
+      "display": "捻挫",
+      "reading": "ねんざ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "health_sport",
+      "original": "肉離れ",
+      "display": "肉離れ",
+      "reading": "にくばなれ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "driving",
+      "original": "運転免許証",
+      "display": "運転免許証",
+      "reading": "うんてんめんきょしょう",
+      "meaning": "駕駛執照",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-348"
+    },
+    {
+      "group": "driving",
+      "original": "国際運転免許証",
+      "display": "国際運転免許証",
+      "reading": "こくさいうんてんめんきょしょう",
+      "meaning": "國際駕駛許可證",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-349"
+    },
+    {
+      "group": "driving",
+      "original": "車両保険",
+      "display": "車両保険",
+      "reading": "しゃりょうほけん",
+      "meaning": "車輛損失保險",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-350"
+    },
+    {
+      "group": "driving",
+      "original": "自動車保険",
+      "display": "自動車保険",
+      "reading": "じどうしゃほけん",
+      "meaning": "汽車保險",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-351"
+    },
+    {
+      "group": "driving",
+      "original": "任意保険",
+      "display": "任意保険",
+      "reading": "にんいほけん",
+      "meaning": "自願投保的保險",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-352"
+    },
+    {
+      "group": "driving",
+      "original": "駐車料金",
+      "display": "駐車料金",
+      "reading": "ちゅうしゃりょうきん",
+      "meaning": "停車費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-353"
+    },
+    {
+      "group": "driving",
+      "original": "駐車券",
+      "display": "駐車券",
+      "reading": "ちゅうしゃけん",
+      "meaning": "停車票",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-354"
+    },
+    {
+      "group": "driving",
+      "original": "駐車違反",
+      "display": "駐車違反",
+      "reading": "ちゅうしゃいはん",
+      "meaning": "違例泊車",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-355"
+    },
+    {
+      "group": "driving",
+      "original": "進入禁止",
+      "display": "進入禁止",
+      "reading": "しんにゅうきんし",
+      "meaning": "禁止駛入或進入",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-356"
+    },
+    {
+      "group": "driving",
+      "original": "制限速度",
+      "display": "制限速度",
+      "reading": "せいげんそくど",
+      "meaning": "速度限制",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-357"
+    },
+    {
+      "group": "driving",
+      "original": "追い越し車線",
+      "display": "追い越し車線",
+      "reading": "おいこししゃせん",
+      "meaning": "超車線",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-358"
+    },
+    {
+      "group": "driving",
+      "original": "走行車線",
+      "display": "走行車線",
+      "reading": "そうこうしゃせん",
+      "meaning": "一般行車線",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-359"
+    },
+    {
+      "group": "driving",
+      "original": "合流地点",
+      "display": "合流地点",
+      "reading": "ごうりゅうちてん",
+      "meaning": "道路合流點；匯合地點",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-360"
+    },
+    {
+      "group": "driving",
+      "original": "料金所",
+      "display": "料金所",
+      "reading": "りょうきんじょ",
+      "meaning": "收費站",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-361"
+    },
+    {
+      "group": "driving",
+      "original": "運転席",
+      "display": "運転席",
+      "reading": "うんてんせき",
+      "meaning": "駕駛座",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-362"
+    },
+    {
+      "group": "driving",
+      "original": "助手席",
+      "display": "助手席",
+      "reading": "じょしゅせき",
+      "meaning": "副駕駛座",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-363"
+    },
+    {
+      "group": "driving",
+      "original": "給油口",
+      "display": "給油口",
+      "reading": "きゅうゆこう",
+      "meaning": "加油口",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-364"
+    },
+    {
+      "group": "driving",
+      "original": "満タン",
+      "display": "満タン",
+      "reading": "まんタン",
+      "meaning": "滿缸；裝滿",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-365"
+    },
+    {
+      "group": "driving",
+      "original": "車線変更",
+      "display": "車線変更",
+      "reading": "しゃせんへんこう",
+      "meaning": "變換行車線",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-366"
+    },
+    {
+      "group": "driving",
+      "original": "急ブレーキ",
+      "display": "急ブレーキ",
+      "reading": "きゅうブレーキ",
+      "meaning": "急煞車",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-367"
+    },
+    {
+      "group": "driving",
+      "original": "脱輪",
+      "display": "脱輪",
+      "reading": "だつりん",
+      "meaning": "車輪駛離路面或跌入溝渠；脫軌",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-368"
+    },
+    {
+      "group": "driving",
+      "original": "車検",
+      "display": "車検",
+      "reading": "しゃけん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "driving",
+      "original": "自賠責保険",
+      "display": "自賠責保険",
+      "reading": "じばいせきほけん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "driving",
+      "original": "一方通行",
+      "display": "一方通行",
+      "reading": "いっぽうつうこう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "driving",
+      "original": "高速道路",
+      "display": "高速道路",
+      "reading": "こうそくどうろ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "洗濯洗剤",
+      "display": "洗濯洗剤",
+      "reading": "せんたくせんざい",
+      "meaning": "洗衣用清潔劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-369"
+    },
+    {
+      "group": "household",
+      "original": "柔軟剤",
+      "display": "柔軟剤",
+      "reading": "じゅうなんざい",
+      "meaning": "衣物柔順劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-370"
+    },
+    {
+      "group": "household",
+      "original": "食器用洗剤",
+      "display": "食器用洗剤",
+      "reading": "しょっきようせんざい",
+      "meaning": "洗碗清潔劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-371"
+    },
+    {
+      "group": "household",
+      "original": "洗濯ネット",
+      "display": "洗濯ネット",
+      "reading": "せんたくネット",
+      "meaning": "洗衣網袋",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-372"
+    },
+    {
+      "group": "household",
+      "original": "物干し竿",
+      "display": "物干し竿",
+      "reading": "ものほしざお",
+      "meaning": "晾衣竿",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-373"
+    },
+    {
+      "group": "household",
+      "original": "洗濯ばさみ",
+      "display": "洗濯ばさみ",
+      "reading": "せんたくばさみ",
+      "meaning": "晾衣夾",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-374"
+    },
+    {
+      "group": "household",
+      "original": "布団乾燥機",
+      "display": "布団乾燥機",
+      "reading": "ふとんかんそうき",
+      "meaning": "被褥烘乾機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-375"
+    },
+    {
+      "group": "household",
+      "original": "粘着テープ",
+      "display": "粘着テープ",
+      "reading": "ねんちゃくテープ",
+      "meaning": "黏性膠帶",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-376"
+    },
+    {
+      "group": "household",
+      "original": "詰め替え用",
+      "display": "詰め替え用",
+      "reading": "つめかえよう",
+      "meaning": "補充裝；替換填充用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-377"
+    },
+    {
+      "group": "household",
+      "original": "芳香剤",
+      "display": "芳香剤",
+      "reading": "ほうこうざい",
+      "meaning": "芳香劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-378"
+    },
+    {
+      "group": "household",
+      "original": "除湿剤",
+      "display": "除湿剤",
+      "reading": "じょしつざい",
+      "meaning": "吸濕劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-379"
+    },
+    {
+      "group": "household",
+      "original": "排水口",
+      "display": "排水口",
+      "reading": "はいすいこう",
+      "meaning": "排水口",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-380"
+    },
+    {
+      "group": "household",
+      "original": "水切りかご",
+      "display": "水切りかご",
+      "reading": "みずきりかご",
+      "meaning": "瀝水籃",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-381"
+    },
+    {
+      "group": "household",
+      "original": "不燃ごみ",
+      "display": "不燃ごみ",
+      "reading": "ふねんごみ",
+      "meaning": "不可燃垃圾",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-382"
+    },
+    {
+      "group": "household",
+      "original": "可燃ごみ",
+      "display": "可燃ごみ",
+      "reading": "かねんごみ",
+      "meaning": "可燃垃圾",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-383"
+    },
+    {
+      "group": "household",
+      "original": "資源ごみ",
+      "display": "資源ごみ",
+      "reading": "しげんごみ",
+      "meaning": "可回收資源垃圾",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-384"
+    },
+    {
+      "group": "household",
+      "original": "ごみ袋",
+      "display": "ごみ袋",
+      "reading": "ごみぶくろ",
+      "meaning": "垃圾袋",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N4",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-385"
+    },
+    {
+      "group": "household",
+      "original": "台所用品",
+      "display": "台所用品",
+      "reading": "だいどころようひん",
+      "meaning": "廚房用品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-386"
+    },
+    {
+      "group": "household",
+      "original": "漂白剤",
+      "display": "漂白剤",
+      "reading": "ひょうはくざい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "掃除機",
+      "display": "掃除機",
+      "reading": "そうじき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "雑巾",
+      "display": "雑巾",
+      "reading": "ぞうきん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "消臭剤",
+      "display": "消臭剤",
+      "reading": "しょうしゅうざい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "使い捨て",
+      "display": "使い捨て",
+      "reading": "つかいすて",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "粗大ごみ",
+      "display": "粗大ごみ",
+      "reading": "そだいごみ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "household",
+      "original": "分別収集",
+      "display": "分別収集",
+      "reading": "ぶんべつしゅうしゅう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "family_care",
+      "original": "出生届",
+      "display": "出生届",
+      "reading": "しゅっしょうとどけ",
+      "meaning": "出生登記申報書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-387"
+    },
+    {
+      "group": "family_care",
+      "original": "婚姻届",
+      "display": "婚姻届",
+      "reading": "こんいんとどけ",
+      "meaning": "結婚登記申報書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-388"
+    },
+    {
+      "group": "family_care",
+      "original": "離婚届",
+      "display": "離婚届",
+      "reading": "りこんとどけ",
+      "meaning": "離婚登記申報書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-389"
+    },
+    {
+      "group": "family_care",
+      "original": "母子健康手帳",
+      "display": "母子健康手帳",
+      "reading": "ぼしけんこうてちょう",
+      "meaning": "母子健康手冊",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-390"
+    },
+    {
+      "group": "family_care",
+      "original": "妊婦健診",
+      "display": "妊婦健診",
+      "reading": "にんぷけんしん",
+      "meaning": "孕婦產前健康檢查",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-391"
+    },
+    {
+      "group": "family_care",
+      "original": "乳幼児健診",
+      "display": "乳幼児健診",
+      "reading": "にゅうようじけんしん",
+      "meaning": "嬰幼兒健康檢查",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-392"
+    },
+    {
+      "group": "family_care",
+      "original": "育児休業",
+      "display": "育児休業",
+      "reading": "いくじきゅうぎょう",
+      "meaning": "育兒休假",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-393"
+    },
+    {
+      "group": "family_care",
+      "original": "産前産後休業",
+      "display": "産前産後休業",
+      "reading": "さんぜんさんごきゅうぎょう",
+      "meaning": "產前產後休假",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-394"
+    },
+    {
+      "group": "family_care",
+      "original": "認可保育所",
+      "display": "認可保育所",
+      "reading": "にんかほいくしょ",
+      "meaning": "經政府認可的托兒所",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-395"
+    },
+    {
+      "group": "family_care",
+      "original": "一時保育",
+      "display": "一時保育",
+      "reading": "いちじほいく",
+      "meaning": "臨時托兒服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-396"
+    },
+    {
+      "group": "family_care",
+      "original": "待機児童",
+      "display": "待機児童",
+      "reading": "たいきじどう",
+      "meaning": "輪候托兒服務的兒童",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-397"
+    },
+    {
+      "group": "family_care",
+      "original": "授乳室",
+      "display": "授乳室",
+      "reading": "じゅにゅうしつ",
+      "meaning": "哺乳室",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-398"
+    },
+    {
+      "group": "family_care",
+      "original": "紙おむつ",
+      "display": "紙おむつ",
+      "reading": "かみおむつ",
+      "meaning": "紙尿片",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-399"
+    },
+    {
+      "group": "family_care",
+      "original": "おむつ替え",
+      "display": "おむつ替え",
+      "reading": "おむつがえ",
+      "meaning": "更換尿片",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-400"
+    },
+    {
+      "group": "family_care",
+      "original": "哺乳瓶",
+      "display": "哺乳瓶",
+      "reading": "ほにゅうびん",
+      "meaning": "奶瓶",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-401"
+    },
+    {
+      "group": "family_care",
+      "original": "児童手当",
+      "display": "児童手当",
+      "reading": "じどうてあて",
+      "meaning": "兒童津貼",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-402"
+    },
+    {
+      "group": "family_care",
+      "original": "要介護認定",
+      "display": "要介護認定",
+      "reading": "ようかいごにんてい",
+      "meaning": "照護需求等級認定",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-403"
+    },
+    {
+      "group": "family_care",
+      "original": "訪問介護",
+      "display": "訪問介護",
+      "reading": "ほうもんかいご",
+      "meaning": "上門照護服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-404"
+    },
+    {
+      "group": "family_care",
+      "original": "通所介護",
+      "display": "通所介護",
+      "reading": "つうしょかいご",
+      "meaning": "日間照護服務",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-405"
+    },
+    {
+      "group": "family_care",
+      "original": "介護施設",
+      "display": "介護施設",
+      "reading": "かいごしせつ",
+      "meaning": "照護設施",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-406"
+    },
+    {
+      "group": "family_care",
+      "original": "予防接種",
+      "display": "予防接種",
+      "reading": "よぼうせっしゅ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "family_care",
+      "original": "保育所",
+      "display": "保育所",
+      "reading": "ほいくしょ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "family_care",
+      "original": "離乳食",
+      "display": "離乳食",
+      "reading": "りにゅうしょく",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "family_care",
+      "original": "粉ミルク",
+      "display": "粉ミルク",
+      "reading": "こなミルク",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "family_care",
+      "original": "介護保険",
+      "display": "介護保険",
+      "reading": "かいごほけん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "culture_leisure",
+      "original": "当日券",
+      "display": "当日券",
+      "reading": "とうじつけん",
+      "meaning": "即日門票",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-407"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "前売券",
+      "display": "前売券",
+      "reading": "まえうりけん",
+      "decision": "already-covered",
+      "coverage": "variant",
+      "matchedVariant": "前売り券",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "culture_leisure",
+      "original": "整理券",
+      "display": "整理券",
+      "reading": "せいりけん",
+      "meaning": "排隊號碼票；入場次序券",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-408"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "立見席",
+      "display": "立見席",
+      "reading": "たちみせき",
+      "meaning": "站立觀賞區；企位",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-409"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "開演時間",
+      "display": "開演時間",
+      "reading": "かいえんじかん",
+      "meaning": "演出開始時間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-410"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "開場時間",
+      "display": "開場時間",
+      "reading": "かいじょうじかん",
+      "meaning": "場地開放入場時間",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-411"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "上映時間",
+      "display": "上映時間",
+      "reading": "じょうえいじかん",
+      "meaning": "放映時間；片長",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-412"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "字幕版",
+      "display": "字幕版",
+      "reading": "じまくばん",
+      "meaning": "字幕版本",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-413"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "吹替版",
+      "display": "吹替版",
+      "reading": "ふきかえばん",
+      "meaning": "配音版本",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-414"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "舞台挨拶",
+      "display": "舞台挨拶",
+      "reading": "ぶたいあいさつ",
+      "meaning": "演出或電影相關人員登台致辭",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-415"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "入場制限",
+      "display": "入場制限",
+      "reading": "にゅうじょうせいげん",
+      "meaning": "入場限制",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-416"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "年齢制限",
+      "display": "年齢制限",
+      "reading": "ねんれいせいげん",
+      "meaning": "年齡限制",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-417"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "再入場",
+      "display": "再入場",
+      "reading": "さいにゅうじょう",
+      "meaning": "再次入場",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-418"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "記念撮影",
+      "display": "記念撮影",
+      "reading": "きねんさつえい",
+      "meaning": "紀念拍照",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-419"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "撮影禁止",
+      "display": "撮影禁止",
+      "reading": "さつえいきんし",
+      "meaning": "禁止拍攝",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-420"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "常設展",
+      "display": "常設展",
+      "reading": "じょうせつてん",
+      "meaning": "常設展覽",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-421"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "企画展",
+      "display": "企画展",
+      "reading": "きかくてん",
+      "meaning": "專題策劃展覽",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-422"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "体験教室",
+      "display": "体験教室",
+      "reading": "たいけんきょうしつ",
+      "meaning": "體驗課程",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-423"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "参加費",
+      "display": "参加費",
+      "reading": "さんかひ",
+      "meaning": "參加費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-424"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "年間パスポート",
+      "display": "年間パスポート",
+      "reading": "ねんかんパスポート",
+      "meaning": "全年通行證；年票",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-425"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "観覧料",
+      "display": "観覧料",
+      "reading": "かんらんりょう",
+      "meaning": "參觀費；觀賞費",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-426"
+    },
+    {
+      "group": "culture_leisure",
+      "original": "入場券",
+      "display": "入場券",
+      "reading": "にゅうじょうけん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "culture_leisure",
+      "original": "指定席",
+      "display": "指定席",
+      "reading": "していせき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "culture_leisure",
+      "original": "自由席",
+      "display": "自由席",
+      "reading": "じゆうせき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "culture_leisure",
+      "original": "展示会",
+      "display": "展示会",
+      "reading": "てんじかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "office_business",
+      "original": "会議資料",
+      "display": "会議資料",
+      "reading": "かいぎしりょう",
+      "meaning": "會議資料",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-427"
+    },
+    {
+      "group": "office_business",
+      "original": "日程調整",
+      "display": "日程調整",
+      "reading": "にっていちょうせい",
+      "meaning": "協調日程",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-428"
+    },
+    {
+      "group": "office_business",
+      "original": "出欠確認",
+      "display": "出欠確認",
+      "reading": "しゅっけつかくにん",
+      "meaning": "確認出席或缺席",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-429"
+    },
+    {
+      "group": "office_business",
+      "original": "出張申請",
+      "display": "出張申請",
+      "reading": "しゅっちょうしんせい",
+      "meaning": "公幹申請",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-430"
+    },
+    {
+      "group": "office_business",
+      "original": "経費精算",
+      "display": "経費精算",
+      "reading": "けいひせいさん",
+      "meaning": "工作開支報銷及結算",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-431"
+    },
+    {
+      "group": "office_business",
+      "original": "交通費精算",
+      "display": "交通費精算",
+      "reading": "こうつうひせいさん",
+      "meaning": "交通費報銷及結算",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-432"
+    },
+    {
+      "group": "office_business",
+      "original": "勤怠管理",
+      "display": "勤怠管理",
+      "reading": "きんたいかんり",
+      "meaning": "出勤及缺勤管理",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-433"
+    },
+    {
+      "group": "office_business",
+      "original": "業務報告",
+      "display": "業務報告",
+      "reading": "ぎょうむほうこく",
+      "meaning": "業務匯報",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-434"
+    },
+    {
+      "group": "office_business",
+      "original": "進捗状況",
+      "display": "進捗状況",
+      "reading": "しんちょくじょうきょう",
+      "meaning": "工作進度狀況",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-435"
+    },
+    {
+      "group": "office_business",
+      "original": "引継書",
+      "display": "引継書",
+      "reading": "ひきつぎしょ",
+      "meaning": "工作交接文件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-436"
+    },
+    {
+      "group": "office_business",
+      "original": "承認申請",
+      "display": "承認申請",
+      "reading": "しょうにんしんせい",
+      "meaning": "審批申請",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-437"
+    },
+    {
+      "group": "office_business",
+      "original": "稟議書",
+      "display": "稟議書",
+      "reading": "りんぎしょ",
+      "meaning": "內部會簽審批文件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-438"
+    },
+    {
+      "group": "office_business",
+      "original": "見積依頼",
+      "display": "見積依頼",
+      "reading": "みつもりいらい",
+      "meaning": "報價請求",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-439"
+    },
+    {
+      "group": "office_business",
+      "original": "見積書",
+      "display": "見積書",
+      "reading": "みつもりしょ",
+      "meaning": "報價單；估價單",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-440"
+    },
+    {
+      "group": "office_business",
+      "original": "発注書",
+      "display": "発注書",
+      "reading": "はっちゅうしょ",
+      "meaning": "採購訂單",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-441"
+    },
+    {
+      "group": "office_business",
+      "original": "納品書",
+      "display": "納品書",
+      "reading": "のうひんしょ",
+      "meaning": "送貨單；交貨明細",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-442"
+    },
+    {
+      "group": "office_business",
+      "original": "支払条件",
+      "display": "支払条件",
+      "reading": "しはらいじょうけん",
+      "meaning": "付款條件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-443"
+    },
+    {
+      "group": "office_business",
+      "original": "納期厳守",
+      "display": "納期厳守",
+      "reading": "のうきげんしゅ",
+      "meaning": "嚴格遵守交貨期限",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-444"
+    },
+    {
+      "group": "office_business",
+      "original": "担当部署",
+      "display": "担当部署",
+      "reading": "たんとうぶしょ",
+      "meaning": "負責部門",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-445"
+    },
+    {
+      "group": "office_business",
+      "original": "名刺交換",
+      "display": "名刺交換",
+      "reading": "めいしこうかん",
+      "meaning": "交換名片",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-446"
+    },
+    {
+      "group": "office_business",
+      "original": "秘密保持契約",
+      "display": "秘密保持契約",
+      "reading": "ひみつほじけいやく",
+      "meaning": "保密協議",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-447"
+    },
+    {
+      "group": "office_business",
+      "original": "議事録",
+      "display": "議事録",
+      "reading": "ぎじろく",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "office_business",
+      "original": "会議室",
+      "display": "会議室",
+      "reading": "かいぎしつ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "office_business",
+      "original": "請求書",
+      "display": "請求書",
+      "reading": "せいきゅうしょ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "office_business",
+      "original": "取引先",
+      "display": "取引先",
+      "reading": "とりひきさき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    }
+  ]
+}
