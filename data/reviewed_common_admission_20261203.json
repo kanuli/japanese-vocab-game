@@ -1,0 +1,1939 @@
+{
+  "version": "20261203-p3-adjudication-v1",
+  "sourceCommit": "0812b4b91b0e1a88b90696d08331f6ca1017ede0",
+  "sourcePath": "data/vocab_common_coverage_audit.json",
+  "scope": "119 P3 candidates from pinned Tomoshi/JMdict audit; AI lexical review, no individual external attestation or official JLPT claims",
+  "policy": "Exclude low-value or ambiguous items explicitly; merge identical exact keys without dropping senses; preserve existing rows; audio independent.",
+  "counts": {
+    "excluded": 30,
+    "admitted": 85,
+    "merged-sense": 2,
+    "already-present": 2
+  },
+  "items": [
+    {
+      "number": 1,
+      "entryId": "1533050",
+      "reading": "めん",
+      "display": "免",
+      "sourceMeaning": "免職；解僱（古語用法）",
+      "sourcePOS": "noun",
+      "frequencyRank": 14855,
+      "decision": "excluded",
+      "reason": "古語的免職名詞義；現代學習以免職、解雇為主"
+    },
+    {
+      "number": 2,
+      "entryId": "2397590",
+      "reading": "パー",
+      "display": "パー",
+      "sourceMeaning": "布（剪刀石頭布遊戲中）；完全消失；化為烏有；一無所有；愚蠢；笨拙",
+      "sourcePOS": "adj",
+      "frequencyRank": 26075,
+      "decision": "admitted",
+      "runtimeReading": "パー",
+      "runtimeDisplay": "パー",
+      "meaning": "（猜拳）布；（口語）泡湯、白費、一無所有；愚蠢（貶義）；（高爾夫）標準桿；（金融）面值、平價",
+      "reviewedPOS": [
+        "名詞",
+        "な形容詞"
+      ],
+      "level": "N4",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 3,
+      "entryId": "1100380",
+      "reading": "パー",
+      "display": "パー",
+      "sourceMeaning": "（高爾夫）標準桿；標準桿數；等值；面值；平價",
+      "sourcePOS": "noun",
+      "frequencyRank": 28506,
+      "decision": "merged-sense",
+      "runtimeReading": "パー",
+      "runtimeDisplay": "パー",
+      "canonicalEntryId": "2397590",
+      "reason": "同形同讀音不同詞義；保留兩個來源 ID 及各自詞義，避免 UI 重複鍵"
+    },
+    {
+      "number": 4,
+      "entryId": "1114550",
+      "reading": "ブルセラ",
+      "display": "ブルセラ",
+      "sourceMeaning": "（日本）二手女生衣物（如燈籠褲、水手服等，常作為性刺激來源）（俚語）",
+      "sourcePOS": "noun",
+      "frequencyRank": 28903,
+      "decision": "excluded",
+      "reason": "特定年代的俚語及商業文化用語，非一般學習核心"
+    },
+    {
+      "number": 5,
+      "entryId": "1139820",
+      "reading": "ラム",
+      "display": "ラム",
+      "sourceMeaning": "羊羔；小羊；（食品、烹飪）羊羔肉",
+      "sourcePOS": "noun",
+      "frequencyRank": 29592,
+      "decision": "admitted",
+      "runtimeReading": "ラム",
+      "runtimeDisplay": "ラム",
+      "meaning": "小羊、羔羊；羔羊肉；蘭姆酒、冧酒（不同來源的同形詞）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N4",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 6,
+      "entryId": "2842178",
+      "reading": "ラム",
+      "display": "ラム",
+      "sourceMeaning": "蘭姆酒",
+      "sourcePOS": "noun",
+      "frequencyRank": 29916,
+      "decision": "merged-sense",
+      "runtimeReading": "ラム",
+      "runtimeDisplay": "ラム",
+      "canonicalEntryId": "1139820",
+      "reason": "同形同讀音不同詞義；保留兩個來源 ID 及各自詞義，避免 UI 重複鍵"
+    },
+    {
+      "number": 7,
+      "entryId": "1018420",
+      "reading": "アボリジニ",
+      "display": "アボリジニ",
+      "sourceMeaning": "澳洲原住民",
+      "sourcePOS": "noun",
+      "frequencyRank": 29991,
+      "decision": "admitted",
+      "runtimeReading": "アボリジニ",
+      "runtimeDisplay": "アボリジニ",
+      "meaning": "澳洲原住民族（歷史上亦作泛稱；稱謂宜尊重族群自稱）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 8,
+      "entryId": "1018580",
+      "reading": "アマルガム",
+      "display": "アマルガム",
+      "sourceMeaning": "汞齊；汞合金（化學）",
+      "sourcePOS": "noun",
+      "frequencyRank": 29992,
+      "decision": "admitted",
+      "runtimeReading": "アマルガム",
+      "runtimeDisplay": "アマルガム",
+      "meaning": "汞齊、汞合金；牙科用汞合金",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 9,
+      "entryId": "1018590",
+      "reading": "アマン",
+      "display": "アマン",
+      "sourceMeaning": "情人",
+      "sourcePOS": "noun",
+      "frequencyRank": 29993,
+      "decision": "excluded",
+      "reason": "罕用法語借詞；日常使用恋人、愛人"
+    },
+    {
+      "number": 10,
+      "entryId": "1018600",
+      "reading": "アミ",
+      "display": "アミ",
+      "sourceMeaning": "朋友",
+      "sourcePOS": "noun",
+      "frequencyRank": 29994,
+      "decision": "excluded",
+      "reason": "罕用法語借詞；日常使用友人、友達"
+    },
+    {
+      "number": 11,
+      "entryId": "1018650",
+      "reading": "アムール",
+      "display": "アムール",
+      "sourceMeaning": "愛；愛情",
+      "sourcePOS": "noun",
+      "frequencyRank": 29995,
+      "decision": "excluded",
+      "reason": "罕用法語借詞；日常使用愛、愛情"
+    },
+    {
+      "number": 12,
+      "entryId": "1018680",
+      "reading": "アムネスティ",
+      "display": "アムネスティ",
+      "sourceMeaning": "赦免；特赦",
+      "sourcePOS": "noun",
+      "frequencyRank": 29996,
+      "decision": "admitted",
+      "runtimeReading": "アムネスティ",
+      "runtimeDisplay": "アムネスティ",
+      "meaning": "赦免、特赦",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 13,
+      "entryId": "1018780",
+      "reading": "アメラグ",
+      "display": "アメラグ",
+      "sourceMeaning": "（舊語）美式橄欖球",
+      "sourcePOS": "noun",
+      "frequencyRank": 29998,
+      "decision": "excluded",
+      "reason": "舊式縮略語；現代使用アメフト"
+    },
+    {
+      "number": 14,
+      "entryId": "1018950",
+      "reading": "アラー",
+      "display": "アラー",
+      "sourceMeaning": "真主；安拉",
+      "sourcePOS": "noun",
+      "frequencyRank": 29999,
+      "decision": "admitted",
+      "runtimeReading": "アラー",
+      "runtimeDisplay": "アラー",
+      "meaning": "真主；安拉",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 15,
+      "entryId": "1018990",
+      "reading": "アラウンド",
+      "display": "アラウンド",
+      "sourceMeaning": "周圍；附近；左右",
+      "sourcePOS": "noun",
+      "frequencyRank": 30000,
+      "decision": "admitted",
+      "runtimeReading": "アラウンド",
+      "runtimeDisplay": "アラウンド",
+      "meaning": "周圍、附近；約、大約（常見於外來語組合）",
+      "reviewedPOS": [
+        "名詞",
+        "副詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 16,
+      "entryId": "1019120",
+      "reading": "アリストクラシー",
+      "display": "アリストクラシー",
+      "sourceMeaning": "貴族階級；貴族社會階層；貴族制；貴族政治體制",
+      "sourcePOS": "noun",
+      "frequencyRank": 30001,
+      "decision": "admitted",
+      "runtimeReading": "アリストクラシー",
+      "runtimeDisplay": "アリストクラシー",
+      "meaning": "貴族階級；貴族社會階層；貴族制；貴族政治體制",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 17,
+      "entryId": "1019170",
+      "reading": "アルカイスム",
+      "display": "アルカイスム",
+      "sourceMeaning": "古語；古語用法；古體風格",
+      "sourcePOS": "noun",
+      "frequencyRank": 30002,
+      "decision": "excluded",
+      "reason": "罕用文學術語；日常使用古語、古風"
+    },
+    {
+      "number": 18,
+      "entryId": "1019270",
+      "reading": "アルコーブ",
+      "display": "アルコーブ",
+      "sourceMeaning": "壁龕；凹室",
+      "sourcePOS": "noun",
+      "frequencyRank": 30003,
+      "decision": "admitted",
+      "runtimeReading": "アルコーブ",
+      "runtimeDisplay": "アルコーブ",
+      "meaning": "壁龕；凹室",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 19,
+      "entryId": "1019300",
+      "reading": "アルゴリズミック",
+      "display": "アルゴリズミック",
+      "sourceMeaning": "演算法的；演算法式的",
+      "sourcePOS": "adj",
+      "frequencyRank": 30004,
+      "decision": "admitted",
+      "runtimeReading": "アルゴリズミック",
+      "runtimeDisplay": "アルゴリズミック",
+      "meaning": "演算法的；演算法式的",
+      "reviewedPOS": [
+        "な形容詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 20,
+      "entryId": "1019430",
+      "reading": "アルバトロス",
+      "display": "アルバトロス",
+      "sourceMeaning": "信天翁；信天翁（高爾夫球術語，低於標準桿三桿）；雙鷹",
+      "sourcePOS": "noun",
+      "frequencyRank": 30005,
+      "decision": "admitted",
+      "runtimeReading": "アルバトロス",
+      "runtimeDisplay": "アルバトロス",
+      "meaning": "信天翁；（高爾夫）單洞低於標準桿三桿",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 21,
+      "entryId": "1019560",
+      "reading": "アルブミン",
+      "display": "アルブミン",
+      "sourceMeaning": "白蛋白",
+      "sourcePOS": "noun",
+      "frequencyRank": 30006,
+      "decision": "admitted",
+      "runtimeReading": "アルブミン",
+      "runtimeDisplay": "アルブミン",
+      "meaning": "白蛋白",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 22,
+      "entryId": "1019590",
+      "reading": "アルマジロ",
+      "display": "アルマジロ",
+      "sourceMeaning": "犰狳",
+      "sourcePOS": "noun",
+      "frequencyRank": 30007,
+      "decision": "admitted",
+      "runtimeReading": "アルマジロ",
+      "runtimeDisplay": "アルマジロ",
+      "meaning": "犰狳",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 23,
+      "entryId": "1019700",
+      "reading": "アレキサンドライト",
+      "display": "アレキサンドライト",
+      "sourceMeaning": "變石",
+      "sourcePOS": "noun",
+      "frequencyRank": 30011,
+      "decision": "admitted",
+      "runtimeReading": "アレキサンドライト",
+      "runtimeDisplay": "アレキサンドライト",
+      "meaning": "變石",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 24,
+      "entryId": "1019910",
+      "reading": "アングロアメリカ",
+      "display": "アングロアメリカ",
+      "sourceMeaning": "盎格魯美洲（美洲英語區，即美國和加拿大）；英語美洲",
+      "sourcePOS": "noun",
+      "frequencyRank": 30012,
+      "decision": "excluded",
+      "reason": "特定地理區域名稱，非一般詞彙"
+    },
+    {
+      "number": 25,
+      "entryId": "1019930",
+      "reading": "アングロサクソン",
+      "display": "アングロサクソン",
+      "sourceMeaning": "盎格魯－撒克遜人",
+      "sourcePOS": "noun",
+      "frequencyRank": 30013,
+      "decision": "admitted",
+      "runtimeReading": "アングロサクソン",
+      "runtimeDisplay": "アングロサクソン",
+      "meaning": "盎格魯-撒克遜人；盎格魯-撒克遜的（歷史、文化）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 26,
+      "entryId": "1020010",
+      "reading": "アンジェラス",
+      "display": "アンジェラス",
+      "sourceMeaning": "三鐘經；天使經",
+      "sourcePOS": "noun",
+      "frequencyRank": 30014,
+      "decision": "excluded",
+      "reason": "特定宗教禱文名稱，低通用性"
+    },
+    {
+      "number": 27,
+      "entryId": "1020040",
+      "reading": "アンタイドローン",
+      "display": "アンタイドローン",
+      "sourceMeaning": "非綁定貸款；不附採購條件的貸款（不限定須向貸款國採購）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30015,
+      "decision": "admitted",
+      "runtimeReading": "アンタイドローン",
+      "runtimeDisplay": "アンタイドローン",
+      "meaning": "非綁定貸款；不附採購條件的貸款（不限定須向貸款國採購）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 28,
+      "entryId": "1020160",
+      "reading": "アンダーパー",
+      "display": "アンダーパー",
+      "sourceMeaning": "（高爾夫）低於標準桿；低桿數",
+      "sourcePOS": "noun",
+      "frequencyRank": 30016,
+      "decision": "admitted",
+      "runtimeReading": "アンダーパー",
+      "runtimeDisplay": "アンダーパー",
+      "meaning": "（高爾夫）低於標準桿；低桿數",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 29,
+      "entryId": "1020280",
+      "reading": "アンチテーゼ",
+      "display": "アンチテーゼ",
+      "sourceMeaning": "對立面；對題；反題",
+      "sourcePOS": "noun",
+      "frequencyRank": 30017,
+      "decision": "admitted",
+      "runtimeReading": "アンチテーゼ",
+      "runtimeDisplay": "アンチテーゼ",
+      "meaning": "反題；與某種主張對立的論點",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 30,
+      "entryId": "1020450",
+      "reading": "アントニム",
+      "display": "アントニム",
+      "sourceMeaning": "（語言學）反義詞",
+      "sourcePOS": "noun",
+      "frequencyRank": 30018,
+      "decision": "excluded",
+      "reason": "罕用語言學借詞；一般使用反義語、対義語"
+    },
+    {
+      "number": 31,
+      "entryId": "1020610",
+      "reading": "アンファンテリブル",
+      "display": "アンファンテリブル",
+      "sourceMeaning": "令人尷尬的人；出言不遜者；恃才傲物的怪才",
+      "sourcePOS": "noun",
+      "frequencyRank": 30019,
+      "decision": "excluded",
+      "reason": "罕用法語慣用語，低通用性"
+    },
+    {
+      "number": 32,
+      "entryId": "1020720",
+      "reading": "アンモナイト",
+      "display": "アンモナイト",
+      "sourceMeaning": "菊石（已滅絕的螺旋形貝殼頭足類動物）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30021,
+      "decision": "admitted",
+      "runtimeReading": "アンモナイト",
+      "runtimeDisplay": "アンモナイト",
+      "meaning": "菊石（已滅絕的螺旋形貝殼頭足類動物）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 33,
+      "entryId": "1020890",
+      "reading": "イースタングリップ",
+      "display": "イースタングリップ",
+      "sourceMeaning": "（網球）東方式握拍法",
+      "sourcePOS": "noun",
+      "frequencyRank": 30022,
+      "decision": "admitted",
+      "runtimeReading": "イースタングリップ",
+      "runtimeDisplay": "イースタングリップ",
+      "meaning": "（網球）東方式握拍法",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 34,
+      "entryId": "1020960",
+      "reading": "イーブン",
+      "display": "イーブン",
+      "sourceMeaning": "均等；對等；持平；平局",
+      "sourcePOS": "adj",
+      "frequencyRank": 30023,
+      "decision": "admitted",
+      "runtimeReading": "イーブン",
+      "runtimeDisplay": "イーブン",
+      "meaning": "均等、對等；持平、平局",
+      "reviewedPOS": [
+        "名詞",
+        "な形容詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 35,
+      "entryId": "1020970",
+      "reading": "イーブンパー",
+      "display": "イーブンパー",
+      "sourceMeaning": "（高爾夫）平標準桿；與標準桿持平",
+      "sourcePOS": "noun",
+      "frequencyRank": 30024,
+      "decision": "admitted",
+      "runtimeReading": "イーブンパー",
+      "runtimeDisplay": "イーブンパー",
+      "meaning": "（高爾夫）平標準桿；與標準桿持平",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 36,
+      "entryId": "1021280",
+      "reading": "イコン",
+      "display": "イコン",
+      "sourceMeaning": "聖像；宗教畫像",
+      "sourcePOS": "noun",
+      "frequencyRank": 30025,
+      "decision": "admitted",
+      "runtimeReading": "イコン",
+      "runtimeDisplay": "イコン",
+      "meaning": "聖像；宗教畫像",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 37,
+      "entryId": "1021510",
+      "reading": "イド",
+      "display": "イド",
+      "sourceMeaning": "本我；伊德",
+      "sourcePOS": "noun",
+      "frequencyRank": 30026,
+      "decision": "admitted",
+      "runtimeReading": "イド",
+      "runtimeDisplay": "イド",
+      "meaning": "本我；伊德",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 38,
+      "entryId": "1022570",
+      "reading": "インスティテューション",
+      "display": "インスティテューション",
+      "sourceMeaning": "機構；制度；體制",
+      "sourcePOS": "noun",
+      "frequencyRank": 30028,
+      "decision": "admitted",
+      "runtimeReading": "インスティテューション",
+      "runtimeDisplay": "インスティテューション",
+      "meaning": "機構；制度；體制",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 39,
+      "entryId": "1023280",
+      "reading": "インダストリー",
+      "display": "インダストリー",
+      "sourceMeaning": "產業；工業",
+      "sourcePOS": "noun",
+      "frequencyRank": 30029,
+      "decision": "admitted",
+      "runtimeReading": "インダストリー",
+      "runtimeDisplay": "インダストリー",
+      "meaning": "產業；工業",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 40,
+      "entryId": "1025250",
+      "reading": "ウィ",
+      "display": "ウィ",
+      "sourceMeaning": "是；好的",
+      "sourcePOS": "other",
+      "frequencyRank": 30032,
+      "decision": "excluded",
+      "reason": "直接借用法語應答詞，非一般日語應答"
+    },
+    {
+      "number": 41,
+      "entryId": "1025390",
+      "reading": "ウイット",
+      "display": "ウイット",
+      "sourceMeaning": "機智；風趣；聰慧",
+      "sourcePOS": "noun",
+      "frequencyRank": 30034,
+      "decision": "admitted",
+      "runtimeReading": "ウイット",
+      "runtimeDisplay": "ウイット",
+      "meaning": "機智；風趣；聰慧",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 42,
+      "entryId": "1025420",
+      "reading": "ウイニングショット",
+      "display": "ウイニングショット",
+      "sourceMeaning": "（運動）致勝球；決定性一擊（網球、球類運動）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30035,
+      "decision": "admitted",
+      "runtimeReading": "ウイニングショット",
+      "runtimeDisplay": "ウイニングショット",
+      "meaning": "致勝球、決勝一擊（球類運動）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 43,
+      "entryId": "1025430",
+      "reading": "ウイニングボール",
+      "display": "ウイニングボール",
+      "sourceMeaning": "（棒球）致勝球；決勝球",
+      "sourcePOS": "noun",
+      "frequencyRank": 30036,
+      "decision": "admitted",
+      "runtimeReading": "ウイニングボール",
+      "runtimeDisplay": "ウイニングボール",
+      "meaning": "取得勝利時的紀念球（尤其棒球）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 44,
+      "entryId": "1025440",
+      "reading": "ウィリー",
+      "display": "ウィリー",
+      "sourceMeaning": "翹輪；翹輪特技",
+      "sourcePOS": "noun",
+      "frequencyRank": 30037,
+      "decision": "admitted",
+      "runtimeReading": "ウィリー",
+      "runtimeDisplay": "ウィリー",
+      "meaning": "翹輪；翹輪特技",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 45,
+      "entryId": "1025700",
+      "reading": "ウェーバー",
+      "display": "ウェーバー",
+      "sourceMeaning": "棄權；放棄權利",
+      "sourcePOS": "noun",
+      "frequencyRank": 30040,
+      "decision": "admitted",
+      "runtimeReading": "ウェーバー",
+      "runtimeDisplay": "ウェーバー",
+      "meaning": "放棄權利；豁免、免除（法律、體育等）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 46,
+      "entryId": "1026310",
+      "reading": "ウォーカソン",
+      "display": "ウォーカソン",
+      "sourceMeaning": "慈善步行籌款活動",
+      "sourcePOS": "noun",
+      "frequencyRank": 30043,
+      "decision": "admitted",
+      "runtimeReading": "ウォーカソン",
+      "runtimeDisplay": "ウォーカソン",
+      "meaning": "慈善步行籌款活動",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 47,
+      "entryId": "1026360",
+      "reading": "ウォークスルー",
+      "display": "ウォークスルー",
+      "sourceMeaning": "（電腦）（結構化）走查；演練審查",
+      "sourcePOS": "noun",
+      "frequencyRank": 30044,
+      "decision": "admitted",
+      "runtimeReading": "ウォークスルー",
+      "runtimeDisplay": "ウォークスルー",
+      "meaning": "逐步演練、預演；（資訊科技）走查",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 48,
+      "entryId": "1026410",
+      "reading": "ウォーターカラー",
+      "display": "ウォーターカラー",
+      "sourceMeaning": "水彩畫；水彩顏料",
+      "sourcePOS": "noun",
+      "frequencyRank": 30045,
+      "decision": "admitted",
+      "runtimeReading": "ウォーターカラー",
+      "runtimeDisplay": "ウォーターカラー",
+      "meaning": "水彩畫；水彩顏料",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 49,
+      "entryId": "1026590",
+      "reading": "ウォールナット",
+      "display": "ウォールナット",
+      "sourceMeaning": "胡桃",
+      "sourcePOS": "noun",
+      "frequencyRank": 30046,
+      "decision": "admitted",
+      "runtimeReading": "ウォールナット",
+      "runtimeDisplay": "ウォールナット",
+      "meaning": "胡桃、核桃；胡桃木",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 50,
+      "entryId": "1026790",
+      "reading": "ウムラウト",
+      "display": "ウムラウト",
+      "sourceMeaning": "（語言學）母音變音；變音符號（日耳曼語族中字母上方所加的兩點符號）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30048,
+      "decision": "admitted",
+      "runtimeReading": "ウムラウト",
+      "runtimeDisplay": "ウムラウト",
+      "meaning": "（語言學）母音變音；變音符號（日耳曼語族中字母上方所加的兩點符號）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 51,
+      "entryId": "1026910",
+      "reading": "エーカー",
+      "display": "エーカー",
+      "sourceMeaning": "英畝",
+      "sourcePOS": "noun",
+      "frequencyRank": 30050,
+      "decision": "admitted",
+      "runtimeReading": "エーカー",
+      "runtimeDisplay": "エーカー",
+      "meaning": "英畝",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 52,
+      "entryId": "1027350",
+      "reading": "エアバス",
+      "display": "エアバス",
+      "sourceMeaning": "空中巴士；短程客運飛機",
+      "sourcePOS": "noun",
+      "frequencyRank": 30051,
+      "decision": "admitted",
+      "runtimeReading": "エアバス",
+      "runtimeDisplay": "エアバス",
+      "meaning": "大型客運飛機、空中巴士；亦用作飛機製造商名稱",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 53,
+      "entryId": "1027530",
+      "reading": "エアライフル",
+      "display": "エアライフル",
+      "sourceMeaning": "空氣步槍",
+      "sourcePOS": "noun",
+      "frequencyRank": 30052,
+      "decision": "admitted",
+      "runtimeReading": "エアライフル",
+      "runtimeDisplay": "エアライフル",
+      "meaning": "空氣步槍",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 54,
+      "entryId": "1027670",
+      "reading": "エオニズム",
+      "display": "エオニズム",
+      "sourceMeaning": "易裝癖；異裝癖",
+      "sourcePOS": "noun",
+      "frequencyRank": 30053,
+      "decision": "excluded",
+      "reason": "罕用且過時的性別相關術語，現代語義容易誤導"
+    },
+    {
+      "number": 55,
+      "entryId": "1027850",
+      "reading": "エキセントリック",
+      "display": "エキセントリック",
+      "sourceMeaning": "古怪的；怪異的；行為反常的",
+      "sourcePOS": "adj",
+      "frequencyRank": 30054,
+      "decision": "admitted",
+      "runtimeReading": "エキセントリック",
+      "runtimeDisplay": "エキセントリック",
+      "meaning": "古怪、異於常人",
+      "reviewedPOS": [
+        "名詞",
+        "な形容詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 56,
+      "entryId": "1027890",
+      "reading": "エキュメニズム",
+      "display": "エキュメニズム",
+      "sourceMeaning": "基督教合一運動；普世教會主義",
+      "sourcePOS": "noun",
+      "frequencyRank": 30055,
+      "decision": "excluded",
+      "reason": "高度專門的神學術語"
+    },
+    {
+      "number": 57,
+      "entryId": "1027910",
+      "reading": "エクイタブル",
+      "display": "エクイタブル",
+      "sourceMeaning": "公平的；公正的",
+      "sourcePOS": "noun",
+      "frequencyRank": 30056,
+      "decision": "excluded",
+      "reason": "罕用英語形容詞轉寫，日語通常使用公平、公正"
+    },
+    {
+      "number": 58,
+      "entryId": "1028180",
+      "reading": "エクソシスト",
+      "display": "エクソシスト",
+      "sourceMeaning": "驅魔人；驅魔士",
+      "sourcePOS": "noun",
+      "frequencyRank": 30057,
+      "decision": "admitted",
+      "runtimeReading": "エクソシスト",
+      "runtimeDisplay": "エクソシスト",
+      "meaning": "驅魔人；驅魔士",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 59,
+      "entryId": "1028290",
+      "reading": "エコールドパリ",
+      "display": "エコールドパリ",
+      "sourceMeaning": "巴黎畫派；巴黎美術學派",
+      "sourcePOS": "noun",
+      "frequencyRank": 30058,
+      "decision": "excluded",
+      "reason": "特定美術史流派名稱"
+    },
+    {
+      "number": 60,
+      "entryId": "1028360",
+      "reading": "エコノミックアニマル",
+      "display": "エコノミックアニマル",
+      "sourceMeaning": "經濟動物；唯利是圖的人（含貶義）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30059,
+      "decision": "admitted",
+      "runtimeReading": "エコノミックアニマル",
+      "runtimeDisplay": "エコノミックアニマル",
+      "meaning": "經濟動物（歷史上帶貶義的稱呼，指過度追求經濟利益者）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 61,
+      "entryId": "1028620",
+      "reading": "エスキモー",
+      "display": "エスキモー",
+      "sourceMeaning": "愛斯基摩人",
+      "sourcePOS": "noun",
+      "frequencyRank": 30061,
+      "decision": "admitted",
+      "runtimeReading": "エスキモー",
+      "runtimeDisplay": "エスキモー",
+      "meaning": "愛斯基摩人（歷史泛稱，部分地區視為不恰當；宜使用因紐特等具體族群自稱）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 62,
+      "entryId": "1028630",
+      "reading": "エスクワイア",
+      "display": "エスクワイア",
+      "sourceMeaning": "埃斯奎爾（英美對男士的尊稱，用於姓名後）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30062,
+      "decision": "excluded",
+      "reason": "罕見英語敬稱轉寫，非日本語一般敬稱"
+    },
+    {
+      "number": 63,
+      "entryId": "1028930",
+      "reading": "エスペラント",
+      "display": "エスペラント",
+      "sourceMeaning": "世界語",
+      "sourcePOS": "noun",
+      "frequencyRank": 30063,
+      "decision": "admitted",
+      "runtimeReading": "エスペラント",
+      "runtimeDisplay": "エスペラント",
+      "meaning": "世界語",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 64,
+      "entryId": "1029020",
+      "reading": "エチレン",
+      "display": "エチレン",
+      "sourceMeaning": "乙烯",
+      "sourcePOS": "noun",
+      "frequencyRank": 30064,
+      "decision": "admitted",
+      "runtimeReading": "エチレン",
+      "runtimeDisplay": "エチレン",
+      "meaning": "乙烯",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 65,
+      "entryId": "1029260",
+      "reading": "エジンバラ",
+      "display": "エジンバラ",
+      "sourceMeaning": "愛丁堡（蘇格蘭，英國）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30065,
+      "decision": "excluded",
+      "reason": "特定城市專名"
+    },
+    {
+      "number": 66,
+      "entryId": "1029560",
+      "reading": "エバンジェリスト",
+      "display": "エバンジェリスト",
+      "sourceMeaning": "傳道者；福音傳教士",
+      "sourcePOS": "noun",
+      "frequencyRank": 30066,
+      "decision": "admitted",
+      "runtimeReading": "エバンジェリスト",
+      "runtimeDisplay": "エバンジェリスト",
+      "meaning": "福音傳道者；推廣產品、技術或理念的人",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 67,
+      "entryId": "1029800",
+      "reading": "エホバ",
+      "display": "エホバ",
+      "sourceMeaning": "耶和華；耶和華見證人（簡稱）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30067,
+      "decision": "excluded",
+      "reason": "特定宗教神名，來源另含易混淆的團體簡稱"
+    },
+    {
+      "number": 68,
+      "entryId": "1029870",
+      "reading": "エマージェンシー",
+      "display": "エマージェンシー",
+      "sourceMeaning": "緊急情況；應急",
+      "sourcePOS": "noun",
+      "frequencyRank": 30068,
+      "decision": "admitted",
+      "runtimeReading": "エマージェンシー",
+      "runtimeDisplay": "エマージェンシー",
+      "meaning": "緊急情況；應急",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 69,
+      "entryId": "1029890",
+      "reading": "エミグラント",
+      "display": "エミグラント",
+      "sourceMeaning": "移民；僑民（罕用）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30069,
+      "decision": "excluded",
+      "reason": "罕見英語借詞；日語通常使用移民"
+    },
+    {
+      "number": 70,
+      "entryId": "1030150",
+      "reading": "エリスロポエチン",
+      "display": "エリスロポエチン",
+      "sourceMeaning": "促紅血球生成素（生化）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30070,
+      "decision": "admitted",
+      "runtimeReading": "エリスロポエチン",
+      "runtimeDisplay": "エリスロポエチン",
+      "meaning": "促紅血球生成素（生化）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 71,
+      "entryId": "1030260",
+      "reading": "エルビウム",
+      "display": "エルビウム",
+      "sourceMeaning": "鉺（Er）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30072,
+      "decision": "admitted",
+      "runtimeReading": "エルビウム",
+      "runtimeDisplay": "エルビウム",
+      "meaning": "鉺（Er）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 72,
+      "entryId": "1030590",
+      "reading": "エレジー",
+      "display": "エレジー",
+      "sourceMeaning": "輓歌；哀歌",
+      "sourcePOS": "noun",
+      "frequencyRank": 30073,
+      "decision": "admitted",
+      "runtimeReading": "エレジー",
+      "runtimeDisplay": "エレジー",
+      "meaning": "輓歌；哀歌",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 73,
+      "entryId": "1030800",
+      "reading": "エンカウンター",
+      "display": "エンカウンター",
+      "sourceMeaning": "邂逅；相遇",
+      "sourcePOS": "noun",
+      "frequencyRank": 30074,
+      "decision": "admitted",
+      "runtimeReading": "エンカウンター",
+      "runtimeDisplay": "エンカウンター",
+      "meaning": "相遇、邂逅；遭遇",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 74,
+      "entryId": "1031120",
+      "reading": "エンダイブ",
+      "display": "エンダイブ",
+      "sourceMeaning": "菊苣；苦苣",
+      "sourcePOS": "noun",
+      "frequencyRank": 30076,
+      "decision": "admitted",
+      "runtimeReading": "エンダイブ",
+      "runtimeDisplay": "エンダイブ",
+      "meaning": "菊苣；苦苣",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 75,
+      "entryId": "1031140",
+      "reading": "エンディアン",
+      "display": "エンディアン",
+      "sourceMeaning": "〔接尾〕位元組順序（如大位元組順序、小位元組順序）（電腦）",
+      "sourcePOS": "other",
+      "frequencyRank": 30077,
+      "decision": "admitted",
+      "runtimeReading": "エンディアン",
+      "runtimeDisplay": "エンディアン",
+      "meaning": "（資訊科技）多位元組資料的排列順序；端序",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 76,
+      "entryId": "1031240",
+      "reading": "エンドライン",
+      "display": "エンドライン",
+      "sourceMeaning": "端線；底線（球場兩端的界線）（體育）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30078,
+      "decision": "admitted",
+      "runtimeReading": "エンドライン",
+      "runtimeDisplay": "エンドライン",
+      "meaning": "端線；底線（球場兩端的界線）（體育）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 77,
+      "entryId": "1031290",
+      "reading": "エンバシー",
+      "display": "エンバシー",
+      "sourceMeaning": "大使館",
+      "sourcePOS": "noun",
+      "frequencyRank": 30079,
+      "decision": "admitted",
+      "runtimeReading": "エンバシー",
+      "runtimeDisplay": "エンバシー",
+      "meaning": "大使館",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 78,
+      "entryId": "1031450",
+      "reading": "エンペラー",
+      "display": "エンペラー",
+      "sourceMeaning": "皇帝；帝王",
+      "sourcePOS": "noun",
+      "frequencyRank": 30080,
+      "decision": "admitted",
+      "runtimeReading": "エンペラー",
+      "runtimeDisplay": "エンペラー",
+      "meaning": "皇帝；帝王",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 79,
+      "entryId": "1037800",
+      "reading": "カテドラル",
+      "display": "カテドラル",
+      "sourceMeaning": "大教堂；座堂",
+      "sourcePOS": "noun",
+      "frequencyRank": 30081,
+      "decision": "admitted",
+      "runtimeReading": "カテドラル",
+      "runtimeDisplay": "カテドラル",
+      "meaning": "大教堂；座堂",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 80,
+      "entryId": "1037890",
+      "reading": "カナディアンカヌー",
+      "display": "カナディアンカヌー",
+      "sourceMeaning": "加拿大獨木舟；加拿大式獨木舟",
+      "sourcePOS": "noun",
+      "frequencyRank": 30082,
+      "decision": "excluded",
+      "reason": "非常狹窄的獨木舟類型術語"
+    },
+    {
+      "number": 81,
+      "entryId": "1039320",
+      "reading": "カンカン",
+      "display": "カンカン",
+      "sourceMeaning": "康康舞",
+      "sourcePOS": "noun",
+      "frequencyRank": 30083,
+      "decision": "admitted",
+      "runtimeReading": "カンカン",
+      "runtimeDisplay": "カンカン",
+      "meaning": "康康舞",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 82,
+      "entryId": "1040420",
+      "reading": "ガリー",
+      "display": "ガリー",
+      "sourceMeaning": "沖蝕溝；溝壑",
+      "sourcePOS": "noun",
+      "frequencyRank": 30084,
+      "decision": "admitted",
+      "runtimeReading": "ガリー",
+      "runtimeDisplay": "ガリー",
+      "meaning": "沖蝕溝、侵蝕形成的溝壑",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 83,
+      "entryId": "1041280",
+      "reading": "キノホルム",
+      "display": "キノホルム",
+      "sourceMeaning": "氯碘喹啉；喹碘仿（醫學）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30085,
+      "decision": "excluded",
+      "reason": "特定藥物通用名稱，低一般學習價值"
+    },
+    {
+      "number": 84,
+      "entryId": "1042600",
+      "reading": "キルビメーター",
+      "display": "キルビメーター",
+      "sourceMeaning": "曲線測距儀；曲線計",
+      "sourcePOS": "noun",
+      "frequencyRank": 30088,
+      "decision": "admitted",
+      "runtimeReading": "キルビメーター",
+      "runtimeDisplay": "キルビメーター",
+      "meaning": "曲線測距儀；曲線計",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 85,
+      "entryId": "1045430",
+      "reading": "クレムリン",
+      "display": "クレムリン",
+      "sourceMeaning": "克里姆林宮（莫斯科的城堡）；克里姆林宮；俄羅斯政府；（前）蘇聯政府；克里姆林（俄羅斯城市的城堡）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30089,
+      "decision": "admitted",
+      "runtimeReading": "クレムリン",
+      "runtimeDisplay": "クレムリン",
+      "meaning": "克里姆林宮；俄羅斯政府的代稱；俄羅斯城市的城堡",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 86,
+      "entryId": "1051130",
+      "reading": "コミンテルン",
+      "display": "コミンテルン",
+      "sourceMeaning": "共產國際；第三國際（歷史用語）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30090,
+      "decision": "excluded",
+      "reason": "特定歷史組織專名"
+    },
+    {
+      "number": 87,
+      "entryId": "1054710",
+      "reading": "ゴロ",
+      "display": "ゴロ",
+      "sourceMeaning": "滾地球（棒球）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30092,
+      "decision": "admitted",
+      "runtimeReading": "ゴロ",
+      "runtimeDisplay": "ゴロ",
+      "meaning": "（棒球）滾地球",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 88,
+      "entryId": "1056670",
+      "reading": "サターン",
+      "display": "サターン",
+      "sourceMeaning": "薩圖爾努斯（羅馬神話中的農業之神）；土星（天文）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30093,
+      "decision": "admitted",
+      "runtimeReading": "サターン",
+      "runtimeDisplay": "サターン",
+      "meaning": "薩圖爾努斯（羅馬神話中的農業之神）；土星（天文）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 89,
+      "entryId": "1058430",
+      "reading": "サンタフェ",
+      "display": "サンタフェ",
+      "sourceMeaning": "聖塔菲",
+      "sourcePOS": "noun",
+      "frequencyRank": 30094,
+      "decision": "excluded",
+      "reason": "特定地名"
+    },
+    {
+      "number": 90,
+      "entryId": "1060070",
+      "reading": "シェルパ",
+      "display": "シェルパ",
+      "sourceMeaning": "雪巴人",
+      "sourcePOS": "noun",
+      "frequencyRank": 30095,
+      "decision": "admitted",
+      "runtimeReading": "シェルパ",
+      "runtimeDisplay": "シェルパ",
+      "meaning": "雪巴人；登山嚮導（引申用法）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 91,
+      "entryId": "1066160",
+      "reading": "ジュピター",
+      "display": "ジュピター",
+      "sourceMeaning": "朱庇特（羅馬神話中的眾神之王）；木星（天文）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30096,
+      "decision": "admitted",
+      "runtimeReading": "ジュピター",
+      "runtimeDisplay": "ジュピター",
+      "meaning": "朱庇特（羅馬神話中的眾神之王）；木星（天文）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 92,
+      "entryId": "1074780",
+      "reading": "セリウム",
+      "display": "セリウム",
+      "sourceMeaning": "鈰",
+      "sourcePOS": "noun",
+      "frequencyRank": 30097,
+      "decision": "admitted",
+      "runtimeReading": "セリウム",
+      "runtimeDisplay": "セリウム",
+      "meaning": "鈰",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 93,
+      "entryId": "1076440",
+      "reading": "タリウム",
+      "display": "タリウム",
+      "sourceMeaning": "鉈（Tl）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30098,
+      "decision": "admitted",
+      "runtimeReading": "タリウム",
+      "runtimeDisplay": "タリウム",
+      "meaning": "鉈（Tl）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 94,
+      "entryId": "1077070",
+      "reading": "ダッチワイフ",
+      "display": "ダッチワイフ",
+      "sourceMeaning": "充氣娃娃；性玩偶；竹夫人（夏天睡覺時摟抱納涼的竹編寢具）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30099,
+      "decision": "admitted",
+      "runtimeReading": "ダッチワイフ",
+      "runtimeDisplay": "ダッチワイフ",
+      "meaning": "性玩偶；竹夫人（傳統納涼寢具）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 95,
+      "entryId": "1087400",
+      "reading": "トロイカ",
+      "display": "トロイカ",
+      "sourceMeaning": "三駕馬車",
+      "sourcePOS": "noun",
+      "frequencyRank": 30101,
+      "decision": "admitted",
+      "runtimeReading": "トロイカ",
+      "runtimeDisplay": "トロイカ",
+      "meaning": "三駕馬車；三人領導體制（引申義）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 96,
+      "entryId": "1089680",
+      "reading": "ナイキハーキュリーズ",
+      "display": "ナイキハーキュリーズ",
+      "sourceMeaning": "奈基大力神飛彈",
+      "sourcePOS": "noun",
+      "frequencyRank": 30102,
+      "decision": "excluded",
+      "reason": "特定歷史武器系統名稱"
+    },
+    {
+      "number": 97,
+      "entryId": "1094410",
+      "reading": "ヘラクレス",
+      "display": "ヘラクレス",
+      "sourceMeaning": "（希臘神話）赫拉克勒斯；海克力斯；（縮寫）長戟大兜蟲；赫拉克勒斯大兜蟲",
+      "sourcePOS": "noun",
+      "frequencyRank": 30104,
+      "decision": "admitted",
+      "runtimeReading": "ヘラクレス",
+      "runtimeDisplay": "ヘラクレス",
+      "meaning": "赫拉克勒斯（希臘神話）；赫拉克勒斯大兜蟲（簡稱）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 98,
+      "entryId": "1103410",
+      "reading": "パンパ",
+      "display": "パンパ",
+      "sourceMeaning": "潘帕斯草原",
+      "sourcePOS": "noun",
+      "frequencyRank": 30106,
+      "decision": "excluded",
+      "reason": "特定地理區域名稱"
+    },
+    {
+      "number": 99,
+      "entryId": "1104450",
+      "reading": "ヴィーナス",
+      "display": "ヴィーナス",
+      "sourceMeaning": "（羅馬神話）維納斯（女神）；（天文）金星",
+      "sourcePOS": "noun",
+      "frequencyRank": 30107,
+      "decision": "admitted",
+      "runtimeReading": "ヴィーナス",
+      "runtimeDisplay": "ヴィーナス",
+      "meaning": "（羅馬神話）維納斯（女神）；（天文）金星",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 100,
+      "entryId": "1106110",
+      "reading": "ビロード",
+      "display": "天鵞絨",
+      "sourceMeaning": "天鵝絨；絲絨",
+      "sourcePOS": "noun",
+      "frequencyRank": 30108,
+      "decision": "admitted",
+      "runtimeReading": "ビロード",
+      "runtimeDisplay": "天鵞絨",
+      "meaning": "天鵝絨、絲絨（通常寫作ビロード）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 101,
+      "entryId": "1119440",
+      "reading": "ベガ",
+      "display": "ベガ",
+      "sourceMeaning": "織女星；天琴座α星",
+      "sourcePOS": "noun",
+      "frequencyRank": 30111,
+      "decision": "admitted",
+      "runtimeReading": "ベガ",
+      "runtimeDisplay": "ベガ",
+      "meaning": "織女星；天琴座α星",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 102,
+      "entryId": "1121350",
+      "reading": "ペレストロイカ",
+      "display": "ペレストロイカ",
+      "sourceMeaning": "蘇聯改革運動",
+      "sourcePOS": "noun",
+      "frequencyRank": 30112,
+      "decision": "admitted",
+      "runtimeReading": "ペレストロイカ",
+      "runtimeDisplay": "ペレストロイカ",
+      "meaning": "蘇聯改革運動",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 103,
+      "entryId": "1124540",
+      "reading": "ボンベイブラッド",
+      "display": "ボンベイブラッド",
+      "sourceMeaning": "孟買血型；Hh 血型",
+      "sourcePOS": "noun",
+      "frequencyRank": 30114,
+      "decision": "excluded",
+      "reason": "極少見的特定血型，低一般學習價值"
+    },
+    {
+      "number": 104,
+      "entryId": "1126100",
+      "reading": "マーキュリー",
+      "display": "マーキュリー",
+      "sourceMeaning": "（羅馬神話）墨丘利（神）；（天文）水星；汞（Hg）",
+      "sourcePOS": "noun",
+      "frequencyRank": 30115,
+      "decision": "admitted",
+      "runtimeReading": "マーキュリー",
+      "runtimeDisplay": "マーキュリー",
+      "meaning": "墨丘利（羅馬神話）；水星；汞（英語借詞）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 105,
+      "entryId": "1126500",
+      "reading": "マティーニ",
+      "display": "マティーニ",
+      "sourceMeaning": "馬丁尼酒；馬提尼",
+      "sourcePOS": "noun",
+      "frequencyRank": 30116,
+      "decision": "admitted",
+      "runtimeReading": "マティーニ",
+      "runtimeDisplay": "マティーニ",
+      "meaning": "馬丁尼酒；馬提尼",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 106,
+      "entryId": "1129170",
+      "reading": "マハラジャ",
+      "display": "マハラジャ",
+      "sourceMeaning": "摩訶羅闍；印度王公",
+      "sourcePOS": "noun",
+      "frequencyRank": 30119,
+      "decision": "admitted",
+      "runtimeReading": "マハラジャ",
+      "runtimeDisplay": "マハラジャ",
+      "meaning": "摩訶羅闍；印度王公",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 107,
+      "entryId": "1129430",
+      "reading": "マリンスノー",
+      "display": "マリンスノー",
+      "sourceMeaning": "海洋雪",
+      "sourcePOS": "noun",
+      "frequencyRank": 30120,
+      "decision": "admitted",
+      "runtimeReading": "マリンスノー",
+      "runtimeDisplay": "マリンスノー",
+      "meaning": "海洋雪（海中下沉的有機顆粒等）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 108,
+      "entryId": "1132770",
+      "reading": "メインテーブル",
+      "display": "メインテーブル",
+      "sourceMeaning": "主桌；主餐桌",
+      "sourcePOS": "noun",
+      "frequencyRank": 30121,
+      "decision": "admitted",
+      "runtimeReading": "メインテーブル",
+      "runtimeDisplay": "メインテーブル",
+      "meaning": "主桌；主餐桌",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 109,
+      "entryId": "1133270",
+      "reading": "メタセコイア",
+      "display": "メタセコイア",
+      "sourceMeaning": "水杉",
+      "sourcePOS": "noun",
+      "frequencyRank": 30122,
+      "decision": "admitted",
+      "runtimeReading": "メタセコイア",
+      "runtimeDisplay": "メタセコイア",
+      "meaning": "水杉",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 110,
+      "entryId": "1142190",
+      "reading": "リノール",
+      "display": "リノール",
+      "sourceMeaning": "亞油酸的",
+      "sourcePOS": "noun",
+      "frequencyRank": 30124,
+      "decision": "excluded",
+      "reason": "來源詞義形容詞與名詞標記不一致；不用不完整化學名稱代替リノール酸"
+    },
+    {
+      "number": 111,
+      "entryId": "1144210",
+      "reading": "ルミネッセンス",
+      "display": "ルミネッセンス",
+      "sourceMeaning": "發光（非熱輻射的發光現象）；冷光",
+      "sourcePOS": "noun",
+      "frequencyRank": 30125,
+      "decision": "admitted",
+      "runtimeReading": "ルミネッセンス",
+      "runtimeDisplay": "ルミネッセンス",
+      "meaning": "發光、冷光（非熱輻射發光）",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 112,
+      "entryId": "1144270",
+      "reading": "レーキ",
+      "display": "レーキ",
+      "sourceMeaning": "耙；園藝耙",
+      "sourcePOS": "noun",
+      "frequencyRank": 30126,
+      "decision": "admitted",
+      "runtimeReading": "レーキ",
+      "runtimeDisplay": "レーキ",
+      "meaning": "耙；園藝耙",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 113,
+      "entryId": "1144870",
+      "reading": "レグホン",
+      "display": "レグホン",
+      "sourceMeaning": "來航雞",
+      "sourcePOS": "noun",
+      "frequencyRank": 30127,
+      "decision": "excluded",
+      "reason": "特定雞品種名稱，低一般學習價值"
+    },
+    {
+      "number": 114,
+      "entryId": "1149100",
+      "reading": "ワニス",
+      "display": "ワニス",
+      "sourceMeaning": "清漆；凡立水；光漆",
+      "sourcePOS": "noun",
+      "frequencyRank": 30128,
+      "decision": "admitted",
+      "runtimeReading": "ワニス",
+      "runtimeDisplay": "ワニス",
+      "meaning": "清漆、凡立水",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 115,
+      "entryId": "1648280",
+      "reading": "カイザー",
+      "display": "カイザー",
+      "sourceMeaning": "德皇；皇帝",
+      "sourcePOS": "noun",
+      "frequencyRank": 30129,
+      "decision": "admitted",
+      "runtimeReading": "カイザー",
+      "runtimeDisplay": "カイザー",
+      "meaning": "德皇；皇帝",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N2",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    },
+    {
+      "number": 116,
+      "entryId": "1648300",
+      "reading": "ハルバード",
+      "display": "ハルバード",
+      "sourceMeaning": "戟；長柄斧",
+      "sourcePOS": "noun",
+      "frequencyRank": 30130,
+      "decision": "excluded",
+      "reason": "罕見歷史兵器名稱，非一般學習詞彙"
+    },
+    {
+      "number": 117,
+      "entryId": "2020160",
+      "reading": "バグる",
+      "display": "バグる",
+      "sourceMeaning": "（軟體）出現故障；運作異常；表現異常",
+      "sourcePOS": "other",
+      "frequencyRank": 30149,
+      "decision": "already-present",
+      "runtimeReading": "ばぐる",
+      "runtimeDisplay": "バグる",
+      "reviewedPOS": [
+        "動詞（第1類）"
+      ],
+      "reason": "正式詞庫已收錄；原審計漏計混合片假名詞的平假名讀音"
+    },
+    {
+      "number": 118,
+      "entryId": "2025670",
+      "reading": "ミスる",
+      "display": "ミスる",
+      "sourceMeaning": "犯錯；搞砸；失敗（口語）",
+      "sourcePOS": "other",
+      "frequencyRank": 30151,
+      "decision": "already-present",
+      "runtimeReading": "みする",
+      "runtimeDisplay": "ミスる",
+      "reviewedPOS": [
+        "動詞（第1類）"
+      ],
+      "reason": "正式詞庫已收錄；原審計漏計混合片假名詞的平假名讀音"
+    },
+    {
+      "number": 119,
+      "entryId": "2231140",
+      "reading": "でこ",
+      "display": "凸",
+      "sourceMeaning": "額頭；腦門；凸起；隆起",
+      "sourcePOS": "noun",
+      "frequencyRank": 30161,
+      "decision": "admitted",
+      "runtimeReading": "でこ",
+      "runtimeDisplay": "凸",
+      "meaning": "額頭、前額（口語）；凸起部分",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "level": "N3",
+      "reason": "保留已確認詞義；具日常、閱讀或專業學習價值"
+    }
+  ]
+}

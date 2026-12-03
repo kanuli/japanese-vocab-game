@@ -59,3 +59,20 @@ for(const w of eruRows){
   assert.equal(forms.dict,w.reading);assert.equal(forms.masu,'えます');assert.equal(forms.nai,'えない');assert.equal(forms.ta,'えた');assert.equal(forms.te,'えて');assert.equal(forms.ba,'えれば');assert.equal(forms.prohibitive,'えるな');
 }
 console.log('得る dual-reading regression PASS');
+
+// P3 final review regression: all source IDs decided, unique lexical keys, POS and merged senses.
+const p3=JSON.parse(fs.readFileSync('data/reviewed_common_admission_20261203.json','utf8'));
+assert.equal(p3.items.length,119);assert.equal(new Set(p3.items.map(x=>x.entryId)).size,119);
+const p3rows=words.filter(w=>String(w.id).startsWith('reviewed-common-20261203-'));
+assert.equal(p3rows.length,p3.counts.admitted);
+for(const item of p3.items){
+ if(item.decision==='excluded'){assert.ok(item.reason);continue;}
+ const w=words.find(w=>w.reading===item.runtimeReading&&w.displayWord===item.runtimeDisplay);
+ assert.ok(w,'missing P3 runtime row: '+item.display);
+ assert.ok(w.entryId===item.entryId||Array.from(w.entryIds||[]).includes(item.entryId));
+ if(item.decision==='admitted'){assert.equal(w.estimated,true);assert.notEqual(w.level,'N1');assert.deepEqual(POS.labels(w),Array.from(w.reviewedPOS));assert.equal(POS.source(w),'manual');}
+}
+assert.equal(new Set(words.map(w=>w.reading+'|'+(w.kanji||w.displayWord))).size,words.length);
+assert.ok(p3rows.find(w=>w.displayWord==='パー').meaning.includes('標準桿'));
+assert.ok(p3rows.find(w=>w.displayWord==='ラム').meaning.includes('蘭姆酒'));
+console.log('P3 119 candidate adjudication PASS');

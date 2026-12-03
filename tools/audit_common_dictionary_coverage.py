@@ -29,6 +29,7 @@ DB = Path(os.environ.get("TOMOSHI_DB", "/tmp/tomoshi.db"))
 TEACHER_TSV = ROOT / "data" / "jlpt_teacher_audit.tsv"
 OUT = ROOT / "data" / "vocab_common_coverage_audit.json"
 VALID_LEVELS = {"N1", "N2", "N3", "N4", "N5"}
+P3_REVIEW = ROOT / "data" / "reviewed_common_admission_20261203.json"
 
 
 def norm(value: object) -> str:
@@ -202,6 +203,21 @@ def main() -> int:
     runtime = load_runtime_rows()
     entries = load_entries(conn)
     covered, coverage_meta = build_runtime_coverage(conn, runtime, entries)
+    # Explicit, versioned review decisions; admission is counted only when the
+    # exact reviewed runtime key actually exists in the teacher ledger.
+    reviewed = json.loads(P3_REVIEW.read_text(encoding="utf-8")) if P3_REVIEW.exists() else {"items": []}
+    runtime_keys = {(r["reading"], r["display"]) for r in runtime}
+    excluded_ids = set()
+    admitted_ids = set()
+    for item in reviewed["items"]:
+        eid = str(item["entryId"])
+        if eid not in entries:
+            continue
+        if item["decision"] == "excluded":
+            excluded_ids.add(eid)
+        elif (norm(item.get("runtimeReading")), norm(item.get("runtimeDisplay"))) in runtime_keys:
+            admitted_ids.add(eid)
+    covered.update(admitted_ids)
     zh = load_zh(conn)
     direct_levels = load_direct_levels(conn, entries)
     _common_map, ranks = world.load_db_evidence(conn)
@@ -210,7 +226,7 @@ def main() -> int:
     reviewable = []
     rejected_shape = 0
     missing_without_zh = 0
-    for eid in sorted(common_ids - covered):
+    for eid in sorted(common_ids - covered - excluded_ids):
         info = entries[eid]
         pref = preferred_entry(info["data"])
         if not pref:
@@ -264,6 +280,8 @@ def main() -> int:
             "commonDictionaryEntries": len(common_ids),
             "coveredCommonEntryIds": len(common_ids & covered),
             "missingCommonEntryIdsRaw": len(common_ids - covered),
+            "reviewedExcludedCommonEntries": len((common_ids - covered) & excluded_ids),
+            "reviewedAdmissionIdsPresent": len(common_ids & admitted_ids),
             "reviewableMissingCommonEntries": len(reviewable),
             "missingWithoutUsableZhTw": missing_without_zh,
             "missingRejectedByJapaneseShape": rejected_shape,
@@ -274,6 +292,7 @@ def main() -> int:
         "runtimeResolution": coverage_meta,
         "candidates": reviewable[:500],
         "candidateOutputLimit": 500,
+        "p3Adjudication": {"version": reviewed.get("version"), "reviewedCount": len(reviewed["items"]), "excludedEntryIds": sorted((common_ids - covered) & excluded_ids)},
     }
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report["counts"], ensure_ascii=False))
