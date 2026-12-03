@@ -1,0 +1,7176 @@
+{
+  "status": "verified-local-chromium-exact-key-and-level",
+  "previousAuditRows": 32637,
+  "previousCanonicalKeys": 32524,
+  "actualRuntimeRows": 33137,
+  "newAuditedRows": 613,
+  "inlineAnnotationRows": 173,
+  "normalizedDuplicateRowsRemoved": 113,
+  "collisionGroups": [
+    {
+      "key": "あめ|飴",
+      "selected": {
+        "reading": "あめ",
+        "display": "飴",
+        "level": "N5",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "20601",
+        "entry_id": "1153520",
+        "evidence": "{\"openjlpt-exact\":\"N5\",\"waller-exact\":\"N5\",\"existing-direct\":\"N5\",\"waller-entry-context\":\"N5\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あめ",
+          "display": "飴[あめ]",
+          "level": "N4",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "20601",
+          "entry_id": "1153520",
+          "evidence": "{\"core-deck-exact\":\"N4\",\"existing-direct\":\"N5\",\"core-deck-normalized\":\"N4\",\"openjlpt-normalized\":\"N5\",\"waller-normalized\":\"N5\",\"waller-entry-context\":\"N5\"}"
+        }
+      ]
+    },
+    {
+      "key": "せっけん|石鹸",
+      "selected": {
+        "reading": "せっけん",
+        "display": "石鹸",
+        "level": "N5",
+        "grade": "A",
+        "status": "direct",
+        "basis": "independent-teacher-anchor",
+        "common": "1",
+        "frequency_rank": "15057",
+        "entry_id": "1382590",
+        "evidence": "{\"teacher-anchor\":\"N5\",\"openjlpt-exact\":\"N2\",\"existing-direct\":\"N5\",\"waller-entry-context\":\"N5\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "せっけん",
+          "display": "石鹸[けん]",
+          "level": "N5",
+          "grade": "A",
+          "status": "direct",
+          "basis": "independent-teacher-anchor",
+          "common": "1",
+          "frequency_rank": "15057",
+          "entry_id": "1382590",
+          "evidence": "{\"teacher-anchor\":\"N5\",\"core-deck-exact\":\"N2\",\"existing-direct\":\"N5\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-entry-context\":\"N5\"}"
+        }
+      ]
+    },
+    {
+      "key": "そば|蕎麦",
+      "selected": {
+        "reading": "そば",
+        "display": "蕎麦",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "20147",
+        "entry_id": "1238460",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "そば",
+          "display": "蕎麦[そば]",
+          "level": "N4",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "20147",
+          "entry_id": "1238460",
+          "evidence": "{\"core-deck-exact\":\"N4\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N4\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "ちゃわん|茶碗",
+      "selected": {
+        "reading": "ちゃわん",
+        "display": "茶碗",
+        "level": "N5",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "10145",
+        "entry_id": "1597530",
+        "evidence": "{\"manual-secondary-exact\":\"N5\",\"waller-exact\":\"N2\",\"existing-direct\":\"N5\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ちゃわん",
+          "display": "茶碗[わん]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "10145",
+          "entry_id": "1597530",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N5\",\"core-deck-normalized\":\"N3\",\"waller-normalized\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "うそ|嘘",
+      "selected": {
+        "reading": "うそ",
+        "display": "嘘",
+        "level": "N4",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "10269",
+        "entry_id": "1172400",
+        "evidence": "{\"manual-secondary-exact\":\"N4\",\"waller-exact\":\"N4\",\"existing-direct\":\"N4\",\"waller-entry-context\":\"N4\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "うそ",
+          "display": "嘘[うそ]",
+          "level": "N4",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "10269",
+          "entry_id": "1172400",
+          "evidence": "{\"core-deck-exact\":\"N4\",\"existing-direct\":\"N4\",\"core-deck-normalized\":\"N4\",\"waller-normalized\":\"N4\",\"waller-entry-context\":\"N4\"}"
+        }
+      ]
+    },
+    {
+      "key": "せき|咳",
+      "selected": {
+        "reading": "せき",
+        "display": "咳",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "18766",
+        "entry_id": "1204300",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "せき",
+          "display": "咳[せき]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "18766",
+          "entry_id": "1204300",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "ぬれる|濡れる",
+      "selected": {
+        "reading": "ぬれる",
+        "display": "濡れる",
+        "level": "N4",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "19259",
+        "entry_id": "1467620",
+        "evidence": "{\"manual-secondary-exact\":\"N4\",\"waller-exact\":\"N3\",\"existing-direct\":\"N4\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ぬれる",
+          "display": "濡[ぬ]れる",
+          "level": "N4",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "19259",
+          "entry_id": "1467620",
+          "evidence": "{\"core-deck-exact\":\"N4\",\"existing-direct\":\"N4\",\"core-deck-normalized\":\"N4\",\"waller-normalized\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "のり|海苔",
+      "selected": {
+        "reading": "のり",
+        "display": "海苔[のり]",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "17835",
+        "entry_id": "1201620",
+        "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "のり",
+          "display": "海苔",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "17835",
+          "entry_id": "1201620",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "わん|椀",
+      "selected": {
+        "reading": "わん",
+        "display": "椀",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "16019",
+        "entry_id": "1562780",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "わん",
+          "display": "椀[わん]",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "16019",
+          "entry_id": "1562780",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "けんか|喧嘩",
+      "selected": {
+        "reading": "けんか",
+        "display": "喧嘩",
+        "level": "N4",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "17377",
+        "entry_id": "1257040",
+        "evidence": "{\"manual-secondary-exact\":\"N4\",\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N4\",\"existing-direct\":\"N4\",\"waller-entry-context\":\"N4\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "けんか",
+          "display": "喧嘩[けんか]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "17377",
+          "entry_id": "1257040",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N4\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N4\",\"waller-entry-context\":\"N4\"}"
+        }
+      ]
+    },
+    {
+      "key": "ひげ|髭",
+      "selected": {
+        "reading": "ひげ",
+        "display": "髭",
+        "level": "N4",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "25208",
+        "entry_id": "1601810",
+        "evidence": "{\"manual-secondary-exact\":\"N4\",\"waller-exact\":\"N4\",\"existing-direct\":\"N4\",\"waller-entry-context\":\"N4\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ひげ",
+          "display": "髭[ひげ]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25208",
+          "entry_id": "1601810",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N4\",\"core-deck-normalized\":\"N1\",\"waller-normalized\":\"N4\",\"waller-entry-context\":\"N4\"}"
+        }
+      ]
+    },
+    {
+      "key": "うわさ|噂",
+      "selected": {
+        "reading": "うわさ",
+        "display": "噂",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "11215",
+        "entry_id": "1172590",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "うわさ",
+          "display": "噂[うわさ]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "11215",
+          "entry_id": "1172590",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "おい|甥",
+      "selected": {
+        "reading": "おい",
+        "display": "甥",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "18300",
+        "entry_id": "1179140",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "おい",
+          "display": "甥[おい]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "18300",
+          "entry_id": "1179140",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "ぜいたく|贅沢",
+      "selected": {
+        "reading": "ぜいたく",
+        "display": "贅沢",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "20198",
+        "entry_id": "1573150",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ぜいたく",
+          "display": "贅[ぜい]沢",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "20198",
+          "entry_id": "1573150",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "たたく|叩く",
+      "selected": {
+        "reading": "たたく",
+        "display": "叩く",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24433",
+        "entry_id": "1416170",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "たたく",
+          "display": "叩[たた]く",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24433",
+          "entry_id": "1416170",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "つぐ|注ぐ",
+      "selected": {
+        "reading": "つぐ",
+        "display": "注ぐ",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25903",
+        "entry_id": "2145240",
+        "evidence": "{\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "つぐ",
+          "display": "注[つ]ぐ",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25903",
+          "entry_id": "2145240",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N2\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "なでる|撫でる",
+      "selected": {
+        "reading": "なでる",
+        "display": "撫でる",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24704",
+        "entry_id": "1498290",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "なでる",
+          "display": "撫[な]でる",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24704",
+          "entry_id": "1498290",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "はやり|流行り",
+      "selected": {
+        "reading": "はやり",
+        "display": "流行り",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "existing-direct-exact-row",
+        "common": "0",
+        "frequency_rank": "",
+        "entry_id": "2834093",
+        "evidence": "{\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "はやり",
+          "display": "流行[はや]り",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "0",
+          "frequency_rank": "",
+          "entry_id": "2834093",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "とがる|尖る",
+      "selected": {
+        "reading": "とがる",
+        "display": "尖る",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24335",
+        "entry_id": "1389970",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "とがる",
+          "display": "尖[とが]る",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24335",
+          "entry_id": "1389970",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "つく|点く",
+      "selected": {
+        "reading": "つく",
+        "display": "点く",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24522",
+        "entry_id": "1441400",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "つく",
+          "display": "点[つ]く",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24522",
+          "entry_id": "1441400",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "ひも|紐",
+      "selected": {
+        "reading": "ひも",
+        "display": "紐",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "19265",
+        "entry_id": "1487970",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ひも",
+          "display": "紐[ひも]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "19265",
+          "entry_id": "1487970",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "ほこり|埃",
+      "selected": {
+        "reading": "ほこり",
+        "display": "埃",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24921",
+        "entry_id": "1565750",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ほこり",
+          "display": "埃[ほこり]",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24921",
+          "entry_id": "1565750",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "かかる|罹る",
+      "selected": {
+        "reading": "かかる",
+        "display": "罹る",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25282",
+        "entry_id": "1609500",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かかる",
+          "display": "罹[かか]る",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25282",
+          "entry_id": "1609500",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "がん|癌",
+      "selected": {
+        "reading": "がん",
+        "display": "癌",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "10302",
+        "entry_id": "1217110",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "がん",
+          "display": "癌[がん]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "10302",
+          "entry_id": "1217110",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "ほほえむ|微笑む",
+      "selected": {
+        "reading": "ほほえむ",
+        "display": "微笑む",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24666",
+        "entry_id": "1486030",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ほほえむ",
+          "display": "微[ほほ]笑む",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24666",
+          "entry_id": "1486030",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "なす|為す",
+      "selected": {
+        "reading": "なす",
+        "display": "為す",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "26331",
+        "entry_id": "2861111",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "なす",
+          "display": "為[な]す",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "26331",
+          "entry_id": "2861111",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "わびる|詫びる",
+      "selected": {
+        "reading": "わびる",
+        "display": "詫びる",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25262",
+        "entry_id": "1606790",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "わびる",
+          "display": "詫[わ]びる",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25262",
+          "entry_id": "1606790",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "しま|縞",
+      "selected": {
+        "reading": "しま",
+        "display": "縞",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "15041",
+        "entry_id": "1321670",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "しま",
+          "display": "縞[しま]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "15041",
+          "entry_id": "1321670",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "あいづち|相槌",
+      "selected": {
+        "reading": "あいづち",
+        "display": "相槌[づち]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "16923",
+        "entry_id": "1401220",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あいづち",
+          "display": "相槌",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "16923",
+          "entry_id": "1401220",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ぬらす|濡らす",
+      "selected": {
+        "reading": "ぬらす",
+        "display": "濡らす",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24598",
+        "entry_id": "1467610",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ぬらす",
+          "display": "濡[ぬ]らす",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24598",
+          "entry_id": "1467610",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "めい|姪",
+      "selected": {
+        "reading": "めい",
+        "display": "姪",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "18352",
+        "entry_id": "1532940",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "めい",
+          "display": "姪[めい]",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "18352",
+          "entry_id": "1532940",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "はやる|流行る",
+      "selected": {
+        "reading": "はやる",
+        "display": "流行る",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24863",
+        "entry_id": "1552310",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "はやる",
+          "display": "流行[はや]る",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24863",
+          "entry_id": "1552310",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "いんせき|隕石",
+      "selected": {
+        "reading": "いんせき",
+        "display": "隕[いん]石",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "17679",
+        "entry_id": "1574040",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "いんせき",
+          "display": "隕石",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "17679",
+          "entry_id": "1574040",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ごく|極",
+      "selected": {
+        "reading": "ごく",
+        "display": "極",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "6467",
+        "entry_id": "1240180",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ごく",
+          "display": "極[ごく]",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "6467",
+          "entry_id": "1240180",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "せりふ|台詞",
+      "selected": {
+        "reading": "せりふ",
+        "display": "台詞[せりふ]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15321",
+        "entry_id": "1577270",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "せりふ",
+          "display": "台詞",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15321",
+          "entry_id": "1577270",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "つける|点ける",
+      "selected": {
+        "reading": "つける",
+        "display": "点ける",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25312",
+        "entry_id": "1610400",
+        "evidence": "{\"waller-exact\":\"N2\",\"existing-direct\":\"N2\",\"waller-entry-context\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "つける",
+          "display": "点[つ]ける",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25312",
+          "entry_id": "1610400",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N3\",\"waller-normalized\":\"N2\",\"waller-entry-context\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "ばくだい|莫大",
+      "selected": {
+        "reading": "ばくだい",
+        "display": "莫大",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24635",
+        "entry_id": "1476060",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ばくだい",
+          "display": "莫[ばく]大",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24635",
+          "entry_id": "1476060",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "あきれる|呆れる",
+      "selected": {
+        "reading": "あきれる",
+        "display": "呆れる",
+        "level": "N2",
+        "grade": "A",
+        "status": "direct",
+        "basis": "manual-secondary-exact",
+        "common": "1",
+        "frequency_rank": "24753",
+        "entry_id": "1515580",
+        "evidence": "{\"manual-secondary-exact\":\"N2\",\"waller-exact\":\"N1\",\"existing-direct\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あきれる",
+          "display": "呆[あき]れる",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24753",
+          "entry_id": "1515580",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N1\",\"waller-normalized\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "ほえる|吠える",
+      "selected": {
+        "reading": "ほえる",
+        "display": "吠える",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25225",
+        "entry_id": "1603420",
+        "evidence": "{\"openjlpt-exact\":\"N3\",\"waller-exact\":\"N3\",\"existing-direct\":\"N3\",\"waller-entry-context\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ほえる",
+          "display": "吠[ほ]える",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25225",
+          "entry_id": "1603420",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N3\",\"waller-normalized\":\"N3\",\"waller-entry-context\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "あり|蟻",
+      "selected": {
+        "reading": "あり",
+        "display": "蟻[あり]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "17840",
+        "entry_id": "1225940",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あり",
+          "display": "蟻",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "17840",
+          "entry_id": "1225940",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "いためる|炒める",
+      "selected": {
+        "reading": "いためる",
+        "display": "炒める",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "9654",
+        "entry_id": "1568920",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "いためる",
+          "display": "炒[いた]める",
+          "level": "N3",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "9654",
+          "entry_id": "1568920",
+          "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N3\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "うそつき|嘘つき",
+      "selected": {
+        "reading": "うそつき",
+        "display": "嘘つき",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "23639",
+        "entry_id": "1172460",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "うそつき",
+          "display": "嘘[うそ]つき",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "23639",
+          "entry_id": "1172460",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "かなう|叶う",
+      "selected": {
+        "reading": "かなう",
+        "display": "叶う",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "23768",
+        "entry_id": "1208870",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かなう",
+          "display": "叶[かな]う",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "23768",
+          "entry_id": "1208870",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "かなえる|叶える",
+      "selected": {
+        "reading": "かなえる",
+        "display": "叶える",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "23769",
+        "entry_id": "1208880",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かなえる",
+          "display": "叶[かな]える",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "23769",
+          "entry_id": "1208880",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "きずな|絆",
+      "selected": {
+        "reading": "きずな",
+        "display": "絆[きずな]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "10586",
+        "entry_id": "1570420",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "きずな",
+          "display": "絆",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "10586",
+          "entry_id": "1570420",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "さび|錆",
+      "selected": {
+        "reading": "さび",
+        "display": "錆",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "21566",
+        "entry_id": "1593820",
+        "evidence": "{\"openjlpt-exact\":\"N2\",\"waller-exact\":\"N2\",\"existing-direct\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "さび",
+          "display": "錆[さび]",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "21566",
+          "entry_id": "1593820",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N2\",\"waller-normalized\":\"N2\"}"
+        }
+      ]
+    },
+    {
+      "key": "しこう|嗜好",
+      "selected": {
+        "reading": "しこう",
+        "display": "嗜好",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "17884",
+        "entry_id": "1565500",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "しこう",
+          "display": "嗜[し]好",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "17884",
+          "entry_id": "1565500",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "すくう|掬う",
+      "selected": {
+        "reading": "すくう",
+        "display": "掬う",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "23830",
+        "entry_id": "1226200",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "すくう",
+          "display": "掬[すく]う",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "23830",
+          "entry_id": "1226200",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "すずめ|雀",
+      "selected": {
+        "reading": "すずめ",
+        "display": "雀[すずめ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "4643",
+        "entry_id": "1373560",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "すずめ",
+          "display": "雀",
+          "level": "N4",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "4643",
+          "entry_id": "1373560",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ふち|淵",
+      "selected": {
+        "reading": "ふち",
+        "display": "淵[ふち]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "7666",
+        "entry_id": "1501530",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ふち",
+          "display": "淵",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "7666",
+          "entry_id": "1501530",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "あっせん|斡旋",
+      "selected": {
+        "reading": "あっせん",
+        "display": "斡旋[あっせん]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19224",
+        "entry_id": "1153410",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あっせん",
+          "display": "斡旋",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19224",
+          "entry_id": "1153410",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "おのずから|自ずから",
+      "selected": {
+        "reading": "おのずから",
+        "display": "自ずから",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24106",
+        "entry_id": "1317330",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "おのずから",
+          "display": "自[おの]ずから",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24106",
+          "entry_id": "1317330",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "かさばる|嵩張る",
+      "selected": {
+        "reading": "かさばる",
+        "display": "嵩張る",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "0",
+        "frequency_rank": "",
+        "entry_id": "1372890",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かさばる",
+          "display": "嵩張[かさば]る",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "0",
+          "frequency_rank": "",
+          "entry_id": "1372890",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "さえる|冴える",
+      "selected": {
+        "reading": "さえる",
+        "display": "冴える",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24033",
+        "entry_id": "1297050",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "さえる",
+          "display": "冴[さ]える",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24033",
+          "entry_id": "1297050",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "つづる|綴る",
+      "selected": {
+        "reading": "つづる",
+        "display": "綴[つづ]る",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "22005",
+        "entry_id": "1433780",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "つづる",
+          "display": "綴る",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "22005",
+          "entry_id": "1433780",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ぼうぜん|呆然",
+      "selected": {
+        "reading": "ぼうぜん",
+        "display": "呆然",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "0",
+        "frequency_rank": "",
+        "entry_id": "1515610",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ぼうぜん",
+          "display": "呆[ぼう]然",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "0",
+          "frequency_rank": "",
+          "entry_id": "1515610",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "よしあし|善し悪し",
+      "selected": {
+        "reading": "よしあし",
+        "display": "善し悪し",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25031",
+        "entry_id": "1581170",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "よしあし",
+          "display": "善し悪[あ]し",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25031",
+          "entry_id": "1581170",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "わび|詫び",
+      "selected": {
+        "reading": "わび",
+        "display": "詫び",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24901",
+        "entry_id": "1562670",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "わび",
+          "display": "詫[わ]び",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24901",
+          "entry_id": "1562670",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "あおむけ|仰向け",
+      "selected": {
+        "reading": "あおむけ",
+        "display": "仰[あお]向け",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15962",
+        "entry_id": "1238910",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あおむけ",
+          "display": "仰向け",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15962",
+          "entry_id": "1238910",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かなづち|金槌",
+      "selected": {
+        "reading": "かなづち",
+        "display": "金槌",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "25521",
+        "entry_id": "1779760",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かなづち",
+          "display": "金槌[づち]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "25521",
+          "entry_id": "1779760",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "ささげる|捧げる",
+      "selected": {
+        "reading": "ささげる",
+        "display": "捧げる",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "20634",
+        "entry_id": "1516430",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ささげる",
+          "display": "捧[ささ]げる",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "20634",
+          "entry_id": "1516430",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "りゅうちょう|流暢",
+      "selected": {
+        "reading": "りゅうちょう",
+        "display": "流暢[ちょう]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24865",
+        "entry_id": "1552430",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "りゅうちょう",
+          "display": "流暢",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24865",
+          "entry_id": "1552430",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "あいきょう|愛嬌",
+      "selected": {
+        "reading": "あいきょう",
+        "display": "愛嬌[きょう]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "23569",
+        "entry_id": "1150620",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あいきょう",
+          "display": "愛嬌",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "23569",
+          "entry_id": "1150620",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "おきて|掟",
+      "selected": {
+        "reading": "おきて",
+        "display": "掟[おきて]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "17886",
+        "entry_id": "1567460",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "おきて",
+          "display": "掟",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "17886",
+          "entry_id": "1567460",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ひいき|贔屓",
+      "selected": {
+        "reading": "ひいき",
+        "display": "贔屓[ひいき]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24978",
+        "entry_id": "1573200",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ひいき",
+          "display": "贔屓",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24978",
+          "entry_id": "1573200",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "あんど|安堵",
+      "selected": {
+        "reading": "あんど",
+        "display": "安堵[ど]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15116",
+        "entry_id": "1154170",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あんど",
+          "display": "安堵",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15116",
+          "entry_id": "1154170",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かき|牡蠣",
+      "selected": {
+        "reading": "かき",
+        "display": "牡蠣[かき]",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "23665",
+        "entry_id": "1182920",
+        "evidence": "{\"core-deck-exact\":\"N3\",\"existing-direct\":\"N3\",\"core-deck-normalized\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かき",
+          "display": "牡蠣",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "23665",
+          "entry_id": "1182920",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "きゅうきょ|急遽",
+      "selected": {
+        "reading": "きゅうきょ",
+        "display": "急遽[きょ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "3047",
+        "entry_id": "1229020",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "きゅうきょ",
+          "display": "急遽",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "3047",
+          "entry_id": "1229020",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "こんぽう|梱包",
+      "selected": {
+        "reading": "こんぽう",
+        "display": "梱[こん]包",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24011",
+        "entry_id": "1290300",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "こんぽう",
+          "display": "梱包",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24011",
+          "entry_id": "1290300",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ちり|塵",
+      "selected": {
+        "reading": "ちり",
+        "display": "塵",
+        "level": "N3",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "24271",
+        "entry_id": "1369910",
+        "evidence": "{\"openjlpt-exact\":\"N3\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ちり",
+          "display": "塵[ちり]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "24271",
+          "entry_id": "1369910",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N3\"}"
+        }
+      ]
+    },
+    {
+      "key": "ひな|雛",
+      "selected": {
+        "reading": "ひな",
+        "display": "雛",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "26279",
+        "entry_id": "2847628",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ひな",
+          "display": "雛[ひな]",
+          "level": "N1",
+          "grade": "B",
+          "status": "direct",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "26279",
+          "entry_id": "2847628",
+          "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "そうざい|惣菜",
+      "selected": {
+        "reading": "そうざい",
+        "display": "惣[そう]菜",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "11743",
+        "entry_id": "1399580",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "そうざい",
+          "display": "惣菜",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "11743",
+          "entry_id": "1399580",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ちょう|蝶",
+      "selected": {
+        "reading": "ちょう",
+        "display": "蝶",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "waller-lineage-exact",
+        "common": "1",
+        "frequency_rank": "8560",
+        "entry_id": "1429010",
+        "evidence": "{\"openjlpt-exact\":\"N1\",\"waller-exact\":\"N1\",\"existing-direct\":\"N1\",\"waller-entry-context\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ちょう",
+          "display": "蝶[ちょう]",
+          "level": "N2",
+          "grade": "B",
+          "status": "direct+conflict",
+          "basis": "core-exact",
+          "common": "1",
+          "frequency_rank": "8560",
+          "entry_id": "1429010",
+          "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N2\",\"openjlpt-normalized\":\"N1\",\"waller-normalized\":\"N1\",\"waller-entry-context\":\"N1\"}"
+        }
+      ]
+    },
+    {
+      "key": "とうかん|投函",
+      "selected": {
+        "reading": "とうかん",
+        "display": "投函[かん]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24545",
+        "entry_id": "1447310",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "とうかん",
+          "display": "投函",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24545",
+          "entry_id": "1447310",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "たいじ|対峙",
+      "selected": {
+        "reading": "たいじ",
+        "display": "対峙[じ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "10925",
+        "entry_id": "1410330",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "たいじ",
+          "display": "対峙",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "10925",
+          "entry_id": "1410330",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "きっこう|拮抗",
+      "selected": {
+        "reading": "きっこう",
+        "display": "拮[きっ]抗",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "18152",
+        "entry_id": "1567370",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "きっこう",
+          "display": "拮抗",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "18152",
+          "entry_id": "1567370",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ちゅうちょ|躊躇",
+      "selected": {
+        "reading": "ちゅうちょ",
+        "display": "躊躇[ちゅうちょ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "20199",
+        "entry_id": "1573370",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ちゅうちょ",
+          "display": "躊躇",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "20199",
+          "entry_id": "1573370",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "へんさん|編纂",
+      "selected": {
+        "reading": "へんさん",
+        "display": "編纂[さん]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "14844",
+        "entry_id": "1511980",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "へんさん",
+          "display": "編纂",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "14844",
+          "entry_id": "1511980",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ろうえい|漏洩",
+      "selected": {
+        "reading": "ろうえい",
+        "display": "漏洩[えい]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24894",
+        "entry_id": "1560870",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ろうえい",
+          "display": "漏洩",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24894",
+          "entry_id": "1560870",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "おうか|謳歌",
+      "selected": {
+        "reading": "おうか",
+        "display": "謳[おう]歌",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19992",
+        "entry_id": "1572900",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "おうか",
+          "display": "謳歌",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19992",
+          "entry_id": "1572900",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かに|蟹",
+      "selected": {
+        "reading": "かに",
+        "display": "蟹[かに]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "20141",
+        "entry_id": "1202410",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かに",
+          "display": "蟹",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "20141",
+          "entry_id": "1202410",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "わな|罠",
+      "selected": {
+        "reading": "わな",
+        "display": "罠[わな]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19742",
+        "entry_id": "1570620",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "わな",
+          "display": "罠",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19742",
+          "entry_id": "1570620",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "はちゅうるい|爬虫類",
+      "selected": {
+        "reading": "はちゅうるい",
+        "display": "爬[は]虫類",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24951",
+        "entry_id": "1569220",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "はちゅうるい",
+          "display": "爬虫類",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24951",
+          "entry_id": "1569220",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "こんとん|混沌",
+      "selected": {
+        "reading": "こんとん",
+        "display": "混沌[とん]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "13304",
+        "entry_id": "1290490",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "こんとん",
+          "display": "混沌",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "13304",
+          "entry_id": "1290490",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "すうせい|趨勢",
+      "selected": {
+        "reading": "すうせい",
+        "display": "趨[すう]勢",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "20800",
+        "entry_id": "1373390",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "すうせい",
+          "display": "趨勢",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "20800",
+          "entry_id": "1373390",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ちまた|巷",
+      "selected": {
+        "reading": "ちまた",
+        "display": "巷[ちまた]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "16433",
+        "entry_id": "1278350",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ちまた",
+          "display": "巷",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "16433",
+          "entry_id": "1278350",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "すいせい|彗星",
+      "selected": {
+        "reading": "すいせい",
+        "display": "彗[すい]星",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "12505",
+        "entry_id": "1566680",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "すいせい",
+          "display": "彗星",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "12505",
+          "entry_id": "1566680",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "たぬき|狸",
+      "selected": {
+        "reading": "たぬき",
+        "display": "狸[たぬき]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15524",
+        "entry_id": "1416770",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "たぬき",
+          "display": "狸",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15524",
+          "entry_id": "1416770",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "だいごみ|醍醐味",
+      "selected": {
+        "reading": "だいごみ",
+        "display": "醍醐[だいご]味",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19427",
+        "entry_id": "1415460",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "だいごみ",
+          "display": "醍醐味",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19427",
+          "entry_id": "1415460",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "こっとう|骨董",
+      "selected": {
+        "reading": "こっとう",
+        "display": "骨董[とう]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "17386",
+        "entry_id": "1288700",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "こっとう",
+          "display": "骨董",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "17386",
+          "entry_id": "1288700",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "くい|杭",
+      "selected": {
+        "reading": "くい",
+        "display": "杭[くい]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "12184",
+        "entry_id": "1279450",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "くい",
+          "display": "杭",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "12184",
+          "entry_id": "1279450",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ささい|些細",
+      "selected": {
+        "reading": "ささい",
+        "display": "些[さ]細",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24012",
+        "entry_id": "1290680",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ささい",
+          "display": "些細",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24012",
+          "entry_id": "1290680",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かえる|蛙",
+      "selected": {
+        "reading": "かえる",
+        "display": "蛙[かえる]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15552",
+        "entry_id": "1577460",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かえる",
+          "display": "蛙",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15552",
+          "entry_id": "1577460",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "が|蛾",
+      "selected": {
+        "reading": "が",
+        "display": "蛾[が]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "18847",
+        "entry_id": "1197760",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "が",
+          "display": "蛾",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "18847",
+          "entry_id": "1197760",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "つばめ|燕",
+      "selected": {
+        "reading": "つばめ",
+        "display": "燕[つばめ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "9785",
+        "entry_id": "1177350",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "つばめ",
+          "display": "燕",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "9785",
+          "entry_id": "1177350",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "びょうぶ|屏風",
+      "selected": {
+        "reading": "びょうぶ",
+        "display": "屏[びょう]風",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "9653",
+        "entry_id": "1566400",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "びょうぶ",
+          "display": "屏風",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "9653",
+          "entry_id": "1566400",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "なまもの|生物",
+      "selected": {
+        "reading": "なまもの",
+        "display": "生物[なまもの]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "26377",
+        "entry_id": "1379440",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "なまもの",
+          "display": "生物",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "26377",
+          "entry_id": "1379440",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "そしゃく|咀嚼",
+      "selected": {
+        "reading": "そしゃく",
+        "display": "咀嚼[そしゃく]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "21352",
+        "entry_id": "1565150",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "そしゃく",
+          "display": "咀嚼",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "21352",
+          "entry_id": "1565150",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "うたう|謳う",
+      "selected": {
+        "reading": "うたう",
+        "display": "謳[うた]う",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "25277",
+        "entry_id": "1609300",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "うたう",
+          "display": "謳う",
+          "level": "N4",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "25277",
+          "entry_id": "1609300",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "よわい|齢",
+      "selected": {
+        "reading": "よわい",
+        "display": "齢[よわい]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "9650",
+        "entry_id": "1557940",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "よわい",
+          "display": "齢",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "9650",
+          "entry_id": "1557940",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "ひけつ|秘訣",
+      "selected": {
+        "reading": "ひけつ",
+        "display": "秘訣[けつ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19731",
+        "entry_id": "1484040",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "ひけつ",
+          "display": "秘訣",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19731",
+          "entry_id": "1484040",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "さけ|鮭",
+      "selected": {
+        "reading": "さけ",
+        "display": "鮭[さけ]",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15095",
+        "entry_id": "1579300",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "さけ",
+          "display": "鮭",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15095",
+          "entry_id": "1579300",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "さんご|珊瑚",
+      "selected": {
+        "reading": "さんご",
+        "display": "珊瑚[さんご]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "24054",
+        "entry_id": "1303710",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "さんご",
+          "display": "珊瑚",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "24054",
+          "entry_id": "1303710",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "せき|堰",
+      "selected": {
+        "reading": "せき",
+        "display": "堰[せき]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "4910",
+        "entry_id": "1955830",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "せき",
+          "display": "堰",
+          "level": "N4",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "4910",
+          "entry_id": "1955830",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "がん|雁",
+      "selected": {
+        "reading": "がん",
+        "display": "雁[がん]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "10588",
+        "entry_id": "1577700",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "がん",
+          "display": "雁",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "10588",
+          "entry_id": "1577700",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "けいもう|啓蒙",
+      "selected": {
+        "reading": "けいもう",
+        "display": "啓蒙[もう]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "13612",
+        "entry_id": "1250050",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "けいもう",
+          "display": "啓蒙",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "13612",
+          "entry_id": "1250050",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "まくあい|幕間",
+      "selected": {
+        "reading": "まくあい",
+        "display": "幕間[あい]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "19507",
+        "entry_id": "1524790",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "まくあい",
+          "display": "幕間",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "19507",
+          "entry_id": "1524790",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かいり|乖離",
+      "selected": {
+        "reading": "かいり",
+        "display": "乖[かい]離",
+        "level": "N2",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "18151",
+        "entry_id": "1563010",
+        "evidence": "{\"core-deck-exact\":\"N2\",\"existing-direct\":\"N2\",\"core-deck-normalized\":\"N2\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かいり",
+          "display": "乖離",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "18151",
+          "entry_id": "1563010",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "きょうえん|饗宴",
+      "selected": {
+        "reading": "きょうえん",
+        "display": "饗[きょう]宴",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "14215",
+        "entry_id": "1238630",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "きょうえん",
+          "display": "饗宴",
+          "level": "N2",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "14215",
+          "entry_id": "1238630",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "あだ|仇",
+      "selected": {
+        "reading": "あだ",
+        "display": "仇[あだ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "16735",
+        "entry_id": "1577910",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "あだ",
+          "display": "仇",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "16735",
+          "entry_id": "1577910",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "けんさん|研鑽",
+      "selected": {
+        "reading": "けんさん",
+        "display": "研鑽[さん]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "21632",
+        "entry_id": "1258700",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "けんさん",
+          "display": "研鑽",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "21632",
+          "entry_id": "1258700",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "やゆ|揶揄",
+      "selected": {
+        "reading": "やゆ",
+        "display": "揶揄[やゆ]",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "16730",
+        "entry_id": "1567640",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "やゆ",
+          "display": "揶揄",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "16730",
+          "entry_id": "1567640",
+          "evidence": "{}"
+        }
+      ]
+    },
+    {
+      "key": "かったつ|闊達",
+      "selected": {
+        "reading": "かったつ",
+        "display": "闊[かっ]達",
+        "level": "N1",
+        "grade": "B",
+        "status": "direct",
+        "basis": "core-exact",
+        "common": "1",
+        "frequency_rank": "15839",
+        "entry_id": "1615630",
+        "evidence": "{\"core-deck-exact\":\"N1\",\"existing-direct\":\"N1\",\"core-deck-normalized\":\"N1\"}"
+      },
+      "alternatives": [
+        {
+          "reading": "かったつ",
+          "display": "闊達",
+          "level": "N3",
+          "grade": "D",
+          "status": "estimated",
+          "basis": "model+frequency+world-distribution",
+          "common": "1",
+          "frequency_rank": "15839",
+          "entry_id": "1615630",
+          "evidence": "{}"
+        }
+      ]
+    }
+  ],
+  "newRows": [
+    {
+      "key": "てぬるい|手ぬるい",
+      "source": "core-deck",
+      "id": "c-6d7170bc-b061-11ef-b775-e7560ea47657",
+      "level": "N1"
+    },
+    {
+      "key": "あぐむ|あぐむ",
+      "source": "core-deck",
+      "id": "c-238443c2-e3e4-11f1-afa8-6eac89c23672",
+      "level": "N1"
+    },
+    {
+      "key": "かわゆい|かわゆい",
+      "source": "core-deck",
+      "id": "c-700dc45e-e3e7-11f1-afa8-6eac89c23672",
+      "level": "N1"
+    },
+    {
+      "key": "いびつ|いびつ",
+      "source": "core-deck",
+      "id": "c-c8f25e5e-e3e7-11f1-afa8-6eac89c23672",
+      "level": "N1"
+    },
+    {
+      "key": "なりとも|なりとも",
+      "source": "core-deck",
+      "id": "c-12bad746-e3ed-11f1-afa8-6eac89c23672",
+      "level": "N1"
+    },
+    {
+      "key": "くうちょうせつび|空調設備",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-448",
+      "level": "N2"
+    },
+    {
+      "key": "かんきせつび|換気設備",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-449",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうはいすいせつび|給排水設備",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-450",
+      "level": "N2"
+    },
+    {
+      "key": "しょうぼうせつび|消防設備",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-451",
+      "level": "N2"
+    },
+    {
+      "key": "はいえんせつび|排煙設備",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-452",
+      "level": "N2"
+    },
+    {
+      "key": "はいでんばん|配電盤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-453",
+      "level": "N2"
+    },
+    {
+      "key": "ぶんでんばん|分電盤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-454",
+      "level": "N2"
+    },
+    {
+      "key": "せいぎょばん|制御盤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-455",
+      "level": "N2"
+    },
+    {
+      "key": "ねつこうかんき|熱交換器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-456",
+      "level": "N2"
+    },
+    {
+      "key": "れいきゃくとう|冷却塔",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-457",
+      "level": "N2"
+    },
+    {
+      "key": "れいとうき|冷凍機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-458",
+      "level": "N2"
+    },
+    {
+      "key": "そうふうき|送風機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-459",
+      "level": "N2"
+    },
+    {
+      "key": "あっしゅくき|圧縮機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-460",
+      "level": "N2"
+    },
+    {
+      "key": "じゅんかんポンプ|循環ポンプ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-461",
+      "level": "N2"
+    },
+    {
+      "key": "おんどセンサー|温度センサー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-462",
+      "level": "N2"
+    },
+    {
+      "key": "あつりょくけい|圧力計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-463",
+      "level": "N2"
+    },
+    {
+      "key": "りゅうりょうけい|流量計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-464",
+      "level": "N2"
+    },
+    {
+      "key": "せいぎょべん|制御弁",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-465",
+      "level": "N2"
+    },
+    {
+      "key": "ぎゃくしべん|逆止弁",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-466",
+      "level": "N2"
+    },
+    {
+      "key": "だんねつざい|断熱材",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-467",
+      "level": "N2"
+    },
+    {
+      "key": "はいかんこうじ|配管工事",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-468",
+      "level": "N2"
+    },
+    {
+      "key": "せこうず|施工図",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-469",
+      "level": "N2"
+    },
+    {
+      "key": "しゅんこうず|竣工図",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-470",
+      "level": "N2"
+    },
+    {
+      "key": "こしょうしんだん|故障診断",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-471",
+      "level": "N2"
+    },
+    {
+      "key": "ていきてんけん|定期点検",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-472",
+      "level": "N2"
+    },
+    {
+      "key": "ほしゅてんけん|保守点検",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-473",
+      "level": "N2"
+    },
+    {
+      "key": "よぼうほぜん|予防保全",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-474",
+      "level": "N2"
+    },
+    {
+      "key": "じごほぜん|事後保全",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-475",
+      "level": "N2"
+    },
+    {
+      "key": "こうかんぶひん|交換部品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-476",
+      "level": "N2"
+    },
+    {
+      "key": "よびぶひん|予備部品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-477",
+      "level": "N2"
+    },
+    {
+      "key": "しょうもうぶひん|消耗部品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-478",
+      "level": "N2"
+    },
+    {
+      "key": "しゅうりいらい|修理依頼",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-479",
+      "level": "N2"
+    },
+    {
+      "key": "しゅうりひよう|修理費用",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-480",
+      "level": "N3"
+    },
+    {
+      "key": "しゅっちょうしゅうり|出張修理",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-481",
+      "level": "N2"
+    },
+    {
+      "key": "てんけんきろく|点検記録",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-482",
+      "level": "N2"
+    },
+    {
+      "key": "さぎょうほうこくしょ|作業報告書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-483",
+      "level": "N2"
+    },
+    {
+      "key": "こしょうげんいん|故障原因",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-484",
+      "level": "N2"
+    },
+    {
+      "key": "どうさかくにん|動作確認",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-485",
+      "level": "N2"
+    },
+    {
+      "key": "いじょうおん|異常音",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-486",
+      "level": "N2"
+    },
+    {
+      "key": "ぜつえんていこう|絶縁抵抗",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-487",
+      "level": "N2"
+    },
+    {
+      "key": "ろうでんしゃだんき|漏電遮断器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-488",
+      "level": "N2"
+    },
+    {
+      "key": "おうきゅうしょち|応急処置",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-489",
+      "level": "N2"
+    },
+    {
+      "key": "さいはつぼうし|再発防止",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-490",
+      "level": "N2"
+    },
+    {
+      "key": "ほしゅけいやく|保守契約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-491",
+      "level": "N2"
+    },
+    {
+      "key": "せいぞうばんごう|製造番号",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-492",
+      "level": "N2"
+    },
+    {
+      "key": "こうすいかくりつ|降水確率",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-493",
+      "level": "N2"
+    },
+    {
+      "key": "たいかんおんど|体感温度",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-494",
+      "level": "N2"
+    },
+    {
+      "key": "さいこうきおん|最高気温",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-495",
+      "level": "N3"
+    },
+    {
+      "key": "さいていきおん|最低気温",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-496",
+      "level": "N3"
+    },
+    {
+      "key": "きしょうじょうほう|気象情報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-497",
+      "level": "N2"
+    },
+    {
+      "key": "しゅうかんよほう|週間予報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-498",
+      "level": "N3"
+    },
+    {
+      "key": "きあつはいち|気圧配置",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-499",
+      "level": "N2"
+    },
+    {
+      "key": "おんだんぜんせん|温暖前線",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-500",
+      "level": "N2"
+    },
+    {
+      "key": "きょくちてきおおあめ|局地的大雨",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-501",
+      "level": "N2"
+    },
+    {
+      "key": "せんじょうこうすいたい|線状降水帯",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-502",
+      "level": "N2"
+    },
+    {
+      "key": "もうしょび|猛暑日",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-503",
+      "level": "N2"
+    },
+    {
+      "key": "しがいせんしすう|紫外線指数",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-504",
+      "level": "N2"
+    },
+    {
+      "key": "かふんじょうほう|花粉情報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-505",
+      "level": "N2"
+    },
+    {
+      "key": "せきせつりょう|積雪量",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-506",
+      "level": "N2"
+    },
+    {
+      "key": "ろめんとうけつ|路面凍結",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-507",
+      "level": "N2"
+    },
+    {
+      "key": "すいいじょうしょう|水位上昇",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-508",
+      "level": "N2"
+    },
+    {
+      "key": "せんがんフォーム|洗顔フォーム",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-509",
+      "level": "N3"
+    },
+    {
+      "key": "けしょうしたじ|化粧下地",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-510",
+      "level": "N2"
+    },
+    {
+      "key": "きそけしょうひん|基礎化粧品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-511",
+      "level": "N2"
+    },
+    {
+      "key": "ほしつクリーム|保湿クリーム",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-512",
+      "level": "N3"
+    },
+    {
+      "key": "かんそうはだ|乾燥肌",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-513",
+      "level": "N3"
+    },
+    {
+      "key": "しせいはだ|脂性肌",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-514",
+      "level": "N2"
+    },
+    {
+      "key": "こんごうはだ|混合肌",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-515",
+      "level": "N2"
+    },
+    {
+      "key": "かくしつケア|角質ケア",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-516",
+      "level": "N2"
+    },
+    {
+      "key": "けあなよごれ|毛穴汚れ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-517",
+      "level": "N2"
+    },
+    {
+      "key": "ひしぶんぴつ|皮脂分泌",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-518",
+      "level": "N2"
+    },
+    {
+      "key": "けしょうおとし|化粧落とし",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-519",
+      "level": "N3"
+    },
+    {
+      "key": "ふたえまぶた|二重まぶた",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-520",
+      "level": "N3"
+    },
+    {
+      "key": "つけまつげ|つけまつげ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-521",
+      "level": "N3"
+    },
+    {
+      "key": "つめかえボトル|詰め替えボトル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-522",
+      "level": "N3"
+    },
+    {
+      "key": "とうひケア|頭皮ケア",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-523",
+      "level": "N2"
+    },
+    {
+      "key": "しらがぞめ|白髪染め",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-524",
+      "level": "N3"
+    },
+    {
+      "key": "しゅくもうきょうせい|縮毛矯正",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-525",
+      "level": "N2"
+    },
+    {
+      "key": "でんきシェーバー|電気シェーバー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-526",
+      "level": "N3"
+    },
+    {
+      "key": "せいかんざい|制汗剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-527",
+      "level": "N2"
+    },
+    {
+      "key": "かんそうげいかい|歓送迎会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-528",
+      "level": "N2"
+    },
+    {
+      "key": "こんしんかい|懇親会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-529",
+      "level": "N2"
+    },
+    {
+      "key": "しんぼくかい|親睦会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-530",
+      "level": "N2"
+    },
+    {
+      "key": "しんねんかい|新年会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-531",
+      "level": "N3"
+    },
+    {
+      "key": "きんじょづきあい|近所付き合い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-532",
+      "level": "N2"
+    },
+    {
+      "key": "おつきあい|お付き合い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-533",
+      "level": "N3"
+    },
+    {
+      "key": "おすそわけ|お裾分け",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-534",
+      "level": "N2"
+    },
+    {
+      "key": "おいわいごと|お祝い事",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-535",
+      "level": "N3"
+    },
+    {
+      "key": "けっこんいわい|結婚祝い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-536",
+      "level": "N3"
+    },
+    {
+      "key": "どうぶつびょういん|動物病院",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-537",
+      "level": "N3"
+    },
+    {
+      "key": "じゅういし|獣医師",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-538",
+      "level": "N2"
+    },
+    {
+      "key": "あいがんどうぶつ|愛玩動物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-539",
+      "level": "N2"
+    },
+    {
+      "key": "しいくかんきょう|飼育環境",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-540",
+      "level": "N2"
+    },
+    {
+      "key": "よぼうちゅうしゃ|予防注射",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-541",
+      "level": "N3"
+    },
+    {
+      "key": "こんごうワクチン|混合ワクチン",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-542",
+      "level": "N2"
+    },
+    {
+      "key": "きょうけんびょうよぼうちゅうしゃ|狂犬病予防注射",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-543",
+      "level": "N2"
+    },
+    {
+      "key": "きょせいしゅじゅつ|去勢手術",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-544",
+      "level": "N2"
+    },
+    {
+      "key": "ひにんしゅじゅつ|避妊手術",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-545",
+      "level": "N2"
+    },
+    {
+      "key": "けんこうかんり|健康管理",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-546",
+      "level": "N3"
+    },
+    {
+      "key": "ペットほけん|ペット保険",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-547",
+      "level": "N3"
+    },
+    {
+      "key": "マイクロチップ|マイクロチップ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-548",
+      "level": "N2"
+    },
+    {
+      "key": "まいごふだ|迷子札",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-549",
+      "level": "N2"
+    },
+    {
+      "key": "とうろくしょうめいしょ|登録証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-550",
+      "level": "N2"
+    },
+    {
+      "key": "しいくほうき|飼育放棄",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-551",
+      "level": "N2"
+    },
+    {
+      "key": "ほごけん|保護犬",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-552",
+      "level": "N2"
+    },
+    {
+      "key": "ほごねこ|保護猫",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-553",
+      "level": "N2"
+    },
+    {
+      "key": "さとおやぼしゅう|里親募集",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-554",
+      "level": "N2"
+    },
+    {
+      "key": "じょうとかい|譲渡会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-555",
+      "level": "N2"
+    },
+    {
+      "key": "りょうほうしょく|療法食",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-556",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうじき|給餌器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-557",
+      "level": "N2"
+    },
+    {
+      "key": "ねこすな|猫砂",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-558",
+      "level": "N3"
+    },
+    {
+      "key": "ていきけんしん|定期検診",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-329",
+      "level": "N2"
+    },
+    {
+      "key": "けつあつけい|血圧計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-330",
+      "level": "N2"
+    },
+    {
+      "key": "たいしぼうりつ|体脂肪率",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-331",
+      "level": "N2"
+    },
+    {
+      "key": "きそたいしゃ|基礎代謝",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-332",
+      "level": "N2"
+    },
+    {
+      "key": "ゆうさんそうんどう|有酸素運動",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-333",
+      "level": "N2"
+    },
+    {
+      "key": "むさんそうんどう|無酸素運動",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-334",
+      "level": "N2"
+    },
+    {
+      "key": "きんりょくトレーニング|筋力トレーニング",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-335",
+      "level": "N2"
+    },
+    {
+      "key": "きんにくつう|筋肉痛",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-336",
+      "level": "N3"
+    },
+    {
+      "key": "じゅんびうんどう|準備運動",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-337",
+      "level": "N3"
+    },
+    {
+      "key": "せいりうんどう|整理運動",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-338",
+      "level": "N2"
+    },
+    {
+      "key": "すいぶんほきゅう|水分補給",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-339",
+      "level": "N3"
+    },
+    {
+      "key": "ねっちゅうしょう|熱中症",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-340",
+      "level": "N2"
+    },
+    {
+      "key": "だっすいしょうじょう|脱水症状",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-341",
+      "level": "N2"
+    },
+    {
+      "key": "ひろうかいふく|疲労回復",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-342",
+      "level": "N2"
+    },
+    {
+      "key": "さいだいしんぱくすう|最大心拍数",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-343",
+      "level": "N2"
+    },
+    {
+      "key": "そうこうきょり|走行距離",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-344",
+      "level": "N2"
+    },
+    {
+      "key": "せいげんじかん|制限時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-345",
+      "level": "N3"
+    },
+    {
+      "key": "きゅうすいじょ|給水所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-346",
+      "level": "N2"
+    },
+    {
+      "key": "たいちょうかんり|体調管理",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-347",
+      "level": "N2"
+    },
+    {
+      "key": "うんてんめんきょしょう|運転免許証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-348",
+      "level": "N3"
+    },
+    {
+      "key": "こくさいうんてんめんきょしょう|国際運転免許証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-349",
+      "level": "N2"
+    },
+    {
+      "key": "しゃりょうほけん|車両保険",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-350",
+      "level": "N2"
+    },
+    {
+      "key": "じどうしゃほけん|自動車保険",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-351",
+      "level": "N3"
+    },
+    {
+      "key": "にんいほけん|任意保険",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-352",
+      "level": "N2"
+    },
+    {
+      "key": "ちゅうしゃりょうきん|駐車料金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-353",
+      "level": "N3"
+    },
+    {
+      "key": "ちゅうしゃけん|駐車券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-354",
+      "level": "N3"
+    },
+    {
+      "key": "ちゅうしゃいはん|駐車違反",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-355",
+      "level": "N2"
+    },
+    {
+      "key": "しんにゅうきんし|進入禁止",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-356",
+      "level": "N3"
+    },
+    {
+      "key": "せいげんそくど|制限速度",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-357",
+      "level": "N3"
+    },
+    {
+      "key": "おいこししゃせん|追い越し車線",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-358",
+      "level": "N2"
+    },
+    {
+      "key": "そうこうしゃせん|走行車線",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-359",
+      "level": "N2"
+    },
+    {
+      "key": "ごうりゅうちてん|合流地点",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-360",
+      "level": "N2"
+    },
+    {
+      "key": "りょうきんじょ|料金所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-361",
+      "level": "N3"
+    },
+    {
+      "key": "うんてんせき|運転席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-362",
+      "level": "N3"
+    },
+    {
+      "key": "じょしゅせき|助手席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-363",
+      "level": "N3"
+    },
+    {
+      "key": "きゅうゆこう|給油口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-364",
+      "level": "N2"
+    },
+    {
+      "key": "まんタン|満タン",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-365",
+      "level": "N3"
+    },
+    {
+      "key": "しゃせんへんこう|車線変更",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-366",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうブレーキ|急ブレーキ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-367",
+      "level": "N3"
+    },
+    {
+      "key": "だつりん|脱輪",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-368",
+      "level": "N2"
+    },
+    {
+      "key": "せんたくせんざい|洗濯洗剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-369",
+      "level": "N3"
+    },
+    {
+      "key": "じゅうなんざい|柔軟剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-370",
+      "level": "N2"
+    },
+    {
+      "key": "しょっきようせんざい|食器用洗剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-371",
+      "level": "N3"
+    },
+    {
+      "key": "せんたくネット|洗濯ネット",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-372",
+      "level": "N3"
+    },
+    {
+      "key": "ものほしざお|物干し竿",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-373",
+      "level": "N2"
+    },
+    {
+      "key": "せんたくばさみ|洗濯ばさみ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-374",
+      "level": "N3"
+    },
+    {
+      "key": "ふとんかんそうき|布団乾燥機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-375",
+      "level": "N2"
+    },
+    {
+      "key": "ねんちゃくテープ|粘着テープ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-376",
+      "level": "N2"
+    },
+    {
+      "key": "つめかえよう|詰め替え用",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-377",
+      "level": "N3"
+    },
+    {
+      "key": "ほうこうざい|芳香剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-378",
+      "level": "N2"
+    },
+    {
+      "key": "じょしつざい|除湿剤",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-379",
+      "level": "N2"
+    },
+    {
+      "key": "はいすいこう|排水口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-380",
+      "level": "N2"
+    },
+    {
+      "key": "みずきりかご|水切りかご",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-381",
+      "level": "N3"
+    },
+    {
+      "key": "ふねんごみ|不燃ごみ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-382",
+      "level": "N3"
+    },
+    {
+      "key": "かねんごみ|可燃ごみ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-383",
+      "level": "N3"
+    },
+    {
+      "key": "しげんごみ|資源ごみ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-384",
+      "level": "N3"
+    },
+    {
+      "key": "ごみぶくろ|ごみ袋",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-385",
+      "level": "N4"
+    },
+    {
+      "key": "だいどころようひん|台所用品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-386",
+      "level": "N3"
+    },
+    {
+      "key": "しゅっしょうとどけ|出生届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-387",
+      "level": "N2"
+    },
+    {
+      "key": "こんいんとどけ|婚姻届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-388",
+      "level": "N2"
+    },
+    {
+      "key": "りこんとどけ|離婚届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-389",
+      "level": "N2"
+    },
+    {
+      "key": "ぼしけんこうてちょう|母子健康手帳",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-390",
+      "level": "N2"
+    },
+    {
+      "key": "にんぷけんしん|妊婦健診",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-391",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうようじけんしん|乳幼児健診",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-392",
+      "level": "N2"
+    },
+    {
+      "key": "いくじきゅうぎょう|育児休業",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-393",
+      "level": "N2"
+    },
+    {
+      "key": "さんぜんさんごきゅうぎょう|産前産後休業",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-394",
+      "level": "N2"
+    },
+    {
+      "key": "にんかほいくしょ|認可保育所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-395",
+      "level": "N2"
+    },
+    {
+      "key": "いちじほいく|一時保育",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-396",
+      "level": "N2"
+    },
+    {
+      "key": "たいきじどう|待機児童",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-397",
+      "level": "N2"
+    },
+    {
+      "key": "じゅにゅうしつ|授乳室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-398",
+      "level": "N3"
+    },
+    {
+      "key": "かみおむつ|紙おむつ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-399",
+      "level": "N3"
+    },
+    {
+      "key": "おむつがえ|おむつ替え",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-400",
+      "level": "N3"
+    },
+    {
+      "key": "ほにゅうびん|哺乳瓶",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-401",
+      "level": "N2"
+    },
+    {
+      "key": "じどうてあて|児童手当",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-402",
+      "level": "N2"
+    },
+    {
+      "key": "ようかいごにんてい|要介護認定",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-403",
+      "level": "N2"
+    },
+    {
+      "key": "ほうもんかいご|訪問介護",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-404",
+      "level": "N2"
+    },
+    {
+      "key": "つうしょかいご|通所介護",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-405",
+      "level": "N2"
+    },
+    {
+      "key": "かいごしせつ|介護施設",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-406",
+      "level": "N2"
+    },
+    {
+      "key": "とうじつけん|当日券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-407",
+      "level": "N3"
+    },
+    {
+      "key": "せいりけん|整理券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-408",
+      "level": "N3"
+    },
+    {
+      "key": "たちみせき|立見席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-409",
+      "level": "N2"
+    },
+    {
+      "key": "かいえんじかん|開演時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-410",
+      "level": "N3"
+    },
+    {
+      "key": "かいじょうじかん|開場時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-411",
+      "level": "N3"
+    },
+    {
+      "key": "じょうえいじかん|上映時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-412",
+      "level": "N3"
+    },
+    {
+      "key": "じまくばん|字幕版",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-413",
+      "level": "N3"
+    },
+    {
+      "key": "ふきかえばん|吹替版",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-414",
+      "level": "N2"
+    },
+    {
+      "key": "ぶたいあいさつ|舞台挨拶",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-415",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうじょうせいげん|入場制限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-416",
+      "level": "N2"
+    },
+    {
+      "key": "ねんれいせいげん|年齢制限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-417",
+      "level": "N3"
+    },
+    {
+      "key": "さいにゅうじょう|再入場",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-418",
+      "level": "N3"
+    },
+    {
+      "key": "きねんさつえい|記念撮影",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-419",
+      "level": "N3"
+    },
+    {
+      "key": "さつえいきんし|撮影禁止",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-420",
+      "level": "N3"
+    },
+    {
+      "key": "じょうせつてん|常設展",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-421",
+      "level": "N2"
+    },
+    {
+      "key": "きかくてん|企画展",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-422",
+      "level": "N2"
+    },
+    {
+      "key": "たいけんきょうしつ|体験教室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-423",
+      "level": "N3"
+    },
+    {
+      "key": "さんかひ|参加費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-424",
+      "level": "N3"
+    },
+    {
+      "key": "ねんかんパスポート|年間パスポート",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-425",
+      "level": "N3"
+    },
+    {
+      "key": "かんらんりょう|観覧料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-426",
+      "level": "N2"
+    },
+    {
+      "key": "かいぎしりょう|会議資料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-427",
+      "level": "N3"
+    },
+    {
+      "key": "にっていちょうせい|日程調整",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-428",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっけつかくにん|出欠確認",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-429",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっちょうしんせい|出張申請",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-430",
+      "level": "N2"
+    },
+    {
+      "key": "けいひせいさん|経費精算",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-431",
+      "level": "N2"
+    },
+    {
+      "key": "こうつうひせいさん|交通費精算",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-432",
+      "level": "N2"
+    },
+    {
+      "key": "きんたいかんり|勤怠管理",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-433",
+      "level": "N2"
+    },
+    {
+      "key": "ぎょうむほうこく|業務報告",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-434",
+      "level": "N2"
+    },
+    {
+      "key": "しんちょくじょうきょう|進捗状況",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-435",
+      "level": "N2"
+    },
+    {
+      "key": "ひきつぎしょ|引継書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-436",
+      "level": "N2"
+    },
+    {
+      "key": "しょうにんしんせい|承認申請",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-437",
+      "level": "N2"
+    },
+    {
+      "key": "りんぎしょ|稟議書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-438",
+      "level": "N2"
+    },
+    {
+      "key": "みつもりいらい|見積依頼",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-439",
+      "level": "N2"
+    },
+    {
+      "key": "みつもりしょ|見積書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-440",
+      "level": "N2"
+    },
+    {
+      "key": "はっちゅうしょ|発注書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-441",
+      "level": "N2"
+    },
+    {
+      "key": "のうひんしょ|納品書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-442",
+      "level": "N2"
+    },
+    {
+      "key": "しはらいじょうけん|支払条件",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-443",
+      "level": "N2"
+    },
+    {
+      "key": "のうきげんしゅ|納期厳守",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-444",
+      "level": "N2"
+    },
+    {
+      "key": "たんとうぶしょ|担当部署",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-445",
+      "level": "N2"
+    },
+    {
+      "key": "めいしこうかん|名刺交換",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-446",
+      "level": "N3"
+    },
+    {
+      "key": "ひみつほじけいやく|秘密保持契約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-447",
+      "level": "N2"
+    },
+    {
+      "key": "ちんたいけいやく|賃貸契約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-214",
+      "level": "N2"
+    },
+    {
+      "key": "ちんたいぶっけん|賃貸物件",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-215",
+      "level": "N2"
+    },
+    {
+      "key": "こうしんりょう|更新料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-216",
+      "level": "N2"
+    },
+    {
+      "key": "ちゅうかいてすうりょう|仲介手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-217",
+      "level": "N2"
+    },
+    {
+      "key": "れんたいほしょうにん|連帯保証人",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-218",
+      "level": "N2"
+    },
+    {
+      "key": "やちんほしょうがいしゃ|家賃保証会社",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-219",
+      "level": "N2"
+    },
+    {
+      "key": "きょうえきひ|共益費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-220",
+      "level": "N2"
+    },
+    {
+      "key": "かんりひ|管理費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-221",
+      "level": "N3"
+    },
+    {
+      "key": "げんじょうかいふく|原状回復",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-222",
+      "level": "N2"
+    },
+    {
+      "key": "たいきょたちあい|退去立会い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-223",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうきょび|入居日",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-224",
+      "level": "N3"
+    },
+    {
+      "key": "たいきょび|退去日",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-225",
+      "level": "N3"
+    },
+    {
+      "key": "まどりず|間取り図",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-226",
+      "level": "N3"
+    },
+    {
+      "key": "きゅうとうき|給湯器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-227",
+      "level": "N2"
+    },
+    {
+      "key": "みずもれ|水漏れ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-228",
+      "level": "N3"
+    },
+    {
+      "key": "ろうでん|漏電",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-229",
+      "level": "N2"
+    },
+    {
+      "key": "かぎこうかん|鍵交換",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-230",
+      "level": "N3"
+    },
+    {
+      "key": "たくはいボックス|宅配ボックス",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-231",
+      "level": "N3"
+    },
+    {
+      "key": "しゅうごうじゅうたく|集合住宅",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-232",
+      "level": "N2"
+    },
+    {
+      "key": "かぐつき|家具付き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-233",
+      "level": "N3"
+    },
+    {
+      "key": "よきんざんだか|預金残高",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-234",
+      "level": "N2"
+    },
+    {
+      "key": "ざんだかしょうかい|残高照会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-235",
+      "level": "N2"
+    },
+    {
+      "key": "じどうひきおとし|自動引き落とし",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-236",
+      "level": "N2"
+    },
+    {
+      "key": "ふりこみさき|振込先",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-237",
+      "level": "N2"
+    },
+    {
+      "key": "ふりこみげんどがく|振込限度額",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-238",
+      "level": "N2"
+    },
+    {
+      "key": "そうきんてすうりょう|送金手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-239",
+      "level": "N2"
+    },
+    {
+      "key": "がいかりょうがえ|外貨両替",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-240",
+      "level": "N2"
+    },
+    {
+      "key": "りょうがえじょ|両替所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-241",
+      "level": "N3"
+    },
+    {
+      "key": "りようめいさい|利用明細",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-242",
+      "level": "N2"
+    },
+    {
+      "key": "しはらいきげん|支払期限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-243",
+      "level": "N3"
+    },
+    {
+      "key": "ねんかいひ|年会費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-244",
+      "level": "N3"
+    },
+    {
+      "key": "ほけんりょう|保険料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-245",
+      "level": "N2"
+    },
+    {
+      "key": "めんせききんがく|免責金額",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-246",
+      "level": "N2"
+    },
+    {
+      "key": "じどうこうしん|自動更新",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-247",
+      "level": "N2"
+    },
+    {
+      "key": "かいやくてすうりょう|解約手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-248",
+      "level": "N2"
+    },
+    {
+      "key": "のうふしょ|納付書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-249",
+      "level": "N2"
+    },
+    {
+      "key": "とくそくじょう|督促状",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-250",
+      "level": "N2"
+    },
+    {
+      "key": "ひなんけいろ|避難経路",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-251",
+      "level": "N2"
+    },
+    {
+      "key": "ひなんしじ|避難指示",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-252",
+      "level": "N2"
+    },
+    {
+      "key": "ひなんばしょ|避難場所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-253",
+      "level": "N3"
+    },
+    {
+      "key": "していひなんじょ|指定避難所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-254",
+      "level": "N2"
+    },
+    {
+      "key": "きんきゅうじしんそくほう|緊急地震速報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-255",
+      "level": "N2"
+    },
+    {
+      "key": "つなみけいほう|津波警報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-256",
+      "level": "N2"
+    },
+    {
+      "key": "おおあめけいほう|大雨警報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-257",
+      "level": "N2"
+    },
+    {
+      "key": "こうずいけいほう|洪水警報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-258",
+      "level": "N2"
+    },
+    {
+      "key": "どしゃさいがい|土砂災害",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-259",
+      "level": "N2"
+    },
+    {
+      "key": "ひじょうしょく|非常食",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-260",
+      "level": "N3"
+    },
+    {
+      "key": "びちくひん|備蓄品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-261",
+      "level": "N2"
+    },
+    {
+      "key": "ひじょうもちだしぶくろ|非常持ち出し袋",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-262",
+      "level": "N2"
+    },
+    {
+      "key": "かさいほうちき|火災報知器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-263",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうめいどうい|救命胴衣",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-264",
+      "level": "N2"
+    },
+    {
+      "key": "おうきゅうてあて|応急手当",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-265",
+      "level": "N2"
+    },
+    {
+      "key": "あんぴかくにん|安否確認",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-266",
+      "level": "N2"
+    },
+    {
+      "key": "さいがいでんごんダイヤル|災害伝言ダイヤル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-267",
+      "level": "N2"
+    },
+    {
+      "key": "つうほうさき|通報先",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-268",
+      "level": "N2"
+    },
+    {
+      "key": "いしつとどけ|遺失届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-269",
+      "level": "N2"
+    },
+    {
+      "key": "ゆうびんばんごう|郵便番号",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-270",
+      "level": "N3"
+    },
+    {
+      "key": "ふざいひょう|不在票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-271",
+      "level": "N3"
+    },
+    {
+      "key": "さいはいたつ|再配達",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-272",
+      "level": "N3"
+    },
+    {
+      "key": "はいたつにちじ|配達日時",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-273",
+      "level": "N3"
+    },
+    {
+      "key": "じかんしてい|時間指定",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-274",
+      "level": "N3"
+    },
+    {
+      "key": "ついせきばんごう|追跡番号",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-275",
+      "level": "N3"
+    },
+    {
+      "key": "はいそうじょうきょう|配送状況",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-276",
+      "level": "N3"
+    },
+    {
+      "key": "ちゃくばらい|着払い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-277",
+      "level": "N2"
+    },
+    {
+      "key": "もとばらい|元払い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-278",
+      "level": "N2"
+    },
+    {
+      "key": "だいきんひきかえ|代金引換",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-279",
+      "level": "N2"
+    },
+    {
+      "key": "かんいかきとめ|簡易書留",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-280",
+      "level": "N2"
+    },
+    {
+      "key": "こくさいゆうびん|国際郵便",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-281",
+      "level": "N3"
+    },
+    {
+      "key": "ゆうびんきょくどめ|郵便局留め",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-282",
+      "level": "N2"
+    },
+    {
+      "key": "てんそうとどけ|転送届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-283",
+      "level": "N2"
+    },
+    {
+      "key": "にもつついせき|荷物追跡",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-284",
+      "level": "N3"
+    },
+    {
+      "key": "こんぽうざい|梱包材",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-285",
+      "level": "N2"
+    },
+    {
+      "key": "じゅりょういん|受領印",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-286",
+      "level": "N2"
+    },
+    {
+      "key": "けいたいでんわばんごう|携帯電話番号",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-287",
+      "level": "N3"
+    },
+    {
+      "key": "つうしんりょうきん|通信料金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-288",
+      "level": "N3"
+    },
+    {
+      "key": "つうしんそくど|通信速度",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-289",
+      "level": "N3"
+    },
+    {
+      "key": "つうしんせいげん|通信制限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-290",
+      "level": "N2"
+    },
+    {
+      "key": "つうしんしょうがい|通信障害",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-291",
+      "level": "N2"
+    },
+    {
+      "key": "きしゅへんこう|機種変更",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-292",
+      "level": "N3"
+    },
+    {
+      "key": "けいやくこうしん|契約更新",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-293",
+      "level": "N2"
+    },
+    {
+      "key": "ほんにんにんしょう|本人認証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-294",
+      "level": "N2"
+    },
+    {
+      "key": "にんしょうコード|認証コード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-295",
+      "level": "N3"
+    },
+    {
+      "key": "かくにんメール|確認メール",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-296",
+      "level": "N3"
+    },
+    {
+      "key": "めいわくメール|迷惑メール",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-297",
+      "level": "N3"
+    },
+    {
+      "key": "めいわくでんわ|迷惑電話",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-298",
+      "level": "N3"
+    },
+    {
+      "key": "ちゃくしんきょひ|着信拒否",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-299",
+      "level": "N2"
+    },
+    {
+      "key": "るすばんでんわ|留守番電話",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-300",
+      "level": "N3"
+    },
+    {
+      "key": "おんせいつうわ|音声通話",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-301",
+      "level": "N3"
+    },
+    {
+      "key": "がめんきょうゆう|画面共有",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-302",
+      "level": "N3"
+    },
+    {
+      "key": "りようきやく|利用規約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-303",
+      "level": "N2"
+    },
+    {
+      "key": "しょきせってい|初期設定",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-304",
+      "level": "N3"
+    },
+    {
+      "key": "せっていがめん|設定画面",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-305",
+      "level": "N3"
+    },
+    {
+      "key": "じどうせつぞく|自動接続",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-306",
+      "level": "N3"
+    },
+    {
+      "key": "せつぞくふりょう|接続不良",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-307",
+      "level": "N2"
+    },
+    {
+      "key": "こしょううけつけ|故障受付",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-308",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうがくがんしょ|入学願書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-309",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうがくてつづき|入学手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-310",
+      "level": "N3"
+    },
+    {
+      "key": "じゅけんひょう|受験票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-311",
+      "level": "N3"
+    },
+    {
+      "key": "じゅけんりょう|受験料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-312",
+      "level": "N3"
+    },
+    {
+      "key": "ごうかくつうち|合格通知",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-313",
+      "level": "N3"
+    },
+    {
+      "key": "ざいがくしょうめいしょ|在学証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-314",
+      "level": "N2"
+    },
+    {
+      "key": "そつぎょうしょうめいしょ|卒業証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-315",
+      "level": "N2"
+    },
+    {
+      "key": "せいせきしょうめいしょ|成績証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-316",
+      "level": "N2"
+    },
+    {
+      "key": "きょうざいひ|教材費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-317",
+      "level": "N3"
+    },
+    {
+      "key": "りしゅうとうろく|履修登録",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-318",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっせきかくにん|出席確認",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-319",
+      "level": "N3"
+    },
+    {
+      "key": "けっせきれんらく|欠席連絡",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-320",
+      "level": "N3"
+    },
+    {
+      "key": "ていしゅつきげん|提出期限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-321",
+      "level": "N3"
+    },
+    {
+      "key": "かだいていしゅつ|課題提出",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-322",
+      "level": "N3"
+    },
+    {
+      "key": "ほこう|補講",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-323",
+      "level": "N2"
+    },
+    {
+      "key": "さいしけん|再試験",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-324",
+      "level": "N2"
+    },
+    {
+      "key": "ほごしゃかい|保護者会",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-325",
+      "level": "N3"
+    },
+    {
+      "key": "がくしゅうけいかく|学習計画",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-326",
+      "level": "N3"
+    },
+    {
+      "key": "しんろそうだん|進路相談",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-327",
+      "level": "N2"
+    },
+    {
+      "key": "しゅうりょうしょう|修了証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-328",
+      "level": "N2"
+    },
+    {
+      "key": "おうふくこうくうけん|往復航空券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-078",
+      "level": "N3"
+    },
+    {
+      "key": "かたみちこうくうけん|片道航空券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-079",
+      "level": "N3"
+    },
+    {
+      "key": "とうじょうてつづき|搭乗手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-080",
+      "level": "N3"
+    },
+    {
+      "key": "とうじょうしめきり|搭乗締切",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-081",
+      "level": "N3"
+    },
+    {
+      "key": "とうじょうかいし|搭乗開始",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-082",
+      "level": "N3"
+    },
+    {
+      "key": "とうじょうじこく|搭乗時刻",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-083",
+      "level": "N3"
+    },
+    {
+      "key": "きないもちこみ|機内持ち込み",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-084",
+      "level": "N3"
+    },
+    {
+      "key": "きないもちこみてにもつ|機内持ち込み手荷物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-085",
+      "level": "N2"
+    },
+    {
+      "key": "あずけてにもつ|預け手荷物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-086",
+      "level": "N3"
+    },
+    {
+      "key": "てにもつうけとり|手荷物受取",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-087",
+      "level": "N3"
+    },
+    {
+      "key": "てにもつひきかえしょう|手荷物引換証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-088",
+      "level": "N2"
+    },
+    {
+      "key": "ちょうかてにもつ|超過手荷物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-089",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっこくてつづき|出国手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-090",
+      "level": "N3"
+    },
+    {
+      "key": "とうちゃくよていじこく|到着予定時刻",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-091",
+      "level": "N3"
+    },
+    {
+      "key": "しゅっぱつよていじこく|出発予定時刻",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-092",
+      "level": "N3"
+    },
+    {
+      "key": "きないしょく|機内食",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-093",
+      "level": "N3"
+    },
+    {
+      "key": "ひじょうぐちざせき|非常口座席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-094",
+      "level": "N2"
+    },
+    {
+      "key": "つうろがわ|通路側",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-095",
+      "level": "N3"
+    },
+    {
+      "key": "まどがわ|窓側",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-096",
+      "level": "N3"
+    },
+    {
+      "key": "よやくばんごう|予約番号",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-097",
+      "level": "N3"
+    },
+    {
+      "key": "よやくかくにん|予約確認",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-098",
+      "level": "N3"
+    },
+    {
+      "key": "よやくへんこう|予約変更",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-099",
+      "level": "N3"
+    },
+    {
+      "key": "よやくとりけし|予約取り消し",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-100",
+      "level": "N3"
+    },
+    {
+      "key": "キャンセルりょう|キャンセル料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-101",
+      "level": "N3"
+    },
+    {
+      "key": "しゅくはくよやく|宿泊予約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-102",
+      "level": "N3"
+    },
+    {
+      "key": "しゅくはくりょうきん|宿泊料金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-103",
+      "level": "N3"
+    },
+    {
+      "key": "ちょうしょくつき|朝食付き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-104",
+      "level": "N3"
+    },
+    {
+      "key": "きんえんしつ|禁煙室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-105",
+      "level": "N3"
+    },
+    {
+      "key": "きつえんしつ|喫煙室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-106",
+      "level": "N3"
+    },
+    {
+      "key": "きゃくしつせいそう|客室清掃",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-107",
+      "level": "N3"
+    },
+    {
+      "key": "にもつあずかり|荷物預かり",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-108",
+      "level": "N3"
+    },
+    {
+      "key": "フロントがかり|フロント係",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-109",
+      "level": "N3"
+    },
+    {
+      "key": "だいよくじょう|大浴場",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-110",
+      "level": "N3"
+    },
+    {
+      "key": "かしきりぶろ|貸切風呂",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-111",
+      "level": "N2"
+    },
+    {
+      "key": "えんぱく|延泊",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-112",
+      "level": "N2"
+    },
+    {
+      "key": "しゅくはくぜい|宿泊税",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-113",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうとうぜい|入湯税",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-114",
+      "level": "N2"
+    },
+    {
+      "key": "ルームキー|ルームキー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-115",
+      "level": "N3"
+    },
+    {
+      "key": "はんばいかかく|販売価格",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-116",
+      "level": "N3"
+    },
+    {
+      "key": "わりびきりつ|割引率",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-117",
+      "level": "N2"
+    },
+    {
+      "key": "へんぴんこうかん|返品交換",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-118",
+      "level": "N3"
+    },
+    {
+      "key": "へんきんてつづき|返金手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-119",
+      "level": "N3"
+    },
+    {
+      "key": "げんきんばらい|現金払い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-120",
+      "level": "N3"
+    },
+    {
+      "key": "カードばらい|カード払い",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-121",
+      "level": "N3"
+    },
+    {
+      "key": "キャッシュレスけっさい|キャッシュレス決済",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-122",
+      "level": "N2"
+    },
+    {
+      "key": "ほしょうしょ|保証書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-123",
+      "level": "N3"
+    },
+    {
+      "key": "ほしょうきかん|保証期間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-124",
+      "level": "N3"
+    },
+    {
+      "key": "とりあつかいせつめいしょ|取扱説明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-125",
+      "level": "N2"
+    },
+    {
+      "key": "ざいこぎれ|在庫切れ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-126",
+      "level": "N3"
+    },
+    {
+      "key": "とりよせ|取り寄せ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-127",
+      "level": "N2"
+    },
+    {
+      "key": "しちゃくしつ|試着室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-128",
+      "level": "N3"
+    },
+    {
+      "key": "こようけいやく|雇用契約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-129",
+      "level": "N2"
+    },
+    {
+      "key": "ろうどうけいやく|労働契約",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-130",
+      "level": "N2"
+    },
+    {
+      "key": "こようけいやくしょ|雇用契約書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-131",
+      "level": "N2"
+    },
+    {
+      "key": "しゅうぎょうきそく|就業規則",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-132",
+      "level": "N2"
+    },
+    {
+      "key": "しょていろうどうじかん|所定労働時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-133",
+      "level": "N2"
+    },
+    {
+      "key": "じかんがいろうどう|時間外労働",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-134",
+      "level": "N2"
+    },
+    {
+      "key": "ざんぎょうだい|残業代",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-135",
+      "level": "N3"
+    },
+    {
+      "key": "ゆうきゅうきゅうか|有給休暇",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-136",
+      "level": "N2"
+    },
+    {
+      "key": "ねんじゆうきゅうきゅうか|年次有給休暇",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-137",
+      "level": "N2"
+    },
+    {
+      "key": "けっきんとどけ|欠勤届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-138",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうよめいさい|給与明細",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-139",
+      "level": "N2"
+    },
+    {
+      "key": "きほんきゅう|基本給",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-140",
+      "level": "N2"
+    },
+    {
+      "key": "つうきんてあて|通勤手当",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-141",
+      "level": "N2"
+    },
+    {
+      "key": "しようきかん|試用期間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-142",
+      "level": "N2"
+    },
+    {
+      "key": "けいやくしゃいん|契約社員",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-143",
+      "level": "N2"
+    },
+    {
+      "key": "はけんしゃいん|派遣社員",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-144",
+      "level": "N2"
+    },
+    {
+      "key": "せいしゃいん|正社員",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-145",
+      "level": "N3"
+    },
+    {
+      "key": "きゅうじんひょう|求人票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-146",
+      "level": "N2"
+    },
+    {
+      "key": "しょくむけいれきしょ|職務経歴書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-147",
+      "level": "N2"
+    },
+    {
+      "key": "こようほけん|雇用保険",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-148",
+      "level": "N2"
+    },
+    {
+      "key": "りしょくひょう|離職票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-149",
+      "level": "N2"
+    },
+    {
+      "key": "さいしん|再診",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-150",
+      "level": "N2"
+    },
+    {
+      "key": "しんさつけん|診察券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-151",
+      "level": "N3"
+    },
+    {
+      "key": "もんしんひょう|問診票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-152",
+      "level": "N2"
+    },
+    {
+      "key": "しんりょうか|診療科",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-153",
+      "level": "N2"
+    },
+    {
+      "key": "しんりょうじかん|診療時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-154",
+      "level": "N3"
+    },
+    {
+      "key": "ちょうざいやっきょく|調剤薬局",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-155",
+      "level": "N2"
+    },
+    {
+      "key": "おくすりてちょう|お薬手帳",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-156",
+      "level": "N3"
+    },
+    {
+      "key": "しはんやく|市販薬",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-157",
+      "level": "N2"
+    },
+    {
+      "key": "アレルギーはんのう|アレルギー反応",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-158",
+      "level": "N2"
+    },
+    {
+      "key": "けんこうほけんしょう|健康保険証",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-159",
+      "level": "N3"
+    },
+    {
+      "key": "きゅうきゅうがいらい|救急外来",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-160",
+      "level": "N2"
+    },
+    {
+      "key": "にょうけんさ|尿検査",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-161",
+      "level": "N2"
+    },
+    {
+      "key": "しっぷやく|湿布薬",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-162",
+      "level": "N2"
+    },
+    {
+      "key": "くうふくじ|空腹時",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-163",
+      "level": "N2"
+    },
+    {
+      "key": "とっきゅうけん|特急券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-164",
+      "level": "N3"
+    },
+    {
+      "key": "ゆうせんせき|優先席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-165",
+      "level": "N3"
+    },
+    {
+      "key": "していせきけん|指定席券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-166",
+      "level": "N3"
+    },
+    {
+      "key": "じどうかいさつき|自動改札機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-167",
+      "level": "N2"
+    },
+    {
+      "key": "せいさんき|精算機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-168",
+      "level": "N2"
+    },
+    {
+      "key": "のりこしせいさん|乗越精算",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-169",
+      "level": "N2"
+    },
+    {
+      "key": "じょうしゃぐち|乗車口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-170",
+      "level": "N3"
+    },
+    {
+      "key": "こうしゃぐち|降車口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-171",
+      "level": "N3"
+    },
+    {
+      "key": "しはつえき|始発駅",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-172",
+      "level": "N3"
+    },
+    {
+      "key": "うんこうじょうほう|運行情報",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-173",
+      "level": "N3"
+    },
+    {
+      "key": "うんてんみあわせ|運転見合わせ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-174",
+      "level": "N2"
+    },
+    {
+      "key": "うんてんさいかい|運転再開",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-175",
+      "level": "N2"
+    },
+    {
+      "key": "ふりかえゆそう|振替輸送",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-176",
+      "level": "N2"
+    },
+    {
+      "key": "ちえんしょうめいしょ|遅延証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-177",
+      "level": "N2"
+    },
+    {
+      "key": "じょうしゃりょうきん|乗車料金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-178",
+      "level": "N3"
+    },
+    {
+      "key": "こうつうけいアイシーカード|交通系ICカード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-179",
+      "level": "N3"
+    },
+    {
+      "key": "しゃないほうそう|車内放送",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-180",
+      "level": "N3"
+    },
+    {
+      "key": "せいれつじょうしゃ|整列乗車",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-181",
+      "level": "N2"
+    },
+    {
+      "key": "じゅうみんとうろく|住民登録",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-182",
+      "level": "N2"
+    },
+    {
+      "key": "てんにゅうとどけ|転入届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-183",
+      "level": "N2"
+    },
+    {
+      "key": "てんしゅつとどけ|転出届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-184",
+      "level": "N2"
+    },
+    {
+      "key": "てんきょとどけ|転居届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-185",
+      "level": "N2"
+    },
+    {
+      "key": "ざいりゅうきかん|在留期間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-186",
+      "level": "N2"
+    },
+    {
+      "key": "ざいりゅうきかんこうしん|在留期間更新",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-187",
+      "level": "N2"
+    },
+    {
+      "key": "ほんにんかくにんしょるい|本人確認書類",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-188",
+      "level": "N2"
+    },
+    {
+      "key": "いんかんとうろく|印鑑登録",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-189",
+      "level": "N2"
+    },
+    {
+      "key": "しんせいしょ|申請書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-190",
+      "level": "N3"
+    },
+    {
+      "key": "ぎんこうこうざ|銀行口座",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-191",
+      "level": "N3"
+    },
+    {
+      "key": "こうざかいせつ|口座開設",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-192",
+      "level": "N2"
+    },
+    {
+      "key": "こうざふりかえ|口座振替",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-193",
+      "level": "N2"
+    },
+    {
+      "key": "ふりこみてすうりょう|振込手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-194",
+      "level": "N2"
+    },
+    {
+      "key": "そだいごみ|粗大ごみ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-195",
+      "level": "N3"
+    },
+    {
+      "key": "ごみしゅうしゅうび|ごみ収集日",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-196",
+      "level": "N3"
+    },
+    {
+      "key": "ぶんべつしゅうしゅう|分別収集",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-197",
+      "level": "N2"
+    },
+    {
+      "key": "ひなんじょ|避難所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-198",
+      "level": "N2"
+    },
+    {
+      "key": "きんきゅうれんらくさき|緊急連絡先",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-199",
+      "level": "N3"
+    },
+    {
+      "key": "しょっけんき|食券機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-200",
+      "level": "N3"
+    },
+    {
+      "key": "ちゅうもんひょう|注文票",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-201",
+      "level": "N3"
+    },
+    {
+      "key": "たべほうだい|食べ放題",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-202",
+      "level": "N3"
+    },
+    {
+      "key": "おとおし|お通し",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-203",
+      "level": "N2"
+    },
+    {
+      "key": "こもり|小盛り",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-204",
+      "level": "N3"
+    },
+    {
+      "key": "てんないいんしょく|店内飲食",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-205",
+      "level": "N3"
+    },
+    {
+      "key": "しょくもつアレルギー|食物アレルギー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-206",
+      "level": "N2"
+    },
+    {
+      "key": "げんざいりょうひょうじ|原材料表示",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-207",
+      "level": "N2"
+    },
+    {
+      "key": "しょうひきげん|消費期限",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-208",
+      "level": "N2"
+    },
+    {
+      "key": "よやくせき|予約席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-209",
+      "level": "N3"
+    },
+    {
+      "key": "あいせき|相席",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-210",
+      "level": "N2"
+    },
+    {
+      "key": "おひや|お冷",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-211",
+      "level": "N3"
+    },
+    {
+      "key": "とりざら|取り皿",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-212",
+      "level": "N3"
+    },
+    {
+      "key": "こべつかいけい|個別会計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-213",
+      "level": "N2"
+    },
+    {
+      "key": "のりつぎ|乗り継ぎ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-001",
+      "level": "N3"
+    },
+    {
+      "key": "のりつぎびん|乗り継ぎ便",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-002",
+      "level": "N3"
+    },
+    {
+      "key": "のりつぎじかん|乗り継ぎ時間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-003",
+      "level": "N3"
+    },
+    {
+      "key": "のりかえあんない|乗り換え案内",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-004",
+      "level": "N3"
+    },
+    {
+      "key": "せつぞくびん|接続便",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-005",
+      "level": "N2"
+    },
+    {
+      "key": "けいゆびん|経由便",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-006",
+      "level": "N2"
+    },
+    {
+      "key": "とうじょうけん|搭乗券",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-007",
+      "level": "N3"
+    },
+    {
+      "key": "とうじょうぐち|搭乗口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-008",
+      "level": "N3"
+    },
+    {
+      "key": "ほあんけんさ|保安検査",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-009",
+      "level": "N2"
+    },
+    {
+      "key": "てにもつけんさ|手荷物検査",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-010",
+      "level": "N3"
+    },
+    {
+      "key": "てにもつうけとりじょ|手荷物受取所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-011",
+      "level": "N3"
+    },
+    {
+      "key": "じゅたくてにもつ|受託手荷物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-012",
+      "level": "N2"
+    },
+    {
+      "key": "あずけにもつ|預け荷物",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-013",
+      "level": "N3"
+    },
+    {
+      "key": "とうちゃくロビー|到着ロビー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-014",
+      "level": "N3"
+    },
+    {
+      "key": "しゅっぱつロビー|出発ロビー",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-015",
+      "level": "N3"
+    },
+    {
+      "key": "あんないじょ|案内所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-016",
+      "level": "N3"
+    },
+    {
+      "key": "かんこうあんないじょ|観光案内所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-017",
+      "level": "N3"
+    },
+    {
+      "key": "そうごうあんないじょ|総合案内所",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-018",
+      "level": "N2"
+    },
+    {
+      "key": "あんないばん|案内板",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-019",
+      "level": "N3"
+    },
+    {
+      "key": "あんないがかり|案内係",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-020",
+      "level": "N3"
+    },
+    {
+      "key": "あんないカウンター|案内カウンター",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-021",
+      "level": "N3"
+    },
+    {
+      "key": "インフォメーションセンター|インフォメーションセンター",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-022",
+      "level": "N3"
+    },
+    {
+      "key": "めんぜいてん|免税店",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-023",
+      "level": "N3"
+    },
+    {
+      "key": "めんぜいてつづき|免税手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-024",
+      "level": "N3"
+    },
+    {
+      "key": "めんぜいひん|免税品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-025",
+      "level": "N2"
+    },
+    {
+      "key": "めんぜいたいしょう|免税対象",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-026",
+      "level": "N2"
+    },
+    {
+      "key": "めんぜいカウンター|免税カウンター",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-027",
+      "level": "N3"
+    },
+    {
+      "key": "ぜいこみ|税込",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-028",
+      "level": "N3"
+    },
+    {
+      "key": "ぜいぬき|税抜",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-029",
+      "level": "N3"
+    },
+    {
+      "key": "へんあつき|変圧器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-030",
+      "level": "N2"
+    },
+    {
+      "key": "へんかんプラグ|変換プラグ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-031",
+      "level": "N3"
+    },
+    {
+      "key": "へんかんアダプター|変換アダプター",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-032",
+      "level": "N3"
+    },
+    {
+      "key": "でんげんアダプター|電源アダプター",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-033",
+      "level": "N3"
+    },
+    {
+      "key": "でんげんプラグ|電源プラグ",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-034",
+      "level": "N3"
+    },
+    {
+      "key": "じゅうでんき|充電器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-035",
+      "level": "N3"
+    },
+    {
+      "key": "えんちょうコード|延長コード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-036",
+      "level": "N3"
+    },
+    {
+      "key": "じゅうでんケーブル|充電ケーブル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-037",
+      "level": "N3"
+    },
+    {
+      "key": "やすやど|安宿",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-038",
+      "level": "N2"
+    },
+    {
+      "key": "かくやすホテル|格安ホテル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-039",
+      "level": "N3"
+    },
+    {
+      "key": "ビジネスホテル|ビジネスホテル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-040",
+      "level": "N3"
+    },
+    {
+      "key": "ゲストハウス|ゲストハウス",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-041",
+      "level": "N3"
+    },
+    {
+      "key": "カプセルホテル|カプセルホテル",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-042",
+      "level": "N3"
+    },
+    {
+      "key": "すどまり|素泊まり",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-043",
+      "level": "N2"
+    },
+    {
+      "key": "しゅくはくひ|宿泊費",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-044",
+      "level": "N3"
+    },
+    {
+      "key": "しゅくはくしせつ|宿泊施設",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-045",
+      "level": "N2"
+    },
+    {
+      "key": "まんしつ|満室",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-046",
+      "level": "N3"
+    },
+    {
+      "key": "れんぱく|連泊",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-047",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうこくしんさ|入国審査",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-048",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっこくしんさ|出国審査",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-049",
+      "level": "N2"
+    },
+    {
+      "key": "ぜいかんしんこく|税関申告",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-050",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうこくカード|入国カード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-051",
+      "level": "N3"
+    },
+    {
+      "key": "にゅうこくしんさかん|入国審査官",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-052",
+      "level": "N2"
+    },
+    {
+      "key": "ざいりゅうしかく|在留資格",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-053",
+      "level": "N2"
+    },
+    {
+      "key": "ざいりゅうカード|在留カード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-054",
+      "level": "N2"
+    },
+    {
+      "key": "たいざいきかん|滞在期間",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-055",
+      "level": "N2"
+    },
+    {
+      "key": "にゅうこくきょか|入国許可",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-056",
+      "level": "N2"
+    },
+    {
+      "key": "さいにゅうこく|再入国",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-057",
+      "level": "N2"
+    },
+    {
+      "key": "しゅっこくカード|出国カード",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-058",
+      "level": "N3"
+    },
+    {
+      "key": "けしょうひん|化粧品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-059",
+      "level": "N3"
+    },
+    {
+      "key": "びようえき|美容液",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-060",
+      "level": "N3"
+    },
+    {
+      "key": "せんがんりょう|洗顔料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-061",
+      "level": "N3"
+    },
+    {
+      "key": "クレンジング|クレンジング",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-062",
+      "level": "N3"
+    },
+    {
+      "key": "しきょうひん|試供品",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-063",
+      "level": "N2"
+    },
+    {
+      "key": "びんかんはだ|敏感肌",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-064",
+      "level": "N2"
+    },
+    {
+      "key": "ほしつ|保湿",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-065",
+      "level": "N2"
+    },
+    {
+      "key": "リップクリーム|リップクリーム",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-066",
+      "level": "N3"
+    },
+    {
+      "key": "ていねんたいしょく|定年退職",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-067",
+      "level": "N2"
+    },
+    {
+      "key": "たいしょくきん|退職金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-068",
+      "level": "N2"
+    },
+    {
+      "key": "さいこよう|再雇用",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-069",
+      "level": "N2"
+    },
+    {
+      "key": "けいぞくこよう|継続雇用",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-070",
+      "level": "N2"
+    },
+    {
+      "key": "ていねんえんちょう|定年延長",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-071",
+      "level": "N2"
+    },
+    {
+      "key": "そうきたいしょく|早期退職",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-072",
+      "level": "N2"
+    },
+    {
+      "key": "たいしょくとどけ|退職届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-073",
+      "level": "N2"
+    },
+    {
+      "key": "たいしょくねがい|退職願",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-074",
+      "level": "N2"
+    },
+    {
+      "key": "たいしょくしょうめいしょ|退職証明書",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-075",
+      "level": "N2"
+    },
+    {
+      "key": "ねんきんじゅきゅう|年金受給",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-076",
+      "level": "N2"
+    },
+    {
+      "key": "たいしょくてあて|退職手当",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-077",
+      "level": "N2"
+    },
+    {
+      "key": "アンペア|アンペア",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1020700",
+      "level": "N3"
+    },
+    {
+      "key": "イマジネーション|イマジネーション",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1021710",
+      "level": "N3"
+    },
+    {
+      "key": "インフラストラクチャー|インフラストラクチャー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1024380",
+      "level": "N2"
+    },
+    {
+      "key": "インボイス|インボイス",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1024730",
+      "level": "N2"
+    },
+    {
+      "key": "ウィークポイント|ウィークポイント",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1025310",
+      "level": "N3"
+    },
+    {
+      "key": "ウインドサーフィン|ウインドサーフィン",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1025600",
+      "level": "N3"
+    },
+    {
+      "key": "ウインドブレーカー|ウインドブレーカー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1025620",
+      "level": "N3"
+    },
+    {
+      "key": "ウェルダン|ウェルダン",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1025860",
+      "level": "N3"
+    },
+    {
+      "key": "ウェディングケーキ|ウェディングケーキ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1026220",
+      "level": "N3"
+    },
+    {
+      "key": "ワッシャー|ワッシャー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1026620",
+      "level": "N2"
+    },
+    {
+      "key": "ウレタンフォーム|ウレタンフォーム",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1026900",
+      "level": "N2"
+    },
+    {
+      "key": "エゴイズム|エゴイズム",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1028450",
+      "level": "N2"
+    },
+    {
+      "key": "エルニーニョ|エルニーニョ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1030250",
+      "level": "N2"
+    },
+    {
+      "key": "エンターテイナー|エンターテイナー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1031050",
+      "level": "N3"
+    },
+    {
+      "key": "キャタピラ|キャタピラ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1041400",
+      "level": "N2"
+    },
+    {
+      "key": "キューピッド|キューピッド",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1042390",
+      "level": "N3"
+    },
+    {
+      "key": "ティーンエイジャー|ティーンエイジャー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1079050",
+      "level": "N3"
+    },
+    {
+      "key": "ニス|ニス",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1091150",
+      "level": "N2"
+    },
+    {
+      "key": "バードウォッチング|バードウォッチング",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1097250",
+      "level": "N3"
+    },
+    {
+      "key": "ブラックマーケット|ブラックマーケット",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1113940",
+      "level": "N2"
+    },
+    {
+      "key": "ブルドーザー|ブルドーザー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1114580",
+      "level": "N3"
+    },
+    {
+      "key": "ホログラム|ホログラム",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1122960",
+      "level": "N2"
+    },
+    {
+      "key": "マウンティング|マウンティング",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1127170",
+      "level": "N2"
+    },
+    {
+      "key": "マトリックス|マトリックス",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1128610",
+      "level": "N2"
+    },
+    {
+      "key": "サクサク|サクサク",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1005130",
+      "level": "N3"
+    },
+    {
+      "key": "ださい|ダサい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1007390",
+      "level": "N3"
+    },
+    {
+      "key": "ちょいちょい|ちょいちょい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1007780",
+      "level": "N3"
+    },
+    {
+      "key": "ちょこちょこ|ちょこちょこ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1007800",
+      "level": "N3"
+    },
+    {
+      "key": "クラスター|クラスター",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1044090",
+      "level": "N2"
+    },
+    {
+      "key": "まじ|まじ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1127680",
+      "level": "N3"
+    },
+    {
+      "key": "レイヤー|レイヤー",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1144650",
+      "level": "N3"
+    },
+    {
+      "key": "しょっぱい|しょっぱい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1178620",
+      "level": "N3"
+    },
+    {
+      "key": "めちゃ|めちゃ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1808040",
+      "level": "N3"
+    },
+    {
+      "key": "うざい|うざい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-1949750",
+      "level": "N3"
+    },
+    {
+      "key": "ほんま|ほんま",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2001000",
+      "level": "N3"
+    },
+    {
+      "key": "やらかす|やらかす",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2009980",
+      "level": "N3"
+    },
+    {
+      "key": "きもい|キモい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2013005",
+      "level": "N3"
+    },
+    {
+      "key": "えぐい|えぐい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2018050",
+      "level": "N2"
+    },
+    {
+      "key": "ばぐる|バグる",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2020160",
+      "level": "N3"
+    },
+    {
+      "key": "えろい|エロい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2025570",
+      "level": "N3"
+    },
+    {
+      "key": "みする|ミスる",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2025670",
+      "level": "N3"
+    },
+    {
+      "key": "ネタバレ|ネタバレ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2026170",
+      "level": "N3"
+    },
+    {
+      "key": "ちょこっと|ちょこっと",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2070600",
+      "level": "N3"
+    },
+    {
+      "key": "めんどい|めんどい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2078360",
+      "level": "N3"
+    },
+    {
+      "key": "びびる|ビビる",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2096500",
+      "level": "N3"
+    },
+    {
+      "key": "ちょい|ちょい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2108470",
+      "level": "N3"
+    },
+    {
+      "key": "がっつり|がっつり",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2117660",
+      "level": "N3"
+    },
+    {
+      "key": "むずい|むずい",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2120130",
+      "level": "N3"
+    },
+    {
+      "key": "めっちゃ|めっちゃ",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2183440",
+      "level": "N3"
+    },
+    {
+      "key": "バンバン|バンバン",
+      "source": "fixup",
+      "id": "reviewed-common-20261017-2522070",
+      "level": "N3"
+    }
+  ],
+  "levelCorrections": [
+    {
+      "key": "あめ|飴",
+      "runtimeBefore": "N4",
+      "canonical": "N5",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "そば|蕎麦",
+      "runtimeBefore": "N4",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ちゃわん|茶碗",
+      "runtimeBefore": "N3",
+      "canonical": "N5",
+      "basis": "manual-secondary-exact"
+    },
+    {
+      "key": "けんか|喧嘩",
+      "runtimeBefore": "N3",
+      "canonical": "N4",
+      "basis": "manual-secondary-exact"
+    },
+    {
+      "key": "ひげ|髭",
+      "runtimeBefore": "N1",
+      "canonical": "N4",
+      "basis": "manual-secondary-exact"
+    },
+    {
+      "key": "おい|甥",
+      "runtimeBefore": "N3",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ぜいたく|贅沢",
+      "runtimeBefore": "N2",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "つぐ|注ぐ",
+      "runtimeBefore": "N2",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "なでる|撫でる",
+      "runtimeBefore": "N3",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "はやり|流行り",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "existing-direct-exact-row"
+    },
+    {
+      "key": "つく|点く",
+      "runtimeBefore": "N3",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ほこり|埃",
+      "runtimeBefore": "N2",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ほほえむ|微笑む",
+      "runtimeBefore": "N1",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "わびる|詫びる",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "しま|縞",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "めい|姪",
+      "runtimeBefore": "N3",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "いくぶん|幾分",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ごく|極",
+      "runtimeBefore": "N2",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "つける|点ける",
+      "runtimeBefore": "N3",
+      "canonical": "N2",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ばくだい|莫大",
+      "runtimeBefore": "N2",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "あきれる|呆れる",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "manual-secondary-exact"
+    },
+    {
+      "key": "いためる|炒める",
+      "runtimeBefore": "N3",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "おけ|桶",
+      "runtimeBefore": "N1",
+      "canonical": "N3",
+      "basis": "model+frequency+world-distribution"
+    },
+    {
+      "key": "かなう|叶う",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "かなえる|叶える",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "すくう|掬う",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ぎゃくせつ|逆説",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "model+frequency+world-distribution"
+    },
+    {
+      "key": "おのずから|自ずから",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "わび|詫び",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ちり|塵",
+      "runtimeBefore": "N1",
+      "canonical": "N3",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "ちょう|蝶",
+      "runtimeBefore": "N2",
+      "canonical": "N1",
+      "basis": "waller-lineage-exact"
+    },
+    {
+      "key": "つきそう|付き添う",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "model+frequency+world-distribution"
+    },
+    {
+      "key": "みずくさい|水臭い",
+      "runtimeBefore": "N1",
+      "canonical": "N2",
+      "basis": "model+frequency+world-distribution"
+    },
+    {
+      "key": "かひつ|加筆",
+      "runtimeBefore": "N1",
+      "canonical": "N3",
+      "basis": "model+frequency+world-distribution"
+    }
+  ],
+  "overlayKeys": 1142,
+  "policy": "Existing strongest evidence retained; alternatives recorded; new supplements remain provisional grade D; no N1 estimates."
+}
