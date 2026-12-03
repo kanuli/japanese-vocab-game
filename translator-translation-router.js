@@ -25,6 +25,30 @@ function compactReason(err){
   return code||msg.slice(0,120)||'Gemini unavailable';
 }
 
+// Diagnostic categories only: never expose tokens, user text or raw server bodies.
+function plamoFailureReason(err){
+  const message=String(err?.message||'');
+  const http=message.match(/PLaMo HTTP\s+(\d{3})/i);
+  if(/Sign in to Supabase/i.test(message))return '需要登入 Supabase';
+  if(http){
+    const code=Number(http[1]);
+    if(code===401)return 'HTTP 401：登入驗證失效，請重新登入';
+    if(code===403)return 'HTTP 403：存取遭拒';
+    if(code===404)return 'HTTP 404：NAS API 路由不存在';
+    if(code===429)return 'HTTP 429：請求過多';
+    if([500,502,503,504].includes(code))return 'HTTP '+code+'：伺服器／模型上游暫時不可用';
+    return 'HTTP '+code;
+  }
+  if(err?.name==='AbortError')return '請求逾時（90 秒）';
+  if(/Failed to fetch|NetworkError|Load failed/i.test(message))
+    return '瀏覽器無法連接 PLaMo API（網絡／TLS／CORS）';
+  if(/endpoint.*not configured|endpoint unavailable/i.test(message))
+    return 'PLaMo API 設定／路由不可用';
+  if(/Empty PLaMo translation|Incomplete PLaMo bilingual/i.test(message))
+    return '翻譯回應不完整';
+  return '其他翻譯錯誤';
+}
+
 function startChromeTranslator(target){
   if(!('Translator' in self))return Promise.resolve(null);
   const targetLanguage=chromeTarget(target),key='ja>'+targetLanguage;
@@ -117,13 +141,13 @@ async function translateBilingual(text){
       return{zh:zh.trim(),en:en.trim(),provider:'plamo'};
     }catch(err){
       plamoError=err;
-      console.warn('PLaMo unavailable; falling back to MyMemory.',err?.message||err);
+      console.warn('PLaMo unavailable; falling back to MyMemory.',plamoFailureReason(err));
     }
   }
   let myMemoryError=null;
   try{
     const result=await myMemoryTranslateBilingual(text);
-    if(plamoError)result.plamoFallback=true;
+    if(plamoError){result.plamoFallback=true;result.plamoFailureReason=plamoFailureReason(plamoError);}
     return result;
   }catch(err){
     myMemoryError=err;
@@ -133,7 +157,7 @@ async function translateBilingual(text){
   try{
     const result=await edgeTranslateBilingual(text);
     result.myMemoryFallback=true;
-    if(plamoError)result.plamoFallback=true;
+    if(plamoError){result.plamoFallback=true;result.plamoFailureReason=plamoFailureReason(plamoError);}
     return result;
   }catch(err){
     geminiError=err;
@@ -145,7 +169,7 @@ async function translateBilingual(text){
     startChromeTranslator('zh-TW'),startChromeTranslator('en'));
   result.myMemoryFallback=true;
   result.geminiFallbackReason=compactReason(geminiError);
-  if(plamoError)result.plamoFallback=true;
+  if(plamoError){result.plamoFallback=true;result.plamoFailureReason=plamoFailureReason(plamoError);}
   return result;
 }
 
@@ -180,7 +204,8 @@ async function translate(){
     const autoSave=$('#historyAutoSave');
     if(autoSave?.checked)$('#saveHistory')?.click();
     const fallback=result.geminiFallbackReason?`；Gemini 備援原因：${result.geminiFallbackReason}`:'';
-    const plamoFallback=result.plamoFallback?'；PLaMo 不可用，已自動備援':'';
+    const plamoFallback=result.plamoFallback?
+      '；PLaMo 備援原因：'+(result.plamoFailureReason||'不明原因'):'';
     const myMemoryFallback=result.myMemoryFallback?'；MyMemory 不可用，已自動備援':'';
     setStatus(`✅ 翻譯完成（${providerLabel(result.provider)}，繁中 + English 同一引擎${plamoFallback}${myMemoryFallback}${fallback}）。${autoSave?.checked?'已自動保存紀錄。':''}`,'ok');
   }catch(err){
