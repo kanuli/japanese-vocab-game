@@ -1,6 +1,6 @@
 {
   "version": "20261003-common-dictionary-entryid-v1",
-  "generated": "2026-12-03T06:52:01.800466+00:00",
+  "generated": "2026-12-03T07:13:07.736589+00:00",
   "status": "review_required",
   "scope": "Tomoshi/JMdict entries marked common, compared to complete runtime teacher audit at JMdict entry-ID level",
   "policy": {
@@ -10,23 +10,23 @@
     "meaning": "Traditional Chinese meaning must resolve through Tomoshi zh-TW for the same JMdict entry ID."
   },
   "counts": {
-    "runtimeRows": 32637,
+    "runtimeRows": 33137,
     "dictionaryEntries": 217506,
     "commonDictionaryEntries": 30162,
-    "coveredCommonEntryIds": 29992,
-    "missingCommonEntryIdsRaw": 170,
-    "reviewableMissingCommonEntries": 170,
+    "coveredCommonEntryIds": 30040,
+    "missingCommonEntryIdsRaw": 122,
+    "reviewableMissingCommonEntries": 122,
     "missingWithoutUsableZhTw": 0,
     "missingRejectedByJapaneseShape": 0,
     "P1": 0,
     "P2": 1,
-    "P3": 169
+    "P3": 121
   },
   "runtimeResolution": {
-    "runtimeRows": 32637,
-    "exactResolvedRows": 31660,
-    "ambiguousRowsConservativelyCovered": 773,
-    "unresolvedRuntimeRows": 204
+    "runtimeRows": 33137,
+    "exactResolvedRows": 32163,
+    "ambiguousRowsConservativelyCovered": 780,
+    "unresolvedRuntimeRows": 194
   },
   "candidates": [
     {
@@ -472,19 +472,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1020700",
-      "reading": "アンペア",
-      "display": "アンペア",
-      "meaning": "安培",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30020,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1020720",
       "reading": "アンモナイト",
       "display": "アンモナイト",
@@ -563,19 +550,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1021710",
-      "reading": "イマジネーション",
-      "display": "イマジネーション",
-      "meaning": "想像；想像力；推測",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30027,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1022570",
       "reading": "インスティテューション",
       "display": "インスティテューション",
@@ -602,32 +576,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1024380",
-      "reading": "インフラストラクチャー",
-      "display": "インフラストラクチャー",
-      "meaning": "基礎建設；基礎結構",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30030,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1024730",
-      "reading": "インボイス",
-      "display": "インボイス",
-      "meaning": "發票；稅務發票；適格發票",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30031,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1025250",
       "reading": "ウィ",
       "display": "ウィ",
@@ -636,19 +584,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30032,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1025310",
-      "reading": "ウィークポイント",
-      "display": "ウィークポイント",
-      "meaning": "弱點；薄弱環節",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30033,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -706,32 +641,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1025600",
-      "reading": "ウインドサーフィン",
-      "display": "ウインドサーフィン",
-      "meaning": "風帆衝浪",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30038,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1025620",
-      "reading": "ウインドブレーカー",
-      "display": "ウインドブレーカー",
-      "meaning": "防風夾克；風衣",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30039,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1025700",
       "reading": "ウェーバー",
       "display": "ウェーバー",
@@ -740,32 +649,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30040,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1025860",
-      "reading": "ウェルダン",
-      "display": "ウェルダン",
-      "meaning": "（肉類烹調）全熟",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30041,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1026220",
-      "reading": "ウェディングケーキ",
-      "display": "ウェディングケーキ",
-      "meaning": "婚禮蛋糕；結婚蛋糕",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30042,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -823,19 +706,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1026620",
-      "reading": "ワッシャー",
-      "display": "ワッシャー",
-      "meaning": "墊圈；洗衣機",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30047,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1026790",
       "reading": "ウムラウト",
       "display": "ウムラウト",
@@ -844,19 +714,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30048,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1026900",
-      "reading": "ウレタンフォーム",
-      "display": "ウレタンフォーム",
-      "meaning": "聚氨酯泡棉；泡棉聚氨酯",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30049,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -992,19 +849,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1028450",
-      "reading": "エゴイズム",
-      "display": "エゴイズム",
-      "meaning": "利己主義；自我中心主義",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30060,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1028620",
       "reading": "エスキモー",
       "display": "エスキモー",
@@ -1135,19 +979,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1030250",
-      "reading": "エルニーニョ",
-      "display": "エルニーニョ",
-      "meaning": "聖嬰現象（厄爾尼諾）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30071,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1030260",
       "reading": "エルビウム",
       "display": "エルビウム",
@@ -1182,19 +1013,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30074,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1031050",
-      "reading": "エンターテイナー",
-      "display": "エンターテイナー",
-      "meaning": "藝人；演藝人員；娛樂工作者",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30075,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1325,32 +1143,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30085,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1041400",
-      "reading": "キャタピラ",
-      "display": "キャタピラ",
-      "meaning": "履帶；連續履帶",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30086,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1042390",
-      "reading": "キューピッド",
-      "display": "キューピッド",
-      "meaning": "丘比特（羅馬神話中的愛神）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30087,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1499,19 +1291,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1079050",
-      "reading": "ティーンエイジャー",
-      "display": "ティーンエイジャー",
-      "meaning": "十幾歲的青少年；青少年",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30100,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1087400",
       "reading": "トロイカ",
       "display": "トロイカ",
@@ -1538,19 +1317,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1091150",
-      "reading": "ニス",
-      "display": "ニス",
-      "meaning": "清漆；凡立水",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30103,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1094410",
       "reading": "ヘラクレス",
       "display": "ヘラクレス",
@@ -1559,19 +1325,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30104,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1097250",
-      "reading": "バードウォッチング",
-      "display": "バードウォッチング",
-      "meaning": "賞鳥；賞鳥活動",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30105,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1616,32 +1369,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1113940",
-      "reading": "ブラックマーケット",
-      "display": "ブラックマーケット",
-      "meaning": "黑市",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30109,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1114580",
-      "reading": "ブルドーザー",
-      "display": "ブルドーザー",
-      "meaning": "推土機",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30110,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1119440",
       "reading": "ベガ",
       "display": "ベガ",
@@ -1663,19 +1390,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30112,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1122960",
-      "reading": "ホログラム",
-      "display": "ホログラム",
-      "meaning": "全像圖；全像照片",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30113,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1715,32 +1429,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30116,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1127170",
-      "reading": "マウンティング",
-      "display": "マウンティング",
-      "meaning": "騎乘（動物行為）；展現優越感；彰顯支配地位",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30117,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1128610",
-      "reading": "マトリックス",
-      "display": "マトリックス",
-      "meaning": "矩陣",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30118,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1889,188 +1577,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1005130",
-      "reading": "サクサク",
-      "display": "サクサク",
-      "meaning": "脆；酥脆；鬆脆（擬聲擬態語；口語）；嘎吱嘎吱聲（踩在雪地、霜地、沙地等發出的聲音）（擬聲擬態語；口語）；利落地；高效地；迅速地；順利地進行（擬聲擬態語；口語）",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30132,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1007390",
-      "reading": "ダサい",
-      "display": "ダサい",
-      "meaning": "不酷；土氣；不時髦；沒氣質；俗氣；沒品位；醜陋；老土；可笑（的行為）；令人失望（口語）",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30134,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1007780",
-      "reading": "ちょいちょい",
-      "display": "ちょいちょい",
-      "meaning": "經常；頻繁；時常；偶爾；（擬態語，口語）輕輕地；輕巧地；（擬態語，口語）容易地；簡單地；毫不費力地",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30135,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1007800",
-      "reading": "ちょこちょこ",
-      "display": "ちょこちょこ",
-      "meaning": "（擬聲擬態語；口語）蹣跚而行；邁著小碎步快速行走；（擬聲擬態語；口語）坐立不安地；不停地活動；（擬聲擬態語；口語）快速而輕鬆地；容易地",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30136,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1044090",
-      "reading": "クラスター",
-      "display": "クラスター",
-      "meaning": "群；簇；團；聚集體；（化學、物理）團簇；原子簇；（電腦）簇（磁碟空間分配單位）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30139,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1127680",
-      "reading": "まじ",
-      "display": "まじ",
-      "meaning": "（口語，略）嚴肅的；認真的；不開玩笑的",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30140,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1144650",
-      "reading": "レイヤー",
-      "display": "レイヤー",
-      "meaning": "層；層級",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30141,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1178620",
-      "reading": "しょっぱい",
-      "display": "塩っぱい",
-      "meaning": "鹹的；有鹹味的；精打細算的；小氣的；吝嗇的；皺眉的；做鬼臉的；愁眉苦臉的",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30142,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1808040",
-      "reading": "めちゃ",
-      "display": "目茶",
-      "meaning": "非常；極其；很（口語，多寫假名）；荒唐；荒誕；荒謬（口語，多寫假名）；過度；極端；過分（口語，多寫假名）",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30143,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1949750",
-      "reading": "ウザイ",
-      "display": "ウザイ",
-      "meaning": "令人厭煩的；吵鬧的（口語）",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30144,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2001000",
-      "reading": "ほんま",
-      "display": "本真",
-      "meaning": "（口語，通常以假名書寫）真實；現實",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30145,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2009980",
-      "reading": "やらかす",
-      "display": "遣らかす",
-      "meaning": "做出（負面的事）；犯（錯誤）；搞砸；吃掉；喝掉",
-      "pos": "other",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30146,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2013005",
-      "reading": "キモイ",
-      "display": "キモイ",
-      "meaning": "噁心的；令人厭惡的；令人作嘔的",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30147,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2018050",
-      "reading": "えぐい",
-      "display": "刳い",
-      "meaning": "味道刺激的；辛辣的；澀的；言詞尖刻的；犀利的；刻薄的；令人厭惡的；粗俗的；令人不適的；殘暴的",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30148,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "2020160",
       "reading": "バグる",
       "display": "バグる",
@@ -2079,19 +1585,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30149,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2025570",
-      "reading": "エロい",
-      "display": "エロい",
-      "meaning": "（口語）色情的；性感的；挑逗的；下流的；官能的",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30150,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -2110,110 +1603,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "2026170",
-      "reading": "ネタバレ",
-      "display": "ネタバレ",
-      "meaning": "劇透；洩漏故事重要情節；破壞故事的驚喜",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30152,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2070600",
-      "reading": "ちょこっと",
-      "display": "ちょこっと",
-      "meaning": "一點點；少許；稍微",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30153,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2078360",
-      "reading": "めんどい",
-      "display": "面倒い",
-      "meaning": "麻煩的；煩人的；討厭的（口語，多用假名書寫）",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30154,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2096500",
-      "reading": "ビビる",
-      "display": "ビビる",
-      "meaning": "（俚語）感到緊張；感到害怕；感到不自在；失去勇氣；臨陣退縮；緊張不安；（口語）感到驚嚇；感到驚訝；感到震驚；感到恐懼；受到驚嚇；（古語；俚語）害羞；靦腆",
-      "pos": "other",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30155,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2108470",
-      "reading": "ちょい",
-      "display": "ちょい",
-      "meaning": "一點；有點；略微；稍等；片刻；一會兒；有些；相當；頗；挺；很",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30156,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2117660",
-      "reading": "がっつり",
-      "display": "がっつり",
-      "meaning": "大量地；充分地；豐富地；恰當地；充足地；完全地",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30157,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2120130",
-      "reading": "むずい",
-      "display": "むずい",
-      "meaning": "困難；難",
-      "pos": "adj",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30158,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2183440",
-      "reading": "めっちゃ",
-      "display": "滅茶",
-      "meaning": "非常；很；極其；超（口語，多寫假名）",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30160,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "2231140",
       "reading": "でこ",
       "display": "凸",
@@ -2222,19 +1611,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30161,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2522070",
-      "reading": "バンバン",
-      "display": "バンバン",
-      "meaning": "砰砰地（擬聲語、口語）（如連續的敲擊聲或槍聲）；飛快地；猛烈地；勁頭十足地（口語）",
-      "pos": "adv",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30162,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
