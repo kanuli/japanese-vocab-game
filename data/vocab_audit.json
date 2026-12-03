@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-17T03:54:47.426818+00:00",
+  "generated": "2026-12-03T08:42:30.930964+00:00",
   "policy": {
     "meaning": "Tomoshi Traditional-Chinese definitions joined by JMdict entry_id; core resolved by exact written form + reading; no homophone fallback",
     "level": "JLPT Waller/Tomoshi JLPT > embedded entry level > core deck/exact frequency fallback",
@@ -10,45 +10,46 @@
     "runtimeJlptLevel": "Every additive runtime exact key is reconciled by v5. OpenJLPT, Waller/Tanos and unprovenanced Tomoshi JLPT labels are one legacy lineage, not independent votes. Unsupported estimated N1 is forbidden."
   },
   "counts": {
-    "core": 10518,
+    "core": 10531,
     "advanced": 22000,
-    "runtimeUnique": 33244,
-    "tomoshiZhRowsTotal": 217261,
-    "tomoshiZhUsable": 217241,
-    "tomoshiJlptRows": 7747,
-    "sameMeaningVariantGroups": 1213,
-    "sameMeaningVariantLevelConflicts": 192,
+    "runtimeUnique": 32531,
+    "tomoshiZhRowsTotal": 217506,
+    "tomoshiZhUsable": 217502,
+    "tomoshiJlptRows": 7777,
+    "sameMeaningVariantGroups": 1216,
+    "sameMeaningVariantLevelConflicts": 188,
     "advancedMultiEntryExactKeys": 18,
     "coreMeaningFallbackAfterRefinement": 0,
     "coreSecondaryCrosschecksApplied": 55,
-    "coreSemanticResolvedPairs": 123,
-    "coreNormalizedFormReadingRecoveredPairs": 180,
-    "orthographicVariantLevelDifferencesForReview": 68,
+    "coreSemanticResolvedPairs": 122,
+    "coreNormalizedFormReadingRecoveredPairs": 181,
+    "orthographicVariantLevelDifferencesForReview": 64,
     "stage1AdvancedAddedVs12500": 9500,
-    "stage1SafeCandidatePool": 22262,
+    "stage1SafeCandidatePool": 22261,
     "stage1ConflictingExactKeysSkipped": 8,
     "stage2StratifiedReviewQueue": 36,
     "jlptCountsCoreAdvanced": {
-      "N5": 2752,
-      "N4": 2575,
-      "N3": 11108,
-      "N2": 11647,
-      "N1": 5162
+      "N1": 5172,
+      "N2": 11229,
+      "N3": 10822,
+      "N4": 2565,
+      "N5": 2743
     }
   },
   "coreAudit": {
-    "total": 10518,
-    "exactEntryResolved": 10508,
+    "total": 10531,
+    "exactEntryResolved": 10519,
     "ambiguousPairs": 320,
-    "unresolvedPairs": 10,
-    "tomoshiMeaningsApplied": 10502,
+    "unresolvedPairs": 12,
+    "tomoshiMeaningsApplied": 10519,
     "originalMeaningFallback": 0,
-    "meaningChanged": 10211,
-    "levelChanged": 2845,
-    "semanticResolvedPairs": 123,
+    "meaningChanged": 10227,
+    "levelChanged": 2853,
+    "semanticResolvedPairs": 122,
     "manualSecondaryCrosscheckApplied": 55,
-    "semanticCandidatesReviewed": 130,
-    "normalizedFormReadingRecoveredPairs": 180
+    "semanticCandidatesReviewed": 131,
+    "normalizedFormReadingRecoveredPairs": 181,
+    "multiEntryMeaningsApplied": 1
   },
   "coreAmbiguousSamples": [
     {
@@ -274,7 +275,7 @@
         "1578150",
         "1582920"
       ],
-      "selected": "1578150"
+      "selected": null
     },
     {
       "key": "これ|これ",
@@ -561,14 +562,17 @@
   "coreUnresolvedSamples": [],
   "advancedMeaningSources": {
     "baseline-audited-tomoshi": 12500,
-    "tomoshi-entry-id-full-corpus": 9500
+    "tomoshi-entry-id-full-corpus": 9498,
+    "retained-published-tomoshi-jmdict": 2
   },
   "advancedLevelSources": {
-    "jlpt-waller": 2433,
+    "jlpt-waller": 2430,
+    "tomoshi-crosscheck": 21,
     "curated-exact": 8,
-    "exact-frequency-estimate": 10059,
+    "exact-frequency-estimate": 10048,
     "tomoshi-waller": 296,
-    "tomoshi-priority-frequency-estimate": 9204
+    "tomoshi-priority-frequency-estimate": 9195,
+    "teacher-v4-calibrated-estimate": 2
   },
   "advancedMultiEntrySamples": [
     {
@@ -731,7 +735,7 @@
   "variantGroups": [
     {
       "reading": "うやむや",
-      "meaning": "含糊其辭；模糊不清；不明確；懸而未決；搖擺不定",
+      "meaning": "（四字成語；通常只寫假名）含糊其辭；模糊不清；不明確；懸而未決；搖擺不定",
       "forms": [
         {
           "display": "うやむや",
@@ -773,7 +777,7 @@
     },
     {
       "reading": "あまり",
-      "meaning": "剩餘；殘餘；剩下的；餘數；盈餘；飯菜剩餘；不很；不太；不怎麼；太；過於；過分",
+      "meaning": "剩餘；殘餘；剩下的；餘數；盈餘；飯菜剩餘；不很；不太；不怎麼（用於否定句）；太；過於；過分",
       "forms": [
         {
           "display": "あまり",
@@ -815,7 +819,7 @@
     },
     {
       "reading": "いろいろ",
-      "meaning": "各種；多種多樣；各式各樣；各種各樣地；以多種方式；形形色色地；各種各樣的事物；林林總總",
+      "meaning": "（多寫假名）各種；多種多樣；各式各樣；（多寫假名）各種各樣地；以多種方式；形形色色地；（多寫假名）各種各樣的事物；林林總總",
       "forms": [
         {
           "display": "いろいろ",
@@ -829,7 +833,7 @@
     },
     {
       "reading": "うるさい",
-      "meaning": "吵鬧；嘈雜；煩人；麻煩；令人厭煩；糾纏不休；挑剔；講究；愛挑剔；愛嘮叨；嚴格要求",
+      "meaning": "吵鬧；嘈雜（常以假名書寫）；煩人；麻煩；令人厭煩；糾纏不休（常以假名書寫）；挑剔；講究；愛挑剔；愛嘮叨；嚴格要求（常以假名書寫）",
       "forms": [
         {
           "display": "うるさい",
@@ -843,7 +847,7 @@
     },
     {
       "reading": "おいしい",
-      "meaning": "美味的；好吃的；可口的；誘人的；吸引人的；有利的；划算的",
+      "meaning": "（多寫假名）美味的；好吃的；可口的；（多寫假名）誘人的；吸引人的；有利的；划算的",
       "forms": [
         {
           "display": "おいしい",
@@ -885,7 +889,7 @@
     },
     {
       "reading": "おっしゃる",
-      "meaning": "說；講；告訴；被稱為；名叫",
+      "meaning": "（尊敬語，多寫假名）說；講；告訴；被稱為；名叫",
       "forms": [
         {
           "display": "おっしゃる",
@@ -927,7 +931,7 @@
     },
     {
       "reading": "おなか",
-      "meaning": "腹部；肚子；胃",
+      "meaning": "腹部；肚子；胃（禮貌語）",
       "forms": [
         {
           "display": "おなか",
@@ -955,7 +959,7 @@
     },
     {
       "reading": "かばん",
-      "meaning": "包；手提包；公文包；籃子",
+      "meaning": "包；手提包；公事包；籃子",
       "forms": [
         {
           "display": "かばん",
@@ -983,7 +987,7 @@
     },
     {
       "reading": "きれい",
-      "meaning": "漂亮；可愛；美麗；秀麗；乾淨；清潔；純淨；整潔；整齊；徹底；完全",
+      "meaning": "漂亮；可愛；美麗；秀麗；（多寫假名）乾淨；清潔；純淨；整潔；整齊；（多寫假名）徹底；完全",
       "forms": [
         {
           "display": "きれい",
@@ -997,7 +1001,7 @@
     },
     {
       "reading": "くださる",
-      "meaning": "給予；賜予；賞賜；好心地為某人做；幫忙；惠助",
+      "meaning": "（敬語，多寫假名）給予；賜予；賞賜；（敬語，多寫假名）為我方做……；惠予；賞光",
       "forms": [
         {
           "display": "くださる",
@@ -1123,7 +1127,7 @@
     },
     {
       "reading": "ただ",
-      "meaning": "普通；常見；平常；免費；無償；未受影響；原樣；安全",
+      "meaning": "普通；常見；平常；免費；無償（僅用「只」）；未受影響；原樣；安全",
       "forms": [
         {
           "display": "ただ",
@@ -1141,17 +1145,17 @@
       "forms": [
         {
           "display": "ただ今",
-          "level": "N5"
+          "level": "N4"
         },
         {
           "display": "只今",
-          "level": "N1"
+          "level": "N4"
         }
       ]
     },
     {
       "reading": "タバコ",
-      "meaning": "菸草；香菸；雪茄；菸草植物",
+      "meaning": "菸草；香菸；雪茄；菸草（植物）",
       "forms": [
         {
           "display": "タバコ",
@@ -1249,7 +1253,7 @@
     },
     {
       "reading": "なぜ",
-      "meaning": "為什麼；怎樣；何以",
+      "meaning": "為什麼；怎麼會；何以；什麼原因",
       "forms": [
         {
           "display": "なぜ",
@@ -1263,7 +1267,7 @@
     },
     {
       "reading": "など",
-      "meaning": "等等；及其他；之類的；或是什麼的；或者說；之類；之流",
+      "meaning": "等等；及其他；之類的（多寫作假名）；……什麼的；或者什麼的（用於含糊引述或提議）（多寫作假名）；之類；之流（貶低前述詞語）（多寫作假名）",
       "forms": [
         {
           "display": "など",
@@ -1305,7 +1309,7 @@
     },
     {
       "reading": "ふるさと",
-      "meaning": "故鄉；家鄉；出生地；原籍；遺蹟；歷史遺留；古蹟",
+      "meaning": "故鄉；家鄉；出生地；原籍；（古語）遺跡；古蹟",
       "forms": [
         {
           "display": "ふるさと",
@@ -1319,7 +1323,7 @@
     },
     {
       "reading": "ページ",
-      "meaning": "頁；頁碼；第…頁",
+      "meaning": "頁；頁面；第…頁",
       "forms": [
         {
           "display": "ページ",
@@ -1333,7 +1337,7 @@
     },
     {
       "reading": "まず",
-      "meaning": "首先；第一；首要地；大概；很可能；幾乎肯定；實際上；尚可；總體上；大體上",
+      "meaning": "（多寫假名）首先；第一；首要地；（多寫假名）大概；很可能；幾乎肯定；差不多；（多寫假名）尚可；總體上；大體上",
       "forms": [
         {
           "display": "まず",
@@ -1361,7 +1365,7 @@
     },
     {
       "reading": "まだ",
-      "meaning": "仍然；還是；仍舊；還沒有；尚未；更加；更為",
+      "meaning": "仍然；還；才；僅僅；還沒有；尚未；更加；更為",
       "forms": [
         {
           "display": "まだ",
@@ -1445,7 +1449,7 @@
     },
     {
       "reading": "あう",
-      "meaning": "相遇；碰面；見面；遭遇；經歷不幸",
+      "meaning": "相遇；碰面；見面；遭遇；經歷不幸（多寫作假名）",
       "forms": [
         {
           "display": "会う",
@@ -1459,7 +1463,7 @@
     },
     {
       "reading": "あく",
-      "meaning": "開啟；開啟（如門等）；開張；開業（如商店等）；空著；閒置",
+      "meaning": "開；打開（如門等）；開張；開業（如商店等）；空著；閒置",
       "forms": [
         {
           "display": "開く",
@@ -1473,7 +1477,7 @@
     },
     {
       "reading": "あける",
-      "meaning": "開啟（門等）；拆開（包裹等）；解鎖；開門營業；開業；清空；騰出；留出空間",
+      "meaning": "打開（門等）；拆開（包裹等）；解鎖；開門營業；開業；清空；騰出；留出空間",
       "forms": [
         {
           "display": "開ける",
@@ -1487,7 +1491,7 @@
     },
     {
       "reading": "まち",
-      "meaning": "城鎮；街區；鄰近地區；市中心；主幹街道；街道；道路",
+      "meaning": "城鎮；街區；鄰近地區；市中心；主要街道；街道；道路",
       "forms": [
         {
           "display": "街",
@@ -1515,7 +1519,7 @@
     },
     {
       "reading": "いつか",
-      "meaning": "（每月的）5日；5號；五天；5天",
+      "meaning": "（每月的）五日；五號；五天",
       "forms": [
         {
           "display": "五日",
@@ -1585,7 +1589,7 @@
     },
     {
       "reading": "はる",
-      "meaning": "貼上；貼上；粘附；拉伸；展開；繃緊；張開；搭建；形成（如池塘結冰）",
+      "meaning": "黏貼；貼上；黏附；拉伸；展開；繃緊；張開；搭設（帳篷等）；形成（如池塘結冰）",
       "forms": [
         {
           "display": "張る",
@@ -1599,7 +1603,7 @@
     },
     {
       "reading": "あげる",
-      "meaning": "抬起；提高；移到高處；放到（如架子）上；提高（價格、質量、地位等）；漲（工資）",
+      "meaning": "抬起；提高；移到高處；放到（如架子）上；提高（價格、品質、地位等）；漲（工資）",
       "forms": [
         {
           "display": "上げる",
@@ -1613,7 +1617,7 @@
     },
     {
       "reading": "つらい",
-      "meaning": "痛苦的；苦澀的；令人心碎的；（情感上）難以承受的；艱難的；困難的；嚴峻的；殘忍的；嚴酷的；冷酷的",
+      "meaning": "痛苦的；苦澀的；令人心碎的；（情感上）難以承受的；艱難的；困難的；嚴峻的（多指處境）；殘忍的；嚴酷的；冷酷的",
       "forms": [
         {
           "display": "つらい",
@@ -1655,7 +1659,7 @@
     },
     {
       "reading": "さがす",
-      "meaning": "尋找；查詢；搜尋；搜查；翻找；搜尋",
+      "meaning": "尋找；查找；搜索；搜查；翻找；搜尋",
       "forms": [
         {
           "display": "探す",
@@ -1683,7 +1687,7 @@
     },
     {
       "reading": "のぼる",
-      "meaning": "上升；登上；攀登；（自然過程）升起；上升；上京；進京",
+      "meaning": "登上；攀登；上去；（日月等）升起；上升；上京；進京",
       "forms": [
         {
           "display": "登る",
@@ -1729,7 +1733,7 @@
     },
     {
       "reading": "かぶる",
-      "meaning": "戴上；穿上；套在頭上；加冕；被覆蓋；潑灑；進水；承擔；承受；負責；肩負",
+      "meaning": "戴（在頭上）；戴著；從頭上套下；矇住頭；自行加冕；矇上（灰塵、雪等）；被覆蓋；往自己身上澆（水等）；淋；（船）上浪進水；承擔；承受；負責；肩負",
       "forms": [
         {
           "display": "かぶる",
@@ -1757,7 +1761,7 @@
     },
     {
       "reading": "きく",
-      "meaning": "有效；起效；有益；起作用；執行良好；可以；能夠",
+      "meaning": "有效；起效；有益；起作用；運行良好；可以；能夠",
       "forms": [
         {
           "display": "効く",
@@ -1771,7 +1775,7 @@
     },
     {
       "reading": "しまる",
-      "meaning": "關閉；閉合；緊實；結實；被鎖上；鎖定",
+      "meaning": "關閉；閉合；（身體、臉部等）緊實；結實；被鎖上；鎖定",
       "forms": [
         {
           "display": "閉まる",
@@ -1799,7 +1803,7 @@
     },
     {
       "reading": "いかが",
-      "meaning": "怎樣；怎麼；怎麼樣；可疑的；值得懷疑的",
+      "meaning": "怎樣；怎麼；怎麼樣（通常以假名書寫）；可疑的；值得懷疑的（通常以假名書寫）",
       "forms": [
         {
           "display": "いかが",
@@ -1841,7 +1845,7 @@
     },
     {
       "reading": "いつまでも",
-      "meaning": "永遠；永久；無限期地；隨心所欲地；無盡地；長久",
+      "meaning": "永遠；永久；始終；想多久就多久；無限期地；沒完沒了；長久",
       "forms": [
         {
           "display": "いつまでも",
@@ -1897,7 +1901,7 @@
     },
     {
       "reading": "おかげ",
-      "meaning": "神恩；佛恩；祝福；幫助；援助；協助；影響；作用；效果",
+      "meaning": "（多寫假名）神恩；佛恩；庇佑；（多寫假名）幫助；援助；協助；（多寫假名）影響；作用；效果",
       "forms": [
         {
           "display": "おかげ",
@@ -1995,7 +1999,7 @@
     },
     {
       "reading": "これら",
-      "meaning": "這些；這幾個",
+      "meaning": "這些；這幾個（多寫作假名）",
       "forms": [
         {
           "display": "これら",
@@ -2009,7 +2013,7 @@
     },
     {
       "reading": "ごぞんじ",
-      "meaning": "瞭解；知道；熟人；相識的人",
+      "meaning": "了解；知道；熟人；相識的人",
       "forms": [
         {
           "display": "ご存じ",
@@ -2051,7 +2055,7 @@
     },
     {
       "reading": "すごい",
-      "meaning": "可怕的；令人驚恐的；驚人的；了不起的；非常棒的；極好的；數量龐大的；極其廣大的",
+      "meaning": "（多寫假名）可怕的；令人驚恐的；（多寫假名）驚人的；了不起的；非常棒的；極好的；（多寫假名）數量龐大的；極其廣大的",
       "forms": [
         {
           "display": "すごい",
@@ -2178,22 +2182,8 @@
       ]
     },
     {
-      "reading": "ただいま",
-      "meaning": "我回來了；我回來了啊；現在；目前；此刻；剛才；方才；片刻前",
-      "forms": [
-        {
-          "display": "ただ今",
-          "level": "N5"
-        },
-        {
-          "display": "只今",
-          "level": "N1"
-        }
-      ]
-    },
-    {
       "reading": "ふるさと",
-      "meaning": "故鄉；家鄉；出生地；原籍；遺蹟；歷史遺留；古蹟",
+      "meaning": "故鄉；家鄉；出生地；原籍；（古語）遺跡；古蹟",
       "forms": [
         {
           "display": "ふるさと",
@@ -2347,7 +2337,7 @@
     },
     {
       "reading": "ばら",
-      "meaning": "玫瑰",
+      "meaning": "（通常以假名書寫）玫瑰",
       "forms": [
         {
           "display": "ばら",
@@ -2361,7 +2351,7 @@
     },
     {
       "reading": "ぎりぎり",
-      "meaning": "勉強；僅僅；剛好；極限狀態；最後一刻",
+      "meaning": "勉強；僅強；僅僅；剛好；極限狀態；最後一刻（擬態語；多寫假名）",
       "forms": [
         {
           "display": "ぎりぎり",
@@ -2417,7 +2407,7 @@
     },
     {
       "reading": "きのこ",
-      "meaning": "蘑菇；菌類",
+      "meaning": "蘑菇；菇；蕈",
       "forms": [
         {
           "display": "きのこ",
@@ -2431,7 +2421,7 @@
     },
     {
       "reading": "こういう",
-      "meaning": "這樣的；這種；像這樣的",
+      "meaning": "這樣的；這種；像這樣的（多寫假名）",
       "forms": [
         {
           "display": "こういう",
@@ -2459,7 +2449,7 @@
     },
     {
       "reading": "なぜか",
-      "meaning": "不知為何；莫名其妙地；出於某種原因",
+      "meaning": "不知為何；莫名其妙地；出於某種原因（通常以假名書寫）",
       "forms": [
         {
           "display": "なぜか",
@@ -2528,22 +2518,8 @@
       ]
     },
     {
-      "reading": "あり",
-      "meaning": "螞蟻",
-      "forms": [
-        {
-          "display": "蟻[あり]",
-          "level": "N2"
-        },
-        {
-          "display": "蟻",
-          "level": "N1"
-        }
-      ]
-    },
-    {
       "reading": "いろんな",
-      "meaning": "各種各樣的；多種多樣的；形形色色的",
+      "meaning": "各種各樣的；多種多樣的；形形色色的（口語，多寫假名）",
       "forms": [
         {
           "display": "いろんな",
@@ -2613,7 +2589,7 @@
     },
     {
       "reading": "めくる",
-      "meaning": "翻動；翻頁；翻閱（書等）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎",
+      "meaning": "翻動；翻頁；翻閱（書等）（多寫假名）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎（多寫假名）",
       "forms": [
         {
           "display": "めくる",
@@ -2711,7 +2687,7 @@
     },
     {
       "reading": "ふりこみ",
-      "meaning": "銀行轉賬；匯款；點炮；放炮",
+      "meaning": "銀行轉帳；匯款；（麻將）放槍；點炮",
       "forms": [
         {
           "display": "振り込み",
@@ -2725,7 +2701,7 @@
     },
     {
       "reading": "てっぺん",
-      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜；頭頂；頭皮；頭蓋骨頂部",
+      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜（多寫為假名）（俚語）；頭頂；頭盔頂部；頭皮頂部；頂門（漢字多作「頂辺」）（多寫為假名）",
       "forms": [
         {
           "display": "てっぺん",
@@ -2739,7 +2715,7 @@
     },
     {
       "reading": "かなわない",
-      "meaning": "不是對手；無法匹敵；力不能及；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能",
+      "meaning": "不是對手；無法匹敵；力不能及（多寫假名）；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能（多寫假名、古舊用語）",
       "forms": [
         {
           "display": "かなわない",
@@ -2753,7 +2729,7 @@
     },
     {
       "reading": "こなす",
-      "meaning": "消化；分解；粉碎；碾碎；能夠使用；擅長；掌握",
+      "meaning": "（通常以假名書寫）消化；（通常以假名書寫）分解；粉碎；碾碎；（通常以假名書寫）能夠使用；擅長；掌握",
       "forms": [
         {
           "display": "こなす",
@@ -2795,7 +2771,7 @@
     },
     {
       "reading": "どろどろ",
-      "meaning": "粘稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
+      "meaning": "黏稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
       "forms": [
         {
           "display": "どろどろ",
@@ -2837,7 +2813,7 @@
     },
     {
       "reading": "ゆえに",
-      "meaning": "因此；所以；故此",
+      "meaning": "因此；所以；故此（通常以假名書寫）",
       "forms": [
         {
           "display": "ゆえに",
@@ -2907,7 +2883,7 @@
     },
     {
       "reading": "ねぎ",
-      "meaning": "蔥；小蔥；大蔥；青蔥",
+      "meaning": "蔥；小蔥；大蔥；青蔥（通常以假名書寫）",
       "forms": [
         {
           "display": "ねぎ",
@@ -2920,22 +2896,8 @@
       ]
     },
     {
-      "reading": "すいせい",
-      "meaning": "彗星",
-      "forms": [
-        {
-          "display": "彗[すい]星",
-          "level": "N1"
-        },
-        {
-          "display": "彗星",
-          "level": "N3"
-        }
-      ]
-    },
-    {
       "reading": "どういう",
-      "meaning": "什麼樣的；什麼型別的；什麼",
+      "meaning": "什麼樣的；什麼類型的；什麼",
       "forms": [
         {
           "display": "どういう",
@@ -2976,22 +2938,8 @@
       ]
     },
     {
-      "reading": "どういたしまして",
-      "meaning": "不用謝；別客氣；哪裡哪裡；不敢當",
-      "forms": [
-        {
-          "display": "どういたしまして",
-          "level": "N5"
-        },
-        {
-          "display": "どう致しまして",
-          "level": "N1"
-        }
-      ]
-    },
-    {
       "reading": "ふくろう",
-      "meaning": "貓頭鷹；烏林鴞",
+      "meaning": "貓頭鷹；烏林鴞（多寫假名）",
       "forms": [
         {
           "display": "フクロウ",
@@ -3109,7 +3057,7 @@
       "candidates": [
         {
           "entryId": "1195240",
-          "meaning": "茄子；茄",
+          "meaning": "（通常以假名書寫）茄子",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N3",
@@ -3149,7 +3097,7 @@
         },
         {
           "entryId": "2824590",
-          "meaning": "生育；分娩",
+          "meaning": "生育；分娩（書面語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -3159,7 +3107,7 @@
         },
         {
           "entryId": "2842197",
-          "meaning": "似；像；如同",
+          "meaning": "似；像；如同（接於名詞後）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -3169,7 +3117,7 @@
         },
         {
           "entryId": "2864469",
-          "meaning": "清償(債務或事項);償還(金錢或貨物)；履行支付義務;全額支付",
+          "meaning": "（古語）清償（債務或事項）；償還（金錢或貨物）；（古語）履行付款義務；全額支付",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -3188,7 +3136,7 @@
       "candidates": [
         {
           "entryId": "2394370",
-          "meaning": "啊；哦；嘿；喂",
+          "meaning": "啊；哦；嘿；餵",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N4",
@@ -3198,7 +3146,7 @@
         },
         {
           "entryId": "1196670",
-          "meaning": "我；我的；自己；本身；你",
+          "meaning": "我；自己；本身；（古）你",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N4",
@@ -3208,9 +3156,9 @@
         },
         {
           "entryId": "1149990",
-          "meaning": "啞；言語障礙；啞人；聾啞人",
-          "semantic": 0.0,
-          "score": 0.035,
+          "meaning": "啞；言語障礙；（敏感）啞者；聾啞者",
+          "semantic": 0.0356,
+          "score": 0.0706,
           "candidateLevel": "N4",
           "levelMatch": true,
           "formCommon": false,
@@ -3218,7 +3166,7 @@
         },
         {
           "entryId": "2220160",
-          "meaning": "亞；次；劣；亞；次（表示低氧化態）；亞（化學）；亞洲",
+          "meaning": "（接頭語）亞；次；次等；劣；（化學）亞（表示低氧化態，如亞硫酸、亞硝酸鹽）；（「亞細亞」之略）亞洲",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -3247,7 +3195,7 @@
       "candidates": [
         {
           "entryId": "1565440",
-          "meaning": "啊！；哦！；唉！；是的；對；是這樣；啊！；呃！；唉！",
+          "meaning": "啊！；哦！；唉！；是的；對；是這樣；啊！；呃！；唉！（煩躁時）",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N1",
@@ -3257,9 +3205,9 @@
         },
         {
           "entryId": "2252550",
-          "meaning": "(鴉叫聲)啞啞地；啊啊地叫",
-          "semantic": 0.0356,
-          "score": 0.0706,
+          "meaning": "（古、擬聲）（烏鴉叫聲）啞啞地；啊啊地叫",
+          "semantic": 0.0305,
+          "score": 0.0655,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": false,
@@ -3286,7 +3234,7 @@
       "candidates": [
         {
           "entryId": "1223615",
-          "meaning": "你；親愛的；寶貝（配偶間的暱稱）",
+          "meaning": "你（傳統上用於對平輩或晚輩的敬稱，現今常被視為失禮或疏遠）；親愛的；老公（妻子對丈夫的稱呼）",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N5",
@@ -3309,13 +3257,13 @@
     {
       "key": "ある|ある",
       "lookupDisplay": "ある",
-      "originalMeaning": "（無生命物體）存在；有；發生；處於某種狀態",
+      "originalMeaning": "（物品、植物等）在、有；有；發生；處於某種狀態",
       "anchorMeaning": "有；在",
       "selectedEntryId": "1296400",
       "candidates": [
         {
           "entryId": "1296400",
-          "meaning": "存在；有；有；擁有；位於；坐落於",
+          "meaning": "存在；有（多用於無生命物）；有；擁有；位於；坐落於",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N5",
@@ -3344,7 +3292,7 @@
       "candidates": [
         {
           "entryId": "1000580",
-          "meaning": "那個；那件事；那個人；那時；那個時候",
+          "meaning": "那個；那件事（指說話者與聽者皆遠的事物，或不直接指名而彼此意會之事，通常以假名書寫）；那個人（用於指平輩或晚輩，通常以假名書寫）；那時；那個時候（通常以假名書寫）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -3354,7 +3302,7 @@
         },
         {
           "entryId": "2847612",
-          "meaning": "咦？；嗯？；什麼？；哦；嘿；看；聽；救命",
+          "meaning": "咦？；嗯？；什麼？；哦；嘿；看；聽；（女性用語）救命",
           "semantic": 0.84,
           "score": 0.875,
           "candidateLevel": "N5",
@@ -3364,7 +3312,7 @@
         },
         {
           "entryId": "1196670",
-          "meaning": "我；我的；自己；本身；你",
+          "meaning": "我；自己；本身；（古）你",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -3413,7 +3361,7 @@
         },
         {
           "entryId": "1021180",
-          "meaning": "醃製鮭魚卵；鮭魚子",
+          "meaning": "醃漬鮭魚卵；鮭魚子",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -3432,7 +3380,7 @@
       "candidates": [
         {
           "entryId": "1188760",
-          "meaning": "何時；幾時；何時起；平時；平常；尋常時",
+          "meaning": "何時；幾時；什麼時候；多久以後；平時；平常；往常（古語）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -3491,7 +3439,7 @@
       "candidates": [
         {
           "entryId": "1165670",
-          "meaning": "一杯；一玻璃杯；一碗；滿滿一杯；滿滿一碗；滿滿一勺；一杯（酒）；滿的；充滿的；滿溢的；擁擠的；擠滿的",
+          "meaning": "一杯；一玻璃杯；一碗；滿滿一杯；滿滿一碗；滿滿一勺；一杯（酒）；滿的；充滿的；滿溢的；擁擠的；擠滿的（通常以假名書寫）",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N4",
@@ -3530,7 +3478,7 @@
         },
         {
           "entryId": "1587610",
-          "meaning": "厭煩；不想；不願；勉強；令人不快；令人厭惡；討厭；令人厭煩；令人反感；令人厭憎；令人討厭；不；住手；停止",
+          "meaning": "厭煩；不想；不願；勉強；令人不快；令人厭惡；討厭；令人反感；不；住手；停止",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N5",
@@ -3550,7 +3498,7 @@
         },
         {
           "entryId": "2830360",
-          "meaning": "哎呀；哎喲；天哪；哇；嗯；呃；那麼",
+          "meaning": "哎呀；哎喲；天哪；哇（表示驚訝或讚嘆）；嗯；呃；那麼",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -3563,15 +3511,15 @@
     {
       "key": "いる|いる",
       "lookupDisplay": "いる",
-      "originalMeaning": "（有生命的物體的）存在，有",
-      "anchorMeaning": "（有生命的物體的）存在，有",
+      "originalMeaning": "（人、動物等）在、有",
+      "anchorMeaning": "（人、動物等）在、有",
       "selectedEntryId": "1577980",
       "candidates": [
         {
           "entryId": "1577980",
-          "meaning": "存在；生存（用於有生命的物體）；停留；待著；正在……；在進行……",
-          "semantic": 0.98,
-          "score": 1.075,
+          "meaning": "在；存在；有（用於人和動物）；停留；待著；正在……；在進行……",
+          "semantic": 0.84,
+          "score": 0.935,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": true,
@@ -3619,7 +3567,7 @@
         },
         {
           "entryId": "1465580",
-          "meaning": "進入；進去；進來；（日、月）落下；下沉；達到（涅槃、悟道等）；進入（高潮等）",
+          "meaning": "進入；進去；進來（多用於固定表達及文言）；（日、月）落下；下沉；達到（涅槃、悟道等）；進入（高潮等）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -3649,7 +3597,7 @@
         },
         {
           "entryId": "2851105",
-          "meaning": "澆；潑；用水淋",
+          "meaning": "澆；潑；用水淋（詩語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -3659,7 +3607,7 @@
         },
         {
           "entryId": "2851106",
-          "meaning": "領導；率領；指揮；攜帶；帶領",
+          "meaning": "（古語）領導；率領；指揮；（古語）攜帶；帶領",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -3678,7 +3626,7 @@
       "candidates": [
         {
           "entryId": "1001090",
-          "meaning": "是；嗯；好的；嗯；唔；呃；哈？；哎喲；唔",
+          "meaning": "是；嗯；好的；嗯；唔；呃；哈？；哎喲；唔（痛苦呻吟聲）",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N4",
@@ -3708,7 +3656,7 @@
         },
         {
           "entryId": "2759530",
-          "meaning": "某；某些",
+          "meaning": "幾（代替數字中不明的一位，如幾十萬日圓、五十幾歲）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -3747,9 +3695,9 @@
         },
         {
           "entryId": "1396840",
-          "meaning": "祖父；爺爺；老人；老漢；狂言老人面具",
-          "semantic": 0.0492,
-          "score": 0.1092,
+          "meaning": "祖父；爺爺；老人；老先生；狂言老人面具",
+          "semantic": 0.0457,
+          "score": 0.1057,
           "candidateLevel": "N4",
           "levelMatch": false,
           "formCommon": true,
@@ -3757,7 +3705,7 @@
         },
         {
           "entryId": "1561020",
-          "meaning": "老翁；老人",
+          "meaning": "老翁；老人（書面用語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -3776,11 +3724,11 @@
       "candidates": [
         {
           "entryId": "1607100",
-          "meaning": "姑母；姑媽；阿姨",
+          "meaning": "姑母；姨母；嬸母；伯母；舅母（父母的姐妹或父母兄弟之妻）",
           "semantic": 0.98,
-          "score": 1.075,
-          "candidateLevel": "N5",
-          "levelMatch": true,
+          "score": 1.04,
+          "candidateLevel": "N4",
+          "levelMatch": false,
           "formCommon": true,
           "entryCommon": true
         },
@@ -3844,7 +3792,7 @@
       "candidates": [
         {
           "entryId": "1288810",
-          "meaning": "這裡；此處；這一點；此刻；現在；這最近的……（如三年）",
+          "meaning": "這裡；此處；這一點；此刻；現在；這最近的……（如三年）（接期間名詞）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -3854,7 +3802,7 @@
         },
         {
           "entryId": "1578150",
-          "meaning": "九；數字九",
+          "meaning": "九；數字九（法律文書用「玖」）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -3864,7 +3812,7 @@
         },
         {
           "entryId": "1593190",
-          "meaning": "個別；逐個；分別；各個",
+          "meaning": "個別；逐一；分別；各個",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -3891,6 +3839,35 @@
           "levelMatch": true,
           "formCommon": false,
           "entryCommon": false
+        }
+      ]
+    },
+    {
+      "key": "この|この",
+      "lookupDisplay": "この",
+      "originalMeaning": "（指代靠近說話者的事物）這個",
+      "anchorMeaning": "（指代靠近說話者的事物）這個",
+      "selectedEntryId": "1582920",
+      "candidates": [
+        {
+          "entryId": "1582920",
+          "meaning": "這；這個；近（幾年等）；這些；過去的；這（指一段時間或日期）；你（用於責罵，如「你這個騙子」）",
+          "semantic": 0.98,
+          "score": 1.075,
+          "candidateLevel": "N5",
+          "levelMatch": true,
+          "formCommon": true,
+          "entryCommon": true
+        },
+        {
+          "entryId": "1578150",
+          "meaning": "九；數字九（法律文書用「玖」）",
+          "semantic": 0.0,
+          "score": 0.095,
+          "candidateLevel": "N5",
+          "levelMatch": true,
+          "formCommon": true,
+          "entryCommon": true
         }
       ]
     },
@@ -4007,11 +3984,21 @@
       "lookupDisplay": "そう",
       "originalMeaning": "（表示同意、肯定）對，嗯；（突然想到）啊；那樣，那麼",
       "anchorMeaning": "對、是；那樣、如此；那麼；啊（突然想起時）",
-      "selectedEntryId": "1272690",
+      "selectedEntryId": "2137720",
       "candidates": [
         {
+          "entryId": "2137720",
+          "meaning": "那樣；如此；那麼；是的；正是這樣；沒錯；是嗎？；這樣嗎",
+          "semantic": 0.98,
+          "score": 1.04,
+          "candidateLevel": "N3",
+          "levelMatch": false,
+          "formCommon": true,
+          "entryCommon": true
+        },
+        {
           "entryId": "1272690",
-          "meaning": "是；存在；做；進行",
+          "meaning": "是；存在；（文語禮貌助動詞，相當於「ます」）表示鄭重禮貌",
           "semantic": 0.84,
           "score": 0.875,
           "candidateLevel": "N5",
@@ -4030,8 +4017,18 @@
           "entryCommon": true
         },
         {
+          "entryId": "1399590",
+          "meaning": "觀念；想法；思想；（佛教）想蘊（五蘊之一，指感知）",
+          "semantic": 0.0267,
+          "score": 0.1217,
+          "candidateLevel": "N5",
+          "levelMatch": true,
+          "formCommon": true,
+          "entryCommon": true
+        },
+        {
           "entryId": "1006610",
-          "meaning": "看起來；似乎；顯得；有…的樣子",
+          "meaning": "看起來；似乎；顯得；有……的樣子",
           "semantic": 0.061,
           "score": 0.121,
           "candidateLevel": "N4",
@@ -4040,18 +4037,8 @@
           "entryCommon": true
         },
         {
-          "entryId": "1399590",
-          "meaning": "觀念；想法；思想；想蘊（佛教用語，五蘊之一，指感知）",
-          "semantic": 0.0256,
-          "score": 0.1206,
-          "candidateLevel": "N5",
-          "levelMatch": true,
-          "formCommon": true,
-          "entryCommon": true
-        },
-        {
           "entryId": "1399250",
-          "meaning": "喪；居喪；服喪；災禍；不幸；厄運",
+          "meaning": "喪；居喪；服喪；災禍；不幸；厄運（古語）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -4061,7 +4048,7 @@
         },
         {
           "entryId": "1399990",
-          "meaning": "貞節；忠貞；節操；貞潔；貞烈；婦女的節操",
+          "meaning": "貞節；忠貞；節操；貞潔；貞烈；（婦女的）節操",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -4070,8 +4057,18 @@
           "entryCommon": true
         },
         {
+          "entryId": "1401470",
+          "meaning": "全；總；總計；整體；全面（如總選舉、總經理）",
+          "semantic": 0.0278,
+          "score": 0.0878,
+          "candidateLevel": "N1",
+          "levelMatch": false,
+          "formCommon": true,
+          "entryCommon": true
+        },
+        {
           "entryId": "1440810",
-          "meaning": "滿足；符合；達到；不負（期望等）；伴隨；陪同；跟隨；與...同行；結交；交往；混在一起",
+          "meaning": "滿足；符合；達到；不負（期望等）；伴隨；陪同；跟隨；與……同行；結交；交往；混在一起",
           "semantic": 0.0194,
           "score": 0.0794,
           "candidateLevel": "N1",
@@ -4081,7 +4078,7 @@
         },
         {
           "entryId": "2843362",
-          "meaning": "室町時期農村地方自治",
+          "meaning": "（室町時代的）農村地方自治",
           "semantic": 0.0291,
           "score": 0.0641,
           "candidateLevel": "N5",
@@ -4091,7 +4088,7 @@
         },
         {
           "entryId": "1176700",
-          "meaning": "沿著；緊靠；順著（線條）延伸；遵循；按照；符合；與…保持一致；滿足；達到；不負（期望等）",
+          "meaning": "沿著；緊靠；順著（線條）延伸；遵循；按照；符合；與……保持一致；滿足；達到；不負（期望等）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -4101,7 +4098,7 @@
         },
         {
           "entryId": "1241450",
-          "meaning": "琴（日本十三絃箏）；絃樂器；箏；古箏",
+          "meaning": "琴（日本十三弦箏）；弦樂器（古語）；箏；古箏",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N2",
@@ -4131,17 +4128,7 @@
         },
         {
           "entryId": "1398030",
-          "meaning": "僧；僧侶；和尚；僧伽；佛教僧團",
-          "semantic": 0.0,
-          "score": 0.06,
-          "candidateLevel": "N1",
-          "levelMatch": false,
-          "formCommon": true,
-          "entryCommon": true
-        },
-        {
-          "entryId": "1401470",
-          "meaning": "全；總；總計；整體；概括（選舉、經理等用作字首）",
+          "meaning": "僧；僧侶；和尚；（略）僧伽；佛教僧團",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -4151,9 +4138,9 @@
         },
         {
           "entryId": "1400810",
-          "meaning": "外觀；容貌；樣子；相貌；面相（作為占卜運勢的依據）；相；態",
-          "semantic": 0.0237,
-          "score": 0.0587,
+          "meaning": "外觀；容貌；樣子；相貌；面相（作為占卜運勢的依據）；（語法）體；體貌",
+          "semantic": 0.0221,
+          "score": 0.0571,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": false,
@@ -4161,7 +4148,7 @@
         },
         {
           "entryId": "1399540",
-          "meaning": "層；層級；地層；礦脈；階級；階層；等級；範圍；層",
+          "meaning": "層；層次；地層；礦層；煤層；階級；階層；等級；範圍；（數學）層（層論中的概念）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4171,7 +4158,7 @@
         },
         {
           "entryId": "1581200",
-          "meaning": "曾祖父母等的字首；表示隔代或更遠的關係",
+          "meaning": "曾祖父母等的前綴；表示隔代或更遠的關係",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4231,7 +4218,7 @@
         },
         {
           "entryId": "2406720",
-          "meaning": "氣勢；力量；勇氣；陽剛之氣；壯年；盛年（約三十歲左右；尤指男性）；艾草灸數的計數單位",
+          "meaning": "氣勢；力量；勇氣；陽剛之氣；壯年；盛年（約三十歲左右；尤指男性）；艾草灸數的計數單位（亦寫作「草」）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4241,7 +4228,7 @@
         },
         {
           "entryId": "2414580",
-          "meaning": "草稿；初稿；草書；草體",
+          "meaning": "草稿；初稿；草書；草體（縮寫）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4251,7 +4238,7 @@
         },
         {
           "entryId": "2414600",
-          "meaning": "衣著；服裝；裝訂；書籍的裝幀",
+          "meaning": "衣著；服裝；裝訂；書籍的裝幀（接尾詞）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4291,7 +4278,7 @@
         },
         {
           "entryId": "2843365",
-          "meaning": "毛毛雨；零星小雨",
+          "meaning": "毛毛雨；零星小雨（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4311,7 +4298,7 @@
         },
         {
           "entryId": "2843387",
-          "meaning": "老翁；老者",
+          "meaning": "（古）老翁；老者",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4321,7 +4308,7 @@
         },
         {
           "entryId": "2843388",
-          "meaning": "官府官員的辦公室；政府部門的房間；同伴；一夥人；宗族；家族",
+          "meaning": "（廢）官府官員的辦公室；政府部門的房間；（廢）同伴；一夥人；宗族；家族",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4341,7 +4328,7 @@
         },
         {
           "entryId": "2843391",
-          "meaning": "躁狂症；躁狂",
+          "meaning": "（精神醫學）躁症；躁狂",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4351,7 +4338,7 @@
         },
         {
           "entryId": "2844287",
-          "meaning": "根源；來源；德行高尚的祖先",
+          "meaning": "根源；來源（罕用）；德行高尚的祖先（罕用）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4370,7 +4357,7 @@
       "candidates": [
         {
           "entryId": "1006670",
-          "meaning": "那裡；那個地方；那裡；剛才提到的地方；那時；剛才所說的那一點",
+          "meaning": "那裡；那個地方（離聽話者較近處）（多寫作假名）；那裡；剛才提到的地方（多寫作假名）；那時；剛才所說的那一點（多寫作假名）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4399,7 +4386,7 @@
       "candidates": [
         {
           "entryId": "1006830",
-          "meaning": "那個；那；那一；第（如第二部分）；嗯……；呃……；啊……",
+          "meaning": "那個；那；那一；第（如第二部分）（接數詞）；嗯……；呃……；啊……",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4428,7 +4415,7 @@
       "candidates": [
         {
           "entryId": "1403830",
-          "meaning": "旁邊；身邊；近處；附近；鄰近；一…就；剛…就",
+          "meaning": "旁邊；身邊；近處；附近；鄰近；一…就；剛…就（接動詞連體形）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4438,7 +4425,7 @@
         },
         {
           "entryId": "1238460",
-          "meaning": "蕎麥；蕎麥麵；日式蕎麥麵條；中粗麵條；中華面",
+          "meaning": "蕎麥；蕎麥麵；日式蕎麥麵條；中式小麥麵條；中華麵",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N2",
@@ -4457,7 +4444,7 @@
       "candidates": [
         {
           "entryId": "1414830",
-          "meaning": "篇幅長的；卷帙浩繁的；大部分；大多數；相當；頗；許多",
+          "meaning": "篇幅長的；卷帙浩繁的（指書籍等）；大部分；大多數；相當；頗；許多",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N1",
@@ -4477,7 +4464,7 @@
         },
         {
           "entryId": "2061160",
-          "meaning": "高階管家；大師",
+          "meaning": "繭；蠶繭",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -4496,7 +4483,7 @@
       "candidates": [
         {
           "entryId": "1007340",
-          "meaning": "僅僅；只是；不過；單單；儘可能；儘量；到…的程度",
+          "meaning": "僅僅；只是；不過；單單；與……一樣多；（能……多少）就……多少；達到……的程度；足以",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N1",
@@ -4506,7 +4493,7 @@
         },
         {
           "entryId": "1207210",
-          "meaning": "（高）山；嶽；峰；山頂；山峰",
+          "meaning": "（高）山；岳；峰；山頂；山峰",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -4525,7 +4512,7 @@
       "candidates": [
         {
           "entryId": "1427340",
-          "meaning": "恰好；正好；剛好；宛如；彷彿；就像",
+          "meaning": "恰好；正好；剛好（通常只用假名書寫）；宛如；彷彿；就像（通常只用假名書寫）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4535,7 +4522,7 @@
         },
         {
           "entryId": "1429280",
-          "meaning": "傢俱；用具；物件；裝置；弓箭",
+          "meaning": "家具；用具；物件；設備；弓箭（古語）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -4594,7 +4581,7 @@
         },
         {
           "entryId": "1453640",
-          "meaning": "寺廟；神社；禮拜堂；廳；堂；社；號",
+          "meaning": "寺廟；神社；禮拜堂；廳；堂；（接於公司、店名等後）社；號",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -4604,7 +4591,7 @@
         },
         {
           "entryId": "1454010",
-          "meaning": "軀幹；軀體；身體；腹部；腰部；劍道胸甲；擊中胸甲；鼓框；音箱；船體",
+          "meaning": "軀幹；軀體；身體；腹部；腰部；劍道護胸；擊中護胸（劍道判定得點）；鼓框；音箱（三味線等）；船體",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -4614,7 +4601,7 @@
         },
         {
           "entryId": "1582390",
-          "meaning": "銅（化學元素Cu）；銅牌；銅質獎牌",
+          "meaning": "銅（化學元素Cu）；（略語）銅牌；銅質獎牌",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N2",
@@ -4634,7 +4621,7 @@
         },
         {
           "entryId": "2158900",
-          "meaning": "道路；小路；街道；路線；方式；做法；規則；準則；道德教育",
+          "meaning": "（略）道路；小路；街道；路線；方式；做法；規則；準則；（略）道德教育",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4644,7 +4631,7 @@
         },
         {
           "entryId": "2255350",
-          "meaning": "籲（用於停馬等的喝聲）",
+          "meaning": "吁（用於停馬等的喝聲）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4654,7 +4641,7 @@
         },
         {
           "entryId": "2271820",
-          "meaning": "帶小旗的長柄中式矛；旗幡；懸幡",
+          "meaning": "（佛教）帶小旗的長柄中式矛；旗幡；懸幡",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4664,7 +4651,7 @@
         },
         {
           "entryId": "2844351",
-          "meaning": "竇；竇腔；上頜竇；街道；裡（朝鮮民主主義人民共和國的行政區劃）",
+          "meaning": "竇；竇腔；上頜竇；洞（北韓城市的基層行政區劃，相當於街道）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4674,9 +4661,9 @@
         },
         {
           "entryId": "2252690",
-          "meaning": "極；超；兆；十分；恰好；精確；該死的；愚蠢的；被詛咒的",
-          "semantic": 0.0,
-          "score": 0.0,
+          "meaning": "極其；超級；非常；十足；正（如正中央）；該死的；可惡的；愚蠢的",
+          "semantic": 0.0291,
+          "score": 0.0291,
           "candidateLevel": "N3",
           "levelMatch": false,
           "formCommon": false,
@@ -4693,7 +4680,7 @@
       "candidates": [
         {
           "entryId": "1920240",
-          "meaning": "哪個；哪種",
+          "meaning": "哪個；哪種（多寫作假名）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4722,7 +4709,7 @@
       "candidates": [
         {
           "entryId": "1375610",
-          "meaning": "成為；變成；轉變；達到；獲得；結果是；最終變成；證明是；原來是；由…組成；由…構成；由…組合而成",
+          "meaning": "成為；變成；變得；到了（某時期、年齡）；達到（某數值、狀態）；結果是；最終變成；證明是；原來是；由…組成；由…構成；由…組合而成",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N5",
@@ -4732,7 +4719,7 @@
         },
         {
           "entryId": "1532910",
-          "meaning": "發出聲音；鳴響；迴響；呼嘯；隆隆作響",
+          "meaning": "發出聲音；鳴響；回響；呼嘯；隆隆作響",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N4",
@@ -4771,7 +4758,7 @@
       "candidates": [
         {
           "entryId": "1267400",
-          "meaning": "糊；漿糊；膠水；漿；衣物上漿用澱粉",
+          "meaning": "漿糊；膠水；漿；衣物上漿用澱粉",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N2",
@@ -4781,7 +4768,7 @@
         },
         {
           "entryId": "1201620",
-          "meaning": "海苔；紫菜；食用海藻（通常為壇紫菜或甘紫菜，多曬乾壓制成片狀）",
+          "meaning": "海苔；紫菜；食用海藻（多為條斑紫菜或甘紫菜，常曬乾壓製成片）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -4791,7 +4778,7 @@
         },
         {
           "entryId": "1354720",
-          "meaning": "騎乘；乘坐；（塗料的）塗展性；延伸性；座（用作字尾，如兩座）",
+          "meaning": "騎乘；乘坐；（塗料的）塗展性；延伸性；座（用作接尾語，如兩座）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -4820,7 +4807,7 @@
       "candidates": [
         {
           "entryId": "1010080",
-          "meaning": "是的；對的；沒錯；明白了；我知道了；好的；可以；到；在這兒",
+          "meaning": "是；對的；沒錯（禮貌用語）；明白了；我知道了；好的；可以；到；在這裡（點名時的回答）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -4870,7 +4857,7 @@
         },
         {
           "entryId": "1633870",
-          "meaning": "鞠躬；叩首；禮拜；敬上；謹上（信函結尾用語）",
+          "meaning": "鞠躬；叩首；禮拜；敬上；謹上（書信結尾署名後用語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4880,7 +4867,7 @@
         },
         {
           "entryId": "1901390",
-          "meaning": "失敗；戰敗；失敗的次數",
+          "meaning": "失敗；戰敗；（計敗場次）敗的次數",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4890,7 +4877,7 @@
         },
         {
           "entryId": "2019640",
-          "meaning": "酒杯；酒具；量詞，用於杯、碗、匙等；船隻量詞",
+          "meaning": "酒杯；清酒杯；量詞，用於杯、碗、匙等；船隻量詞",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4900,7 +4887,7 @@
         },
         {
           "entryId": "2060070",
-          "meaning": "胚；胚芽",
+          "meaning": "胚；胚芽（生物、植物）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4920,7 +4907,7 @@
         },
         {
           "entryId": "2577430",
-          "meaning": "蓮藕",
+          "meaning": "蓮藕（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4930,7 +4917,7 @@
         },
         {
           "entryId": "2751340",
-          "meaning": "獎章；盾牌；徽章；經文牌；真言牌；告示牌",
+          "meaning": "獎章；盾牌；徽章；經文牌；真言牌；（禪寺的）告示牌；禪寺布告板",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -4979,7 +4966,7 @@
         },
         {
           "entryId": "1474240",
-          "meaning": "伯爵；祭主；太政官；巴西",
+          "meaning": "伯爵；（律令制）神祇伯；神祇官長官；巴西的簡稱",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N4",
@@ -5019,7 +5006,7 @@
         },
         {
           "entryId": "1919550",
-          "meaning": "(計數詞)住宿夜數的量詞；住宿；留宿；夜宿",
+          "meaning": "（計數詞）住宿夜數的量詞；（罕）住宿；留宿；夜宿",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -5029,7 +5016,7 @@
         },
         {
           "entryId": "2646460",
-          "meaning": "嘔吐；吐出；吐；排出；釋放；撥出；發表；評論；表達；說",
+          "meaning": "嘔吐；吐出；吐；排出；釋放；呼出；發表；評論；表達；說",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N3",
@@ -5059,7 +5046,7 @@
         },
         {
           "entryId": "2236150",
-          "meaning": "拍子；節拍；莫拉",
+          "meaning": "（音樂）拍子；節拍；（語言學）莫拉",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -5069,7 +5056,7 @@
         },
         {
           "entryId": "2594450",
-          "meaning": "絲綢；絹",
+          "meaning": "絲綢；絹（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -5108,7 +5095,7 @@
       "candidates": [
         {
           "entryId": "1123880",
-          "meaning": "紐扣；衣釦；按鈕；按鍵",
+          "meaning": "（多作假名）鈕扣；衣扣；（多作假名）按鈕；按鍵",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N4",
@@ -5118,7 +5105,7 @@
         },
         {
           "entryId": "1182880",
-          "meaning": "牡丹；樹牡丹；野豬肉",
+          "meaning": "牡丹（多寫假名）；野豬肉",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N5",
@@ -5131,15 +5118,15 @@
     {
       "key": "また|また",
       "lookupDisplay": "また",
-      "originalMeaning": "另外；又，再",
-      "anchorMeaning": "另外；又，再",
+      "originalMeaning": "又，再；同樣；另外，下次",
+      "anchorMeaning": "又，再；同樣；另外，下次",
       "selectedEntryId": "1524930",
       "candidates": [
         {
           "entryId": "1524930",
           "meaning": "再；重新；又一次；另外的時候；也；同樣；又；另一方面；反過來說",
-          "semantic": 0.84,
-          "score": 0.935,
+          "semantic": 0.98,
+          "score": 1.075,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": true,
@@ -5147,7 +5134,7 @@
         },
         {
           "entryId": "1267460",
-          "meaning": "腹股溝；大腿；褲襠；（樹、路、河等的）分叉；叉形；（餐叉的）叉齒",
+          "meaning": "腹股溝；大腿；褲襠（解剖學，尤作「股」）；（樹、路、河等的）分叉；叉形；（餐叉的）叉齒（尤作「叉」）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -5157,7 +5144,7 @@
         },
         {
           "entryId": "2251410",
-          "meaning": "(梵字悉曇文中的)母音",
+          "meaning": "母音（梵字悉曇文中）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5176,7 +5163,7 @@
       "candidates": [
         {
           "entryId": "1191740",
-          "meaning": "自己的家；自己的家庭；自己的家族；自己的家戶；房子；住宅",
+          "meaning": "自己的家；自己的家庭；自己的家族；自己的家戶（通常以假名書寫）；房子；住宅（通常以假名書寫）",
           "semantic": 0.78,
           "score": 0.875,
           "candidateLevel": "N5",
@@ -5186,7 +5173,7 @@
         },
         {
           "entryId": "1457730",
-          "meaning": "內部；裡面；期間；在……的過程中；其中；之間；……裡",
+          "meaning": "內部；裡面；（多寫假名）期間；……之內；趁……時；在……過程中；（多寫假名）其中；之間；……裡",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N4",
@@ -5196,7 +5183,7 @@
         },
         {
           "entryId": "2859852",
-          "meaning": "字首，用於強調後續動詞或表示動作猛烈、暴力地進行",
+          "meaning": "（接頭）加強後續動詞語氣，或表示動作猛烈、強硬地進行（通常多寫假名）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5215,7 +5202,7 @@
       "candidates": [
         {
           "entryId": "1528410",
-          "meaning": "蜜柑；橘子；柑橘；溫州蜜柑；柑橘屬植物",
+          "meaning": "橘子；蜜橘；溫州蜜柑；柑子（通常以假名書寫）；柑橘；柑橘屬植物（通常以假名書寫）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -5254,7 +5241,7 @@
       "candidates": [
         {
           "entryId": "1588720",
-          "meaning": "蝦；對蝦",
+          "meaning": "蝦；對蝦；龍蝦（通常以假名書寫）",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N3",
@@ -5283,7 +5270,7 @@
       "candidates": [
         {
           "entryId": "1577985",
-          "meaning": "存在；生存（動物、生物等）；正在……；在……中；已經……；被……",
+          "meaning": "（謙讓語）在；有；存在（指人或動物）；正在……；在……中；（接動詞て形）……著；已……（表狀態持續）",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N3",
@@ -5293,7 +5280,7 @@
         },
         {
           "entryId": "1385910",
-          "meaning": "折斷；折裂；掰斷；摘取（花等）；摺疊；彎曲；折（摺紙）",
+          "meaning": "折斷；折裂；掰斷；摘取（花等）；摺疊；彎曲；摺（摺紙）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N4",
@@ -5361,7 +5348,7 @@
         },
         {
           "entryId": "1044310",
-          "meaning": "夜總會；夜店；體育俱樂部；運動隊；（高爾夫）球杆",
+          "meaning": "夜總會；夜店；體育俱樂部；運動隊；（高爾夫）球桿",
           "semantic": 0.82,
           "score": 0.915,
           "candidateLevel": "N4",
@@ -5390,7 +5377,7 @@
       "candidates": [
         {
           "entryId": "1269130",
-          "meaning": "給予；給；給予；為（某人）做；代勞",
+          "meaning": "（多寫假名）給（我或我方）；讓（我方）得到；（多寫假名）給（帶輕蔑，常作「くれてやる」）；（多寫假名）為我（方）做……；費心做",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N4",
@@ -5400,7 +5387,7 @@
         },
         {
           "entryId": "1514960",
-          "meaning": "天黑；日暮；終了；結束；陷入；沉浸於",
+          "meaning": "天黑；日暮；（日、年、季節等）終了；結束；陷入；沉浸於（如絕望、沉思）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N4",
@@ -5429,7 +5416,7 @@
         },
         {
           "entryId": "1272630",
-          "meaning": "侯爵；五爵中第二等的貴族身份；大名",
+          "meaning": "侯爵；五爵中第二等的貴族身分（歷史用語）；大名（歷史用語）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -5509,23 +5496,13 @@
         },
         {
           "entryId": "1663390",
-          "meaning": "國民政府；國民黨政府；郡府；國衙",
+          "meaning": "國民政府；國民黨政府；（律令制下的）國府；國衙；國府所在地",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": true,
           "entryCommon": true
-        },
-        {
-          "entryId": "2259610",
-          "meaning": "學校；校對；樣張",
-          "semantic": 0.08,
-          "score": 0.08,
-          "candidateLevel": "N1",
-          "levelMatch": false,
-          "formCommon": false,
-          "entryCommon": false
         },
         {
           "entryId": "1592920",
@@ -5538,8 +5515,18 @@
           "entryCommon": true
         },
         {
+          "entryId": "2259610",
+          "meaning": "學校（接尾語）；校對；樣張",
+          "semantic": 0.0582,
+          "score": 0.0582,
+          "candidateLevel": "N1",
+          "levelMatch": false,
+          "formCommon": false,
+          "entryCommon": false
+        },
+        {
           "entryId": "1167880",
-          "meaning": "稻蝗；水稻蝗蟲；蝗蟲（弓背蝗科）",
+          "meaning": "稻蝗；水稻蝗蟲；蝗蟲；蚱蜢（斑腿蝗科）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5569,7 +5556,7 @@
         },
         {
           "entryId": "1282980",
-          "meaning": "條款；段落；專案；論據；論點；項；方程式的項",
+          "meaning": "條款；段落；項目；（語言學）論元；（數學）項；方程式的項",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5589,7 +5576,7 @@
         },
         {
           "entryId": "1578630",
-          "meaning": "公共事務；政務；國家；政府；公眾；公爵；王公；先生；閣下",
+          "meaning": "公共事務；政務；國家；政府；公眾；公爵；王公（接尾）；先生；閣下（接於高位者名後）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5609,7 +5596,7 @@
         },
         {
           "entryId": "1956250",
-          "meaning": "香；薰香",
+          "meaning": "香；燻香",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5639,7 +5626,7 @@
         },
         {
           "entryId": "2085750",
-          "meaning": "港（作為字尾，表示港口）",
+          "meaning": "港（作為後綴，表示港口）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5649,7 +5636,7 @@
         },
         {
           "entryId": "2179140",
-          "meaning": "綱；類",
+          "meaning": "（生物）綱；類",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5669,7 +5656,7 @@
         },
         {
           "entryId": "2229860",
-          "meaning": "大河（尤指長江）；琵琶湖",
+          "meaning": "（古）大河（尤指長江）；（古）琵琶湖",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5689,7 +5676,7 @@
         },
         {
           "entryId": "2247770",
-          "meaning": "亢宿；頸宿（二十八宿之一）",
+          "meaning": "亢宿（二十八宿之一）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5699,7 +5686,7 @@
         },
         {
           "entryId": "2248340",
-          "meaning": "魚；條（數魚的量詞）",
+          "meaning": "魚（古語，女性用語）；條（數魚的量詞）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5709,7 +5696,7 @@
         },
         {
           "entryId": "2249700",
-          "meaning": "長官（律令制四個最高行政職位之一）；首席長官",
+          "meaning": "長官（律令制四等官中的最高一級）；（各官署的）首長",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5749,7 +5736,7 @@
         },
         {
           "entryId": "2271620",
-          "meaning": "口；嘴；言語；人或器具的助數詞",
+          "meaning": "（佛教）口；嘴；言語；人或器具的助數詞",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5759,7 +5746,7 @@
         },
         {
           "entryId": "2411590",
-          "meaning": "功勞；功績；成功；成就；積累的經驗",
+          "meaning": "功勞；功績；成功；成就；累積的經驗",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5769,7 +5756,7 @@
         },
         {
           "entryId": "2414410",
-          "meaning": "工人；廠工",
+          "meaning": "工人；廠工（接尾）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5789,7 +5776,7 @@
         },
         {
           "entryId": "2414430",
-          "meaning": "思想；想法；……的調查報告；已故父親",
+          "meaning": "思想；想法；（接尾）……的調查報告；（接尾）已故父親",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5809,7 +5796,7 @@
         },
         {
           "entryId": "2414460",
-          "meaning": "侵略；侵犯；侵略者",
+          "meaning": "侵略；侵犯；侵略者（罕用）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5829,7 +5816,7 @@
         },
         {
           "entryId": "2414480",
-          "meaning": "(貴族等人的)死亡；崩殂",
+          "meaning": "（貴族等人的）死亡；崩殂",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5849,7 +5836,7 @@
         },
         {
           "entryId": "2679630",
-          "meaning": "腔；空腔",
+          "meaning": "腔；空腔（解剖學）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5859,7 +5846,7 @@
         },
         {
           "entryId": "2744640",
-          "meaning": "孩子；小孩；利息",
+          "meaning": "孩子；小孩（罕用）；利息（罕用）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5879,7 +5866,7 @@
         },
         {
           "entryId": "2842507",
-          "meaning": "匈牙利",
+          "meaning": "（簡稱）匈牙利",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5899,7 +5886,7 @@
         },
         {
           "entryId": "2842972",
-          "meaning": "天鵝；靶心；目標",
+          "meaning": "天鵝；靶心",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -5924,35 +5911,6 @@
           "score": 0.0,
           "candidateLevel": "N1",
           "levelMatch": false,
-          "formCommon": false,
-          "entryCommon": false
-        }
-      ]
-    },
-    {
-      "key": "ごくごく|ごくごく",
-      "lookupDisplay": "ごくごく",
-      "originalMeaning": "咕嘟咕嘟地大口喝水時發出的聲音",
-      "anchorMeaning": "咕嘟咕嘟地大口喝",
-      "selectedEntryId": "2178890",
-      "candidates": [
-        {
-          "entryId": "2178890",
-          "meaning": "大口大口地喝；咕嘟咕嘟地喝",
-          "semantic": 0.7086,
-          "score": 0.7436,
-          "candidateLevel": "N2",
-          "levelMatch": true,
-          "formCommon": false,
-          "entryCommon": false
-        },
-        {
-          "entryId": "1760690",
-          "meaning": "極其；極為",
-          "semantic": 0.0,
-          "score": 0.035,
-          "candidateLevel": "N2",
-          "levelMatch": true,
           "formCommon": false,
           "entryCommon": false
         }
@@ -5997,7 +5955,7 @@
         },
         {
           "entryId": "1267180",
-          "meaning": "故障；失靈；損壞；失效；出故障；傷害；損傷；受傷；問題；困難；障礙；阻礙",
+          "meaning": "故障；失故障；失靈；損壞；失效；出故障；傷害；損傷；受傷；問題；困難；障礙；阻礙",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N4",
@@ -6086,7 +6044,7 @@
         },
         {
           "entryId": "1299060",
-          "meaning": "殺氣；嗜血欲；殺意",
+          "meaning": "殺氣；嗜血慾；殺意",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -6116,7 +6074,7 @@
         },
         {
           "entryId": "2848393",
-          "meaning": "(石)刮器；石刮刀",
+          "meaning": "（石）刮器；石刮刀",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -6139,8 +6097,8 @@
     {
       "key": "たいてい|たいてい",
       "lookupDisplay": "たいてい",
-      "originalMeaning": "一般；大概，大致；（不）一般",
-      "anchorMeaning": "一般；大概，大致；（不）一般",
+      "originalMeaning": "大多，多數；大概，大致；（不）一般",
+      "anchorMeaning": "大多，多數；大概，大致；（不）一般",
       "selectedEntryId": "1414580",
       "candidates": [
         {
@@ -6156,8 +6114,8 @@
         {
           "entryId": "1786140",
           "meaning": "大帝",
-          "semantic": 0.0914,
-          "score": 0.1864,
+          "semantic": 0.0711,
+          "score": 0.1661,
           "candidateLevel": "N3",
           "levelMatch": true,
           "formCommon": true,
@@ -6204,7 +6162,7 @@
         },
         {
           "entryId": "1563840",
-          "meaning": "盜賊；盜竊",
+          "meaning": "盜賊；竊盜",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -6244,7 +6202,7 @@
         },
         {
           "entryId": "2857308",
-          "meaning": "斧頭砍下時的聲音；錘樁入地時的沉悶聲",
+          "meaning": "斧頭砍下時的的聲音；錘樁入地時的沉悶聲",
           "semantic": 0.0,
           "score": 0.0,
           "candidateLevel": "N1",
@@ -6263,7 +6221,7 @@
       "candidates": [
         {
           "entryId": "1123550",
-          "meaning": "球；壞球",
+          "meaning": "球；（棒球）壞球",
           "semantic": 0.84,
           "score": 0.9,
           "candidateLevel": "N3",
@@ -6302,7 +6260,7 @@
       "candidates": [
         {
           "entryId": "1011710",
-          "meaning": "看；瞧；這裡；那裡；喂",
+          "meaning": "看；瞧；這裡；那裡；餵",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N3",
@@ -6322,7 +6280,7 @@
         },
         {
           "entryId": "1805460",
-          "meaning": "吹牛；誇大其詞；吹噓；海螺（尤指法螺貝）；喇叭螺",
+          "meaning": "吹牛；誇大其詞；吹噓（多寫作假名）；海螺（尤指法螺貝）；喇叭螺（原義）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -6361,7 +6319,7 @@
         },
         {
           "entryId": "2607730",
-          "meaning": "喂；嘿（呼喚他人時的感嘆詞）",
+          "meaning": "餵；嘿（呼喚他人時的感嘆詞）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -6400,7 +6358,7 @@
         },
         {
           "entryId": "1547530",
-          "meaning": "翅膀；翼；翼宿（二十八宿之一）；只（鳥類）；對（鳥翅）",
+          "meaning": "翅膀；翼；翼宿（二十八宿之一）；隻（鳥類）；對（鳥翅）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N3",
@@ -6429,7 +6387,7 @@
       "candidates": [
         {
           "entryId": "1310680",
-          "meaning": "停止；中止；終止；放棄；取消；放棄；廢止；戒除；剋制",
+          "meaning": "停止；中止；終止；放棄；取消；放棄；廢止；戒除；克制",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N4",
@@ -6449,7 +6407,7 @@
         },
         {
           "entryId": "2519800",
-          "meaning": "患病；生病；病弱；疼痛；痠痛",
+          "meaning": "患病；生病；病弱；（古）疼痛；痠痛",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N4",
@@ -6498,7 +6456,7 @@
         },
         {
           "entryId": "2194390",
-          "meaning": "不人道的；不道德的；無理的；蠻橫的；邪惡的；殘暴罪（八重不可赦之罪之一，包括殺害一家三口或肢解屍體等）",
+          "meaning": "不人道的；不道德的；無理的；蠻橫的；邪惡的（古語）；殘暴罪（八重不可赦之罪之一，包括殺害一家三口或肢解屍體等）（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -6517,7 +6475,7 @@
       "candidates": [
         {
           "entryId": "1565940",
-          "meaning": "請客；招待；請（某人）吃飯/喝酒等；奢侈；揮霍；鋪張浪費",
+          "meaning": "請客；招待；請（某人）吃飯、喝酒等；奢侈；揮霍；鋪張浪費",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N2",
@@ -6527,7 +6485,7 @@
         },
         {
           "entryId": "2857913",
-          "meaning": "驕傲；自負；傲慢；自大；吹牛；炫耀",
+          "meaning": "驕傲；自負；傲慢；自大；吹噓；炫耀（多用假名書寫）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -6556,7 +6514,7 @@
         },
         {
           "entryId": "1195610",
-          "meaning": "華麗；富麗；堂皇；壯觀；豔麗；浮華；奢侈；奢華",
+          "meaning": "華麗；富華麗；富麗；堂皇；壯觀；豔麗；浮華；奢侈；奢華",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -6605,7 +6563,7 @@
         },
         {
           "entryId": "2853152",
-          "meaning": "馬蹄蓮；芋屬植物",
+          "meaning": "馬蹄蓮",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -6654,13 +6612,23 @@
         },
         {
           "entryId": "1376590",
-          "meaning": "（邏輯）真；正規；10的40次方；正；正本；原件",
-          "semantic": 0.0337,
-          "score": 0.0937,
+          "meaning": "（邏輯）真；正規；10 的 40 次方；正；正本；原件（縮略）",
+          "semantic": 0.0305,
+          "score": 0.0905,
           "candidateLevel": "N3",
           "levelMatch": false,
           "formCommon": true,
           "entryCommon": true
+        },
+        {
+          "entryId": "2414180",
+          "meaning": "旗；旗桿上的羽毛飾帶（原義）",
+          "semantic": 0.0427,
+          "score": 0.0777,
+          "candidateLevel": "N5",
+          "levelMatch": true,
+          "formCommon": false,
+          "entryCommon": false
         },
         {
           "entryId": "1374620",
@@ -6694,7 +6662,7 @@
         },
         {
           "entryId": "1380580",
-          "meaning": "製造；製作；…制；由…製成；產自…",
+          "meaning": "製造；製作；…製；由…製成；產自…",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -6724,7 +6692,7 @@
         },
         {
           "entryId": "2014450",
-          "meaning": "聖；聖人；聖者（用作字首）；聖的；神聖的；純淨的",
+          "meaning": "聖；聖人；聖者（用作前綴）；神聖的；聖潔的；純淨的",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -6744,7 +6712,7 @@
         },
         {
           "entryId": "2205770",
-          "meaning": "代；世代（計數詞）；時代；年代",
+          "meaning": "代；世代（計數詞）；（地質學）世（地質年代單位，在紀之下）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -6754,7 +6722,7 @@
         },
         {
           "entryId": "2248000",
-          "meaning": "井圈；井欄；井宿",
+          "meaning": "井圈；井欄；（天文）井宿",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -6764,17 +6732,7 @@
         },
         {
           "entryId": "2394070",
-          "meaning": "西班牙",
-          "semantic": 0.0,
-          "score": 0.035,
-          "candidateLevel": "N5",
-          "levelMatch": true,
-          "formCommon": false,
-          "entryCommon": false
-        },
-        {
-          "entryId": "2414180",
-          "meaning": "旗；旗杆上的羽毛飾帶",
+          "meaning": "西班牙（縮稱）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -6804,7 +6762,7 @@
         },
         {
           "entryId": "2088240",
-          "meaning": "生命；生活；我；我自己；學生",
+          "meaning": "生命；生活；我；我自己（男性用語，謙讓語）；學生（縮寫）",
           "semantic": 0.0,
           "score": 0.0,
           "candidateLevel": "N3",
@@ -6823,7 +6781,7 @@
       "candidates": [
         {
           "entryId": "1632200",
-          "meaning": "懇請；務請；麻煩您；不知怎的；總之；設法；是否；不管怎樣",
+          "meaning": "請；務請；懇請；麻煩您；設法；好歹；想辦法；是否（用作「かどうか」）",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N3",
@@ -6833,7 +6791,7 @@
         },
         {
           "entryId": "1451960",
-          "meaning": "同化；吸收；適應；適應化；同化；同化作用",
+          "meaning": "同化；吸收；適應；（生物學）同化作用；合成代謝",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -6902,7 +6860,7 @@
       "candidates": [
         {
           "entryId": "2855797",
-          "meaning": "家；住所；本壘；本壘板",
+          "meaning": "家；住所；（棒球，簡稱）本壘；本壘板",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N4",
@@ -6912,7 +6870,7 @@
         },
         {
           "entryId": "1121740",
-          "meaning": "站臺；月臺",
+          "meaning": "（鐵路）月台",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N3",
@@ -6931,7 +6889,7 @@
       "candidates": [
         {
           "entryId": "1122130",
-          "meaning": "大廳；（舞蹈、音樂會等用的）會堂；禮堂；餐廳就餐區；飯廳",
+          "meaning": "大廳；（舞蹈、音樂會等用的）會堂；禮堂；餐廳用餐區；飯廳",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N1",
@@ -6941,7 +6899,7 @@
         },
         {
           "entryId": "2841290",
-          "meaning": "孔；洞；（高爾夫）球洞；洞杯；（電子）空穴",
+          "meaning": "孔；洞；（高爾夫）球洞；洞杯；（電子）電洞",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -6990,7 +6948,7 @@
         },
         {
           "entryId": "1303400",
-          "meaning": "撒；灑；散佈；分發；散發；甩掉；擺脫；甩脫",
+          "meaning": "撒；灑；散布；分發；散發（傳單等）；甩掉；擺脫；甩脫（追趕者、同伴等）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -7029,7 +6987,7 @@
       "candidates": [
         {
           "entryId": "1129240",
-          "meaning": "媽媽；媽咪；母親；女老闆（酒吧等的）",
+          "meaning": "媽媽；媽咪；母親；（酒吧等的）老闆娘",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N3",
@@ -7041,9 +6999,9 @@
           "entryId": "1585410",
           "meaning": "保持原狀；依然；照舊；保持（閉眼、亮燈等）狀態；處於（站立、活著等）狀態；照著；隨意；按照；聽憑",
           "semantic": 0.0,
-          "score": 0.095,
-          "candidateLevel": "N3",
-          "levelMatch": true,
+          "score": 0.06,
+          "candidateLevel": "N4",
+          "levelMatch": false,
           "formCommon": true,
           "entryCommon": true
         }
@@ -7117,7 +7075,7 @@
         },
         {
           "entryId": "2858252",
-          "meaning": "右；右邊；右外野；右外野手",
+          "meaning": "右；右邊；（棒球）右外野；右外野手",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -7146,9 +7104,9 @@
         },
         {
           "entryId": "1546070",
-          "meaning": "熔化；液化；軟化；解凍；溶解；可溶於；耗盡；浪費；消散",
-          "semantic": 0.0337,
-          "score": 0.1137,
+          "meaning": "熔化；液化；軟化；解凍；溶解；可溶於；（口語）耗盡；浪費；消散",
+          "semantic": 0.0305,
+          "score": 0.1105,
           "candidateLevel": "N2",
           "levelMatch": false,
           "formCommon": true,
@@ -7175,7 +7133,7 @@
         },
         {
           "entryId": "1383680",
-          "meaning": "蹤跡；痕跡；標記；徵兆；遺址；殘跡；廢墟；疤痕；傷疤",
+          "meaning": "蹤跡；痕跡；標記；徵兆；遺址；殘跡；廢墟；疤痕；傷疤（尤用「痕」字）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N3",
@@ -7194,7 +7152,7 @@
       "candidates": [
         {
           "entryId": "1178920",
-          "meaning": "在（某時間或地點）；於；在（某情況、事項等）方面；關於；就；至於；在…方面；由…方面；以…的許可權；以…的名義",
+          "meaning": "在（某時間或地點）；於；在（某情況、事項等）方面；關於；就；至於；在……方面；由……方面；以……的權限；以……的名義",
           "semantic": 0.84,
           "score": 0.84,
           "candidateLevel": "N1",
@@ -7224,7 +7182,7 @@
         },
         {
           "entryId": "1643550",
-          "meaning": "除此之外；唯有",
+          "meaning": "除此之外；唯有（多用假名書寫）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -7273,7 +7231,7 @@
         },
         {
           "entryId": "2844355",
-          "meaning": "不...就；未經...",
+          "meaning": "不……就；未經……（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -7292,7 +7250,7 @@
       "candidates": [
         {
           "entryId": "1009500",
-          "meaning": "諸如……之類的；像……這樣的；……之流",
+          "meaning": "諸如……之類的；像……這樣的；……之流（常含輕蔑、不屑）",
           "semantic": 0.8333,
           "score": 0.8933,
           "candidateLevel": "N1",
@@ -7322,7 +7280,7 @@
         },
         {
           "entryId": "1460740",
-          "meaning": "軟化；態度軟化；緩和；市場疲軟",
+          "meaning": "軟化；態度軟化；緩和；（財經）市場疲軟",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -7342,7 +7300,7 @@
         },
         {
           "entryId": "2644910",
-          "meaning": "紙幣；鈔票；軟貨幣",
+          "meaning": "紙鈔；鈔票；軟貨幣",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -7371,7 +7329,7 @@
       "candidates": [
         {
           "entryId": "2009910",
-          "meaning": "（煙、雲等）升起；捲起；翻滾",
+          "meaning": "（煙、雲等）升起；捲起；翻滾（擬態語）",
           "semantic": 0.98,
           "score": 1.015,
           "candidateLevel": "N1",
@@ -7450,7 +7408,7 @@
         },
         {
           "entryId": "2818630",
-          "meaning": "竟然；竟敢",
+          "meaning": "竟然；竟敢（接動詞連用形後，表輕蔑）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -7460,7 +7418,7 @@
         },
         {
           "entryId": "2828224",
-          "meaning": "須陀洹；初果；預流果",
+          "meaning": "（佛教）須陀洹；初果；預流果",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N5",
@@ -7479,7 +7437,7 @@
       "candidates": [
         {
           "entryId": "2825953",
-          "meaning": "他人之手；他人的佔有；勞動力；幫手；助手；勞動；勞力；工作；人力；努力",
+          "meaning": "他人之手；他人的占有；勞動力；幫手；助手；勞動；勞力；工作；人力；努力",
           "semantic": 0.98,
           "score": 1.035,
           "candidateLevel": "N1",
@@ -7518,7 +7476,7 @@
         },
         {
           "entryId": "1546040",
-          "meaning": "熔化；液化；解凍；溶解；使溶於液體；賠錢；揮霍；浪費（金錢）",
+          "meaning": "熔化；液化；解凍；溶解；使溶於液體；（口語）輸口語）輸錢；揮霍；浪費（金錢）",
           "semantic": 0.0,
           "score": 0.08,
           "candidateLevel": "N2",
@@ -7537,7 +7495,7 @@
       "candidates": [
         {
           "entryId": "1436840",
-          "meaning": "釘子；釘；鉚釘；（彈珠檯的）釘",
+          "meaning": "釘子；釘；鉚釘；（彈珠臺的）釘",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N2",
@@ -7586,7 +7544,7 @@
       "candidates": [
         {
           "entryId": "1246510",
-          "meaning": "廢料；廢品；垃圾；渣滓；廢物；垃圾；人渣；廢人",
+          "meaning": "廢料；廢品；垃圾；渣滓；廢物；人渣；沒用的人",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N2",
@@ -7596,9 +7554,9 @@
         },
         {
           "entryId": "1208770",
-          "meaning": "葛（植物）；粉葛；青藤；風龍（Sinomenium acutum）",
-          "semantic": 0.0291,
-          "score": 0.1241,
+          "meaning": "葛（植物，學名 Pueraria montana）；葛粉原料；青藤；風龍（學名 Sinomenium acutum）",
+          "semantic": 0.0229,
+          "score": 0.1179,
           "candidateLevel": "N1",
           "levelMatch": true,
           "formCommon": true,
@@ -7615,7 +7573,7 @@
       "candidates": [
         {
           "entryId": "1264380",
-          "meaning": "可以說；如此說來；打個比方說",
+          "meaning": "可以說；打個比方說；姑且這麼說（通常以假名書寫）",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N3",
@@ -7625,7 +7583,7 @@
         },
         {
           "entryId": "1839100",
-          "meaning": "岩石地帶；岩石區域；岩石路段；巖壁",
+          "meaning": "岩石地帶；岩石區域；岩石路段；岩壁",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -7693,7 +7651,7 @@
         },
         {
           "entryId": "2017230",
-          "meaning": "連環畫；影像敘事藝術（一種印刷影像故事形式，以充分利用頁面空間、每頁通常只有一幅畫面、對話極少為特徵，與漫畫不同）",
+          "meaning": "連環畫；圖像敘事藝術（一種印刷圖像故事形式，以充分利用頁面空間、每頁通常只有一幅畫面、對話極少為特徵，與漫畫不同）（略語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N1",
@@ -7722,9 +7680,9 @@
       "candidates": [
         {
           "entryId": "1566500",
-          "meaning": "掃帚",
-          "semantic": 1.0,
-          "score": 1.095,
+          "meaning": "（多寫假名）掃帚",
+          "semantic": 0.98,
+          "score": 1.075,
           "candidateLevel": "N2",
           "levelMatch": true,
           "formCommon": true,
@@ -7732,7 +7690,7 @@
         },
         {
           "entryId": "1517260",
-          "meaning": "法律法規；法律和規章",
+          "meaning": "法律與規章；法規",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -7782,7 +7740,7 @@
         },
         {
           "entryId": "2090020",
-          "meaning": "寶龜年間（770年10月1日-781年1月1日）",
+          "meaning": "寶龜年間（770年10月1日－781年1月1日）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -7792,7 +7750,7 @@
         },
         {
           "entryId": "2845192",
-          "meaning": "伯耆國（日本古代令制國，位於現鳥取縣中西部地區）",
+          "meaning": "伯耆國（日本古代令制國，位於現鳥取縣中西部地區）（歷史用語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -7850,7 +7808,7 @@
       "candidates": [
         {
           "entryId": "1155400",
-          "meaning": "王位；皇位；（貴族的）座位；政府職位；朝廷官階；社會地位；身份；等級；階層；階級",
+          "meaning": "王位；皇位；（貴族的）座位；政府職位；朝廷官階；社會地位；身分；等級；階層；階級",
           "semantic": 0.98,
           "score": 1.06,
           "candidateLevel": "N3",
@@ -7860,7 +7818,7 @@
         },
         {
           "entryId": "1154340",
-          "meaning": "大約；左右；上下；到…的程度；…得…；像…一樣；如同…",
+          "meaning": "大約；左右；上下；到…的程度；…得…；至少；像…一樣；如同…",
           "semantic": 0.0,
           "score": 0.08,
           "candidateLevel": "N1",
@@ -7879,7 +7837,7 @@
       "candidates": [
         {
           "entryId": "1164650",
-          "meaning": "一旦；一經；片刻；短暫地；暫時地；某個清晨；某天早上",
+          "meaning": "一旦；一經；片刻；短暫地；暫時地；某個清晨；某天早上（古語）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N2",
@@ -7909,7 +7867,7 @@
         },
         {
           "entryId": "2842983",
-          "meaning": "竹製食具；竹碟",
+          "meaning": "竹製食器；竹碟",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -7928,7 +7886,7 @@
       "candidates": [
         {
           "entryId": "1219170",
-          "meaning": "基礎；根基；基石；地基；基礎設施；基岩；岩床；平臺",
+          "meaning": "基礎；根基；基石；地基；基礎建設；（地質）基岩；岩床；（電腦）平臺",
           "semantic": 0.98,
           "score": 1.06,
           "candidateLevel": "N2",
@@ -7938,9 +7896,9 @@
         },
         {
           "entryId": "1219160",
-          "meaning": "（電路）板；基板；襯底",
-          "semantic": 0.0711,
-          "score": 0.1861,
+          "meaning": "（電路）板；基板；底層基材",
+          "semantic": 0.064,
+          "score": 0.179,
           "candidateLevel": "N1",
           "levelMatch": true,
           "formCommon": true,
@@ -7967,7 +7925,7 @@
         },
         {
           "entryId": "1610220",
-          "meaning": "查證；確認；核實",
+          "meaning": "查證；確認；核實（多寫假名）",
           "semantic": 0.0,
           "score": 0.115,
           "candidateLevel": "N2",
@@ -7977,7 +7935,7 @@
         },
         {
           "entryId": "1320660",
-          "meaning": "問；詢問；詢問清楚",
+          "meaning": "問；詢問；問清楚（多寫假名）",
           "semantic": 0.0,
           "score": 0.055,
           "candidateLevel": "N2",
@@ -7996,7 +7954,7 @@
       "candidates": [
         {
           "entryId": "1605940",
-          "meaning": "別處；其他地方；陌生的地方；家族或團體外；他人；外人；不關心；漠不關心；不注意；忽視；疏忽",
+          "meaning": "別處；其他地方；陌生的地方；（家庭或團體）之外；他人；外人；不關心；漠不關心；不注意；忽視；疏忽",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N2",
@@ -8025,7 +7983,7 @@
       "candidates": [
         {
           "entryId": "1570360",
-          "meaning": "抽籤；抽獎；搖獎；彩票",
+          "meaning": "抽籤；抽獎；摸彩；彩券",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N2",
@@ -8035,7 +7993,7 @@
         },
         {
           "entryId": "1277810",
-          "meaning": "孔子",
+          "meaning": "孔子（人名全稱）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -8065,7 +8023,7 @@
         },
         {
           "entryId": "2849030",
-          "meaning": "九字咒；九字訣（山嶽修行者及密教信徒誦唸並配以儀式手勢來驅邪的九字咒語）",
+          "meaning": "九字咒；九字訣（山嶽修行者及密教信徒誦念並配以儀式手勢來驅邪的九字咒語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -8133,7 +8091,7 @@
         },
         {
           "entryId": "1603540",
-          "meaning": "（女性）保育員；幼稚園教師",
+          "meaning": "（女性）保育人員；幼稚園教師（舊稱）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -8172,7 +8130,7 @@
         },
         {
           "entryId": "2453530",
-          "meaning": "呼喚；邀請",
+          "meaning": "呼喚；邀請（敬語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -8260,7 +8218,7 @@
         },
         {
           "entryId": "1199330",
-          "meaning": "次；回；次；一次；一回；局；輪；場",
+          "meaning": "次；回（計數詞）；次；一次；一回；局；輪；場（棒球等）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -8290,7 +8248,7 @@
         },
         {
           "entryId": "1955890",
-          "meaning": "神秘；奇異；奇妙",
+          "meaning": "神祕；奇異；奇妙",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -8310,7 +8268,7 @@
         },
         {
           "entryId": "1184480",
-          "meaning": "低階；下位；從屬地位；低階（如位元組）",
+          "meaning": "低級；下位；從屬地位；低階（如位元組）",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -8340,7 +8298,7 @@
         },
         {
           "entryId": "1209350",
-          "meaning": "粥；稀飯；（禪寺的）早飯",
+          "meaning": "（飲食、料理）粥；稀飯；（禪寺的）早飯",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N1",
@@ -8350,7 +8308,7 @@
         },
         {
           "entryId": "1585630",
-          "meaning": "勺子；湯匙",
+          "meaning": "湯匙；匙子",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N2",
@@ -8370,7 +8328,7 @@
         },
         {
           "entryId": "2076480",
-          "meaning": "（方程式、不等式等的）解；根；（問題的）解答；答案；解釋；說明；闡釋",
+          "meaning": "（數學）（方程式、不等式等的）解；根；（問題的）解答；答案；解釋；說明；闡釋",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8380,7 +8338,7 @@
         },
         {
           "entryId": "2081500",
-          "meaning": "圈子；領域；世界；界；王國；界（地質）",
+          "meaning": "圈子；領域；世界；（生物）界（分類階層）；界（地質）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8400,7 +8358,7 @@
         },
         {
           "entryId": "2533310",
-          "meaning": "快樂；愉悅；享受；快速列車",
+          "meaning": "快樂；愉悅；享受；快速列車（縮寫）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8410,7 +8368,7 @@
         },
         {
           "entryId": "2568690",
-          "meaning": "峽谷；山谷",
+          "meaning": "峽谷；山谷（古語）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8440,7 +8398,7 @@
         },
         {
           "entryId": "2754480",
-          "meaning": "內衣；貼身衣物；下裝；褲子等下半身衣服",
+          "meaning": "內衣；貼身衣物；下身衣物（如褲子等下半身衣服）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8450,7 +8408,7 @@
         },
         {
           "entryId": "2765130",
-          "meaning": "華夏與蠻夷；文明國與未開化之地（中國古代觀點）",
+          "meaning": "華夏與蠻夷；文明之國與未開化之地（中國古代觀點）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8460,7 +8418,7 @@
         },
         {
           "entryId": "2842902",
-          "meaning": "楷書；方形字型；塊體字；標準字型；中國黃連木",
+          "meaning": "楷書；方形字體；標準字體；中國黃連木（學名 Pistacia chinensis）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8470,7 +8428,7 @@
         },
         {
           "entryId": "2862979",
-          "meaning": "甲斐（舊國，位於今山梨縣）",
+          "meaning": "甲斐（舊國名，位於今山梨縣）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -8519,7 +8477,7 @@
         },
         {
           "entryId": "2851348",
-          "meaning": "薄片；頁；表單；電子表格",
+          "meaning": "薄片；頁；表單；（電腦）電子試算表",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -8548,7 +8506,7 @@
         },
         {
           "entryId": "2856634",
-          "meaning": "背心；馬甲",
+          "meaning": "背心；西裝背心",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N3",
@@ -8596,7 +8554,7 @@
       "candidates": [
         {
           "entryId": "1288490",
-          "meaning": "年邁糊塗；因年老而變得幼稚；反應遲鈍；思維混亂；裝傻；說傻話（常故意為之；尤指喜劇表演的一部分）",
+          "meaning": "年邁糊塗；因年老而變得幼稚（多寫作假名）；反應遲鈍；思緒混亂（多寫作假名）；裝傻；說傻話（常故意為之；尤指喜劇表演的一部分）（多寫作假名）",
           "semantic": 0.8,
           "score": 0.895,
           "candidateLevel": "N1",
@@ -8625,7 +8583,7 @@
       "candidates": [
         {
           "entryId": "1445640",
-          "meaning": "傢伙；小子；哥們；東西；玩意兒；他；她",
+          "meaning": "傢伙；小子（含貶義或親暱，通常以假名書寫）；東西；玩意兒（口語，通常以假名書寫）；他；她（含貶義或親暱）",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N2",
@@ -8635,7 +8593,7 @@
         },
         {
           "entryId": "2852740",
-          "meaning": "傢伙；小夥子；哥們；他；她；他/她",
+          "meaning": "傢伙；小夥子；哥兒們；他；她；他／她",
           "semantic": 0.98,
           "score": 1.015,
           "candidateLevel": "N2",
@@ -8664,7 +8622,7 @@
       "candidates": [
         {
           "entryId": "1140710",
-          "meaning": "領導；領先；處於領先地位；領先；超前；（棒球）離壘；離壘距離",
+          "meaning": "領導；領先；處於領先地位；（體育）比分領先；得分領先；（棒球）離壘；離壘距離",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N1",
@@ -8674,7 +8632,7 @@
         },
         {
           "entryId": "1140700",
-          "meaning": "藝術歌曲（尤指配鋼琴伴奏的德國獨唱曲）",
+          "meaning": "藝術歌曲（尤指配鋼琴伴奏的德國獨唱曲）（音樂）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -8723,7 +8681,7 @@
         },
         {
           "entryId": "1145720",
-          "meaning": "肝臟",
+          "meaning": "肝臟（食物、料理）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -8800,7 +8758,7 @@
       "candidates": [
         {
           "entryId": "1041980",
-          "meaning": "職業；職業生涯；個人經歷；職業經驗；通過國家最高階公務員考試的政府公務員",
+          "meaning": "職業；職業生涯；個人經歷；職業經驗；通過國家最高級公務員考試的政府公務員",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N1",
@@ -8810,7 +8768,7 @@
         },
         {
           "entryId": "2851543",
-          "meaning": "運輸公司；航空公司；病原體攜帶者；載波",
+          "meaning": "（物理、化學）載子；載體；（病理）病原體帶原者；（電信）載波",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -8839,9 +8797,9 @@
         },
         {
           "entryId": "5742138",
-          "meaning": "《在底層》",
-          "semantic": 0.2516,
-          "score": 0.3066,
+          "meaning": "《在底層》（高爾基一九〇二年之戲劇）",
+          "semantic": 0.1359,
+          "score": 0.1909,
           "candidateLevel": "N1",
           "levelMatch": true,
           "formCommon": false,
@@ -8907,7 +8865,7 @@
         },
         {
           "entryId": "2521030",
-          "meaning": "伊富魚；胡瑞魚",
+          "meaning": "遠東哲羅魚；日本哲羅魚（多寫為假名）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N1",
@@ -8946,7 +8904,7 @@
         },
         {
           "entryId": "2850990",
-          "meaning": "百；百個；眾多；許多",
+          "meaning": "（詩語）百；一百；（詩語，接於名詞前）眾多；許多",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N1",
@@ -8994,7 +8952,7 @@
       "candidates": [
         {
           "entryId": "1433870",
-          "meaning": "罐；壇；瓶；骰子杯；凹陷；盆地",
+          "meaning": "罐；罈；瓶；骰子杯；凹陷；窪地；（瀑布下的）水潭",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N1",
@@ -9004,7 +8962,7 @@
         },
         {
           "entryId": "1433840",
-          "meaning": "坪；傳統地積單位，約3.3平方米；坪；傳統布料或紙張面積單位，約9.18平方釐米；坪；傳統皮革或瓷磚面積單位，約918平方釐米",
+          "meaning": "坪；傳統地積單位，約3.3平方公尺；坪；傳統布料或紙張面積單位，約9.18平方公分；坪；傳統皮革或磁磚面積單位，約918平方公分",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -9014,7 +8972,7 @@
         },
         {
           "entryId": "1552890",
-          "meaning": "粒；珠；滴；粒（用於計數小圓形物體的量詞）",
+          "meaning": "粒；珠；滴；（計數小圓形物體的量詞）粒",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N2",
@@ -9026,14 +8984,16 @@
     },
     {
       "key": "おばさん|おばさん",
-      "lookupDisplay": "おばさん",
-      "originalMeaning": "嬸嬸，阿姨；對其他成年女性的暱稱",
-      "anchorMeaning": "嬸嬸，阿姨；對其他成年女性的暱稱",
-      "selectedEntryId": "2261510",
+      "selectedEntryIds": [
+        "2261500",
+        "2261510"
+      ],
+      "meaning": "伯母、叔母、姑母、姨母等親屬；阿姨、大媽（稱呼成年或中年女性）",
+      "policy": "retain both exact senses without assigning a single entry ID",
       "candidates": [
         {
-          "entryId": "2261510",
-          "meaning": "阿姨；大媽；女士",
+          "entryId": "2261500",
+          "meaning": "姑媽；姨；姨媽；嬸嬸；舅媽；伯母（對父母的姐妹或叔伯舅之妻的親切稱呼）",
           "semantic": 0.98,
           "score": 1.015,
           "candidateLevel": "N5",
@@ -9042,10 +9002,10 @@
           "entryCommon": false
         },
         {
-          "entryId": "2261500",
-          "meaning": "姑母；姑姑；伯母",
-          "semantic": 0.0,
-          "score": 0.035,
+          "entryId": "2261510",
+          "meaning": "阿姨；大媽；女士（稱呼用語）",
+          "semantic": 0.98,
+          "score": 1.015,
           "candidateLevel": "N5",
           "levelMatch": true,
           "formCommon": false,
@@ -9062,7 +9022,7 @@
       "candidates": [
         {
           "entryId": "1527040",
-          "meaning": "味噌；大豆發酵調味料；（蟹、蝦等的）內臟；味噌狀物質；要點；關鍵；精妙之處",
+          "meaning": "味噌；大豆發酵調味料（食品、烹飪）；（蟹、蝦等的）內臟；味噌狀物質；要點；關鍵；精妙之處",
           "semantic": 0.98,
           "score": 1.04,
           "candidateLevel": "N4",
@@ -9082,7 +9042,7 @@
         },
         {
           "entryId": "1922770",
-          "meaning": "三十；30；早上6點",
+          "meaning": "三十；30；（口語）早上6點（如30時、30:00等）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N5",
@@ -9150,7 +9110,7 @@
         },
         {
           "entryId": "2869280",
-          "meaning": "商品；貨物；軟體；-軟體",
+          "meaning": "商品；貨物；軟體；-軟體（電腦）",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -9169,7 +9129,7 @@
       "candidates": [
         {
           "entryId": "1572480",
-          "meaning": "褶皺；褶子；打褶；褶；褶皺；褶紋；皺紋；細節；微妙之處；隱含含義",
+          "meaning": "褶皺；褶子；打褶；褶；褶皺；褶紋；皺紋（如山巒的褶皺）；細節；微妙之處；隱含含義",
           "semantic": 0.84,
           "score": 0.875,
           "candidateLevel": "N1",
@@ -9179,7 +9139,7 @@
         },
         {
           "entryId": "2845145",
-          "meaning": "飛騨（岐阜縣的城市、地區及江戶時代的藩國）",
+          "meaning": "飛驒（岐阜縣的市名、地區名；舊令制國飛驒國）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N1",
@@ -9208,7 +9168,7 @@
         },
         {
           "entryId": "2783140",
-          "meaning": "小眼子菜",
+          "meaning": "小眼子菜（學名 Potamogeton pusillus）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N3",
@@ -9227,7 +9187,7 @@
       "candidates": [
         {
           "entryId": "1571460",
-          "meaning": "草莓；一萬五千日元",
+          "meaning": "草莓；一萬五千日圓",
           "semantic": 0.98,
           "score": 1.075,
           "candidateLevel": "N5",
@@ -9266,7 +9226,7 @@
       "candidates": [
         {
           "entryId": "1147600",
-          "meaning": "鎖；上鎖；（橄欖球）鎖位前鋒",
+          "meaning": "鎖；上鎖；（運動）（橄欖球）鎖球員",
           "semantic": 0.84,
           "score": 0.935,
           "candidateLevel": "N3",
@@ -9305,7 +9265,7 @@
       "candidates": [
         {
           "entryId": "1299630",
-          "meaning": "靈活處理；巧妙應對；處理；應對；解決；整理；加工；處理（肉或魚以備烹飪）；剔除骨刺；切整（魚等）",
+          "meaning": "靈巧處理；巧妙應對；處理；應對；解決；整理；加工；處理（肉或魚以備烹飪）；剔除骨刺；切整（魚等）",
           "semantic": 0.78,
           "score": 0.815,
           "candidateLevel": "N1",
@@ -9348,8 +9308,8 @@
     {
       "key": "キャップ|キャップ",
       "lookupDisplay": "キャップ",
-      "originalMeaning": "無邊帽；筆蓋；瓶蓋",
-      "anchorMeaning": "無邊帽；筆蓋；瓶蓋",
+      "originalMeaning": "帽子（如棒球帽）；筆蓋；瓶蓋",
+      "anchorMeaning": "帽子（如棒球帽）；筆蓋；瓶蓋",
       "selectedEntryId": "1041620",
       "candidates": [
         {
@@ -9364,9 +9324,9 @@
         },
         {
           "entryId": "2857548",
-          "meaning": "領導者；首領；隊長",
-          "semantic": 0.0,
-          "score": 0.095,
+          "meaning": "領導者；首領；（球隊的）隊長",
+          "semantic": 0.0457,
+          "score": 0.1407,
           "candidateLevel": "N1",
           "levelMatch": true,
           "formCommon": true,
@@ -9393,7 +9353,7 @@
         },
         {
           "entryId": "1195720",
-          "meaning": "課徵（稅款、罰款等）；徵收；佈置（任務、職責等）；賦予；規定",
+          "meaning": "課徵（稅款、罰款等）；徵收；布置（任務、職務、職責等）；賦予；規定",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -9413,7 +9373,7 @@
         },
         {
           "entryId": "1411160",
-          "meaning": "出借；借出；出租；租出；交給；遞給",
+          "meaning": "出借；借出；出租；租出；（口語）交給；遞給",
           "semantic": 0.0,
           "score": 0.06,
           "candidateLevel": "N5",
@@ -9462,7 +9422,7 @@
       "candidates": [
         {
           "entryId": "2846529",
-          "meaning": "扭曲；變形；彎曲；傾斜；性格扭曲；扭曲",
+          "meaning": "扭曲；變形；彎曲；傾斜；性格扭曲；乖僻",
           "semantic": 0.98,
           "score": 1.015,
           "candidateLevel": "N2",
@@ -9501,7 +9461,7 @@
         },
         {
           "entryId": "1332360",
-          "meaning": "阿修羅；非天；與天神交戰的半神；戰鬥；殺戮；衝突；紛爭；搬運大型岩石或木材用的拖橇",
+          "meaning": "（佛教）阿修羅；非天；與天神交戰的半神；戰鬥；殺戮；衝突；紛爭；搬運大型岩石或木材用的拖橇",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N2",
@@ -9559,7 +9519,7 @@
         },
         {
           "entryId": "1568320",
-          "meaning": "日本花柏",
+          "meaning": "日本花柏（Chamaecyparis pisifera）",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N2",
@@ -9588,7 +9548,7 @@
         },
         {
           "entryId": "2854354",
-          "meaning": "攤位；貨攤；失速；熄火；（動物的）欄舍；畜欄",
+          "meaning": "（航空）失速；（引擎）熄火；停轉；（動物的）欄舍；畜欄",
           "semantic": 0.0,
           "score": 0.095,
           "candidateLevel": "N1",
@@ -9598,7 +9558,7 @@
         },
         {
           "entryId": "1028760",
-          "meaning": "短距起降；短距離起降（STOL）",
+          "meaning": "短距起降；短距離起降",
           "semantic": 0.0,
           "score": 0.035,
           "candidateLevel": "N1",
@@ -9617,7 +9577,7 @@
       "candidates": [
         {
           "entryId": "2058000",
-          "meaning": "（醬汁、湯等的）濃稠度；粘稠度；濃稠",
+          "meaning": "（醬汁、湯等的）濃稠度；黏稠度；濃稠",
           "semantic": 0.98,
           "score": 1.015,
           "candidateLevel": "N1",
@@ -9644,43 +9604,46 @@
     "targetAdvanced": 22000,
     "selectedAdvanced": 22000,
     "addedVsBaseline": 9500,
-    "runtimeUnique": 32518,
-    "safeSupplementCandidatePool": 9762,
+    "runtimeUnique": 32531,
+    "safeSupplementCandidatePool": 9761,
     "qualityTierSelected": {
       "BASELINE-audited": 12500,
-      "A-JLPT+common": 296,
-      "B-common+frequency": 9204
+      "A-JLPT+common": 303,
+      "B-common+frequency": 9195,
+      "PUBLISHED-KEY-RETENTION": 2
     },
     "qualityTierAdded": {
-      "A-JLPT+common": 296,
-      "B-common+frequency": 9204
+      "A-JLPT+common": 303,
+      "B-common+frequency": 9195,
+      "PUBLISHED-KEY-RETENTION": 2
     },
     "sourceStats": {
-      "tomoshiZhRowsTotal": 217261,
-      "tomoshiZhUsable": 217241,
-      "tomoshiJlptRows": 7747,
+      "tomoshiZhRowsTotal": 217506,
+      "tomoshiZhUsable": 217502,
+      "tomoshiJlptRows": 7777,
       "frequency": {
         "columns": [
           "entry_id",
           "rank"
         ],
         "usable": true,
-        "rows": 30164
+        "rows": 30162
       },
-      "excludedOpenDictionaryOnly": 182693,
-      "rawEvidenceCandidates": 9778,
-      "excludedExistingKey": 21419,
-      "excludedAllLowValueSenses": 3351,
-      "excludedNoZh": 297,
+      "excludedOpenDictionaryOnly": 182936,
+      "rawEvidenceCandidates": 9777,
+      "excludedExistingKey": 21430,
+      "excludedAllLowValueSenses": 3359,
+      "excludedNoZh": 4,
       "excludedConflictingExactKeys": 8,
-      "safeSupplementCandidates": 9762
+      "safeSupplementCandidates": 9761,
+      "publishedExactKeysRetained": 2
     },
     "selectionRule": "preserve prior audited 12.5k; append canonical Tomoshi/JMdict rows with zh-TW and JLPT/common/frequency evidence; skip conflicting exact keys",
     "boundary": {
-      "key": "アベレージ|アベレージ",
-      "rank": 29990,
-      "qualityTier": "B-common+frequency",
-      "level": "N1"
+      "key": "ダライラマ|達頼喇嘛",
+      "rank": null,
+      "qualityTier": "PUBLISHED-KEY-RETENTION",
+      "level": "N2"
     }
   },
   "stage2ExternalValidation": {
@@ -9697,7 +9660,7 @@
         "key": "あし|脚",
         "reading": "あし",
         "display": "脚",
-        "meaning": "腳；爪；腕（章魚、烏賊等的）；腿；步態；步法",
+        "meaning": "腳；爪；腕（章（章魚、烏賊等的）；腿；步態；步法",
         "level": "N5",
         "pos": "noun",
         "entryId": "1404630",
@@ -9757,7 +9720,7 @@
         "key": "てつづき|手続",
         "reading": "てつづき",
         "display": "手続",
-        "meaning": "手續；程式；辦理過程；手續辦理",
+        "meaning": "手續；程序；辦理過程；手續辦理",
         "level": "N2",
         "pos": "noun",
         "entryId": "1598350",
@@ -9787,7 +9750,7 @@
         "key": "うりあげ|売上",
         "reading": "うりあげ",
         "display": "売上",
-        "meaning": "銷售額；銷售收入；收益；進賬；營業額",
+        "meaning": "銷售額；銷售收入；收益；進帳；營業額",
         "level": "N2",
         "pos": "noun",
         "entryId": "1588500",
@@ -9862,7 +9825,7 @@
         "key": "もうしこみ|申込",
         "reading": "もうしこみ",
         "display": "申込",
-        "meaning": "申請；報名；請求；訂閱；提供；提議；初步接觸；挑戰",
+        "meaning": "申請；報名；請求；訂閱；要約；提議；初步接觸；挑戰",
         "level": "N1",
         "pos": "noun",
         "entryId": "1605140",
@@ -9874,14 +9837,14 @@
       },
       {
         "addedIndex": 4744,
-        "key": "はっけい|八景",
-        "reading": "はっけい",
-        "display": "八景",
-        "meaning": "八景；八處風景名勝",
+        "key": "まきあみ|巻き網",
+        "reading": "まきあみ",
+        "display": "巻き網",
+        "meaning": "（漁業）圍網；旋網",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1680810",
-        "rank": 19120,
+        "entryId": "1665500",
+        "rank": 19115,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9889,14 +9852,14 @@
       },
       {
         "addedIndex": 4745,
-        "key": "きゅうつい|急追",
-        "reading": "きゅうつい",
-        "display": "急追",
-        "meaning": "緊迫追捕；緊追不捨",
+        "key": "むしゃしゅぎょう|武者修行",
+        "reading": "むしゃしゅぎょう",
+        "display": "武者修行",
+        "meaning": "外出修行以提高格鬥技能；戰鬥修行",
         "level": "N1",
         "pos": "verb",
-        "entryId": "1683560",
-        "rank": 19121,
+        "entryId": "1674420",
+        "rank": 19116,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9904,14 +9867,14 @@
       },
       {
         "addedIndex": 4746,
-        "key": "とおりそうば|通り相場",
-        "reading": "とおりそうば",
-        "display": "通り相場",
-        "meaning": "時價；慣例；行情",
+        "key": "はいぶつ|廃物",
+        "reading": "はいぶつ",
+        "display": "廃物",
+        "meaning": "廢物；廢料；廢品；垃圾；雜物",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1687320",
-        "rank": 19122,
+        "entryId": "1679680",
+        "rank": 19118,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9919,14 +9882,14 @@
       },
       {
         "addedIndex": 4747,
-        "key": "ひせんとういん|非戦闘員",
-        "reading": "ひせんとういん",
-        "display": "非戦闘員",
-        "meaning": "非戰鬥員；平民",
+        "key": "はっけい|八景",
+        "reading": "はっけい",
+        "display": "八景",
+        "meaning": "苦汁；苦澀的經歷",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1688880",
-        "rank": 19123,
+        "entryId": "1680810",
+        "rank": 19119,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9934,14 +9897,14 @@
       },
       {
         "addedIndex": 4748,
-        "key": "はいすいりょう|排水量",
-        "reading": "はいすいりょう",
-        "display": "排水量",
-        "meaning": "排水量（船舶等的）；廢水量",
+        "key": "きゅうつい|急追",
+        "reading": "きゅうつい",
+        "display": "急追",
+        "meaning": "緊迫追捕；緊追不捨",
         "level": "N1",
-        "pos": "noun",
-        "entryId": "1688930",
-        "rank": 19124,
+        "pos": "verb",
+        "entryId": "1683560",
+        "rank": 19120,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9949,14 +9912,14 @@
       },
       {
         "addedIndex": 4749,
-        "key": "ひきげき|悲喜劇",
-        "reading": "ひきげき",
-        "display": "悲喜劇",
-        "meaning": "悲喜劇",
+        "key": "とおりそうば|通り相場",
+        "reading": "とおりそうば",
+        "display": "通り相場",
+        "meaning": "時價；慣例；行情",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1689060",
-        "rank": 19125,
+        "entryId": "1687320",
+        "rank": 19121,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9964,14 +9927,14 @@
       },
       {
         "addedIndex": 4750,
-        "key": "ほてん|補填",
-        "reading": "ほてん",
-        "display": "補填",
-        "meaning": "彌補（虧損、赤字等）；補足；補償；補充",
+        "key": "ひせんとういん|非戦闘員",
+        "reading": "ひせんとういん",
+        "display": "非戦闘員",
+        "meaning": "非戰鬥員；平民",
         "level": "N1",
-        "pos": "verb",
-        "entryId": "1690280",
-        "rank": 19126,
+        "pos": "noun",
+        "entryId": "1688880",
+        "rank": 19122,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9979,14 +9942,14 @@
       },
       {
         "addedIndex": 4751,
-        "key": "なげわざ|投げ技",
-        "reading": "なげわざ",
-        "display": "投げ技",
-        "meaning": "投擲技術；摔技",
+        "key": "はいすいりょう|排水量",
+        "reading": "はいすいりょう",
+        "display": "排水量",
+        "meaning": "排水量（船舶等的）；廢水量",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1692590",
-        "rank": 19127,
+        "entryId": "1688930",
+        "rank": 19123,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -9994,14 +9957,14 @@
       },
       {
         "addedIndex": 4752,
-        "key": "ちゅうしょうろん|抽象論",
-        "reading": "ちゅうしょうろん",
-        "display": "抽象論",
-        "meaning": "抽象論證；抽象議論",
+        "key": "ひきげき|悲喜劇",
+        "reading": "ひきげき",
+        "display": "悲喜劇",
+        "meaning": "悲喜劇",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1695000",
-        "rank": 19128,
+        "entryId": "1689060",
+        "rank": 19124,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -10009,14 +9972,14 @@
       },
       {
         "addedIndex": 4753,
-        "key": "ゆしゅつちょうか|輸出超過",
-        "reading": "ゆしゅつちょうか",
-        "display": "輸出超過",
-        "meaning": "出口超量；出口過多",
+        "key": "ほてん|補填",
+        "reading": "ほてん",
+        "display": "補填",
+        "meaning": "彌補（虧損、赤字等）；補足；補償；補充",
         "level": "N1",
-        "pos": "noun",
-        "entryId": "1695460",
-        "rank": 19129,
+        "pos": "verb",
+        "entryId": "1690280",
+        "rank": 19125,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -10024,14 +9987,14 @@
       },
       {
         "addedIndex": 4754,
-        "key": "うちいり|討ち入り",
-        "reading": "うちいり",
-        "display": "討ち入り",
-        "meaning": "(對敵方城堡等的)突襲；攻擊；奇襲",
+        "key": "なげわざ|投げ技",
+        "reading": "なげわざ",
+        "display": "投げ技",
+        "meaning": "（相撲、武術）摔技；投技；摔投",
         "level": "N1",
-        "pos": "verb",
-        "entryId": "1697580",
-        "rank": 19130,
+        "pos": "noun",
+        "entryId": "1692590",
+        "rank": 19126,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -10039,14 +10002,14 @@
       },
       {
         "addedIndex": 4755,
-        "key": "そんかい|村会",
-        "reading": "そんかい",
-        "display": "村会",
-        "meaning": "村議會；村民大會",
+        "key": "ちゅうしょうろん|抽象論",
+        "reading": "ちゅうしょうろん",
+        "display": "抽象論",
+        "meaning": "抽象論證；抽象議論",
         "level": "N1",
         "pos": "noun",
-        "entryId": "1700390",
-        "rank": 19131,
+        "entryId": "1695000",
+        "rank": 19127,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
@@ -10054,51 +10017,6 @@
       },
       {
         "addedIndex": 9488,
-        "key": "アト|アト",
-        "reading": "アト",
-        "display": "アト",
-        "meaning": "阿託；10^-18（SI詞頭）",
-        "level": "N1",
-        "pos": "other",
-        "entryId": "1016820",
-        "rank": 29979,
-        "qualityTier": 1,
-        "qualityTierLabel": "B-common+frequency",
-        "meaningSource": "tomoshi-entry-id-full-corpus",
-        "levelSource": "tomoshi-priority-frequency-estimate"
-      },
-      {
-        "addedIndex": 9489,
-        "key": "アドバルーン|アドバルーン",
-        "reading": "アドバルーン",
-        "display": "アドバルーン",
-        "meaning": "廣告氣球；宣傳氣球",
-        "level": "N1",
-        "pos": "noun",
-        "entryId": "1017100",
-        "rank": 29980,
-        "qualityTier": 1,
-        "qualityTierLabel": "B-common+frequency",
-        "meaningSource": "tomoshi-entry-id-full-corpus",
-        "levelSource": "tomoshi-priority-frequency-estimate"
-      },
-      {
-        "addedIndex": 9490,
-        "key": "アナーキー|アナーキー",
-        "reading": "アナーキー",
-        "display": "アナーキー",
-        "meaning": "無政府狀態；混亂狀態",
-        "level": "N1",
-        "pos": "adj",
-        "entryId": "1017300",
-        "rank": 29981,
-        "qualityTier": 1,
-        "qualityTierLabel": "B-common+frequency",
-        "meaningSource": "tomoshi-entry-id-full-corpus",
-        "levelSource": "tomoshi-priority-frequency-estimate"
-      },
-      {
-        "addedIndex": 9491,
         "key": "アニーリング|アニーリング",
         "reading": "アニーリング",
         "display": "アニーリング",
@@ -10106,29 +10024,29 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1017540",
-        "rank": 29982,
+        "rank": 29980,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9492,
+        "addedIndex": 9489,
         "key": "アパッチ|アパッチ",
         "reading": "アパッチ",
         "display": "アパッチ",
-        "meaning": "阿帕奇人",
+        "meaning": "阿帕契人",
         "level": "N1",
         "pos": "noun",
         "entryId": "1017810",
-        "rank": 29983,
+        "rank": 29981,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9493,
+        "addedIndex": 9490,
         "key": "アパルトヘイト|アパルトヘイト",
         "reading": "アパルトヘイト",
         "display": "アパルトヘイト",
@@ -10136,14 +10054,14 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1017820",
-        "rank": 29984,
+        "rank": 29982,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9494,
+        "addedIndex": 9491,
         "key": "アビタシオン|アビタシオン",
         "reading": "アビタシオン",
         "display": "アビタシオン",
@@ -10151,29 +10069,29 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1017840",
-        "rank": 29985,
+        "rank": 29983,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9495,
+        "addedIndex": 9492,
         "key": "アフェア|アフェア",
         "reading": "アフェア",
         "display": "アフェア",
-        "meaning": "事務；事件；事情",
+        "meaning": "私情；風流韻事；婚外情；事件",
         "level": "N1",
         "pos": "noun",
         "entryId": "1017890",
-        "rank": 29986,
+        "rank": 29984,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9496,
+        "addedIndex": 9493,
         "key": "アフリカーンス|アフリカーンス",
         "reading": "アフリカーンス",
         "display": "アフリカーンス",
@@ -10181,14 +10099,14 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1018040",
-        "rank": 29987,
+        "rank": 29985,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9497,
+        "addedIndex": 9494,
         "key": "アブサン|アブサン",
         "reading": "アブサン",
         "display": "アブサン",
@@ -10196,29 +10114,29 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1018110",
-        "rank": 29988,
+        "rank": 29986,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9498,
+        "addedIndex": 9495,
         "key": "アベイラビリティ|アベイラビリティ",
         "reading": "アベイラビリティ",
         "display": "アベイラビリティ",
-        "meaning": "可用性；可獲得性",
+        "meaning": "（電腦）可用性；可獲得性",
         "level": "N1",
         "pos": "noun",
         "entryId": "1018300",
-        "rank": 29989,
+        "rank": 29987,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
       },
       {
-        "addedIndex": 9499,
+        "addedIndex": 9496,
         "key": "アベレージ|アベレージ",
         "reading": "アベレージ",
         "display": "アベレージ",
@@ -10226,11 +10144,56 @@
         "level": "N1",
         "pos": "noun",
         "entryId": "1018330",
-        "rank": 29990,
+        "rank": 29988,
         "qualityTier": 1,
         "qualityTierLabel": "B-common+frequency",
         "meaningSource": "tomoshi-entry-id-full-corpus",
         "levelSource": "tomoshi-priority-frequency-estimate"
+      },
+      {
+        "addedIndex": 9497,
+        "key": "アペタイザー|アペタイザー",
+        "reading": "アペタイザー",
+        "display": "アペタイザー",
+        "meaning": "開胃菜；前菜",
+        "level": "N1",
+        "pos": "noun",
+        "entryId": "1018350",
+        "rank": 29989,
+        "qualityTier": 1,
+        "qualityTierLabel": "B-common+frequency",
+        "meaningSource": "tomoshi-entry-id-full-corpus",
+        "levelSource": "tomoshi-priority-frequency-estimate"
+      },
+      {
+        "addedIndex": 9498,
+        "key": "ちゅうかみんこく|中華民国",
+        "reading": "ちゅうかみんこく",
+        "display": "中華民国",
+        "meaning": "中華民國；臺灣；中華民國（1912—1949年統治中國大陸的政權）",
+        "level": "N2",
+        "pos": "noun",
+        "entryId": "1423590",
+        "rank": null,
+        "qualityTier": 8,
+        "qualityTierLabel": "I-open-dict-only",
+        "meaningSource": "retained-published-tomoshi-jmdict",
+        "levelSource": "teacher-v4-calibrated-estimate"
+      },
+      {
+        "addedIndex": 9499,
+        "key": "ダライラマ|達頼喇嘛",
+        "reading": "ダライラマ",
+        "display": "達頼喇嘛",
+        "meaning": "達賴喇嘛",
+        "level": "N2",
+        "pos": "noun",
+        "entryId": "1077190",
+        "rank": null,
+        "qualityTier": 8,
+        "qualityTierLabel": "I-open-dict-only",
+        "meaningSource": "retained-published-tomoshi-jmdict",
+        "levelSource": "teacher-v4-calibrated-estimate"
       }
     ],
     "validatedSample": [
@@ -10496,12 +10459,12 @@
       "nonblockingDirectLevelSourceDifferences": 2
     }
   },
-  "expansionReviewIssueCount": 192,
+  "expansionReviewIssueCount": 188,
   "expansionReviewIssues": [
     {
       "type": "orthographic_variant_level_difference",
       "reading": "なす",
-      "meaning": "茄子；茄",
+      "meaning": "（通常以假名書寫）茄子",
       "forms": [
         {
           "display": "なす",
@@ -10530,23 +10493,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "おじ",
-      "meaning": "叔父；伯父；舅父",
-      "forms": [
-        {
-          "display": "叔父",
-          "level": "N1"
-        },
-        {
-          "display": "伯父",
-          "level": "N2"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "おにぎり",
-      "meaning": "飯糰；米飯糰（通常為三角形，有時包有餡料並用海苔包裹）",
+      "meaning": "飯糰；米飯糰（通常為三角形，有時包有餡料並以海苔包裹）",
       "forms": [
         {
           "display": "おにぎり",
@@ -10560,23 +10508,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "おば",
-      "meaning": "姑母；姑媽；阿姨",
-      "forms": [
-        {
-          "display": "叔母",
-          "level": "N5"
-        },
-        {
-          "display": "伯母",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "コップ",
-      "meaning": "玻璃杯；平底杯；杯花色（紙牌花色之一）",
+      "meaning": "玻璃杯；平底杯；（撲克牌的）梅花以外花色之一：杯花色",
       "forms": [
         {
           "display": "コップ",
@@ -10620,38 +10553,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "ずつ",
-      "meaning": "每個；各自；逐個；一次；逐次；分批",
-      "forms": [
-        {
-          "display": "ずつ",
-          "level": "N4"
-        },
-        {
-          "display": "宛",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
-      "reading": "ただいま",
-      "meaning": "我回來了；我回來了啊；現在；目前；此刻；剛才；方才；片刻前",
-      "forms": [
-        {
-          "display": "ただ今",
-          "level": "N5"
-        },
-        {
-          "display": "只今",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "ながら",
-      "meaning": "同時；期間；當；在...的時候；雖然；儘管；雖說；儘管如此；全部；兩者都",
+      "meaning": "同時；期間；當……的時候（接動詞連用形，通常以假名書寫）；雖然；儘管；儘管如此（通常以假名書寫）；全部；兩者都（通常以假名書寫）",
       "forms": [
         {
           "display": "ながら",
@@ -10666,7 +10569,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "のり",
-      "meaning": "海苔；紫菜；食用海藻（通常為壇紫菜或甘紫菜，多曬乾壓制成片狀）",
+      "meaning": "海苔；紫菜；食用海藻（多為條斑紫菜或甘紫菜，常曬乾壓製成片）",
       "forms": [
         {
           "display": "海苔[のり]",
@@ -10681,7 +10584,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ふるさと",
-      "meaning": "故鄉；家鄉；出生地；原籍；遺蹟；歷史遺留；古蹟",
+      "meaning": "故鄉；家鄉；出生地；原籍；（古語）遺跡；古蹟",
       "forms": [
         {
           "display": "ふるさと",
@@ -10700,7 +10603,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ボタン",
-      "meaning": "紐扣；衣釦；按鈕；按鍵",
+      "meaning": "（多作假名）鈕扣；衣扣；（多作假名）按鈕；按鍵",
       "forms": [
         {
           "display": "ボタン",
@@ -10745,7 +10648,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "うち",
-      "meaning": "自己的家；自己的家庭；自己的家族；自己的家戶；房子；住宅",
+      "meaning": "自己的家；自己的家庭；自己的家族；自己的家戶（通常以假名書寫）；房子；住宅（通常以假名書寫）",
       "forms": [
         {
           "display": "うち",
@@ -10805,7 +10708,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "みかん",
-      "meaning": "蜜柑；橘子；柑橘；溫州蜜柑；柑橘屬植物",
+      "meaning": "橘子；蜜橘；溫州蜜柑；柑子（通常以假名書寫）；柑橘；柑橘屬植物（通常以假名書寫）",
       "forms": [
         {
           "display": "みかん",
@@ -10865,7 +10768,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "えび",
-      "meaning": "蝦；對蝦",
+      "meaning": "蝦；對蝦；龍蝦（通常以假名書寫）",
       "forms": [
         {
           "display": "えび",
@@ -10895,7 +10798,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "それなら",
-      "meaning": "如果是那樣的話；既然如此；那樣的話",
+      "meaning": "如果是那樣的話；既然如此；那樣的話（多假名書寫）",
       "forms": [
         {
           "display": "それなら",
@@ -10910,7 +10813,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ドイツ",
-      "meaning": "德國",
+      "meaning": "德國（通常以假名書寫）",
       "forms": [
         {
           "display": "ドイツ",
@@ -10948,21 +10851,6 @@
         },
         {
           "display": "未だ未だ",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
-      "reading": "まま",
-      "meaning": "保持原狀；依然；照舊；保持（閉眼、亮燈等）狀態；處於（站立、活著等）狀態；照著；隨意；按照；聽憑",
-      "forms": [
-        {
-          "display": "まま",
-          "level": "N4"
-        },
-        {
-          "display": "侭",
           "level": "N1"
         }
       ]
@@ -11034,7 +10922,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ばら",
-      "meaning": "玫瑰",
+      "meaning": "（通常以假名書寫）玫瑰",
       "forms": [
         {
           "display": "ばら",
@@ -11049,7 +10937,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "おごる",
-      "meaning": "請客；招待；請（某人）吃飯/喝酒等；奢侈；揮霍；鋪張浪費",
+      "meaning": "請客；招待；請（某人）吃飯、喝酒等；奢侈；揮霍；鋪張浪費",
       "forms": [
         {
           "display": "おごる",
@@ -11094,7 +10982,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ぎりぎり",
-      "meaning": "勉強；僅僅；剛好；極限狀態；最後一刻",
+      "meaning": "勉強；僅強；僅僅；剛好；極限狀態；最後一刻（擬態語；多寫假名）",
       "forms": [
         {
           "display": "ぎりぎり",
@@ -11229,7 +11117,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "きのこ",
-      "meaning": "蘑菇；菌類",
+      "meaning": "蘑菇；菇；蕈",
       "forms": [
         {
           "display": "きのこ",
@@ -11244,7 +11132,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "こういう",
-      "meaning": "這樣的；這種；像這樣的",
+      "meaning": "這樣的；這種；像這樣的（多寫假名）",
       "forms": [
         {
           "display": "こういう",
@@ -11274,7 +11162,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "なぜか",
-      "meaning": "不知為何；莫名其妙地；出於某種原因",
+      "meaning": "不知為何；莫名其妙地；出於某種原因（通常以假名書寫）",
       "forms": [
         {
           "display": "なぜか",
@@ -11289,7 +11177,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "バーベキュー",
-      "meaning": "燒烤；烤肉",
+      "meaning": "（食物、烹飪）燒烤；烤肉",
       "forms": [
         {
           "display": "バーベキュー",
@@ -11454,7 +11342,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "きんこ",
-      "meaning": "禁錮；監禁；關押",
+      "meaning": "禁錮（不附強制勞役的監禁刑）；監禁",
       "forms": [
         {
           "display": "禁錮",
@@ -11469,7 +11357,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "せりふ",
-      "meaning": "臺詞；對白；評論；言論；措辭；話語；套話；老套的話；陳詞濫調",
+      "meaning": "（戲劇、電影、漫畫等的）臺詞；對白；評論；言論；措辭；話語；套話；老套的話；陳腔濫調",
       "forms": [
         {
           "display": "台詞[せりふ]",
@@ -11499,7 +11387,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "あり",
-      "meaning": "螞蟻",
+      "meaning": "螞蟻（通常以假名書寫）",
       "forms": [
         {
           "display": "蟻[あり]",
@@ -11529,7 +11417,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "いろんな",
-      "meaning": "各種各樣的；多種多樣的；形形色色的",
+      "meaning": "各種各樣的；多種多樣的；形形色色的（口語，多寫假名）",
       "forms": [
         {
           "display": "いろんな",
@@ -11574,7 +11462,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "くじ",
-      "meaning": "抽籤；抽獎；搖獎；彩票",
+      "meaning": "抽籤；抽獎；摸彩；彩券",
       "forms": [
         {
           "display": "くじ",
@@ -11623,7 +11511,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "そもそも",
-      "meaning": "本來；原本；起初；從一開始；畢竟；總之；實際上；究竟；開始；起始",
+      "meaning": "本來；原本；起初；從一開始（多寫作假名）；畢竟；總之；實際上；究竟（多寫作假名；用於提起已述之事）；開始；起始（多寫作假名）",
       "forms": [
         {
           "display": "そもそも",
@@ -11638,7 +11526,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "それとなく",
-      "meaning": "間接地；轉彎抹角地；含蓄地；暗示地；繞彎子地；隨便地",
+      "meaning": "間接地；拐彎抹角地；含蓄地；暗示地；繞彎子地；隨意地",
       "forms": [
         {
           "display": "それとなく",
@@ -11668,7 +11556,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "めくる",
-      "meaning": "翻動；翻頁；翻閱（書等）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎",
+      "meaning": "翻動；翻頁；翻閱（書等）（多寫假名）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎（多寫假名）",
       "forms": [
         {
           "display": "めくる",
@@ -11743,7 +11631,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "かたがき",
-      "meaning": "頭銜；職稱；職位；學位；身份；等級",
+      "meaning": "頭銜；職稱；職位；學位；身分；等級",
       "forms": [
         {
           "display": "肩書き",
@@ -11833,7 +11721,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "やつ",
-      "meaning": "傢伙；小子；哥們；東西；玩意兒；他；她",
+      "meaning": "傢伙；小子（含貶義或親暱，通常以假名書寫）；東西；玩意兒（口語，通常以假名書寫）；他；她（含貶義或親暱）",
       "forms": [
         {
           "display": "やつ",
@@ -11878,7 +11766,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ふりこみ",
-      "meaning": "銀行轉賬；匯款；點炮；放炮",
+      "meaning": "銀行轉帳；匯款；（麻將）放槍；點炮",
       "forms": [
         {
           "display": "振り込み",
@@ -11908,7 +11796,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ていけい",
-      "meaning": "固定形；規則形；標準郵件；普通郵件",
+      "meaning": "固定形；規則形；標準尺寸郵件；規格內郵件",
       "forms": [
         {
           "display": "定形",
@@ -11923,7 +11811,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "てっぺん",
-      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜；頭頂；頭皮；頭蓋骨頂部",
+      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜（多寫為假名）（俚語）；頭頂；頭盔頂部；頭皮頂部；頂門（漢字多作「頂辺」）（多寫為假名）",
       "forms": [
         {
           "display": "てっぺん",
@@ -11953,7 +11841,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "とめ",
-      "meaning": "止擋；卯榫；筆畫終點；留局待領；待領；四十五度角",
+      "meaning": "止端；（木材接合處的）止口；（漢字筆畫的）頓筆收尾；留存；保留；（郵件）留局待領；四十五度角",
       "forms": [
         {
           "display": "止め",
@@ -11968,7 +11856,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "あいきょう",
-      "meaning": "魅力；吸引力；可愛；討人喜歡；殷勤；獻媚；奉承；娛樂；消遣；趣味",
+      "meaning": "魅力；吸引力；可愛；討人喜歡；殷勤；諂媚；奉承；娛樂；消遣；趣味",
       "forms": [
         {
           "display": "愛嬌[きょう]",
@@ -11998,7 +11886,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "アルファ",
-      "meaning": "α（希臘字母第一個字母）；阿爾法",
+      "meaning": "α（希臘字母第一個字母）",
       "forms": [
         {
           "display": "アルファ",
@@ -12028,7 +11916,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "かなわない",
-      "meaning": "不是對手；無法匹敵；力不能及；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能",
+      "meaning": "不是對手；無法匹敵；力不能及（多寫假名）；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能（多寫假名、古舊用語）",
       "forms": [
         {
           "display": "かなわない",
@@ -12043,7 +11931,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "こなす",
-      "meaning": "消化；分解；粉碎；碾碎；能夠使用；擅長；掌握",
+      "meaning": "（通常以假名書寫）消化；（通常以假名書寫）分解；粉碎；碾碎；（通常以假名書寫）能夠使用；擅長；掌握",
       "forms": [
         {
           "display": "こなす",
@@ -12088,7 +11976,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "どろどろ",
-      "meaning": "粘稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
+      "meaning": "黏稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
       "forms": [
         {
           "display": "どろどろ",
@@ -12133,7 +12021,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ゆえに",
-      "meaning": "因此；所以；故此",
+      "meaning": "因此；所以；故此（通常以假名書寫）",
       "forms": [
         {
           "display": "ゆえに",
@@ -12163,7 +12051,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "きゅうきょ",
-      "meaning": "匆忙；倉促；急速；突然；急遽",
+      "meaning": "匆忙；倉促；急速；突然；急遽（古語）",
       "forms": [
         {
           "display": "急遽[きょ]",
@@ -12298,7 +12186,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ねぎ",
-      "meaning": "蔥；小蔥；大蔥；青蔥",
+      "meaning": "蔥；小蔥；大蔥；青蔥（通常以假名書寫）",
       "forms": [
         {
           "display": "ねぎ",
@@ -12343,7 +12231,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "すいせい",
-      "meaning": "彗星",
+      "meaning": "（天文）彗星",
       "forms": [
         {
           "display": "彗[すい]星",
@@ -12388,7 +12276,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "どういう",
-      "meaning": "什麼樣的；什麼型別的；什麼",
+      "meaning": "什麼樣的；什麼類型的；什麼",
       "forms": [
         {
           "display": "どういう",
@@ -12403,7 +12291,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "こいつ",
-      "meaning": "他；這傢伙；這小子；這個人；這；這個；這東西；嘿，你！；你這混蛋！；該死的你！",
+      "meaning": "他；這傢伙；這小子；這個人（貶義；親暱語）；這；這個；這東西（親暱語）；嘿，你！；你這混蛋！；該死的！（貶義）",
       "forms": [
         {
           "display": "こいつ",
@@ -12448,7 +12336,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "いちご",
-      "meaning": "草莓；一萬五千日元",
+      "meaning": "草莓；一萬五千日圓",
       "forms": [
         {
           "display": "いちご",
@@ -12537,21 +12425,6 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "どういたしまして",
-      "meaning": "不用謝；別客氣；哪裡哪裡；不敢當",
-      "forms": [
-        {
-          "display": "どういたしまして",
-          "level": "N5"
-        },
-        {
-          "display": "どう致しまして",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "そしゃく",
       "meaning": "咀嚼；咬嚼；消化；吸收；領會；品味",
       "forms": [
@@ -12583,7 +12456,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "やきとり",
-      "meaning": "烤雞串；烤雞肉串；烤鳥；烤麻雀；半局未勝；一局無和",
+      "meaning": "（飲食、料理）烤雞串；烤雞肉串；（舊詞）烤鳥；烤麻雀；（麻將）燒鳥（整個半莊一次也沒和牌）",
       "forms": [
         {
           "display": "焼き鳥",
@@ -12628,7 +12501,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ふくろう",
-      "meaning": "貓頭鷹；烏林鴞",
+      "meaning": "貓頭鷹；烏林鴞（多寫假名）",
       "forms": [
         {
           "display": "フクロウ",
@@ -12643,7 +12516,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "おりがみ",
-      "meaning": "摺紙；紙折藝術；標誌；真偽鑑定書",
+      "meaning": "摺紙；紙摺藝術；標誌；真偽鑑定書",
       "forms": [
         {
           "display": "折り紙",
@@ -12782,7 +12655,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ぶらんこ",
-      "meaning": "鞦韆",
+      "meaning": "（通常以假名書寫）鞦韆；空中鞦韆",
       "forms": [
         {
           "display": "ぶらんこ",
@@ -12791,6 +12664,36 @@
         {
           "display": "鞦韆",
           "level": "N1"
+        }
+      ]
+    },
+    {
+      "type": "orthographic_variant_level_difference",
+      "reading": "かげつ",
+      "meaning": "（計算月數的）量詞",
+      "forms": [
+        {
+          "display": "ヶ月",
+          "level": "N1"
+        },
+        {
+          "display": "ヵ月",
+          "level": "N5"
+        }
+      ]
+    },
+    {
+      "type": "orthographic_variant_level_difference",
+      "reading": "ございます",
+      "meaning": "是；存在；正在；在進行；做過；已經做",
+      "forms": [
+        {
+          "display": "ございます",
+          "level": "N1"
+        },
+        {
+          "display": "厶います",
+          "level": "N4"
         }
       ]
     },
@@ -12812,7 +12715,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ぞんじ",
-      "meaning": "知道；瞭解；認識",
+      "meaning": "知道；了解；認識",
       "forms": [
         {
           "display": "存知",
@@ -12827,7 +12730,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "しょうさん",
-      "meaning": "讚美；讚揚；稱讚；喝彩",
+      "meaning": "讚美；讚揚；稱讚；喝采",
       "forms": [
         {
           "display": "賞賛",
@@ -12857,7 +12760,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "とりしらべ",
-      "meaning": "調查；審查；詢問",
+      "meaning": "調查；偵訊；詢問（如警方或檢方的調查）",
       "forms": [
         {
           "display": "取り調べ",
@@ -12932,7 +12835,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "リビア",
-      "meaning": "利比亞",
+      "meaning": "利比亞（通常以假名書寫）",
       "forms": [
         {
           "display": "リビア",
@@ -12947,7 +12850,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "マレーシア",
-      "meaning": "馬來西亞",
+      "meaning": "馬來西亞（通常以假名書寫）",
       "forms": [
         {
           "display": "マレーシア",
@@ -12962,7 +12865,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "まんびき",
-      "meaning": "商店行竊；商店扒手",
+      "meaning": "商店行竊；順手牽羊；入店行竊者",
       "forms": [
         {
           "display": "万引き",
@@ -12977,7 +12880,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "シベリア",
-      "meaning": "西伯利亞；紅豆沙夾心海綿蛋糕",
+      "meaning": "西伯利亞；紅豆沙夾心海綿蛋糕（甜品）",
       "forms": [
         {
           "display": "シベリア",
@@ -13007,7 +12910,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ブルガリア",
-      "meaning": "保加利亞",
+      "meaning": "保加利亞（通常以假名書寫）",
       "forms": [
         {
           "display": "ブルガリア",
@@ -13082,7 +12985,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "したじき",
-      "meaning": "墊板；寫字墊；襯墊；被壓在下面；被卡在下面；被埋在下面；被壓住；模板；樣板；模式",
+      "meaning": "墊板；寫字墊；襯墊；被壓在下面；被卡在下面；被埋在下面；被壓住；範本；樣板；模式",
       "forms": [
         {
           "display": "下敷き",
@@ -13097,7 +13000,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "インドネシア",
-      "meaning": "印度尼西亞",
+      "meaning": "印尼；印度尼西亞（通常以假名書寫）",
       "forms": [
         {
           "display": "インドネシア",
@@ -13172,7 +13075,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "のりば",
-      "meaning": "乘車站；車站；公交車站；火車站臺；計程車站；碼頭；停靠點",
+      "meaning": "乘車處；公車站；公車總站；火車月臺；計程車招呼站；碼頭；停靠點",
       "forms": [
         {
           "display": "乗り場",
@@ -13277,7 +13180,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "そとづけ",
-      "meaning": "外接的（硬碟、磁碟驅動器等）",
+      "meaning": "外接的（硬碟、磁碟機等）",
       "forms": [
         {
           "display": "外付け",
@@ -13337,7 +13240,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "いっかい",
-      "meaning": "一樓；底層；一層；一級；一個等級",
+      "meaning": "一樓；底層；一層樓；一級；一個等級",
       "forms": [
         {
           "display": "一階",
@@ -13404,8 +13307,8 @@
         "2862667"
       ],
       "meanings": [
-        "甜的；甜味的；甜的（酒類）；甜蜜的；悅耳的；宜人的；令人愉快的",
-        "（酒店的）套房；套房"
+        "甜的；甜味的；（酒類）甜的；甜蜜的；悅耳的；宜人的；令人愉快的",
+        "（飯店的）套房；（音樂）組曲；套曲"
       ]
     },
     {
@@ -13415,7 +13318,7 @@
         "2397590"
       ],
       "meanings": [
-        "平價；標準桿數；等值；面值；平價；平衡",
+        "（高爾夫）標準桿；標準桿數；等值；面值；平價",
         "布（剪刀石頭布遊戲中）；完全消失；化為烏有；一無所有；愚蠢；笨拙"
       ]
     },
@@ -13438,7 +13341,7 @@
       ],
       "meanings": [
         "桅杆；桅",
-        "必需的；不可或缺的；必備的；強制性的"
+        "必需的；不可或缺的；必備的；強制性的（口語）"
       ]
     },
     {
@@ -13448,7 +13351,7 @@
         "2851234"
       ],
       "meanings": [
-        "模式；設定；方式；方法；狀態；心態；模式；感受；時尚；流行風格",
+        "模式；設定；方式；方法；狀態；心態；（工作、學習等）模式；心情；（音樂）調式",
         "時尚；流行"
       ]
     },
@@ -13459,8 +13362,8 @@
         "2842178"
       ],
       "meanings": [
-        "羊羔；小羊；羊羔肉",
-        "朗姆酒"
+        "羊羔；小羊；（食品、烹飪）羊羔肉",
+        "蘭姆酒"
       ]
     },
     {
@@ -13481,8 +13384,8 @@
         "2860924"
       ],
       "meanings": [
-        "道路；路",
-        "負荷；載荷；載入；裝入（程式或資料至記憶體）"
+        "道路；路（多用於複合詞）",
+        "負荷；載荷；載入；載入（程式或資料至記憶體）（電腦）"
       ]
     }
   ],
@@ -13490,7 +13393,7 @@
     "status": "complete",
     "version": "20260826-teacher-v5-source-lineage",
     "scope": "every core+advanced runtime word exact key",
-    "rowCount": 33244,
+    "rowCount": 32531,
     "policy": "Teacher audit per exact reading+display key. Independent teacher/manual anchors first; core deck and Waller/Tanos lineage are compared without double-counting OpenJLPT; unresolved disagreements remain grade C; only residual words are estimated; estimated N1 requires positive rarity evidence.",
     "sources": [
       "original 5mdld N1-N5 core deck",
@@ -13499,53 +13402,48 @@
       "Tomoshi/JMdict commonness and frequency for residual estimation only"
     ],
     "combinedCountsByLevel": {
-      "N5": 2752,
-      "N4": 2575,
-      "N3": 11108,
-      "N2": 11647,
-      "N1": 5162
+      "N5": 2743,
+      "N4": 2565,
+      "N3": 10822,
+      "N2": 11229,
+      "N1": 5172
     },
     "directCountsByLevel": {
-      "N5": 1024,
-      "N4": 973,
-      "N3": 2493,
-      "N2": 3592,
-      "N1": 5162
+      "N3": 2509,
+      "N5": 1037,
+      "N4": 986,
+      "N2": 3593,
+      "N1": 5172
     },
     "estimatedCountsByLevel": {
-      "N5": 1728,
-      "N4": 1602,
-      "N3": 8615,
-      "N2": 8055
+      "N3": 8313,
+      "N4": 1579,
+      "N2": 7636,
+      "N5": 1706
     },
     "teacherGradeCounts": {
-      "A": 5698,
-      "B": 7506,
-      "C": 40,
-      "D": 20000
+      "B": 7559,
+      "A": 5697,
+      "C": 41,
+      "D": 19234
     },
     "teacherBasisCounts": {
-      "common-core-vs-internal-lineage-conflict-easier": 3,
-      "common-core-vs-waller-lineage-easier": 32,
+      "core-exact": 5030,
+      "manual-secondary-exact": 2905,
       "core+waller-lineage-corroborated": 2679,
-      "core-exact": 4972,
-      "core-vs-waller-lineage-adjacent": 2,
+      "independent-teacher-anchor": 113,
+      "common-core-vs-internal-lineage-conflict-easier": 3,
+      "common-core-vs-waller-lineage-easier": 34,
       "core-vs-waller-lineage-large": 1,
-      "existing-direct-exact-row": 345,
-      "independent-teacher-anchor": 112,
+      "core-vs-waller-lineage-adjacent": 2,
+      "waller-lineage-exact": 2165,
       "internal-waller-lineage-conflict-common-easier": 1,
-      "manual-secondary-exact": 2907,
-      "model+frequency+world-distribution": 19192,
-      "runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence": 715,
-      "runtime-estimate:legacy-weak-prior-no-direct-evidence": 78,
-      "runtime-estimate:rank-calibrated+legacy-weak-prior": 15,
-      "runtime-internal-legacy-lineage-conflict": 1,
-      "runtime-legacy-lineage-exact": 23,
-      "waller-lineage-exact": 2166
+      "existing-direct-exact-row": 364,
+      "estimated": 19234
     },
-    "directRows": 13244,
-    "estimatedRows": 20000,
-    "directConflictRows": 172,
+    "directRows": 13297,
+    "estimatedRows": 19234,
+    "directConflictRows": 207,
     "directConflictSamples": [
       {
         "key": "あたし|あたし",
@@ -13584,6 +13482,16 @@
         }
       },
       {
+        "key": "ずつ|ずつ",
+        "selected": "N4",
+        "grade": "B",
+        "basis": "core-exact",
+        "evidence": {
+          "core-deck-exact": "N4",
+          "existing-direct": "N5"
+        }
+      },
+      {
         "key": "そして|そして",
         "selected": "N5",
         "grade": "C",
@@ -13618,6 +13526,16 @@
           "core-deck-exact": "N2",
           "existing-direct": "N1",
           "waller-entry-context": "N1"
+        }
+      },
+      {
+        "key": "ただいま|ただ今",
+        "selected": "N5",
+        "grade": "B",
+        "basis": "core-exact",
+        "evidence": {
+          "core-deck-exact": "N5",
+          "existing-direct": "N4"
         }
       },
       {
@@ -13661,6 +13579,16 @@
           "core-deck-exact": "N4",
           "existing-direct": "N3",
           "waller-entry-context": "N3"
+        }
+      },
+      {
+        "key": "しゅじん|主人",
+        "selected": "N3",
+        "grade": "B",
+        "basis": "core-exact",
+        "evidence": {
+          "core-deck-exact": "N3",
+          "existing-direct": "N4"
         }
       },
       {
@@ -14322,6 +14250,16 @@
         }
       },
       {
+        "key": "おこさん|お子さん",
+        "selected": "N5",
+        "grade": "B",
+        "basis": "core-exact",
+        "evidence": {
+          "core-deck-exact": "N5",
+          "existing-direct": "N4"
+        }
+      },
+      {
         "key": "かく|搔[か]く",
         "selected": "N3",
         "grade": "B",
@@ -14632,6 +14570,19 @@
         }
       },
       {
+        "key": "まざる|混ざる",
+        "selected": "N3",
+        "grade": "C",
+        "basis": "common-core-vs-waller-lineage-easier",
+        "evidence": {
+          "core-deck-exact": "N3",
+          "openjlpt-exact": "N2",
+          "waller-exact": "N2",
+          "existing-direct": "N2",
+          "waller-entry-context": "N2"
+        }
+      },
+      {
         "key": "しま|縞[しま]",
         "selected": "N1",
         "grade": "B",
@@ -14733,6 +14684,19 @@
         "basis": "core-exact",
         "evidence": {
           "core-deck-exact": "N3",
+          "existing-direct": "N2",
+          "waller-entry-context": "N2"
+        }
+      },
+      {
+        "key": "いくぶん|幾分",
+        "selected": "N2",
+        "grade": "C",
+        "basis": "common-core-vs-waller-lineage-easier",
+        "evidence": {
+          "core-deck-exact": "N1",
+          "openjlpt-exact": "N2",
+          "waller-exact": "N2",
           "existing-direct": "N2",
           "waller-entry-context": "N2"
         }
@@ -15683,6 +15647,16 @@
         }
       },
       {
+        "key": "パパ|パパ",
+        "selected": "N3",
+        "grade": "B",
+        "basis": "core-exact",
+        "evidence": {
+          "core-deck-exact": "N3",
+          "existing-direct": "N4"
+        }
+      },
+      {
         "key": "もしかして|もしかして",
         "selected": "N3",
         "grade": "C",
@@ -15773,106 +15747,37 @@
           "core-deck-exact": "N5",
           "existing-direct": "N2"
         }
-      },
-      {
-        "key": "つの|角",
-        "selected": "N3",
-        "grade": "C",
-        "basis": "common-core-vs-waller-lineage-easier",
-        "evidence": {
-          "core-deck-exact": "N1",
-          "openjlpt-exact": "N3",
-          "existing-direct": "N1"
-        }
-      },
-      {
-        "key": "あったかい|あったかい",
-        "selected": "N1",
-        "grade": "B",
-        "basis": "core-exact",
-        "evidence": {
-          "core-deck-exact": "N1",
-          "existing-direct": "N5",
-          "waller-entry-context": "N5"
-        }
-      },
-      {
-        "key": "たずねる|訊[たず]ねる",
-        "selected": "N3",
-        "grade": "B",
-        "basis": "core-exact",
-        "evidence": {
-          "core-deck-exact": "N3",
-          "existing-direct": "N4",
-          "core-deck-normalized": "N3",
-          "waller-entry-context": "N4"
-        }
-      },
-      {
-        "key": "さみしい|さみしい",
-        "selected": "N2",
-        "grade": "B",
-        "basis": "core-exact",
-        "evidence": {
-          "core-deck-exact": "N2",
-          "existing-direct": "N4",
-          "waller-entry-context": "N4"
-        }
-      },
-      {
-        "key": "やっぱり|やっぱり",
-        "selected": "N4",
-        "grade": "C",
-        "basis": "common-core-vs-internal-lineage-conflict-easier",
-        "evidence": {
-          "core-deck-exact": "N4",
-          "openjlpt-exact": "N2",
-          "waller-exact": "N4",
-          "existing-direct": "N4"
-        }
-      },
-      {
-        "key": "じゃあ|じゃあ",
-        "selected": "N5",
-        "grade": "C",
-        "basis": "internal-waller-lineage-conflict-common-easier",
-        "evidence": {
-          "openjlpt-exact": "N3",
-          "waller-exact": "N5",
-          "existing-direct": "N5",
-          "waller-entry-context": "N5"
-        }
       }
     ],
-    "coreDeckExactEvidence": 10518,
+    "coreDeckExactEvidence": 10531,
     "manualSecondaryExactConfigured": 2917,
     "trainingCountsByLevel": {
-      "N3": 2507,
-      "N5": 1024,
-      "N4": 977,
-      "N2": 3594,
-      "N1": 5164
+      "N3": 2509,
+      "N5": 1037,
+      "N4": 986,
+      "N2": 3593,
+      "N1": 5172
     },
     "worldTargetCounts": {
-      "N5": 2742,
-      "N4": 2564,
-      "N3": 6843,
-      "N2": 7249,
-      "N1": 13120
+      "N5": 2743,
+      "N4": 2565,
+      "N3": 6846,
+      "N2": 7252,
+      "N1": 13125
     },
     "residualQuotas": {
-      "N5": 1718,
-      "N4": 1587,
-      "N3": 8314,
-      "N2": 7633,
+      "N5": 1706,
+      "N4": 1579,
+      "N3": 8313,
+      "N2": 7636,
       "N1": 0
     },
     "modelRankLogMedians": {
-      "N5": 4.056313927505084,
-      "N4": 3.8885725968575997,
-      "N3": 3.8257505813480277,
-      "N2": 4.023931133548636,
-      "N1": 4.035889802394751
+      "N5": 4.070296390951095,
+      "N4": 3.9124802750059957,
+      "N3": 3.826981336911994,
+      "N2": 4.023787279789847,
+      "N1": 4.036009743796485
     },
     "estimatedN1MinimumFrequencyRank": 10713,
     "estimatedN1WithoutRarityEvidence": 0,
@@ -16449,9 +16354,7 @@
     "policyRevision": "v5-source-lineage",
     "sourceIndependence": "OpenJLPT and Japanese Language Data Waller/Tanos share one Waller/Tanos lineage; they are never counted as independent votes. Existing Tomoshi JLPT labels are also treated as legacy-lineage context unless independently validated.",
     "independentTeacherAnchors": 113,
-    "runtimeExtendedAuditRows": 33244,
-    "canonicalExactKeyCount": 33244,
-    "metadataSyncedFrom": "data/jlpt_teacher_audit.tsv"
+    "runtimeExtendedAuditRows": 33364
   },
   "reviewIssues": [
     {
@@ -16501,23 +16404,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "ただいま",
-      "meaning": "我回來了；我回來了啊；現在；目前；此刻；剛才；方才；片刻前",
-      "forms": [
-        {
-          "display": "ただ今",
-          "level": "N5"
-        },
-        {
-          "display": "只今",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "ふるさと",
-      "meaning": "故鄉；家鄉；出生地；原籍；遺蹟；歷史遺留；古蹟",
+      "meaning": "故鄉；家鄉；出生地；原籍；（古語）遺跡；古蹟",
       "forms": [
         {
           "display": "ふるさと",
@@ -16682,7 +16570,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ばら",
-      "meaning": "玫瑰",
+      "meaning": "（通常以假名書寫）玫瑰",
       "forms": [
         {
           "display": "ばら",
@@ -16697,7 +16585,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ぎりぎり",
-      "meaning": "勉強；僅僅；剛好；極限狀態；最後一刻",
+      "meaning": "勉強；僅強；僅僅；剛好；極限狀態；最後一刻（擬態語；多寫假名）",
       "forms": [
         {
           "display": "ぎりぎり",
@@ -16757,7 +16645,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "きのこ",
-      "meaning": "蘑菇；菌類",
+      "meaning": "蘑菇；菇；蕈",
       "forms": [
         {
           "display": "きのこ",
@@ -16772,7 +16660,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "こういう",
-      "meaning": "這樣的；這種；像這樣的",
+      "meaning": "這樣的；這種；像這樣的（多寫假名）",
       "forms": [
         {
           "display": "こういう",
@@ -16802,7 +16690,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "なぜか",
-      "meaning": "不知為何；莫名其妙地；出於某種原因",
+      "meaning": "不知為何；莫名其妙地；出於某種原因（通常以假名書寫）",
       "forms": [
         {
           "display": "なぜか",
@@ -16876,23 +16764,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "あり",
-      "meaning": "螞蟻",
-      "forms": [
-        {
-          "display": "蟻[あり]",
-          "level": "N2"
-        },
-        {
-          "display": "蟻",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "いろんな",
-      "meaning": "各種各樣的；多種多樣的；形形色色的",
+      "meaning": "各種各樣的；多種多樣的；形形色色的（口語，多寫假名）",
       "forms": [
         {
           "display": "いろんな",
@@ -16967,7 +16840,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "めくる",
-      "meaning": "翻動；翻頁；翻閱（書等）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎",
+      "meaning": "翻動；翻頁；翻閱（書等）（多寫假名）；撕下；剝去；脫去；拉下（如被子）；掀起（如地板）；撕碎（多寫假名）",
       "forms": [
         {
           "display": "めくる",
@@ -17072,7 +16945,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ふりこみ",
-      "meaning": "銀行轉賬；匯款；點炮；放炮",
+      "meaning": "銀行轉帳；匯款；（麻將）放槍；點炮",
       "forms": [
         {
           "display": "振り込み",
@@ -17087,7 +16960,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "てっぺん",
-      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜；頭頂；頭皮；頭蓋骨頂部",
+      "meaning": "頂部；頂端；峰頂；午夜十二點；子夜（多寫為假名）（俚語）；頭頂；頭盔頂部；頭皮頂部；頂門（漢字多作「頂辺」）（多寫為假名）",
       "forms": [
         {
           "display": "てっぺん",
@@ -17102,7 +16975,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "かなわない",
-      "meaning": "不是對手；無法匹敵；力不能及；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能",
+      "meaning": "不是對手；無法匹敵；力不能及（多寫假名）；無法忍受；難以承受；令人難堪；無法做到；做不了；不可能（多寫假名、古舊用語）",
       "forms": [
         {
           "display": "かなわない",
@@ -17117,7 +16990,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "こなす",
-      "meaning": "消化；分解；粉碎；碾碎；能夠使用；擅長；掌握",
+      "meaning": "（通常以假名書寫）消化；（通常以假名書寫）分解；粉碎；碾碎；（通常以假名書寫）能夠使用；擅長；掌握",
       "forms": [
         {
           "display": "こなす",
@@ -17162,7 +17035,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "どろどろ",
-      "meaning": "粘稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
+      "meaning": "黏稠的；糊狀的；漿狀的；濃稠的；黏滑的；糖漿狀的；黏膩的；泥汙的；油膩的；沾滿汙垢（油脂等）的；（感情、關係等）糾纏混亂；渾濁；齷齪",
       "forms": [
         {
           "display": "どろどろ",
@@ -17207,7 +17080,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ゆえに",
-      "meaning": "因此；所以；故此",
+      "meaning": "因此；所以；故此（通常以假名書寫）",
       "forms": [
         {
           "display": "ゆえに",
@@ -17282,7 +17155,7 @@
     {
       "type": "orthographic_variant_level_difference",
       "reading": "ねぎ",
-      "meaning": "蔥；小蔥；大蔥；青蔥",
+      "meaning": "蔥；小蔥；大蔥；青蔥（通常以假名書寫）",
       "forms": [
         {
           "display": "ねぎ",
@@ -17296,23 +17169,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "すいせい",
-      "meaning": "彗星",
-      "forms": [
-        {
-          "display": "彗[すい]星",
-          "level": "N1"
-        },
-        {
-          "display": "彗星",
-          "level": "N3"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "どういう",
-      "meaning": "什麼樣的；什麼型別的；什麼",
+      "meaning": "什麼樣的；什麼類型的；什麼",
       "forms": [
         {
           "display": "どういう",
@@ -17356,23 +17214,8 @@
     },
     {
       "type": "orthographic_variant_level_difference",
-      "reading": "どういたしまして",
-      "meaning": "不用謝；別客氣；哪裡哪裡；不敢當",
-      "forms": [
-        {
-          "display": "どういたしまして",
-          "level": "N5"
-        },
-        {
-          "display": "どう致しまして",
-          "level": "N1"
-        }
-      ]
-    },
-    {
-      "type": "orthographic_variant_level_difference",
       "reading": "ふくろう",
-      "meaning": "貓頭鷹；烏林鴞",
+      "meaning": "貓頭鷹；烏林鴞（多寫假名）",
       "forms": [
         {
           "display": "フクロウ",
@@ -17475,59 +17318,51 @@
       ]
     }
   ],
-  "reviewIssueCount": 68,
+  "reviewIssueCount": 64,
   "runtimeTeacherAudit": {
     "status": "complete",
     "version": "20260826-teacher-runtime-v2-lineage",
     "scope": "all generated core+advanced keys plus every additive runtime vocabulary supplement loaded by advanced_words.js",
-    "baseTeacherRows": 32518,
-    "supplementConfiguredUniqueKeys": 1249,
-    "supplementUniqueKeysAlreadyAudited": 292,
-    "supplementUniqueKeysAddedToAudit": 119,
-    "rowCount": 33244,
+    "baseTeacherRows": 32531,
+    "supplementConfiguredUniqueKeys": 1128,
+    "supplementUniqueKeysAlreadyAudited": 295,
+    "supplementUniqueKeysAddedToAudit": 833,
+    "rowCount": 33364,
     "countsByLevel": {
-      "N1": 5162,
-      "N2": 11647,
-      "N3": 11108,
-      "N4": 2575,
-      "N5": 2752
+      "N5": 2787,
+      "N4": 2598,
+      "N3": 11135,
+      "N2": 11662,
+      "N1": 5182
     },
     "gradeCounts": {
-      "A": 5698,
-      "B": 7506,
-      "C": 40,
-      "D": 20000
+      "A": 5699,
+      "D": 20041,
+      "B": 7582,
+      "C": 42
     },
     "directSupplementRowsAdded": 26,
     "conflictingDirectSupplementRowsAdded": 1,
-    "estimatedSupplementRowsAdded": 93,
+    "estimatedSupplementRowsAdded": 807,
     "estimatedN1": 0,
     "duplicateExactKeys": 0,
     "rankLogMediansUsed": {
-      "N5": 4.056313927505084,
-      "N4": 3.8885725968575997,
-      "N3": 3.8257505813480277,
-      "N2": 4.023931133548636
+      "N5": 4.070296390951095,
+      "N4": 3.9124802750059957,
+      "N3": 3.826981336911994,
+      "N2": 4.023787279789847
     },
     "overlay": {
       "version": "20260826-teacher-runtime-v2-lineage",
-      "configuredKeys": 1249,
-      "rule": "evidence-first canonical exact reading+display; applied after all additive fixups"
+      "generated": "2026-12-03T08:43:34.802296+00:00",
+      "configuredKeys": 1128,
+      "rule": "apply v5 source-lineage-aware teacher level after all additive runtime supplements",
+      "sourceIndependence": "OpenJLPT and Japanese Language Data Waller/Tanos share one Waller/Tanos lineage; they are never counted as independent votes. Existing Tomoshi JLPT labels are also treated as legacy-lineage context unless independently validated."
     },
     "auditArtifact": "data/jlpt_teacher_audit.tsv",
     "overlayArtifact": "data/vocab_teacher_runtime_overlay.js",
     "officialJlptCaveat": "JLPT does not publish a canonical post-2010 word-by-word vocabulary list; grade D rows are teacher-style study estimates, not official JLPT classifications.",
     "policyRevision": "v5-source-lineage",
-    "sourceIndependence": "OpenJLPT and Japanese Language Data Waller/Tanos share one Waller/Tanos lineage; they are never counted as independent votes. Existing Tomoshi JLPT labels are also treated as legacy-lineage context unless independently validated.",
-    "canonicalRuntimeReconciliation": {
-      "previousAuditRows": 33137,
-      "previousCanonicalKeys": 33137,
-      "newKeys": 107,
-      "normalizedDuplicateRowsRemoved": 0,
-      "levelMismatchesCorrected": 0,
-      "actualBrowserRows": 33244,
-      "supplementKeys": 1249,
-      "overlayKeys": 1249
-    }
+    "sourceIndependence": "OpenJLPT and Japanese Language Data Waller/Tanos share one Waller/Tanos lineage; they are never counted as independent votes. Existing Tomoshi JLPT labels are also treated as legacy-lineage context unless independently validated."
   }
 }

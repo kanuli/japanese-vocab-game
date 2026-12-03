@@ -1,15 +1,15 @@
 {
   "status": "complete",
-  "sourceRows": 33244,
-  "reviewRows": 40,
+  "sourceRows": 33364,
+  "reviewRows": 42,
   "countsByLevel": {
-    "N2": 19,
-    "N3": 12,
+    "N2": 20,
+    "N3": 13,
     "N4": 4,
     "N5": 5
   },
   "countsByBasis": {
-    "common-core-vs-waller-lineage-easier": 32,
+    "common-core-vs-waller-lineage-easier": 34,
     "common-core-vs-internal-lineage-conflict-easier": 3,
     "core-vs-waller-lineage-adjacent": 2,
     "core-vs-waller-lineage-large": 1,
@@ -20,6 +20,7 @@
     "N1": [],
     "N2": [
       "ありのまま|ありのまま",
+      "いくぶん|幾分",
       "いやいや|いやいや",
       "おごる|おごる",
       "かつて|かつて",
