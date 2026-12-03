@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v5",
+  "version": "20261203-practical-scene-v6",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10518,
@@ -8,21 +8,21 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 629
+    "data/vocab_common_fixups.js": 736
   },
-  "uniqueInventoryKeys": 33122,
+  "uniqueInventoryKeys": 33229,
   "totals": {
-    "total": 660,
-    "exact": 649,
+    "total": 810,
+    "exact": 799,
     "variant": 6,
     "reading_review": 0,
     "missing": 0,
     "phrase_only": 5
   },
-  "uniqueCandidateKeys": 650,
+  "uniqueCandidateKeys": 778,
   "approvedBatch": {
-    "expected": 558,
-    "passed": 558,
+    "expected": 665,
+    "passed": 665,
     "failed": []
   },
   "groups": [
@@ -5889,6 +5889,1291 @@
           "status": "exact",
           "sources": [
             "data/advanced_vocab.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "immigration_residency",
+      "label": "入境・在留・簽證",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "在留カード",
+          "reading": "ざいりゅうカード",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留資格",
+          "reading": "ざいりゅうしかく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留期間",
+          "reading": "ざいりゅうきかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留期限",
+          "reading": "ざいりゅうきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留期間更新",
+          "reading": "ざいりゅうきかんこうしん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留資格変更",
+          "reading": "ざいりゅうしかくへんこう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留資格認定証明書",
+          "reading": "ざいりゅうしかくにんていしょうめいしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留カード番号",
+          "reading": "ざいりゅうカードばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留カード更新",
+          "reading": "ざいりゅうカードこうしん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "再入国許可",
+          "reading": "さいにゅうこくきょか",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "みなし再入国許可",
+          "reading": "みなしさいにゅうこくきょか",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "資格外活動許可",
+          "reading": "しかくがいかつどうきょか",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "就労資格",
+          "reading": "しゅうろうしかく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "就労資格証明書",
+          "reading": "しゅうろうしかくしょうめいしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "短期滞在",
+          "reading": "たんきたいざい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "長期滞在",
+          "reading": "ちょうきたいざい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "滞在目的",
+          "reading": "たいざいもくてき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "入国目的",
+          "reading": "にゅうこくもくてき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "滞在先",
+          "reading": "たいざいさき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "旅券番号",
+          "reading": "りょけんばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "査証免除",
+          "reading": "さしょうめんじょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "上陸許可",
+          "reading": "じょうりくきょか",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "在留申請",
+          "reading": "ざいりゅうしんせい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "出入国記録",
+          "reading": "しゅつにゅうこくきろく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "永住許可",
+          "reading": "えいじゅうきょか",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consumer_protection",
+      "label": "消費者保障・合約",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "クーリング・オフ",
+          "reading": "クーリング・オフ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "契約解除",
+          "reading": "けいやくかいじょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "解約手数料",
+          "reading": "かいやくてすうりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "違約金",
+          "reading": "いやくきん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "自動更新",
+          "reading": "じどうこうしん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "定期購入",
+          "reading": "ていきこうにゅう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "初回限定",
+          "reading": "しょかいげんてい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "返金保証",
+          "reading": "へんきんほしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "返金手続き",
+          "reading": "へんきんてつづき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "返品送料",
+          "reading": "へんぴんそうりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "返品期限",
+          "reading": "へんぴんきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証対象",
+          "reading": "ほしょうたいしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "メーカー保証",
+          "reading": "メーカーほしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "延長保証",
+          "reading": "えんちょうほしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "利用規約",
+          "reading": "りようきやく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "特定商取引法",
+          "reading": "とくていしょうとりひきほう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "消費生活センター",
+          "reading": "しょうひせいかつセンター",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "不当請求",
+          "reading": "ふとうせいきゅう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "架空請求",
+          "reading": "かくうせいきゅう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "請求明細",
+          "reading": "せいきゅうめいさい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "支払方法",
+          "reading": "しはらいほうほう",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "未払い料金",
+          "reading": "みはらいりょうきん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "解約申請",
+          "reading": "かいやくしんせい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital_safety",
+      "label": "資訊安全・帳戶",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "二段階認証",
+          "reading": "にだんかいにんしょう",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "二要素認証",
+          "reading": "にようそにんしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "多要素認証",
+          "reading": "たようそにんしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "認証コード",
+          "reading": "にんしょうコード",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "ワンタイムパスワード",
+          "reading": "ワンタイムパスワード",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "パスキー",
+          "reading": "パスキー",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "不正アクセス",
+          "reading": "ふせいアクセス",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "不正ログイン",
+          "reading": "ふせいログイン",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "個人情報漏えい",
+          "reading": "こじんじょうほうろうえい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "迷惑メール",
+          "reading": "めいわくメール",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "フィッシング詐欺",
+          "reading": "フィッシングさぎ",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "アカウント凍結",
+          "reading": "アカウントとうけつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "アカウント復旧",
+          "reading": "アカウントふっきゅう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "ログイン履歴",
+          "reading": "ログインりれき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "通知設定",
+          "reading": "つうちせってい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "自動保存",
+          "reading": "じどうほぞん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "暗号化",
+          "reading": "あんごうか",
+          "status": "exact",
+          "sources": [
+            "advanced_words_curated.js"
+          ]
+        },
+        {
+          "display": "端末認証",
+          "reading": "たんまつにんしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "バックアップコード",
+          "reading": "バックアップコード",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "利用端末",
+          "reading": "りようたんまつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "接続履歴",
+          "reading": "せつぞくりれき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "利用制限",
+          "reading": "りようせいげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "パスワード再設定",
+          "reading": "パスワードさいせってい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "セキュリティ更新",
+          "reading": "セキュリティこうしん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "偽サイト",
+          "reading": "にせサイト",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooking_kitchen",
+      "label": "料理・食材・廚房",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "食器洗い機",
+          "reading": "しょっきあらいき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "食器用スポンジ",
+          "reading": "しょっきようスポンジ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "まな板",
+          "reading": "まないた",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "包丁",
+          "reading": "ほうちょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "菜箸",
+          "reading": "さいばし",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "計量カップ",
+          "reading": "けいりょうカップ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "計量スプーン",
+          "reading": "けいりょうスプーン",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "調理器具",
+          "reading": "ちょうりきぐ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "調味料",
+          "reading": "ちょうみりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "賞味期限",
+          "reading": "しょうみきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "消費期限",
+          "reading": "しょうひきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "冷凍保存",
+          "reading": "れいとうほぞん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "冷蔵保存",
+          "reading": "れいぞうほぞん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "下ごしらえ",
+          "reading": "したごしらえ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "弱火",
+          "reading": "よわび",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "中火",
+          "reading": "ちゅうび",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "強火",
+          "reading": "つよび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "とろ火",
+          "reading": "とろび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "湯せん",
+          "reading": "ゆせん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "蒸し焼き",
+          "reading": "むしやき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "水切り",
+          "reading": "みずきり",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "油切り",
+          "reading": "あぶらきり",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "味付け",
+          "reading": "あじつけ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "作り置き",
+          "reading": "つくりおき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "再加熱",
+          "reading": "さいかねつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism_navigation",
+      "label": "觀光・路線・導覽",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "観光案内所",
+          "reading": "かんこうあんないじょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "観光地図",
+          "reading": "かんこうちず",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "観光バス",
+          "reading": "かんこうバス",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "周遊券",
+          "reading": "しゅうゆうけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "一日乗車券",
+          "reading": "いちにちじょうしゃけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "乗り放題",
+          "reading": "のりほうだい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "乗り換え案内",
+          "reading": "のりかえあんない",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "時刻表",
+          "reading": "じこくひょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "終電",
+          "reading": "しゅうでん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "始発",
+          "reading": "しはつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "最寄り駅",
+          "reading": "もよりえき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "バス停",
+          "reading": "バスてい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js",
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "駅前広場",
+          "reading": "えきまえひろば",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "待ち合わせ場所",
+          "reading": "まちあわせばしょ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "集合時間",
+          "reading": "しゅうごうじかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "解散場所",
+          "reading": "かいさんばしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "入場制限",
+          "reading": "にゅうじょうせいげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "休館日",
+          "reading": "きゅうかんび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "定休日",
+          "reading": "ていきゅうび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "受付時間",
+          "reading": "うけつけじかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "撮影禁止",
+          "reading": "さつえいきんし",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "立入禁止",
+          "reading": "たちいりきんし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "多言語案内",
+          "reading": "たげんごあんない",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "音声ガイド",
+          "reading": "おんせいガイド",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "手荷物預かり所",
+          "reading": "てにもつあずかりじょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "community_facilities",
+      "label": "公共設施・社區服務",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "公民館",
+          "reading": "こうみんかん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "市民センター",
+          "reading": "しみんセンター",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "図書館カード",
+          "reading": "としょかんカード",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "貸出期限",
+          "reading": "かしだしきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "返却期限",
+          "reading": "へんきゃくきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "予約図書",
+          "reading": "よやくとしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "自習室",
+          "reading": "じしゅうしつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "多目的室",
+          "reading": "たもくてきしつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "授乳室",
+          "reading": "じゅにゅうしつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "おむつ交換台",
+          "reading": "おむつこうかんだい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "バリアフリー",
+          "reading": "バリアフリー",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "車椅子対応",
+          "reading": "くるまいすたいおう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "多目的トイレ",
+          "reading": "たもくてきトイレ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "忘れ物センター",
+          "reading": "わすれものセンター",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "紛失届",
+          "reading": "ふんしつとどけ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "拾得物",
+          "reading": "しゅうとくぶつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "防犯カメラ",
+          "reading": "ぼうはんカメラ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "交番",
+          "reading": "こうばん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "相談窓口",
+          "reading": "そうだんまどぐち",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "開庁時間",
+          "reading": "かいちょうじかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "窓口番号",
+          "reading": "まどぐちばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "整理番号",
+          "reading": "せいりばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "呼出番号",
+          "reading": "よびだしばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "申請書類",
+          "reading": "しんせいしょるい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "本人確認書類",
+          "reading": "ほんにんかくにんしょるい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
           ]
         }
       ]
