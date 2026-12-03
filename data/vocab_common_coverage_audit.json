@@ -1,6 +1,6 @@
 {
   "version": "20261003-common-dictionary-entryid-v1",
-  "generated": "2026-12-03T08:44:07.827774+00:00",
+  "generated": "2026-12-03T09:45:53.526857+00:00",
   "status": "review_required",
   "scope": "Tomoshi/JMdict entries marked common, compared to complete runtime teacher audit at JMdict entry-ID level",
   "policy": {
@@ -10,38 +10,27 @@
     "meaning": "Traditional Chinese meaning must resolve through Tomoshi zh-TW for the same JMdict entry ID."
   },
   "counts": {
-    "runtimeRows": 33364,
+    "runtimeRows": 33250,
     "dictionaryEntries": 217506,
     "commonDictionaryEntries": 30162,
-    "coveredCommonEntryIds": 30043,
-    "missingCommonEntryIdsRaw": 119,
-    "reviewableMissingCommonEntries": 119,
+    "coveredCommonEntryIds": 30045,
+    "missingCommonEntryIdsRaw": 117,
+    "reviewedExcludedCommonEntries": 30,
+    "reviewedAdmissionIdsPresent": 2,
+    "reviewableMissingCommonEntries": 87,
     "missingWithoutUsableZhTw": 0,
     "missingRejectedByJapaneseShape": 0,
     "P1": 0,
     "P2": 0,
-    "P3": 119
+    "P3": 87
   },
   "runtimeResolution": {
-    "runtimeRows": 33364,
-    "exactResolvedRows": 32160,
-    "ambiguousRowsConservativelyCovered": 779,
-    "unresolvedRuntimeRows": 425
+    "runtimeRows": 33250,
+    "exactResolvedRows": 32219,
+    "ambiguousRowsConservativelyCovered": 780,
+    "unresolvedRuntimeRows": 251
   },
   "candidates": [
-    {
-      "entryId": "1533050",
-      "reading": "めん",
-      "display": "免",
-      "meaning": "免職；解僱（古語用法）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 14855,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
     {
       "entryId": "2397590",
       "reading": "パー",
@@ -64,19 +53,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 28506,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1114550",
-      "reading": "ブルセラ",
-      "display": "ブルセラ",
-      "meaning": "（日本）二手女生衣物（如燈籠褲、水手服等，常作為性刺激來源）（俚語）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 28903,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -134,45 +110,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1018590",
-      "reading": "アマン",
-      "display": "アマン",
-      "meaning": "情人",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 29993,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1018600",
-      "reading": "アミ",
-      "display": "アミ",
-      "meaning": "朋友",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 29994,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1018650",
-      "reading": "アムール",
-      "display": "アムール",
-      "meaning": "愛；愛情",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 29995,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1018680",
       "reading": "アムネスティ",
       "display": "アムネスティ",
@@ -181,19 +118,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 29996,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1018780",
-      "reading": "アメラグ",
-      "display": "アメラグ",
-      "meaning": "（舊語）美式橄欖球",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 29998,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -233,19 +157,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30001,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1019170",
-      "reading": "アルカイスム",
-      "display": "アルカイスム",
-      "meaning": "古語；古語用法；古體風格",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30002,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -329,19 +240,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1019910",
-      "reading": "アングロアメリカ",
-      "display": "アングロアメリカ",
-      "meaning": "盎格魯美洲（美洲英語區，即美國和加拿大）；英語美洲",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30012,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1019930",
       "reading": "アングロサクソン",
       "display": "アングロサクソン",
@@ -350,19 +248,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30013,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1020010",
-      "reading": "アンジェラス",
-      "display": "アンジェラス",
-      "meaning": "三鐘經；天使經",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30014,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -402,32 +287,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30017,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1020450",
-      "reading": "アントニム",
-      "display": "アントニム",
-      "meaning": "（語言學）反義詞",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30018,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1020610",
-      "reading": "アンファンテリブル",
-      "display": "アンファンテリブル",
-      "meaning": "令人尷尬的人；出言不遜者；恃才傲物的怪才",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30019,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -532,19 +391,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30029,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1025250",
-      "reading": "ウィ",
-      "display": "ウィ",
-      "meaning": "是；好的",
-      "pos": "other",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30032,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -719,19 +565,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1027670",
-      "reading": "エオニズム",
-      "display": "エオニズム",
-      "meaning": "易裝癖；異裝癖",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30053,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1027850",
       "reading": "エキセントリック",
       "display": "エキセントリック",
@@ -745,32 +578,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1027890",
-      "reading": "エキュメニズム",
-      "display": "エキュメニズム",
-      "meaning": "基督教合一運動；普世教會主義",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30055,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1027910",
-      "reading": "エクイタブル",
-      "display": "エクイタブル",
-      "meaning": "公平的；公正的",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30056,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1028180",
       "reading": "エクソシスト",
       "display": "エクソシスト",
@@ -779,19 +586,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30057,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1028290",
-      "reading": "エコールドパリ",
-      "display": "エコールドパリ",
-      "meaning": "巴黎畫派；巴黎美術學派",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30058,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -823,19 +617,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1028630",
-      "reading": "エスクワイア",
-      "display": "エスクワイア",
-      "meaning": "埃斯奎爾（英美對男士的尊稱，用於姓名後）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30062,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1028930",
       "reading": "エスペラント",
       "display": "エスペラント",
@@ -862,19 +643,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1029260",
-      "reading": "エジンバラ",
-      "display": "エジンバラ",
-      "meaning": "愛丁堡（蘇格蘭，英國）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30065,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1029560",
       "reading": "エバンジェリスト",
       "display": "エバンジェリスト",
@@ -888,19 +656,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1029800",
-      "reading": "エホバ",
-      "display": "エホバ",
-      "meaning": "耶和華；耶和華見證人（簡稱）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30067,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1029870",
       "reading": "エマージェンシー",
       "display": "エマージェンシー",
@@ -909,19 +664,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30068,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1029890",
-      "reading": "エミグラント",
-      "display": "エミグラント",
-      "meaning": "移民；僑民（罕用）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30069,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1057,19 +799,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1037890",
-      "reading": "カナディアンカヌー",
-      "display": "カナディアンカヌー",
-      "meaning": "加拿大獨木舟；加拿大式獨木舟",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30082,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1039320",
       "reading": "カンカン",
       "display": "カンカン",
@@ -1091,19 +820,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30084,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1041280",
-      "reading": "キノホルム",
-      "display": "キノホルム",
-      "meaning": "氯碘喹啉；喹碘仿（醫學）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30085,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1135,19 +851,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1051130",
-      "reading": "コミンテルン",
-      "display": "コミンテルン",
-      "meaning": "共產國際；第三國際（歷史用語）",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30090,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1054710",
       "reading": "ゴロ",
       "display": "ゴロ",
@@ -1169,19 +872,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30093,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1058430",
-      "reading": "サンタフェ",
-      "display": "サンタフェ",
-      "meaning": "聖塔菲",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30094,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1265,19 +955,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1089680",
-      "reading": "ナイキハーキュリーズ",
-      "display": "ナイキハーキュリーズ",
-      "meaning": "奈基大力神飛彈",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30102,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1094410",
       "reading": "ヘラクレス",
       "display": "ヘラクレス",
@@ -1286,19 +963,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30104,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1103410",
-      "reading": "パンパ",
-      "display": "パンパ",
-      "meaning": "潘帕斯草原",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30106,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1351,19 +1015,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30112,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1124540",
-      "reading": "ボンベイブラッド",
-      "display": "ボンベイブラッド",
-      "meaning": "孟買血型；Hh 血型",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30114,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1447,19 +1098,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1142190",
-      "reading": "リノール",
-      "display": "リノール",
-      "meaning": "亞油酸的",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30124,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "1144210",
       "reading": "ルミネッセンス",
       "display": "ルミネッセンス",
@@ -1481,19 +1119,6 @@
       "directJlptLevel": null,
       "directJlptSource": null,
       "frequencyRank": 30126,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "1144870",
-      "reading": "レグホン",
-      "display": "レグホン",
-      "meaning": "來航雞",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30127,
       "preferredWrittenCommon": false,
       "preferredReadingCommon": false,
       "reviewPriority": "P3"
@@ -1525,45 +1150,6 @@
       "reviewPriority": "P3"
     },
     {
-      "entryId": "1648300",
-      "reading": "ハルバード",
-      "display": "ハルバード",
-      "meaning": "戟；長柄斧",
-      "pos": "noun",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30130,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2020160",
-      "reading": "バグる",
-      "display": "バグる",
-      "meaning": "（軟體）出現故障；運作異常；表現異常",
-      "pos": "other",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30149,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
-      "entryId": "2025670",
-      "reading": "ミスる",
-      "display": "ミスる",
-      "meaning": "犯錯；搞砸；失敗（口語）",
-      "pos": "other",
-      "directJlptLevel": null,
-      "directJlptSource": null,
-      "frequencyRank": 30151,
-      "preferredWrittenCommon": false,
-      "preferredReadingCommon": false,
-      "reviewPriority": "P3"
-    },
-    {
       "entryId": "2231140",
       "reading": "でこ",
       "display": "凸",
@@ -1577,5 +1163,41 @@
       "reviewPriority": "P3"
     }
   ],
-  "candidateOutputLimit": 500
+  "candidateOutputLimit": 500,
+  "p3Adjudication": {
+    "version": "20261203-p3-adjudication-v1",
+    "reviewedCount": 119,
+    "excludedEntryIds": [
+      "1018590",
+      "1018600",
+      "1018650",
+      "1018780",
+      "1019170",
+      "1019910",
+      "1020010",
+      "1020450",
+      "1020610",
+      "1025250",
+      "1027670",
+      "1027890",
+      "1027910",
+      "1028290",
+      "1028630",
+      "1029260",
+      "1029800",
+      "1029890",
+      "1037890",
+      "1041280",
+      "1051130",
+      "1058430",
+      "1089680",
+      "1103410",
+      "1114550",
+      "1124540",
+      "1142190",
+      "1144870",
+      "1533050",
+      "1648300"
+    ]
+  }
 }
