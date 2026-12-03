@@ -201,3 +201,15 @@ jobs:
           git commit -m "Rebuild v5 source-lineage teacher-audited JLPT data"
           git pull --rebase origin main
           git push
+
+      - name: Report candidate-only rebuild blockers without publication
+        if: failure()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('data/vocab_audit.json')
+          if p.exists():
+              d=json.loads(p.read_text(encoding='utf-8'))
+              print('REBUILD BLOCKERS',json.dumps({'coreUnresolvedAll':d.get('coreUnresolvedAll',[]),'fatalIssues':d.get('fatalIssues',[]),'coreAudit':d.get('coreAudit',{})},ensure_ascii=False))
+          PY

@@ -1,0 +1,74 @@
+name: Reconcile canonical teacher runtime ledger
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/capture_teacher_runtime.cjs
+      - tools/reconcile_teacher_runtime_ledger.py
+      - .github/workflows/reconcile-teacher-runtime-ledger.yml
+      - data/vocab_common_fixups.js
+  workflow_run:
+    workflows: ["Rebuild audited vocabulary data"]
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: reconcile-canonical-teacher-runtime
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install Chromium
+        run: |
+          PW_VERSION=$(tr -d '[:space:]' < maintenance-playwright-version.txt)
+          npm init -y >/dev/null 2>&1
+          npm install --silent "playwright@$PW_VERSION"
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Capture actual runtime, reconcile and independently reload
+        run: |
+          python -m py_compile tools/reconcile_teacher_runtime_ledger.py
+          node --check tools/capture_teacher_runtime.cjs
+          python3 -m http.server 4173 --bind 127.0.0.1 >/tmp/reconcile-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:4173/wordlist.html >/dev/null && break; sleep 1; done
+          node tools/capture_teacher_runtime.cjs /tmp/teacher-before.json
+          python tools/reconcile_teacher_runtime_ledger.py /tmp/teacher-before.json
+          node --check data/vocab_teacher_runtime_overlay.js
+          node tools/capture_teacher_runtime.cjs /tmp/teacher-after.json
+          python tools/reconcile_teacher_runtime_ledger.py --verify /tmp/teacher-after.json
+          node tests/practical-vocab.test.js
+          node tools/audit_practical_vocab_coverage.js
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          b=json.loads(Path('/tmp/teacher-before.json').read_text())
+          a=json.loads(Path('/tmp/teacher-after.json').read_text())
+          def lexical(x): return {w['key']:w['meaning'] for w in x['words']}
+          assert lexical(a)==lexical(b),'unexpected reading, display or meaning change'
+          p=Path('data/teacher_runtime_reconciliation.json')
+          r=json.loads(p.read_text())
+          r['status']='verified-local-chromium-exact-key-and-level'
+          p.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Publish only independently validated ledger and gap report
+        run: |
+          git add data/jlpt_teacher_audit.tsv data/vocab_audit.json data/vocab_teacher_runtime_overlay.js data/jlpt_teacher_review_queue.tsv data/jlpt_teacher_review_queue.json data/teacher_runtime_reconciliation.json data/vocab_audio_pending_20261203.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reconcile actual browser exact-key teacher ledger and hosted audio gap inventory"
+          git fetch origin main
+          changed=$(git diff --name-only HEAD^ origin/main)
+          unsafe=$(printf '%s\n' "$changed" | grep -vE '^(|mobile-hosted-audio-status\.json|targeted-ui-audit-status\.json|v5-vocab-runtime-audit-status\.json|data/vocab_common_coverage_audit\.json)$' || true)
+          if [ -n "$unsafe" ]; then printf 'Source revision changed; refusing stale publish:\n%s\n' "$unsafe"; exit 1; fi
+          git rebase origin/main
+          git push origin HEAD:main

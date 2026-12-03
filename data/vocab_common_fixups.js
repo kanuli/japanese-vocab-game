@@ -656,7 +656,7 @@ function apply(words){
     seen.add(k);
   }
   for(const fix of FIXUPS){const k=key(fix);if(!seen.has(k)){out.push({...fix});seen.add(k);}}
-  return out;
+  return typeof window.applyVocabTeacherAudit==='function'?window.applyVocabTeacherAudit(out):out;
 }
 const seen=new Set(A.map(key));
 for(const item of FIXUPS){if(!seen.has(key(item))){A.push(item);seen.add(key(item));}}

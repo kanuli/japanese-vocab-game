@@ -46,7 +46,7 @@ jobs:
           a=json.loads(Path('data/vocab_audit.json').read_text(encoding='utf-8'))
           r=a.get('jlptRecalibration',{})
           assert r.get('status')=='complete',r
-          assert r.get('estimatedN1WithoutObservedRank')==0,r
+          assert r.get('estimatedN1WithoutRarityEvidence')==0,r
           c=r.get('combinedCountsByLevel',{})
           assert sum(c.values())>=32000,c
           assert c.get('N1',999999)<14500,c
@@ -82,7 +82,7 @@ jobs:
               const find=(reading,display)=>words.find(w=>w.reading===reading&&(w.kanji||w.displayWord||w.reading)===display);
               const counts={N1:0,N2:0,N3:0,N4:0,N5:0};
               for(const w of words)if(counts[w.level]!==undefined)counts[w.level]++;
-              const estimatedN1WithoutRank=adv.filter(w=>w.level==='N1'&&String(w.levelSource||'').includes('world-distribution-calibrated-estimate')&&(w.frequencyRank==null));
+              const estimatedN1WithoutRank=words.filter(w=>w.level==='N1'&&(w.estimated===true||String(w.levelSource||'').includes('estimate')));
               return {
                 runtimeCount:words.length,
                 counts,
@@ -100,8 +100,8 @@ jobs:
             });
             if(errors.length)throw Error('page errors '+errors.join(' | '));
             if(out.runtimeCount<32000)throw Error('runtime count '+out.runtimeCount);
-            if(!out.bundle||out.bundle.version!=='prebuilt-20260826-v7-world-jlpt'||out.bundle.generatedCount<22000)throw Error('bundle '+JSON.stringify(out.bundle));
-            if(!out.recal||out.recal.status!=='complete'||out.recal.estimatedN1WithoutObservedRank!==0)throw Error('recal '+JSON.stringify(out.recal));
+            if(!out.bundle||out.bundle.version!=='prebuilt-20260826-v9-teacher-audit'||out.bundle.generatedCount<22000)throw Error('bundle '+JSON.stringify(out.bundle));
+            if(!out.recal||out.recal.status!=='complete'||out.recal.estimatedN1WithoutRarityEvidence!==0)throw Error('recal '+JSON.stringify(out.recal));
             if(!out.loader||out.loader.audited!==true)throw Error('loader '+JSON.stringify(out.loader));
             if(!out.stage2||out.stage2.version!=='20260826-v3-exact-only'||out.stage2.configured!==2||out.stage2.applied!==2||out.stage2.broadReclassificationApplied!==0)throw Error('stage2 '+JSON.stringify(out.stage2));
             if(out.estimatedN1WithoutRankCount!==0)throw Error('estimated N1 without rank '+JSON.stringify(out.estimatedN1WithoutRankSample));
