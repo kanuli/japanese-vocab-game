@@ -1,9 +1,9 @@
 {
   "status": "audio-generation-pending",
   "scope": "actual browser canonical exact keys versus ready hosted word catalogs; no reading-only fallback counted; NAS/audio bytes not independently checked",
-  "runtimeRows": 33137,
-  "supertonic3MissingKeys": 613,
-  "voicevoxMissingKeys": 12815,
+  "runtimeRows": 33244,
+  "supertonic3MissingKeys": 719,
+  "voicevoxMissingKeys": 12921,
   "items": [
     {
       "key": "ああ|吁",
@@ -1328,6 +1328,15 @@
       "reading": "あぶらえのぐ",
       "display": "油絵の具",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "あぶらきり|油切り",
+      "reading": "あぶらきり",
+      "display": "油切り",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -3237,6 +3246,15 @@
       ]
     },
     {
+      "key": "いちにちじょうしゃけん|一日乗車券",
+      "reading": "いちにちじょうしゃけん",
+      "display": "一日乗車券",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "いちにんしょう|一人称",
       "reading": "いちにんしょう",
       "display": "一人称",
@@ -4710,6 +4728,15 @@
       ]
     },
     {
+      "key": "いやくきん|違約金",
+      "reading": "いやくきん",
+      "display": "違約金",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "いよいよ|愈",
       "reading": "いよいよ",
       "display": "愈",
@@ -5340,6 +5367,15 @@
       "reading": "うけおいにん",
       "display": "請負人",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "うけつけじかん|受付時間",
+      "reading": "うけつけじかん",
+      "display": "受付時間",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -6638,6 +6674,15 @@
       ]
     },
     {
+      "key": "えいじゅうきょか|永住許可",
+      "reading": "えいじゅうきょか",
+      "display": "永住許可",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "えいせい|永世",
       "reading": "えいせい",
       "display": "永世",
@@ -6922,6 +6967,15 @@
       "reading": "えきひ",
       "display": "液肥",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "えきまえひろば|駅前広場",
+      "reading": "えきまえひろば",
+      "display": "駅前広場",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -7412,6 +7466,15 @@
       "reading": "えんちょう",
       "display": "園長",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "えんちょうほしょう|延長保証",
+      "reading": "えんちょうほしょう",
+      "display": "延長保証",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -9518,6 +9581,15 @@
       ]
     },
     {
+      "key": "おむつこうかんだい|おむつ交換台",
+      "reading": "おむつこうかんだい",
+      "display": "おむつ交換台",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "おめでとう|お目出度う",
       "reading": "おめでとう",
       "display": "お目出度う",
@@ -10001,6 +10073,15 @@
       "key": "おんせいつうわ|音声通話",
       "reading": "おんせいつうわ",
       "display": "音声通話",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "おんせいガイド|音声ガイド",
+      "reading": "おんせいガイド",
+      "display": "音声ガイド",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -10540,6 +10621,15 @@
       ]
     },
     {
+      "key": "かいさんばしょ|解散場所",
+      "reading": "かいさんばしょ",
+      "display": "解散場所",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "かいさんぶつ|海産物",
       "reading": "かいさんぶつ",
       "display": "海産物",
@@ -10873,6 +10963,15 @@
       "reading": "かいちょう",
       "display": "海鳥",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かいちょうじかん|開庁時間",
+      "reading": "かいちょうじかん",
+      "display": "開庁時間",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -11249,6 +11348,15 @@
       "reading": "かいもん",
       "display": "開門",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かいやくしんせい|解約申請",
+      "reading": "かいやくしんせい",
+      "display": "解約申請",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -11739,6 +11847,15 @@
       "reading": "かくいつ",
       "display": "画一",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かくうせいきゅう|架空請求",
+      "reading": "かくうせいきゅう",
+      "display": "架空請求",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -12401,6 +12518,15 @@
       "reading": "かしだおれ",
       "display": "貸し倒れ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かしだしきげん|貸出期限",
+      "reading": "かしだしきげん",
+      "display": "貸出期限",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -14736,6 +14862,24 @@
       "key": "かんこうあんないじょ|観光案内所",
       "reading": "かんこうあんないじょ",
       "display": "観光案内所",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かんこうちず|観光地図",
+      "reading": "かんこうちず",
+      "display": "観光地図",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "かんこうバス|観光バス",
+      "reading": "かんこうバス",
+      "display": "観光バス",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -18151,6 +18295,15 @@
       "reading": "きゅうかんび",
       "display": "休刊日",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "きゅうかんび|休館日",
+      "reading": "きゅうかんび",
+      "display": "休館日",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -22078,6 +22231,15 @@
       ]
     },
     {
+      "key": "くるまいすたいおう|車椅子対応",
+      "reading": "くるまいすたいおう",
+      "display": "車椅子対応",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "くるまざ|車座",
       "reading": "くるまざ",
       "display": "車座",
@@ -23098,6 +23260,15 @@
       ]
     },
     {
+      "key": "けいやくかいじょ|契約解除",
+      "reading": "けいやくかいじょ",
+      "display": "契約解除",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "けいやくこうしん|契約更新",
       "reading": "けいやくこうしん",
       "display": "契約更新",
@@ -23137,6 +23308,24 @@
       "reading": "けいりゅう",
       "display": "係留",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "けいりょうカップ|計量カップ",
+      "reading": "けいりょうカップ",
+      "display": "計量カップ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "けいりょうスプーン|計量スプーン",
+      "reading": "けいりょうスプーン",
+      "display": "計量スプーン",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -28510,6 +28699,15 @@
       ]
     },
     {
+      "key": "こじんじょうほうろうえい|個人情報漏えい",
+      "reading": "こじんじょうほうろうえい",
+      "display": "個人情報漏えい",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "こすう|個数",
       "reading": "こすう",
       "display": "個数",
@@ -30707,6 +30905,15 @@
       ]
     },
     {
+      "key": "さいかねつ|再加熱",
+      "reading": "さいかねつ",
+      "display": "再加熱",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "さいがいでんごんダイヤル|災害伝言ダイヤル",
       "reading": "さいがいでんごんダイヤル",
       "display": "災害伝言ダイヤル",
@@ -31187,6 +31394,15 @@
       ]
     },
     {
+      "key": "さいにゅうこくきょか|再入国許可",
+      "reading": "さいにゅうこくきょか",
+      "display": "再入国許可",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "さいにゅうじょう|再入場",
       "reading": "さいにゅうじょう",
       "display": "再入場",
@@ -31266,6 +31482,15 @@
       "reading": "さいはん",
       "display": "再販",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "さいばし|菜箸",
+      "reading": "さいばし",
+      "display": "菜箸",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -32019,6 +32244,15 @@
       "reading": "さしょう",
       "display": "詐称",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "さしょうめんじょ|査証免除",
+      "reading": "さしょうめんじょ",
+      "display": "査証免除",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -33558,6 +33792,15 @@
       ]
     },
     {
+      "key": "ざいりゅうきげん|在留期限",
+      "reading": "ざいりゅうきげん",
+      "display": "在留期限",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ざいりゅうしかく|在留資格",
       "reading": "ざいりゅうしかく",
       "display": "在留資格",
@@ -33567,9 +33810,54 @@
       ]
     },
     {
+      "key": "ざいりゅうしかくにんていしょうめいしょ|在留資格認定証明書",
+      "reading": "ざいりゅうしかくにんていしょうめいしょ",
+      "display": "在留資格認定証明書",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ざいりゅうしかくへんこう|在留資格変更",
+      "reading": "ざいりゅうしかくへんこう",
+      "display": "在留資格変更",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ざいりゅうしんせい|在留申請",
+      "reading": "ざいりゅうしんせい",
+      "display": "在留申請",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ざいりゅうカード|在留カード",
       "reading": "ざいりゅうカード",
       "display": "在留カード",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ざいりゅうカードこうしん|在留カード更新",
+      "reading": "ざいりゅうカードこうしん",
+      "display": "在留カード更新",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ざいりゅうカードばんごう|在留カード番号",
+      "reading": "ざいりゅうカードばんごう",
+      "display": "在留カード番号",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -34056,6 +34344,15 @@
       "reading": "しかく",
       "display": "視角",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しかくがいかつどうきょか|資格外活動許可",
+      "reading": "しかくがいかつどうきょか",
+      "display": "資格外活動許可",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -34964,6 +35261,15 @@
       "reading": "したくちびる",
       "display": "下唇",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "したごしらえ|下ごしらえ",
+      "reading": "したごしらえ",
+      "display": "下ごしらえ",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -36103,6 +36409,15 @@
       ]
     },
     {
+      "key": "しみんセンター|市民センター",
+      "reading": "しみんセンター",
+      "display": "市民センター",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しむけ|仕向け",
       "reading": "しむけ",
       "display": "仕向け",
@@ -36852,6 +37167,15 @@
       ]
     },
     {
+      "key": "しゅうごうじかん|集合時間",
+      "reading": "しゅうごうじかん",
+      "display": "集合時間",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しゅうごうじゅうたく|集合住宅",
       "reading": "しゅうごうじゅうたく",
       "display": "集合住宅",
@@ -37077,6 +37401,15 @@
       ]
     },
     {
+      "key": "しゅうとくぶつ|拾得物",
+      "reading": "しゅうとくぶつ",
+      "display": "拾得物",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しゅうどう|修道",
       "reading": "しゅうどう",
       "display": "修道",
@@ -37165,6 +37498,15 @@
       ]
     },
     {
+      "key": "しゅうゆうけん|周遊券",
+      "reading": "しゅうゆうけん",
+      "display": "周遊券",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しゅうよう|収用",
       "reading": "しゅうよう",
       "display": "収用",
@@ -37228,6 +37570,24 @@
       "reading": "しゅうれん",
       "display": "収斂",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しゅうろうしかく|就労資格",
+      "reading": "しゅうろうしかく",
+      "display": "就労資格",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しゅうろうしかくしょうめいしょ|就労資格証明書",
+      "reading": "しゅうろうしかくしょうめいしょ",
+      "display": "就労資格証明書",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -37955,6 +38315,15 @@
       "reading": "しゅつにゅう",
       "display": "出入",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しゅつにゅうこくきろく|出入国記録",
+      "reading": "しゅつにゅうこくきろく",
+      "display": "出入国記録",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -39058,6 +39427,15 @@
       ]
     },
     {
+      "key": "しょうひせいかつセンター|消費生活センター",
+      "reading": "しょうひせいかつセンター",
+      "display": "消費生活センター",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しょうひんけん|商品券",
       "reading": "しょうひんけん",
       "display": "商品券",
@@ -39344,6 +39722,15 @@
       "reading": "しょかい",
       "display": "初回",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しょかいげんてい|初回限定",
+      "reading": "しょかいげんてい",
+      "display": "初回限定",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -39871,9 +40258,27 @@
       ]
     },
     {
+      "key": "しょっきあらいき|食器洗い機",
+      "reading": "しょっきあらいき",
+      "display": "食器洗い機",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しょっきようせんざい|食器用洗剤",
       "reading": "しょっきようせんざい",
       "display": "食器用洗剤",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "しょっきようスポンジ|食器用スポンジ",
+      "reading": "しょっきようスポンジ",
+      "display": "食器用スポンジ",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -41006,6 +41411,15 @@
       ]
     },
     {
+      "key": "しんせいしょるい|申請書類",
+      "reading": "しんせいしょるい",
+      "display": "申請書類",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "しんせいじ|新生児",
       "reading": "しんせいじ",
       "display": "新生児",
@@ -42056,6 +42470,15 @@
       ]
     },
     {
+      "key": "じしゅうしつ|自習室",
+      "reading": "じしゅうしつ",
+      "display": "自習室",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "じしょ|地所",
       "reading": "じしょ",
       "display": "地所",
@@ -42688,6 +43111,15 @@
       "key": "じどうひきおとし|自動引き落とし",
       "reading": "じどうひきおとし",
       "display": "自動引き落とし",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "じどうほぞん|自動保存",
+      "reading": "じどうほぞん",
+      "display": "自動保存",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -44951,6 +45383,15 @@
       ]
     },
     {
+      "key": "じょうりくきょか|上陸許可",
+      "reading": "じょうりくきょか",
+      "display": "上陸許可",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "じょうりょく|常緑",
       "reading": "じょうりょく",
       "display": "常緑",
@@ -46933,6 +47374,15 @@
       ]
     },
     {
+      "key": "せいきゅうめいさい|請求明細",
+      "reading": "せいきゅうめいさい",
+      "display": "請求明細",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "せいきょ|逝去",
       "reading": "せいきょ",
       "display": "逝去",
@@ -47999,6 +48449,15 @@
       ]
     },
     {
+      "key": "せいりばんごう|整理番号",
+      "reading": "せいりばんごう",
+      "display": "整理番号",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "せいりぶ|整理部",
       "reading": "せいりぶ",
       "display": "整理部",
@@ -48543,6 +49002,15 @@
       "key": "せつぞくふりょう|接続不良",
       "reading": "せつぞくふりょう",
       "display": "接続不良",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "せつぞくりれき|接続履歴",
+      "reading": "せつぞくりれき",
+      "display": "接続履歴",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -51308,6 +51776,15 @@
       ]
     },
     {
+      "key": "そうだんまどぐち|相談窓口",
+      "reading": "そうだんまどぐち",
+      "display": "相談窓口",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "そうだんやく|相談役",
       "reading": "そうだんやく",
       "display": "相談役",
@@ -53253,10 +53730,28 @@
       ]
     },
     {
+      "key": "たいざいさき|滞在先",
+      "reading": "たいざいさき",
+      "display": "滞在先",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "たいざいちゅう|滞在中",
       "reading": "たいざいちゅう",
       "display": "滞在中",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "たいざいもくてき|滞在目的",
+      "reading": "たいざいもくてき",
+      "display": "滞在目的",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -54053,6 +54548,15 @@
       ]
     },
     {
+      "key": "たげんごあんない|多言語案内",
+      "reading": "たげんごあんない",
+      "display": "多言語案内",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "たさい|多才",
       "reading": "たさい",
       "display": "多才",
@@ -54679,10 +55183,37 @@
       ]
     },
     {
+      "key": "たもくてきしつ|多目的室",
+      "reading": "たもくてきしつ",
+      "display": "多目的室",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "たもくてきトイレ|多目的トイレ",
+      "reading": "たもくてきトイレ",
+      "display": "多目的トイレ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "たようか|多様化",
       "reading": "たようか",
       "display": "多様化",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "たようそにんしょう|多要素認証",
+      "reading": "たようそにんしょう",
+      "display": "多要素認証",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -54771,6 +55302,15 @@
       "reading": "たんか",
       "display": "炭化",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "たんきたいざい|短期滞在",
+      "reading": "たんきたいざい",
+      "display": "短期滞在",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -55044,6 +55584,15 @@
       "reading": "たんまつき",
       "display": "端末機",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "たんまつにんしょう|端末認証",
+      "reading": "たんまつにんしょう",
+      "display": "端末認証",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -57546,6 +58095,15 @@
       ]
     },
     {
+      "key": "ちょうきたいざい|長期滞在",
+      "reading": "ちょうきたいざい",
+      "display": "長期滞在",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ちょうきてき|長期的",
       "reading": "ちょうきてき",
       "display": "長期的",
@@ -57992,6 +58550,15 @@
       "reading": "ちょうよう",
       "display": "長幼",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ちょうりきぐ|調理器具",
+      "reading": "ちょうりきぐ",
+      "display": "調理器具",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -58894,6 +59461,15 @@
       ]
     },
     {
+      "key": "つうちせってい|通知設定",
+      "reading": "つうちせってい",
+      "display": "通知設定",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "つうちひょう|通知表",
       "reading": "つうちひょう",
       "display": "通知表",
@@ -59164,6 +59740,15 @@
       "reading": "つくり",
       "display": "旁",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "つくりおき|作り置き",
+      "reading": "つくりおき",
+      "display": "作り置き",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -59889,6 +60474,15 @@
       "reading": "ていきこうどく",
       "display": "定期購読",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ていきこうにゅう|定期購入",
+      "reading": "ていきこうにゅう",
+      "display": "定期購入",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -60701,6 +61295,15 @@
       "reading": "てにはいる",
       "display": "手に入る",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "てにもつあずかりじょ|手荷物預かり所",
+      "reading": "てにもつあずかりじょ",
+      "display": "手荷物預かり所",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -63148,6 +63751,15 @@
       ]
     },
     {
+      "key": "とくていしょうとりひきほう|特定商取引法",
+      "reading": "とくていしょうとりひきほう",
+      "display": "特定商取引法",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "とくとう|特等",
       "reading": "とくとう",
       "display": "特等",
@@ -63344,6 +63956,15 @@
       "reading": "としぶ",
       "display": "都市部",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "としょかんカード|図書館カード",
+      "reading": "としょかんカード",
+      "display": "図書館カード",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -64332,6 +64953,15 @@
       "reading": "とる",
       "display": "摂る",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "とろび|とろ火",
+      "reading": "とろび",
+      "display": "とろ火",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -68004,6 +68634,15 @@
       ]
     },
     {
+      "key": "にせサイト|偽サイト",
+      "reading": "にせサイト",
+      "display": "偽サイト",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "にそう|尼僧",
       "reading": "にそう",
       "display": "尼僧",
@@ -68709,6 +69348,15 @@
       ]
     },
     {
+      "key": "にゅうこくもくてき|入国目的",
+      "reading": "にゅうこくもくてき",
+      "display": "入国目的",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "にゅうこくカード|入国カード",
       "reading": "にゅうこくカード",
       "display": "入国カード",
@@ -68958,6 +69606,15 @@
       "reading": "によう",
       "display": "二葉",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "にようそにんしょう|二要素認証",
+      "reading": "にようそにんしょう",
+      "display": "二要素認証",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -70787,6 +71444,15 @@
       "reading": "のりば",
       "display": "乗場",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "のりほうだい|乗り放題",
+      "reading": "のりほうだい",
+      "display": "乗り放題",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -77532,6 +78198,15 @@
       ]
     },
     {
+      "key": "ふせいログイン|不正ログイン",
+      "reading": "ふせいログイン",
+      "display": "不正ログイン",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ふせつ|敷設",
       "reading": "ふせつ",
       "display": "敷設",
@@ -77913,6 +78588,15 @@
       "reading": "ふとういつ",
       "display": "不統一",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ふとうせいきゅう|不当請求",
+      "reading": "ふとうせいきゅう",
+      "display": "不当請求",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -78639,6 +79323,15 @@
       "reading": "ふんし",
       "display": "憤死",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ふんしつとどけ|紛失届",
+      "reading": "ふんしつとどけ",
+      "display": "紛失届",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -79785,6 +80478,15 @@
       ]
     },
     {
+      "key": "へんきゃくきげん|返却期限",
+      "reading": "へんきゃくきげん",
+      "display": "返却期限",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "へんきょう|辺境",
       "reading": "へんきょう",
       "display": "辺境",
@@ -79804,6 +80506,15 @@
       "key": "へんきんてつづき|返金手続き",
       "reading": "へんきんてつづき",
       "display": "返金手続き",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "へんきんほしょう|返金保証",
+      "reading": "へんきんほしょう",
+      "display": "返金保証",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -79978,9 +80689,27 @@
       ]
     },
     {
+      "key": "へんぴんきげん|返品期限",
+      "reading": "へんぴんきげん",
+      "display": "返品期限",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "へんぴんこうかん|返品交換",
       "reading": "へんぴんこうかん",
       "display": "返品交換",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "へんぴんそうりょう|返品送料",
+      "reading": "へんぴんそうりょう",
+      "display": "返品送料",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -81250,6 +81979,15 @@
       "key": "ほしょうしょ|保証書",
       "reading": "ほしょうしょ",
       "display": "保証書",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ほしょうたいしょう|保証対象",
+      "reading": "ほしょうたいしょう",
+      "display": "保証対象",
       "missingCatalogs": [
         "supertonic3",
         "voicevox"
@@ -83520,6 +84258,15 @@
       ]
     },
     {
+      "key": "まどぐちばんごう|窓口番号",
+      "reading": "まどぐちばんごう",
+      "display": "窓口番号",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "まどごし|窓越し",
       "reading": "まどごし",
       "display": "窓越し",
@@ -84767,6 +85514,15 @@
       ]
     },
     {
+      "key": "みなしさいにゅうこくきょか|みなし再入国許可",
+      "reading": "みなしさいにゅうこくきょか",
+      "display": "みなし再入国許可",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "みなみかぜ|南風",
       "reading": "みなみかぜ",
       "display": "南風",
@@ -84819,6 +85575,15 @@
       "reading": "みはつ",
       "display": "未発",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "みはらいりょうきん|未払い料金",
+      "reading": "みはらいりょうきん",
+      "display": "未払い料金",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -85468,6 +86233,15 @@
       "reading": "むしゃしゅぎょう",
       "display": "武者修行",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "むしやき|蒸し焼き",
+      "reading": "むしやき",
+      "display": "蒸し焼き",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -87295,6 +88069,15 @@
       ]
     },
     {
+      "key": "もよりえき|最寄り駅",
+      "reading": "もよりえき",
+      "display": "最寄り駅",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "もりあがり|盛り上がり",
       "reading": "もりあがり",
       "display": "盛り上がり",
@@ -88952,6 +89735,15 @@
       ]
     },
     {
+      "key": "ゆせん|湯せん",
+      "reading": "ゆせん",
+      "display": "湯せん",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ゆびおり|指折り",
       "reading": "ゆびおり",
       "display": "指折り",
@@ -90114,6 +90906,15 @@
       ]
     },
     {
+      "key": "よびだしばんごう|呼出番号",
+      "reading": "よびだしばんごう",
+      "display": "呼出番号",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "よびちしき|予備知識",
       "reading": "よびちしき",
       "display": "予備知識",
@@ -90315,6 +91116,15 @@
       "reading": "よやくちゅうもん",
       "display": "予約注文",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "よやくとしょ|予約図書",
+      "reading": "よやくとしょ",
+      "display": "予約図書",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -92161,6 +92971,15 @@
       ]
     },
     {
+      "key": "りょけんばんごう|旅券番号",
+      "reading": "りょけんばんごう",
+      "display": "旅券番号",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "りょこうけん|旅行券",
       "reading": "りょこうけん",
       "display": "旅行券",
@@ -92206,6 +93025,24 @@
       "reading": "りようし",
       "display": "理容師",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "りようせいげん|利用制限",
+      "reading": "りようせいげん",
+      "display": "利用制限",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "りようたんまつ|利用端末",
+      "reading": "りようたんまつ",
+      "display": "利用端末",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -92734,6 +93571,15 @@
       ]
     },
     {
+      "key": "れいぞうほぞん|冷蔵保存",
+      "reading": "れいぞうほぞん",
+      "display": "冷蔵保存",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "れいちょう|霊長",
       "reading": "れいちょう",
       "display": "霊長",
@@ -92763,6 +93609,15 @@
       "reading": "れいとうこ",
       "display": "冷凍庫",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "れいとうほぞん|冷凍保存",
+      "reading": "れいとうほぞん",
+      "display": "冷凍保存",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -94069,6 +94924,15 @@
       ]
     },
     {
+      "key": "わすれものセンター|忘れ物センター",
+      "reading": "わすれものセンター",
+      "display": "忘れ物センター",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "わずらい|煩い",
       "reading": "わずらい",
       "display": "煩い",
@@ -94450,6 +95314,24 @@
       "reading": "アカウンタビリティー",
       "display": "アカウンタビリティー",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アカウントとうけつ|アカウント凍結",
+      "reading": "アカウントとうけつ",
+      "display": "アカウント凍結",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
+      "key": "アカウントふっきゅう|アカウント復旧",
+      "reading": "アカウントふっきゅう",
+      "display": "アカウント復旧",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -96830,6 +97712,15 @@
       ]
     },
     {
+      "key": "クーリング・オフ|クーリング・オフ",
+      "reading": "クーリング・オフ",
+      "display": "クーリング・オフ",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "グアテマラきょうわこく|グアテマラ共和国",
       "reading": "グアテマラきょうわこく",
       "display": "グアテマラ共和国",
@@ -98335,6 +99226,15 @@
       ]
     },
     {
+      "key": "セキュリティこうしん|セキュリティ更新",
+      "reading": "セキュリティこうしん",
+      "display": "セキュリティ更新",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "セゾン|セゾン",
       "reading": "セゾン",
       "display": "セゾン",
@@ -99634,6 +100534,15 @@
       ]
     },
     {
+      "key": "バックアップコード|バックアップコード",
+      "reading": "バックアップコード",
+      "display": "バックアップコード",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "バックスクリーン|バックスクリーン",
       "reading": "バックスクリーン",
       "display": "バックスクリーン",
@@ -99852,10 +100761,28 @@
       ]
     },
     {
+      "key": "パスキー|パスキー",
+      "reading": "パスキー",
+      "display": "パスキー",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "パスケース|パスケース",
       "reading": "パスケース",
       "display": "パスケース",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "パスワードさいせってい|パスワード再設定",
+      "reading": "パスワードさいせってい",
+      "display": "パスワード再設定",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -102238,6 +103165,15 @@
       ]
     },
     {
+      "key": "メーカーほしょう|メーカー保証",
+      "reading": "メーカーほしょう",
+      "display": "メーカー保証",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "メートル|米",
       "reading": "メートル",
       "display": "米",
@@ -102914,6 +103850,15 @@
       ]
     },
     {
+      "key": "ログインりれき|ログイン履歴",
+      "reading": "ログインりれき",
+      "display": "ログイン履歴",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ロケ|ロケ",
       "reading": "ロケ",
       "display": "ロケ",
@@ -103095,6 +104040,15 @@
       "reading": "ワンセグ",
       "display": "ワンセグ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ワンタイムパスワード|ワンタイムパスワード",
+      "reading": "ワンタイムパスワード",
+      "display": "ワンタイムパスワード",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
