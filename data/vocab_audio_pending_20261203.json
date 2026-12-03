@@ -1,9 +1,9 @@
 {
   "status": "audio-generation-pending",
   "scope": "actual browser canonical exact keys versus ready hosted word catalogs; no reading-only fallback counted; NAS/audio bytes not independently checked",
-  "runtimeRows": 33244,
-  "supertonic3MissingKeys": 719,
-  "voicevoxMissingKeys": 12921,
+  "runtimeRows": 33250,
+  "supertonic3MissingKeys": 723,
+  "voicevoxMissingKeys": 12925,
   "items": [
     {
       "key": "ああ|吁",
@@ -29212,6 +29212,15 @@
       ]
     },
     {
+      "key": "この|斯の",
+      "reading": "この",
+      "display": "斯の",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "このうち|この内",
       "reading": "このうち",
       "display": "この内",
@@ -51031,6 +51040,15 @@
       "reading": "そいん",
       "display": "素因",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "そう|然う",
+      "reading": "そう",
+      "display": "然う",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -80395,6 +80413,15 @@
       ]
     },
     {
+      "key": "へこみ|凹み",
+      "reading": "へこみ",
+      "display": "凹み",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "へだたり|隔たり",
       "reading": "へだたり",
       "display": "隔たり",
@@ -102913,6 +102940,15 @@
       "reading": "マーチ",
       "display": "マーチ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "マーボー|麻婆",
+      "reading": "マーボー",
+      "display": "麻婆",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
