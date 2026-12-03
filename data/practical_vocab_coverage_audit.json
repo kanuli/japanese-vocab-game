@@ -2,7 +2,7 @@
   "version": "20261203-practical-scene-v6",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
-    "data/vocab_core_verified.js": 10518,
+    "data/vocab_core_verified.js": 10531,
     "data/advanced_vocab.js": 22000,
     "advanced_words_curated.js": 140,
     "data/coverage_deferred_manual.js": 185,
@@ -10,7 +10,7 @@
     "data/coverage_postreview_manual.js": 1,
     "data/vocab_common_fixups.js": 736
   },
-  "uniqueInventoryKeys": 33229,
+  "uniqueInventoryKeys": 33240,
   "totals": {
     "total": 810,
     "exact": 799,
