@@ -189,6 +189,24 @@ jobs:
           assert all(r['grade']=='C' for r in rows)
           print('TEACHER REVIEW QUEUE PASS',json.dumps(meta,ensure_ascii=False))
           PY
+      - name: Guard existing published source keyspace before replacing generated data
+        run: |
+          python - <<'PY'
+          import json,re,subprocess
+          from pathlib import Path
+          def source_keys(text,core):
+              a=text.index(',T=')+3
+              rows=json.JSONDecoder().raw_decode(text[a:])[0]
+              clean=lambda d: re.sub(r'\s+','',re.sub(r'([\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ])\[[ぁ-ゖァ-ヺー・]+\]',r'\1',d))
+              return {(x[0] if core else x[1],clean(x[1] if core else (x[2] or x[1]))) for x in rows}
+          before=set();after=set()
+          for p,core in [('data/vocab_core_verified.js',True),('data/advanced_vocab.js',False)]:
+              before |= source_keys(subprocess.check_output(['git','show','HEAD:'+p],text=True),core)
+              after |= source_keys(Path(p).read_text(encoding='utf-8'),core)
+          lost=sorted(before-after)
+          print('REBUILD KEYSPACE CHANGE',json.dumps({'old':len(before),'new':len(after),'lost':len(lost),'added':len(after-before),'lostSamples':lost[:50]},ensure_ascii=False))
+          assert not lost, 'New dictionary snapshot would remove previously published lexical keys; review required before replacement.'
+          PY
       - name: Commit regenerated teacher-audited vocabulary
         run: |
           if git diff --quiet -- data/jlpt_teacher_manual_review.tsv data/advanced_vocab.js data/vocab_core_verified.js data/vocab_audit.json data/jlpt_teacher_audit.tsv data/vocab_teacher_runtime_overlay.js data/jlpt_teacher_review_queue.tsv data/jlpt_teacher_review_queue.json; then

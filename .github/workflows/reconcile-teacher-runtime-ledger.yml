@@ -46,6 +46,7 @@ jobs:
           node tools/capture_teacher_runtime.cjs /tmp/teacher-after.json
           python tools/reconcile_teacher_runtime_ledger.py --verify /tmp/teacher-after.json
           node tests/practical-vocab.test.js
+          node tests/reviewed-common-vocab.test.js
           node tools/audit_practical_vocab_coverage.js
           python - <<'PY'
           import json
@@ -59,6 +60,19 @@ jobs:
           r['status']='verified-local-chromium-exact-key-and-level'
           p.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
           PY
+      - name: Preserve independently validated candidate for audit and recovery
+        uses: actions/upload-artifact@v4
+        with:
+          name: canonical-teacher-ledger-candidate
+          path: |
+            data/jlpt_teacher_audit.tsv
+            data/vocab_audit.json
+            data/vocab_teacher_runtime_overlay.js
+            data/jlpt_teacher_review_queue.tsv
+            data/jlpt_teacher_review_queue.json
+            data/teacher_runtime_reconciliation.json
+            data/vocab_audio_pending_20261203.json
+          retention-days: 7
       - name: Publish only independently validated ledger and gap report
         run: |
           git add data/jlpt_teacher_audit.tsv data/vocab_audit.json data/vocab_teacher_runtime_overlay.js data/jlpt_teacher_review_queue.tsv data/jlpt_teacher_review_queue.json data/teacher_runtime_reconciliation.json data/vocab_audio_pending_20261203.json
@@ -66,9 +80,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Reconcile actual browser exact-key teacher ledger and hosted audio gap inventory"
-          git fetch origin main
-          changed=$(git diff --name-only HEAD^ origin/main)
-          unsafe=$(printf '%s\n' "$changed" | grep -vE '^(|mobile-hosted-audio-status\.json|targeted-ui-audit-status\.json|v5-vocab-runtime-audit-status\.json|data/vocab_common_coverage_audit\.json)$' || true)
-          if [ -n "$unsafe" ]; then printf 'Source revision changed; refusing stale publish:\n%s\n' "$unsafe"; exit 1; fi
-          git rebase origin/main
-          git push origin HEAD:main
+          source_revision=$(git rev-parse HEAD^)
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            changed=$(git diff --name-only "$source_revision" origin/main)
+            unsafe=$(printf '%s\n' "$changed" | grep -vE '^(|mobile-hosted-audio-status\.json|targeted-ui-audit-status\.json|v5-vocab-runtime-audit-status\.json|data/vocab_common_coverage_audit\.json)$' || true)
+            if [ -n "$unsafe" ]; then printf 'Source revision changed; refusing stale publish:\n%s\n' "$unsafe"; exit 1; fi
+            git rebase origin/main
+            if git push origin HEAD:main >/tmp/reconcile-push.log 2>&1; then cat /tmp/reconcile-push.log; exit 0; fi
+            cat /tmp/reconcile-push.log
+            # Only an ordinary fast-forward race permits another guarded attempt.
+            grep -Eq 'cannot lock ref|non-fast-forward|fetch first' /tmp/reconcile-push.log || exit 1
+            sleep "$attempt"
+          done
+          exit 1

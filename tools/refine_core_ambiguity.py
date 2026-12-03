@@ -331,6 +331,25 @@ def main() -> int:
                 eid, rec["level"], waller_by_id, entry_info, tomoshi_jlpt
             )
 
+        # Tomoshi v2026-11-16 exposes separate exact kana-form entries for
+        # kinship and familiar address. Both senses belong to this core row;
+        # preserve both, never choose an arbitrary entry ID on a tied score.
+        if key == "おばさん|おばさん" and eid is None:
+            entry_ids = {str(x["entry_id"]) for x in options}
+            expected = {"2261500", "2261510"}
+            if entry_ids == expected and all(zh.get(e) for e in expected):
+                entry_levels = {candidate_level(e, rec["level"], waller_by_id, entry_info, tomoshi_jlpt)[0] for e in expected}
+                if entry_levels == {"N5"}:
+                    meaning = "伯母、叔母、姑母、姨母等親屬；阿姨、大媽（稱呼成年或中年女性）"
+                    meaning_source = "tomoshi-exact-multi-entry-manual-sense-review"
+                    level = "N5"
+                    level_source = "core-and-tomoshi-exact-multi-entry"
+                    stats["tomoshiMeaningsApplied"] += 1
+                    stats["multiEntryMeaningsApplied"] = stats.get("multiEntryMeaningsApplied", 0) + 1
+                    semantic_selected.append({"key":key, "selectedEntryIds":sorted(expected),
+                        "meaning":meaning, "policy":"retain both exact senses without assigning a single entry ID",
+                        "candidates":scored})
+
         if manual_item:
             meaning = manual_item["meaning"]
             level = manual_item["level"]

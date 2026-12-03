@@ -5,9 +5,9 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
-const report=JSON.parse(fs.readFileSync('data/vocab_common_coverage_audit.json','utf8'));
-const expectedIds=[32,39,42,43,45,50,51,53,54,59,61,72,83,87,98,99,111,114,116,120,121,124,128,129,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,167]
-  .map(i=>report.candidates[i-1].entryId);
+const admission=JSON.parse(fs.readFileSync('data/reviewed_common_admission_20261017.json','utf8'));
+assert.equal(admission.version,'20261017-approved-common-admission-v1');
+const expectedIds=admission.items.map(x=>x.entryId);
 const expected=new Set(expectedIds);
 assert.equal(expected.size,50,'must have exactly 50 unique JMdict entry IDs');
 const ctx={window:{ADVANCED_WORDS:[]}};

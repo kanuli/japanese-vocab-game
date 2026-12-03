@@ -1,0 +1,208 @@
+{
+  "version": "20261017-approved-common-admission-v1",
+  "sourceCommit": "7fb79e350c72db54ecdd4336a917b558339977a5",
+  "sourcePath": "data/vocab_common_coverage_audit.json",
+  "policy": "Immutable historical admission IDs; live coverage report ordering is not an approval source.",
+  "items": [
+    {
+      "historicalCandidateNumber": 32,
+      "entryId": "1020700"
+    },
+    {
+      "historicalCandidateNumber": 39,
+      "entryId": "1021710"
+    },
+    {
+      "historicalCandidateNumber": 42,
+      "entryId": "1024380"
+    },
+    {
+      "historicalCandidateNumber": 43,
+      "entryId": "1024730"
+    },
+    {
+      "historicalCandidateNumber": 45,
+      "entryId": "1025310"
+    },
+    {
+      "historicalCandidateNumber": 50,
+      "entryId": "1025600"
+    },
+    {
+      "historicalCandidateNumber": 51,
+      "entryId": "1025620"
+    },
+    {
+      "historicalCandidateNumber": 53,
+      "entryId": "1025860"
+    },
+    {
+      "historicalCandidateNumber": 54,
+      "entryId": "1026220"
+    },
+    {
+      "historicalCandidateNumber": 59,
+      "entryId": "1026620"
+    },
+    {
+      "historicalCandidateNumber": 61,
+      "entryId": "1026900"
+    },
+    {
+      "historicalCandidateNumber": 72,
+      "entryId": "1028450"
+    },
+    {
+      "historicalCandidateNumber": 83,
+      "entryId": "1030250"
+    },
+    {
+      "historicalCandidateNumber": 87,
+      "entryId": "1031050"
+    },
+    {
+      "historicalCandidateNumber": 98,
+      "entryId": "1041400"
+    },
+    {
+      "historicalCandidateNumber": 99,
+      "entryId": "1042390"
+    },
+    {
+      "historicalCandidateNumber": 111,
+      "entryId": "1079050"
+    },
+    {
+      "historicalCandidateNumber": 114,
+      "entryId": "1091150"
+    },
+    {
+      "historicalCandidateNumber": 116,
+      "entryId": "1097250"
+    },
+    {
+      "historicalCandidateNumber": 120,
+      "entryId": "1113940"
+    },
+    {
+      "historicalCandidateNumber": 121,
+      "entryId": "1114580"
+    },
+    {
+      "historicalCandidateNumber": 124,
+      "entryId": "1122960"
+    },
+    {
+      "historicalCandidateNumber": 128,
+      "entryId": "1127170"
+    },
+    {
+      "historicalCandidateNumber": 129,
+      "entryId": "1128610"
+    },
+    {
+      "historicalCandidateNumber": 141,
+      "entryId": "1005130"
+    },
+    {
+      "historicalCandidateNumber": 142,
+      "entryId": "1007390"
+    },
+    {
+      "historicalCandidateNumber": 143,
+      "entryId": "1007780"
+    },
+    {
+      "historicalCandidateNumber": 144,
+      "entryId": "1007800"
+    },
+    {
+      "historicalCandidateNumber": 145,
+      "entryId": "1044090"
+    },
+    {
+      "historicalCandidateNumber": 146,
+      "entryId": "1127680"
+    },
+    {
+      "historicalCandidateNumber": 147,
+      "entryId": "1144650"
+    },
+    {
+      "historicalCandidateNumber": 148,
+      "entryId": "1178620"
+    },
+    {
+      "historicalCandidateNumber": 149,
+      "entryId": "1808040"
+    },
+    {
+      "historicalCandidateNumber": 150,
+      "entryId": "1949750"
+    },
+    {
+      "historicalCandidateNumber": 151,
+      "entryId": "2001000"
+    },
+    {
+      "historicalCandidateNumber": 152,
+      "entryId": "2009980"
+    },
+    {
+      "historicalCandidateNumber": 153,
+      "entryId": "2013005"
+    },
+    {
+      "historicalCandidateNumber": 154,
+      "entryId": "2018050"
+    },
+    {
+      "historicalCandidateNumber": 155,
+      "entryId": "2020160"
+    },
+    {
+      "historicalCandidateNumber": 156,
+      "entryId": "2025570"
+    },
+    {
+      "historicalCandidateNumber": 157,
+      "entryId": "2025670"
+    },
+    {
+      "historicalCandidateNumber": 158,
+      "entryId": "2026170"
+    },
+    {
+      "historicalCandidateNumber": 159,
+      "entryId": "2070600"
+    },
+    {
+      "historicalCandidateNumber": 160,
+      "entryId": "2078360"
+    },
+    {
+      "historicalCandidateNumber": 161,
+      "entryId": "2096500"
+    },
+    {
+      "historicalCandidateNumber": 162,
+      "entryId": "2108470"
+    },
+    {
+      "historicalCandidateNumber": 163,
+      "entryId": "2117660"
+    },
+    {
+      "historicalCandidateNumber": 164,
+      "entryId": "2120130"
+    },
+    {
+      "historicalCandidateNumber": 165,
+      "entryId": "2183440"
+    },
+    {
+      "historicalCandidateNumber": 167,
+      "entryId": "2522070"
+    }
+  ]
+}
