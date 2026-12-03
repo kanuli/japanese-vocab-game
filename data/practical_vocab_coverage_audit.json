@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v4",
+  "version": "20261203-practical-scene-v5",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10518,
@@ -8,21 +8,21 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 518
+    "data/vocab_common_fixups.js": 629
   },
-  "uniqueInventoryKeys": 33011,
+  "uniqueInventoryKeys": 33122,
   "totals": {
-    "total": 510,
-    "exact": 500,
+    "total": 660,
+    "exact": 649,
     "variant": 6,
     "reading_review": 0,
     "missing": 0,
-    "phrase_only": 4
+    "phrase_only": 5
   },
-  "uniqueCandidateKeys": 503,
+  "uniqueCandidateKeys": 650,
   "approvedBatch": {
-    "expected": 447,
-    "passed": 447,
+    "expected": 558,
+    "passed": 558,
     "failed": []
   },
   "groups": [
@@ -4536,6 +4536,1356 @@
         {
           "display": "取引先",
           "reading": "とりひきさき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "label": "工程・建築・設備",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "空調設備",
+          "reading": "くうちょうせつび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "換気設備",
+          "reading": "かんきせつび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "給排水設備",
+          "reading": "きゅうはいすいせつび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "消防設備",
+          "reading": "しょうぼうせつび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "排煙設備",
+          "reading": "はいえんせつび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "配電盤",
+          "reading": "はいでんばん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "分電盤",
+          "reading": "ぶんでんばん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "制御盤",
+          "reading": "せいぎょばん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "熱交換器",
+          "reading": "ねつこうかんき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "冷却塔",
+          "reading": "れいきゃくとう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "冷凍機",
+          "reading": "れいとうき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "送風機",
+          "reading": "そうふうき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "圧縮機",
+          "reading": "あっしゅくき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "循環ポンプ",
+          "reading": "じゅんかんポンプ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "温度センサー",
+          "reading": "おんどセンサー",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "圧力計",
+          "reading": "あつりょくけい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "流量計",
+          "reading": "りゅうりょうけい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "制御弁",
+          "reading": "せいぎょべん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "逆止弁",
+          "reading": "ぎゃくしべん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "断熱材",
+          "reading": "だんねつざい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "配管工事",
+          "reading": "はいかんこうじ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "施工図",
+          "reading": "せこうず",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "竣工図",
+          "reading": "しゅんこうず",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "試運転",
+          "reading": "しうんてん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "現場監督",
+          "reading": "げんばかんとく",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "label": "維修・售後服務",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "故障診断",
+          "reading": "こしょうしんだん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "定期点検",
+          "reading": "ていきてんけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保守点検",
+          "reading": "ほしゅてんけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "予防保全",
+          "reading": "よぼうほぜん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "事後保全",
+          "reading": "じごほぜん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "交換部品",
+          "reading": "こうかんぶひん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "予備部品",
+          "reading": "よびぶひん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "消耗部品",
+          "reading": "しょうもうぶひん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "修理依頼",
+          "reading": "しゅうりいらい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "修理費用",
+          "reading": "しゅうりひよう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "出張修理",
+          "reading": "しゅっちょうしゅうり",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証書",
+          "reading": "ほしょうしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "取扱説明書",
+          "reading": "とりあつかいせつめいしょ",
+          "variants": [
+            "取り扱い説明書",
+            "取扱い説明書",
+            "取り扱説明書"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "点検記録",
+          "reading": "てんけんきろく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "作業報告書",
+          "reading": "さぎょうほうこくしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "故障原因",
+          "reading": "こしょうげんいん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "動作確認",
+          "reading": "どうさかくにん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "異常音",
+          "reading": "いじょうおん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "絶縁抵抗",
+          "reading": "ぜつえんていこう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "漏電遮断器",
+          "reading": "ろうでんしゃだんき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "応急処置",
+          "reading": "おうきゅうしょち",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "再発防止",
+          "reading": "さいはつぼうし",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保守契約",
+          "reading": "ほしゅけいやく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "製造番号",
+          "reading": "せいぞうばんごう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weather_nature",
+      "label": "天氣・自然環境",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "降水確率",
+          "reading": "こうすいかくりつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "降水量",
+          "reading": "こうすいりょう",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "体感温度",
+          "reading": "たいかんおんど",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "最高気温",
+          "reading": "さいこうきおん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "最低気温",
+          "reading": "さいていきおん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "気象情報",
+          "reading": "きしょうじょうほう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "週間予報",
+          "reading": "しゅうかんよほう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "天気図",
+          "reading": "てんきず",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "低気圧",
+          "reading": "ていきあつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "高気圧",
+          "reading": "こうきあつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "気圧配置",
+          "reading": "きあつはいち",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "梅雨前線",
+          "reading": "ばいうぜんせん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "寒冷前線",
+          "reading": "かんれいぜんせん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "温暖前線",
+          "reading": "おんだんぜんせん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "積乱雲",
+          "reading": "せきらんうん",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "局地的大雨",
+          "reading": "きょくちてきおおあめ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "線状降水帯",
+          "reading": "せんじょうこうすいたい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "真夏日",
+          "reading": "まなつび",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "猛暑日",
+          "reading": "もうしょび",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "熱帯夜",
+          "reading": "ねったいや",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "紫外線指数",
+          "reading": "しがいせんしすう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "花粉情報",
+          "reading": "かふんじょうほう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "積雪量",
+          "reading": "せきせつりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "路面凍結",
+          "reading": "ろめんとうけつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "水位上昇",
+          "reading": "すいいじょうしょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal_care",
+      "label": "美容・個人護理",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "日焼け止め",
+          "reading": "ひやけどめ",
+          "variants": [
+            "日やけ止め",
+            "日焼止め"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "化粧水",
+          "reading": "けしょうすい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "乳液",
+          "reading": "にゅうえき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "洗顔料",
+          "reading": "せんがんりょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "洗顔フォーム",
+          "reading": "せんがんフォーム",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "化粧下地",
+          "reading": "けしょうしたじ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "基礎化粧品",
+          "reading": "きそけしょうひん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "美容液",
+          "reading": "びようえき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保湿クリーム",
+          "reading": "ほしつクリーム",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "敏感肌",
+          "reading": "びんかんはだ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "乾燥肌",
+          "reading": "かんそうはだ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "脂性肌",
+          "reading": "しせいはだ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "混合肌",
+          "reading": "こんごうはだ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "角質ケア",
+          "reading": "かくしつケア",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "毛穴汚れ",
+          "reading": "けあなよごれ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "皮脂分泌",
+          "reading": "ひしぶんぴつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "化粧落とし",
+          "reading": "けしょうおとし",
+          "variants": [
+            "化粧落し"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "二重まぶた",
+          "reading": "ふたえまぶた",
+          "variants": [
+            "二重瞼"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "つけまつげ",
+          "reading": "つけまつげ",
+          "variants": [
+            "付け睫毛",
+            "付けまつげ",
+            "つけ睫毛"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "詰め替えボトル",
+          "reading": "つめかえボトル",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "頭皮ケア",
+          "reading": "とうひケア",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "白髪染め",
+          "reading": "しらがぞめ",
+          "variants": [
+            "白髪染"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "縮毛矯正",
+          "reading": "しゅくもうきょうせい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "電気シェーバー",
+          "reading": "でんきシェーバー",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "制汗剤",
+          "reading": "せいかんざい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "label": "人際關係・社交",
+      "counts": {
+        "total": 25,
+        "exact": 24,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 1
+      },
+      "items": [
+        {
+          "display": "歓送迎会",
+          "reading": "かんそうげいかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "歓迎会",
+          "reading": "かんげいかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "送別会",
+          "reading": "そうべつかい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "懇親会",
+          "reading": "こんしんかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "親睦会",
+          "reading": "しんぼくかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "同窓会",
+          "reading": "どうそうかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "忘年会",
+          "reading": "ぼうねんかい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "新年会",
+          "reading": "しんねんかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "近所付き合い",
+          "reading": "きんじょづきあい",
+          "variants": [
+            "近所づきあい",
+            "近所付合い"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "人付き合い",
+          "reading": "ひとづきあい",
+          "variants": [
+            "人づきあい",
+            "人付合い"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "お付き合い",
+          "reading": "おつきあい",
+          "variants": [
+            "お付合い",
+            "おつき合い"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "初対面",
+          "reading": "しょたいめん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "自己紹介",
+          "reading": "じこしょうかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "連絡先",
+          "reading": "れんらくさき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "共通の話題",
+          "reading": "きょうつうのわだい",
+          "disposition": "phrase_only",
+          "status": "phrase_only"
+        },
+        {
+          "display": "世間話",
+          "reading": "せけんばなし",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "気遣い",
+          "reading": "きづかい",
+          "variants": [
+            "気づかい"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "心遣い",
+          "reading": "こころづかい",
+          "variants": [
+            "心づかい"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "お裾分け",
+          "reading": "おすそわけ",
+          "variants": [
+            "おすそ分け",
+            "御裾分け"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "手土産",
+          "reading": "てみやげ",
+          "variants": [
+            "手みやげ"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "お返し",
+          "reading": "おかえし",
+          "variants": [
+            "御返し"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "お見舞い",
+          "reading": "おみまい",
+          "variants": [
+            "御見舞い",
+            "お見舞"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "お祝い事",
+          "reading": "おいわいごと",
+          "variants": [
+            "お祝事",
+            "御祝い事"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "結婚祝い",
+          "reading": "けっこんいわい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "香典返し",
+          "reading": "こうでんがえし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "label": "寵物・動物照護",
+      "counts": {
+        "total": 25,
+        "exact": 25,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 0,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "動物病院",
+          "reading": "どうぶつびょういん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "獣医師",
+          "reading": "じゅういし",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "愛玩動物",
+          "reading": "あいがんどうぶつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "飼育環境",
+          "reading": "しいくかんきょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "飼い主",
+          "reading": "かいぬし",
+          "variants": [
+            "飼主"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "予防注射",
+          "reading": "よぼうちゅうしゃ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "混合ワクチン",
+          "reading": "こんごうワクチン",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "狂犬病予防注射",
+          "reading": "きょうけんびょうよぼうちゅうしゃ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "去勢手術",
+          "reading": "きょせいしゅじゅつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "避妊手術",
+          "reading": "ひにんしゅじゅつ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "健康管理",
+          "reading": "けんこうかんり",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "ペット保険",
+          "reading": "ペットほけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "マイクロチップ",
+          "reading": "マイクロチップ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "迷子札",
+          "reading": "まいごふだ",
+          "variants": [
+            "迷子ふだ"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "登録証明書",
+          "reading": "とうろくしょうめいしょ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "飼育放棄",
+          "reading": "しいくほうき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保護犬",
+          "reading": "ほごけん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保護猫",
+          "reading": "ほごねこ",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "里親募集",
+          "reading": "さとおやぼしゅう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "譲渡会",
+          "reading": "じょうとかい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "ペットフード",
+          "reading": "ペットフード",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "療法食",
+          "reading": "りょうほうしょく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "給餌器",
+          "reading": "きゅうじき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "猫砂",
+          "reading": "ねこすな",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "抜け毛",
+          "reading": "ぬけげ",
+          "variants": [
+            "抜毛"
+          ],
           "status": "exact",
           "sources": [
             "data/advanced_vocab.js"

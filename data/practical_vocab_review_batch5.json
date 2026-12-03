@@ -1,0 +1,1957 @@
+{
+  "version": "20261203-practical-review-batch5",
+  "baseCommit": "7cc3f50d2dcdfb74f31356d1c4d7cfbcd84efde7",
+  "scope": "150 curated candidates across six additional domains; independent linguistic review, no claim of individual dictionary attestation. Selected topical references for terminology only; Traditional Chinese meanings independently written.",
+  "references": [
+    "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+    "https://www.jma.go.jp/jma/kishou/know/kurashi/yoho.html",
+    "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+    "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+    "https://www.kao.com/jp/qa/detail/16473/"
+  ],
+  "counts": {
+    "reviewed": 150,
+    "approved": 111,
+    "alreadyCovered": 38,
+    "phraseOnly": 1,
+    "readingReview": 0
+  },
+  "before": [
+    {
+      "group": "engineering",
+      "label": "工程・建築・設備",
+      "exact": 2,
+      "variant": 0,
+      "missing": 23,
+      "reading_review": 0,
+      "phrase_only": 0
+    },
+    {
+      "group": "maintenance",
+      "label": "維修・售後服務",
+      "exact": 3,
+      "variant": 0,
+      "missing": 22,
+      "reading_review": 0,
+      "phrase_only": 0
+    },
+    {
+      "group": "weather_nature",
+      "label": "天氣・自然環境",
+      "exact": 9,
+      "variant": 0,
+      "missing": 16,
+      "reading_review": 0,
+      "phrase_only": 0
+    },
+    {
+      "group": "personal_care",
+      "label": "美容・個人護理",
+      "exact": 6,
+      "variant": 0,
+      "missing": 19,
+      "reading_review": 0,
+      "phrase_only": 0
+    },
+    {
+      "group": "social",
+      "label": "人際關係・社交",
+      "exact": 15,
+      "variant": 0,
+      "missing": 9,
+      "reading_review": 0,
+      "phrase_only": 1
+    },
+    {
+      "group": "pets",
+      "label": "寵物・動物照護",
+      "exact": 3,
+      "variant": 0,
+      "missing": 22,
+      "reading_review": 0,
+      "phrase_only": 0
+    }
+  ],
+  "items": [
+    {
+      "group": "engineering",
+      "original": "空調設備",
+      "display": "空調設備",
+      "reading": "くうちょうせつび",
+      "meaning": "空調設備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-448"
+    },
+    {
+      "group": "engineering",
+      "original": "換気設備",
+      "display": "換気設備",
+      "reading": "かんきせつび",
+      "meaning": "通風設備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-449"
+    },
+    {
+      "group": "engineering",
+      "original": "給排水設備",
+      "display": "給排水設備",
+      "reading": "きゅうはいすいせつび",
+      "meaning": "供排水設備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-450"
+    },
+    {
+      "group": "engineering",
+      "original": "消防設備",
+      "display": "消防設備",
+      "reading": "しょうぼうせつび",
+      "meaning": "消防設備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-451"
+    },
+    {
+      "group": "engineering",
+      "original": "排煙設備",
+      "display": "排煙設備",
+      "reading": "はいえんせつび",
+      "meaning": "排煙設備",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-452"
+    },
+    {
+      "group": "engineering",
+      "original": "配電盤",
+      "display": "配電盤",
+      "reading": "はいでんばん",
+      "meaning": "配電盤",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-453"
+    },
+    {
+      "group": "engineering",
+      "original": "分電盤",
+      "display": "分電盤",
+      "reading": "ぶんでんばん",
+      "meaning": "分電盤",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-454"
+    },
+    {
+      "group": "engineering",
+      "original": "制御盤",
+      "display": "制御盤",
+      "reading": "せいぎょばん",
+      "meaning": "控制盤",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-455"
+    },
+    {
+      "group": "engineering",
+      "original": "熱交換器",
+      "display": "熱交換器",
+      "reading": "ねつこうかんき",
+      "meaning": "熱交換器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-456"
+    },
+    {
+      "group": "engineering",
+      "original": "冷却塔",
+      "display": "冷却塔",
+      "reading": "れいきゃくとう",
+      "meaning": "冷卻塔",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-457"
+    },
+    {
+      "group": "engineering",
+      "original": "冷凍機",
+      "display": "冷凍機",
+      "reading": "れいとうき",
+      "meaning": "製冷機組；冷凍機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-458"
+    },
+    {
+      "group": "engineering",
+      "original": "送風機",
+      "display": "送風機",
+      "reading": "そうふうき",
+      "meaning": "送風機；風機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-459"
+    },
+    {
+      "group": "engineering",
+      "original": "圧縮機",
+      "display": "圧縮機",
+      "reading": "あっしゅくき",
+      "meaning": "壓縮機",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-460"
+    },
+    {
+      "group": "engineering",
+      "original": "循環ポンプ",
+      "display": "循環ポンプ",
+      "reading": "じゅんかんポンプ",
+      "meaning": "循環泵",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-461"
+    },
+    {
+      "group": "engineering",
+      "original": "温度センサー",
+      "display": "温度センサー",
+      "reading": "おんどセンサー",
+      "meaning": "溫度感應器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-462"
+    },
+    {
+      "group": "engineering",
+      "original": "圧力計",
+      "display": "圧力計",
+      "reading": "あつりょくけい",
+      "meaning": "壓力計",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-463"
+    },
+    {
+      "group": "engineering",
+      "original": "流量計",
+      "display": "流量計",
+      "reading": "りゅうりょうけい",
+      "meaning": "流量計",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-464"
+    },
+    {
+      "group": "engineering",
+      "original": "制御弁",
+      "display": "制御弁",
+      "reading": "せいぎょべん",
+      "meaning": "控制閥",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-465"
+    },
+    {
+      "group": "engineering",
+      "original": "逆止弁",
+      "display": "逆止弁",
+      "reading": "ぎゃくしべん",
+      "meaning": "止回閥",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-466"
+    },
+    {
+      "group": "engineering",
+      "original": "断熱材",
+      "display": "断熱材",
+      "reading": "だんねつざい",
+      "meaning": "隔熱材料",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-467"
+    },
+    {
+      "group": "engineering",
+      "original": "配管工事",
+      "display": "配管工事",
+      "reading": "はいかんこうじ",
+      "meaning": "管道安裝工程",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-468"
+    },
+    {
+      "group": "engineering",
+      "original": "施工図",
+      "display": "施工図",
+      "reading": "せこうず",
+      "meaning": "施工圖",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-469"
+    },
+    {
+      "group": "engineering",
+      "original": "竣工図",
+      "display": "竣工図",
+      "reading": "しゅんこうず",
+      "meaning": "竣工圖",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-470"
+    },
+    {
+      "group": "engineering",
+      "original": "試運転",
+      "display": "試運転",
+      "reading": "しうんてん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "engineering",
+      "original": "現場監督",
+      "display": "現場監督",
+      "reading": "げんばかんとく",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "maintenance",
+      "original": "故障診断",
+      "display": "故障診断",
+      "reading": "こしょうしんだん",
+      "meaning": "故障診斷",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-471"
+    },
+    {
+      "group": "maintenance",
+      "original": "定期点検",
+      "display": "定期点検",
+      "reading": "ていきてんけん",
+      "meaning": "定期檢查",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-472"
+    },
+    {
+      "group": "maintenance",
+      "original": "保守点検",
+      "display": "保守点検",
+      "reading": "ほしゅてんけん",
+      "meaning": "維護及檢查",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-473"
+    },
+    {
+      "group": "maintenance",
+      "original": "予防保全",
+      "display": "予防保全",
+      "reading": "よぼうほぜん",
+      "meaning": "預防性維護",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-474"
+    },
+    {
+      "group": "maintenance",
+      "original": "事後保全",
+      "display": "事後保全",
+      "reading": "じごほぜん",
+      "meaning": "故障後維護",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-475"
+    },
+    {
+      "group": "maintenance",
+      "original": "交換部品",
+      "display": "交換部品",
+      "reading": "こうかんぶひん",
+      "meaning": "替換零件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-476"
+    },
+    {
+      "group": "maintenance",
+      "original": "予備部品",
+      "display": "予備部品",
+      "reading": "よびぶひん",
+      "meaning": "備用零件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-477"
+    },
+    {
+      "group": "maintenance",
+      "original": "消耗部品",
+      "display": "消耗部品",
+      "reading": "しょうもうぶひん",
+      "meaning": "耗損零件",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-478"
+    },
+    {
+      "group": "maintenance",
+      "original": "修理依頼",
+      "display": "修理依頼",
+      "reading": "しゅうりいらい",
+      "meaning": "維修委託；維修申請",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-479"
+    },
+    {
+      "group": "maintenance",
+      "original": "修理費用",
+      "display": "修理費用",
+      "reading": "しゅうりひよう",
+      "meaning": "維修費用",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-480"
+    },
+    {
+      "group": "maintenance",
+      "original": "出張修理",
+      "display": "出張修理",
+      "reading": "しゅっちょうしゅうり",
+      "meaning": "上門維修",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-481"
+    },
+    {
+      "group": "maintenance",
+      "original": "保証期間",
+      "display": "保証期間",
+      "reading": "ほしょうきかん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "maintenance",
+      "original": "保証書",
+      "display": "保証書",
+      "reading": "ほしょうしょ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "maintenance",
+      "original": "取扱説明書",
+      "display": "取扱説明書",
+      "reading": "とりあつかいせつめいしょ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "maintenance",
+      "original": "点検記録",
+      "display": "点検記録",
+      "reading": "てんけんきろく",
+      "meaning": "檢查紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-482"
+    },
+    {
+      "group": "maintenance",
+      "original": "作業報告書",
+      "display": "作業報告書",
+      "reading": "さぎょうほうこくしょ",
+      "meaning": "工作報告書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-483"
+    },
+    {
+      "group": "maintenance",
+      "original": "故障原因",
+      "display": "故障原因",
+      "reading": "こしょうげんいん",
+      "meaning": "故障原因",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-484"
+    },
+    {
+      "group": "maintenance",
+      "original": "動作確認",
+      "display": "動作確認",
+      "reading": "どうさかくにん",
+      "meaning": "確認設備運作",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-485"
+    },
+    {
+      "group": "maintenance",
+      "original": "異常音",
+      "display": "異常音",
+      "reading": "いじょうおん",
+      "meaning": "異常聲響",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-486"
+    },
+    {
+      "group": "maintenance",
+      "original": "絶縁抵抗",
+      "display": "絶縁抵抗",
+      "reading": "ぜつえんていこう",
+      "meaning": "絕緣電阻",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-487"
+    },
+    {
+      "group": "maintenance",
+      "original": "漏電遮断器",
+      "display": "漏電遮断器",
+      "reading": "ろうでんしゃだんき",
+      "meaning": "漏電斷路器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-488"
+    },
+    {
+      "group": "maintenance",
+      "original": "応急処置",
+      "display": "応急処置",
+      "reading": "おうきゅうしょち",
+      "meaning": "臨時處理；急救處置",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-489"
+    },
+    {
+      "group": "maintenance",
+      "original": "再発防止",
+      "display": "再発防止",
+      "reading": "さいはつぼうし",
+      "meaning": "防止問題再次發生",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-490"
+    },
+    {
+      "group": "maintenance",
+      "original": "保守契約",
+      "display": "保守契約",
+      "reading": "ほしゅけいやく",
+      "meaning": "維護合約",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-491"
+    },
+    {
+      "group": "maintenance",
+      "original": "製造番号",
+      "display": "製造番号",
+      "reading": "せいぞうばんごう",
+      "meaning": "產品製造編號",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-492"
+    },
+    {
+      "group": "weather_nature",
+      "original": "降水確率",
+      "display": "降水確率",
+      "reading": "こうすいかくりつ",
+      "meaning": "降水概率",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-493"
+    },
+    {
+      "group": "weather_nature",
+      "original": "降水量",
+      "display": "降水量",
+      "reading": "こうすいりょう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "体感温度",
+      "display": "体感温度",
+      "reading": "たいかんおんど",
+      "meaning": "體感溫度",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-494"
+    },
+    {
+      "group": "weather_nature",
+      "original": "最高気温",
+      "display": "最高気温",
+      "reading": "さいこうきおん",
+      "meaning": "最高氣溫",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-495"
+    },
+    {
+      "group": "weather_nature",
+      "original": "最低気温",
+      "display": "最低気温",
+      "reading": "さいていきおん",
+      "meaning": "最低氣溫",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-496"
+    },
+    {
+      "group": "weather_nature",
+      "original": "気象情報",
+      "display": "気象情報",
+      "reading": "きしょうじょうほう",
+      "meaning": "氣象資訊",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-497"
+    },
+    {
+      "group": "weather_nature",
+      "original": "週間予報",
+      "display": "週間予報",
+      "reading": "しゅうかんよほう",
+      "meaning": "一週天氣預報",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-498"
+    },
+    {
+      "group": "weather_nature",
+      "original": "天気図",
+      "display": "天気図",
+      "reading": "てんきず",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "低気圧",
+      "display": "低気圧",
+      "reading": "ていきあつ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "高気圧",
+      "display": "高気圧",
+      "reading": "こうきあつ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "気圧配置",
+      "display": "気圧配置",
+      "reading": "きあつはいち",
+      "meaning": "氣壓分佈",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-499"
+    },
+    {
+      "group": "weather_nature",
+      "original": "梅雨前線",
+      "display": "梅雨前線",
+      "reading": "ばいうぜんせん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "寒冷前線",
+      "display": "寒冷前線",
+      "reading": "かんれいぜんせん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "温暖前線",
+      "display": "温暖前線",
+      "reading": "おんだんぜんせん",
+      "meaning": "暖鋒",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-500"
+    },
+    {
+      "group": "weather_nature",
+      "original": "積乱雲",
+      "display": "積乱雲",
+      "reading": "せきらんうん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "局地的大雨",
+      "display": "局地的大雨",
+      "reading": "きょくちてきおおあめ",
+      "meaning": "局部暴雨",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-501"
+    },
+    {
+      "group": "weather_nature",
+      "original": "線状降水帯",
+      "display": "線状降水帯",
+      "reading": "せんじょうこうすいたい",
+      "meaning": "線狀降水帶",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N1",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-502"
+    },
+    {
+      "group": "weather_nature",
+      "original": "真夏日",
+      "display": "真夏日",
+      "reading": "まなつび",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "猛暑日",
+      "display": "猛暑日",
+      "reading": "もうしょび",
+      "meaning": "最高氣溫達攝氏35度或以上的日子",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-503"
+    },
+    {
+      "group": "weather_nature",
+      "original": "熱帯夜",
+      "display": "熱帯夜",
+      "reading": "ねったいや",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "weather_nature",
+      "original": "紫外線指数",
+      "display": "紫外線指数",
+      "reading": "しがいせんしすう",
+      "meaning": "紫外線指數",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-504"
+    },
+    {
+      "group": "weather_nature",
+      "original": "花粉情報",
+      "display": "花粉情報",
+      "reading": "かふんじょうほう",
+      "meaning": "花粉資訊",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-505"
+    },
+    {
+      "group": "weather_nature",
+      "original": "積雪量",
+      "display": "積雪量",
+      "reading": "せきせつりょう",
+      "meaning": "積雪量",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-506"
+    },
+    {
+      "group": "weather_nature",
+      "original": "路面凍結",
+      "display": "路面凍結",
+      "reading": "ろめんとうけつ",
+      "meaning": "路面結冰",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-507"
+    },
+    {
+      "group": "weather_nature",
+      "original": "水位上昇",
+      "display": "水位上昇",
+      "reading": "すいいじょうしょう",
+      "meaning": "水位上升",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-508"
+    },
+    {
+      "group": "personal_care",
+      "original": "日焼け止め",
+      "display": "日焼け止め",
+      "reading": "ひやけどめ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "化粧水",
+      "display": "化粧水",
+      "reading": "けしょうすい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "乳液",
+      "display": "乳液",
+      "reading": "にゅうえき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "洗顔料",
+      "display": "洗顔料",
+      "reading": "せんがんりょう",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "洗顔フォーム",
+      "display": "洗顔フォーム",
+      "reading": "せんがんフォーム",
+      "meaning": "潔面泡沫或膏狀潔面產品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-509"
+    },
+    {
+      "group": "personal_care",
+      "original": "化粧下地",
+      "display": "化粧下地",
+      "reading": "けしょうしたじ",
+      "meaning": "妝前底霜",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-510"
+    },
+    {
+      "group": "personal_care",
+      "original": "基礎化粧品",
+      "display": "基礎化粧品",
+      "reading": "きそけしょうひん",
+      "meaning": "基礎護膚品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-511"
+    },
+    {
+      "group": "personal_care",
+      "original": "美容液",
+      "display": "美容液",
+      "reading": "びようえき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "保湿クリーム",
+      "display": "保湿クリーム",
+      "reading": "ほしつクリーム",
+      "meaning": "保濕面霜",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-512"
+    },
+    {
+      "group": "personal_care",
+      "original": "敏感肌",
+      "display": "敏感肌",
+      "reading": "びんかんはだ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_common_fixups.js"
+      ]
+    },
+    {
+      "group": "personal_care",
+      "original": "乾燥肌",
+      "display": "乾燥肌",
+      "reading": "かんそうはだ",
+      "meaning": "乾性肌膚",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-513"
+    },
+    {
+      "group": "personal_care",
+      "original": "脂性肌",
+      "display": "脂性肌",
+      "reading": "しせいはだ",
+      "meaning": "油性肌膚",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-514"
+    },
+    {
+      "group": "personal_care",
+      "original": "混合肌",
+      "display": "混合肌",
+      "reading": "こんごうはだ",
+      "meaning": "混合性肌膚",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-515"
+    },
+    {
+      "group": "personal_care",
+      "original": "角質ケア",
+      "display": "角質ケア",
+      "reading": "かくしつケア",
+      "meaning": "角質護理",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-516"
+    },
+    {
+      "group": "personal_care",
+      "original": "毛穴汚れ",
+      "display": "毛穴汚れ",
+      "reading": "けあなよごれ",
+      "meaning": "毛孔污垢",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-517"
+    },
+    {
+      "group": "personal_care",
+      "original": "皮脂分泌",
+      "display": "皮脂分泌",
+      "reading": "ひしぶんぴつ",
+      "meaning": "皮脂分泌",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-518"
+    },
+    {
+      "group": "personal_care",
+      "original": "化粧落とし",
+      "display": "化粧落とし",
+      "reading": "けしょうおとし",
+      "meaning": "卸妝；卸妝用品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-519"
+    },
+    {
+      "group": "personal_care",
+      "original": "二重まぶた",
+      "display": "二重まぶた",
+      "reading": "ふたえまぶた",
+      "meaning": "雙眼皮",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-520"
+    },
+    {
+      "group": "personal_care",
+      "original": "つけまつげ",
+      "display": "つけまつげ",
+      "reading": "つけまつげ",
+      "meaning": "假睫毛",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-521"
+    },
+    {
+      "group": "personal_care",
+      "original": "詰め替えボトル",
+      "display": "詰め替えボトル",
+      "reading": "つめかえボトル",
+      "meaning": "可補充式容器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-522"
+    },
+    {
+      "group": "personal_care",
+      "original": "頭皮ケア",
+      "display": "頭皮ケア",
+      "reading": "とうひケア",
+      "meaning": "頭皮護理",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-523"
+    },
+    {
+      "group": "personal_care",
+      "original": "白髪染め",
+      "display": "白髪染め",
+      "reading": "しらがぞめ",
+      "meaning": "白髮染劑；染白髮",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-524"
+    },
+    {
+      "group": "personal_care",
+      "original": "縮毛矯正",
+      "display": "縮毛矯正",
+      "reading": "しゅくもうきょうせい",
+      "meaning": "曲髮拉直矯正",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-525"
+    },
+    {
+      "group": "personal_care",
+      "original": "電気シェーバー",
+      "display": "電気シェーバー",
+      "reading": "でんきシェーバー",
+      "meaning": "電動鬚刨",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-526"
+    },
+    {
+      "group": "personal_care",
+      "original": "制汗剤",
+      "display": "制汗剤",
+      "reading": "せいかんざい",
+      "meaning": "止汗劑",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-527"
+    },
+    {
+      "group": "social",
+      "original": "歓送迎会",
+      "display": "歓送迎会",
+      "reading": "かんそうげいかい",
+      "meaning": "歡送迎新聚會",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-528"
+    },
+    {
+      "group": "social",
+      "original": "歓迎会",
+      "display": "歓迎会",
+      "reading": "かんげいかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "送別会",
+      "display": "送別会",
+      "reading": "そうべつかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "懇親会",
+      "display": "懇親会",
+      "reading": "こんしんかい",
+      "meaning": "聯誼聚會",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-529"
+    },
+    {
+      "group": "social",
+      "original": "親睦会",
+      "display": "親睦会",
+      "reading": "しんぼくかい",
+      "meaning": "促進交流感情的聚會",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-530"
+    },
+    {
+      "group": "social",
+      "original": "同窓会",
+      "display": "同窓会",
+      "reading": "どうそうかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "忘年会",
+      "display": "忘年会",
+      "reading": "ぼうねんかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "新年会",
+      "display": "新年会",
+      "reading": "しんねんかい",
+      "meaning": "新年聚會",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-531"
+    },
+    {
+      "group": "social",
+      "original": "近所付き合い",
+      "display": "近所付き合い",
+      "reading": "きんじょづきあい",
+      "meaning": "鄰里交往",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-532"
+    },
+    {
+      "group": "social",
+      "original": "人付き合い",
+      "display": "人付き合い",
+      "reading": "ひとづきあい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "お付き合い",
+      "display": "お付き合い",
+      "reading": "おつきあい",
+      "meaning": "交往；應酬",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-533"
+    },
+    {
+      "group": "social",
+      "original": "初対面",
+      "display": "初対面",
+      "reading": "しょたいめん",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "自己紹介",
+      "display": "自己紹介",
+      "reading": "じこしょうかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "連絡先",
+      "display": "連絡先",
+      "reading": "れんらくさき",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "共通の話題",
+      "display": "共通の話題",
+      "reading": "きょうつうのわだい",
+      "decision": "phrase_only",
+      "coverage": "phrase_only"
+    },
+    {
+      "group": "social",
+      "original": "世間話",
+      "display": "世間話",
+      "reading": "せけんばなし",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "気遣い",
+      "display": "気遣い",
+      "reading": "きづかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "心遣い",
+      "display": "心遣い",
+      "reading": "こころづかい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "お裾分け",
+      "display": "お裾分け",
+      "reading": "おすそわけ",
+      "meaning": "把收到或擁有的東西分送他人",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-534"
+    },
+    {
+      "group": "social",
+      "original": "手土産",
+      "display": "手土産",
+      "reading": "てみやげ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "お返し",
+      "display": "お返し",
+      "reading": "おかえし",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "お見舞い",
+      "display": "お見舞い",
+      "reading": "おみまい",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "social",
+      "original": "お祝い事",
+      "display": "お祝い事",
+      "reading": "おいわいごと",
+      "meaning": "喜慶事情",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-535"
+    },
+    {
+      "group": "social",
+      "original": "結婚祝い",
+      "display": "結婚祝い",
+      "reading": "けっこんいわい",
+      "meaning": "結婚賀禮；結婚祝賀",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-536"
+    },
+    {
+      "group": "social",
+      "original": "香典返し",
+      "display": "香典返し",
+      "reading": "こうでんがえし",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "pets",
+      "original": "動物病院",
+      "display": "動物病院",
+      "reading": "どうぶつびょういん",
+      "meaning": "動物醫院；獸醫診所",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-537"
+    },
+    {
+      "group": "pets",
+      "original": "獣医師",
+      "display": "獣医師",
+      "reading": "じゅういし",
+      "meaning": "獸醫",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-538"
+    },
+    {
+      "group": "pets",
+      "original": "愛玩動物",
+      "display": "愛玩動物",
+      "reading": "あいがんどうぶつ",
+      "meaning": "寵物；供陪伴的動物",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-539"
+    },
+    {
+      "group": "pets",
+      "original": "飼育環境",
+      "display": "飼育環境",
+      "reading": "しいくかんきょう",
+      "meaning": "飼養環境",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-540"
+    },
+    {
+      "group": "pets",
+      "original": "飼い主",
+      "display": "飼い主",
+      "reading": "かいぬし",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/vocab_core_verified.js"
+      ]
+    },
+    {
+      "group": "pets",
+      "original": "予防注射",
+      "display": "予防注射",
+      "reading": "よぼうちゅうしゃ",
+      "meaning": "預防注射",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-541"
+    },
+    {
+      "group": "pets",
+      "original": "混合ワクチン",
+      "display": "混合ワクチン",
+      "reading": "こんごうワクチン",
+      "meaning": "混合疫苗",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-542"
+    },
+    {
+      "group": "pets",
+      "original": "狂犬病予防注射",
+      "display": "狂犬病予防注射",
+      "reading": "きょうけんびょうよぼうちゅうしゃ",
+      "meaning": "狂犬病預防注射",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-543"
+    },
+    {
+      "group": "pets",
+      "original": "去勢手術",
+      "display": "去勢手術",
+      "reading": "きょせいしゅじゅつ",
+      "meaning": "去勢手術",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-544"
+    },
+    {
+      "group": "pets",
+      "original": "避妊手術",
+      "display": "避妊手術",
+      "reading": "ひにんしゅじゅつ",
+      "meaning": "避孕絕育手術",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-545"
+    },
+    {
+      "group": "pets",
+      "original": "健康管理",
+      "display": "健康管理",
+      "reading": "けんこうかんり",
+      "meaning": "健康管理",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-546"
+    },
+    {
+      "group": "pets",
+      "original": "ペット保険",
+      "display": "ペット保険",
+      "reading": "ペットほけん",
+      "meaning": "寵物保險",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-547"
+    },
+    {
+      "group": "pets",
+      "original": "マイクロチップ",
+      "display": "マイクロチップ",
+      "reading": "マイクロチップ",
+      "meaning": "微型晶片",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-548"
+    },
+    {
+      "group": "pets",
+      "original": "迷子札",
+      "display": "迷子札",
+      "reading": "まいごふだ",
+      "meaning": "防走失身分牌",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-549"
+    },
+    {
+      "group": "pets",
+      "original": "登録証明書",
+      "display": "登録証明書",
+      "reading": "とうろくしょうめいしょ",
+      "meaning": "登記證明書",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-550"
+    },
+    {
+      "group": "pets",
+      "original": "飼育放棄",
+      "display": "飼育放棄",
+      "reading": "しいくほうき",
+      "meaning": "放棄飼養",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-551"
+    },
+    {
+      "group": "pets",
+      "original": "保護犬",
+      "display": "保護犬",
+      "reading": "ほごけん",
+      "meaning": "受救助或收容的犬隻",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-552"
+    },
+    {
+      "group": "pets",
+      "original": "保護猫",
+      "display": "保護猫",
+      "reading": "ほごねこ",
+      "meaning": "受救助或收容的貓隻",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-553"
+    },
+    {
+      "group": "pets",
+      "original": "里親募集",
+      "display": "里親募集",
+      "reading": "さとおやぼしゅう",
+      "meaning": "招募領養家庭",
+      "pos": [
+        "名詞",
+        "動詞（第3類）"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-554"
+    },
+    {
+      "group": "pets",
+      "original": "譲渡会",
+      "display": "譲渡会",
+      "reading": "じょうとかい",
+      "meaning": "動物領養活動；轉讓活動",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-555"
+    },
+    {
+      "group": "pets",
+      "original": "ペットフード",
+      "display": "ペットフード",
+      "reading": "ペットフード",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    },
+    {
+      "group": "pets",
+      "original": "療法食",
+      "display": "療法食",
+      "reading": "りょうほうしょく",
+      "meaning": "治療用途的配方食品",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-556"
+    },
+    {
+      "group": "pets",
+      "original": "給餌器",
+      "display": "給餌器",
+      "reading": "きゅうじき",
+      "meaning": "餵食器",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N2",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-557"
+    },
+    {
+      "group": "pets",
+      "original": "猫砂",
+      "display": "猫砂",
+      "reading": "ねこすな",
+      "meaning": "貓砂",
+      "pos": [
+        "名詞"
+      ],
+      "level": "N3",
+      "decision": "approve",
+      "id": "reviewed-practical-20261203-558"
+    },
+    {
+      "group": "pets",
+      "original": "抜け毛",
+      "display": "抜け毛",
+      "reading": "ぬけげ",
+      "decision": "already-covered",
+      "coverage": "exact",
+      "sources": [
+        "data/advanced_vocab.js"
+      ]
+    }
+  ]
+}

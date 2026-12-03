@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v4",
+  "version": "20261203-practical-scene-v5",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -2357,6 +2357,711 @@
           "reading": "とりひきさき"
         }
       ]
+    },
+    {
+      "id": "engineering",
+      "label": "工程・建築・設備",
+      "items": [
+        {
+          "display": "空調設備",
+          "reading": "くうちょうせつび"
+        },
+        {
+          "display": "換気設備",
+          "reading": "かんきせつび"
+        },
+        {
+          "display": "給排水設備",
+          "reading": "きゅうはいすいせつび"
+        },
+        {
+          "display": "消防設備",
+          "reading": "しょうぼうせつび"
+        },
+        {
+          "display": "排煙設備",
+          "reading": "はいえんせつび"
+        },
+        {
+          "display": "配電盤",
+          "reading": "はいでんばん"
+        },
+        {
+          "display": "分電盤",
+          "reading": "ぶんでんばん"
+        },
+        {
+          "display": "制御盤",
+          "reading": "せいぎょばん"
+        },
+        {
+          "display": "熱交換器",
+          "reading": "ねつこうかんき"
+        },
+        {
+          "display": "冷却塔",
+          "reading": "れいきゃくとう"
+        },
+        {
+          "display": "冷凍機",
+          "reading": "れいとうき"
+        },
+        {
+          "display": "送風機",
+          "reading": "そうふうき"
+        },
+        {
+          "display": "圧縮機",
+          "reading": "あっしゅくき"
+        },
+        {
+          "display": "循環ポンプ",
+          "reading": "じゅんかんポンプ"
+        },
+        {
+          "display": "温度センサー",
+          "reading": "おんどセンサー"
+        },
+        {
+          "display": "圧力計",
+          "reading": "あつりょくけい"
+        },
+        {
+          "display": "流量計",
+          "reading": "りゅうりょうけい"
+        },
+        {
+          "display": "制御弁",
+          "reading": "せいぎょべん"
+        },
+        {
+          "display": "逆止弁",
+          "reading": "ぎゃくしべん"
+        },
+        {
+          "display": "断熱材",
+          "reading": "だんねつざい"
+        },
+        {
+          "display": "配管工事",
+          "reading": "はいかんこうじ"
+        },
+        {
+          "display": "施工図",
+          "reading": "せこうず"
+        },
+        {
+          "display": "竣工図",
+          "reading": "しゅんこうず"
+        },
+        {
+          "display": "試運転",
+          "reading": "しうんてん"
+        },
+        {
+          "display": "現場監督",
+          "reading": "げんばかんとく"
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "label": "維修・售後服務",
+      "items": [
+        {
+          "display": "故障診断",
+          "reading": "こしょうしんだん"
+        },
+        {
+          "display": "定期点検",
+          "reading": "ていきてんけん"
+        },
+        {
+          "display": "保守点検",
+          "reading": "ほしゅてんけん"
+        },
+        {
+          "display": "予防保全",
+          "reading": "よぼうほぜん"
+        },
+        {
+          "display": "事後保全",
+          "reading": "じごほぜん"
+        },
+        {
+          "display": "交換部品",
+          "reading": "こうかんぶひん"
+        },
+        {
+          "display": "予備部品",
+          "reading": "よびぶひん"
+        },
+        {
+          "display": "消耗部品",
+          "reading": "しょうもうぶひん"
+        },
+        {
+          "display": "修理依頼",
+          "reading": "しゅうりいらい"
+        },
+        {
+          "display": "修理費用",
+          "reading": "しゅうりひよう"
+        },
+        {
+          "display": "出張修理",
+          "reading": "しゅっちょうしゅうり"
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん"
+        },
+        {
+          "display": "保証書",
+          "reading": "ほしょうしょ"
+        },
+        {
+          "display": "取扱説明書",
+          "reading": "とりあつかいせつめいしょ",
+          "variants": [
+            "取り扱い説明書",
+            "取扱い説明書",
+            "取り扱説明書"
+          ]
+        },
+        {
+          "display": "点検記録",
+          "reading": "てんけんきろく"
+        },
+        {
+          "display": "作業報告書",
+          "reading": "さぎょうほうこくしょ"
+        },
+        {
+          "display": "故障原因",
+          "reading": "こしょうげんいん"
+        },
+        {
+          "display": "動作確認",
+          "reading": "どうさかくにん"
+        },
+        {
+          "display": "異常音",
+          "reading": "いじょうおん"
+        },
+        {
+          "display": "絶縁抵抗",
+          "reading": "ぜつえんていこう"
+        },
+        {
+          "display": "漏電遮断器",
+          "reading": "ろうでんしゃだんき"
+        },
+        {
+          "display": "応急処置",
+          "reading": "おうきゅうしょち"
+        },
+        {
+          "display": "再発防止",
+          "reading": "さいはつぼうし"
+        },
+        {
+          "display": "保守契約",
+          "reading": "ほしゅけいやく"
+        },
+        {
+          "display": "製造番号",
+          "reading": "せいぞうばんごう"
+        }
+      ]
+    },
+    {
+      "id": "weather_nature",
+      "label": "天氣・自然環境",
+      "items": [
+        {
+          "display": "降水確率",
+          "reading": "こうすいかくりつ"
+        },
+        {
+          "display": "降水量",
+          "reading": "こうすいりょう"
+        },
+        {
+          "display": "体感温度",
+          "reading": "たいかんおんど"
+        },
+        {
+          "display": "最高気温",
+          "reading": "さいこうきおん"
+        },
+        {
+          "display": "最低気温",
+          "reading": "さいていきおん"
+        },
+        {
+          "display": "気象情報",
+          "reading": "きしょうじょうほう"
+        },
+        {
+          "display": "週間予報",
+          "reading": "しゅうかんよほう"
+        },
+        {
+          "display": "天気図",
+          "reading": "てんきず"
+        },
+        {
+          "display": "低気圧",
+          "reading": "ていきあつ"
+        },
+        {
+          "display": "高気圧",
+          "reading": "こうきあつ"
+        },
+        {
+          "display": "気圧配置",
+          "reading": "きあつはいち"
+        },
+        {
+          "display": "梅雨前線",
+          "reading": "ばいうぜんせん"
+        },
+        {
+          "display": "寒冷前線",
+          "reading": "かんれいぜんせん"
+        },
+        {
+          "display": "温暖前線",
+          "reading": "おんだんぜんせん"
+        },
+        {
+          "display": "積乱雲",
+          "reading": "せきらんうん"
+        },
+        {
+          "display": "局地的大雨",
+          "reading": "きょくちてきおおあめ"
+        },
+        {
+          "display": "線状降水帯",
+          "reading": "せんじょうこうすいたい"
+        },
+        {
+          "display": "真夏日",
+          "reading": "まなつび"
+        },
+        {
+          "display": "猛暑日",
+          "reading": "もうしょび"
+        },
+        {
+          "display": "熱帯夜",
+          "reading": "ねったいや"
+        },
+        {
+          "display": "紫外線指数",
+          "reading": "しがいせんしすう"
+        },
+        {
+          "display": "花粉情報",
+          "reading": "かふんじょうほう"
+        },
+        {
+          "display": "積雪量",
+          "reading": "せきせつりょう"
+        },
+        {
+          "display": "路面凍結",
+          "reading": "ろめんとうけつ"
+        },
+        {
+          "display": "水位上昇",
+          "reading": "すいいじょうしょう"
+        }
+      ]
+    },
+    {
+      "id": "personal_care",
+      "label": "美容・個人護理",
+      "items": [
+        {
+          "display": "日焼け止め",
+          "reading": "ひやけどめ",
+          "variants": [
+            "日やけ止め",
+            "日焼止め"
+          ]
+        },
+        {
+          "display": "化粧水",
+          "reading": "けしょうすい"
+        },
+        {
+          "display": "乳液",
+          "reading": "にゅうえき"
+        },
+        {
+          "display": "洗顔料",
+          "reading": "せんがんりょう"
+        },
+        {
+          "display": "洗顔フォーム",
+          "reading": "せんがんフォーム"
+        },
+        {
+          "display": "化粧下地",
+          "reading": "けしょうしたじ"
+        },
+        {
+          "display": "基礎化粧品",
+          "reading": "きそけしょうひん"
+        },
+        {
+          "display": "美容液",
+          "reading": "びようえき"
+        },
+        {
+          "display": "保湿クリーム",
+          "reading": "ほしつクリーム"
+        },
+        {
+          "display": "敏感肌",
+          "reading": "びんかんはだ"
+        },
+        {
+          "display": "乾燥肌",
+          "reading": "かんそうはだ"
+        },
+        {
+          "display": "脂性肌",
+          "reading": "しせいはだ"
+        },
+        {
+          "display": "混合肌",
+          "reading": "こんごうはだ"
+        },
+        {
+          "display": "角質ケア",
+          "reading": "かくしつケア"
+        },
+        {
+          "display": "毛穴汚れ",
+          "reading": "けあなよごれ"
+        },
+        {
+          "display": "皮脂分泌",
+          "reading": "ひしぶんぴつ"
+        },
+        {
+          "display": "化粧落とし",
+          "reading": "けしょうおとし",
+          "variants": [
+            "化粧落し"
+          ]
+        },
+        {
+          "display": "二重まぶた",
+          "reading": "ふたえまぶた",
+          "variants": [
+            "二重瞼"
+          ]
+        },
+        {
+          "display": "つけまつげ",
+          "reading": "つけまつげ",
+          "variants": [
+            "付け睫毛",
+            "付けまつげ",
+            "つけ睫毛"
+          ]
+        },
+        {
+          "display": "詰め替えボトル",
+          "reading": "つめかえボトル"
+        },
+        {
+          "display": "頭皮ケア",
+          "reading": "とうひケア"
+        },
+        {
+          "display": "白髪染め",
+          "reading": "しらがぞめ",
+          "variants": [
+            "白髪染"
+          ]
+        },
+        {
+          "display": "縮毛矯正",
+          "reading": "しゅくもうきょうせい"
+        },
+        {
+          "display": "電気シェーバー",
+          "reading": "でんきシェーバー"
+        },
+        {
+          "display": "制汗剤",
+          "reading": "せいかんざい"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "label": "人際關係・社交",
+      "items": [
+        {
+          "display": "歓送迎会",
+          "reading": "かんそうげいかい"
+        },
+        {
+          "display": "歓迎会",
+          "reading": "かんげいかい"
+        },
+        {
+          "display": "送別会",
+          "reading": "そうべつかい"
+        },
+        {
+          "display": "懇親会",
+          "reading": "こんしんかい"
+        },
+        {
+          "display": "親睦会",
+          "reading": "しんぼくかい"
+        },
+        {
+          "display": "同窓会",
+          "reading": "どうそうかい"
+        },
+        {
+          "display": "忘年会",
+          "reading": "ぼうねんかい"
+        },
+        {
+          "display": "新年会",
+          "reading": "しんねんかい"
+        },
+        {
+          "display": "近所付き合い",
+          "reading": "きんじょづきあい",
+          "variants": [
+            "近所づきあい",
+            "近所付合い"
+          ]
+        },
+        {
+          "display": "人付き合い",
+          "reading": "ひとづきあい",
+          "variants": [
+            "人づきあい",
+            "人付合い"
+          ]
+        },
+        {
+          "display": "お付き合い",
+          "reading": "おつきあい",
+          "variants": [
+            "お付合い",
+            "おつき合い"
+          ]
+        },
+        {
+          "display": "初対面",
+          "reading": "しょたいめん"
+        },
+        {
+          "display": "自己紹介",
+          "reading": "じこしょうかい"
+        },
+        {
+          "display": "連絡先",
+          "reading": "れんらくさき"
+        },
+        {
+          "display": "共通の話題",
+          "reading": "きょうつうのわだい",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "世間話",
+          "reading": "せけんばなし"
+        },
+        {
+          "display": "気遣い",
+          "reading": "きづかい",
+          "variants": [
+            "気づかい"
+          ]
+        },
+        {
+          "display": "心遣い",
+          "reading": "こころづかい",
+          "variants": [
+            "心づかい"
+          ]
+        },
+        {
+          "display": "お裾分け",
+          "reading": "おすそわけ",
+          "variants": [
+            "おすそ分け",
+            "御裾分け"
+          ]
+        },
+        {
+          "display": "手土産",
+          "reading": "てみやげ",
+          "variants": [
+            "手みやげ"
+          ]
+        },
+        {
+          "display": "お返し",
+          "reading": "おかえし",
+          "variants": [
+            "御返し"
+          ]
+        },
+        {
+          "display": "お見舞い",
+          "reading": "おみまい",
+          "variants": [
+            "御見舞い",
+            "お見舞"
+          ]
+        },
+        {
+          "display": "お祝い事",
+          "reading": "おいわいごと",
+          "variants": [
+            "お祝事",
+            "御祝い事"
+          ]
+        },
+        {
+          "display": "結婚祝い",
+          "reading": "けっこんいわい"
+        },
+        {
+          "display": "香典返し",
+          "reading": "こうでんがえし"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "label": "寵物・動物照護",
+      "items": [
+        {
+          "display": "動物病院",
+          "reading": "どうぶつびょういん"
+        },
+        {
+          "display": "獣医師",
+          "reading": "じゅういし"
+        },
+        {
+          "display": "愛玩動物",
+          "reading": "あいがんどうぶつ"
+        },
+        {
+          "display": "飼育環境",
+          "reading": "しいくかんきょう"
+        },
+        {
+          "display": "飼い主",
+          "reading": "かいぬし",
+          "variants": [
+            "飼主"
+          ]
+        },
+        {
+          "display": "予防注射",
+          "reading": "よぼうちゅうしゃ"
+        },
+        {
+          "display": "混合ワクチン",
+          "reading": "こんごうワクチン"
+        },
+        {
+          "display": "狂犬病予防注射",
+          "reading": "きょうけんびょうよぼうちゅうしゃ"
+        },
+        {
+          "display": "去勢手術",
+          "reading": "きょせいしゅじゅつ"
+        },
+        {
+          "display": "避妊手術",
+          "reading": "ひにんしゅじゅつ"
+        },
+        {
+          "display": "健康管理",
+          "reading": "けんこうかんり"
+        },
+        {
+          "display": "ペット保険",
+          "reading": "ペットほけん"
+        },
+        {
+          "display": "マイクロチップ",
+          "reading": "マイクロチップ"
+        },
+        {
+          "display": "迷子札",
+          "reading": "まいごふだ",
+          "variants": [
+            "迷子ふだ"
+          ]
+        },
+        {
+          "display": "登録証明書",
+          "reading": "とうろくしょうめいしょ"
+        },
+        {
+          "display": "飼育放棄",
+          "reading": "しいくほうき"
+        },
+        {
+          "display": "保護犬",
+          "reading": "ほごけん"
+        },
+        {
+          "display": "保護猫",
+          "reading": "ほごねこ"
+        },
+        {
+          "display": "里親募集",
+          "reading": "さとおやぼしゅう"
+        },
+        {
+          "display": "譲渡会",
+          "reading": "じょうとかい"
+        },
+        {
+          "display": "ペットフード",
+          "reading": "ペットフード"
+        },
+        {
+          "display": "療法食",
+          "reading": "りょうほうしょく"
+        },
+        {
+          "display": "給餌器",
+          "reading": "きゅうじき"
+        },
+        {
+          "display": "猫砂",
+          "reading": "ねこすな"
+        },
+        {
+          "display": "抜け毛",
+          "reading": "ぬけげ",
+          "variants": [
+            "抜毛"
+          ]
+        }
+      ]
     }
   ],
   "approvedBatch": [
@@ -4594,6 +5299,561 @@
       "id": "reviewed-practical-20261203-447",
       "display": "秘密保持契約",
       "reading": "ひみつほじけいやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-448",
+      "display": "空調設備",
+      "reading": "くうちょうせつび"
+    },
+    {
+      "id": "reviewed-practical-20261203-449",
+      "display": "換気設備",
+      "reading": "かんきせつび"
+    },
+    {
+      "id": "reviewed-practical-20261203-450",
+      "display": "給排水設備",
+      "reading": "きゅうはいすいせつび"
+    },
+    {
+      "id": "reviewed-practical-20261203-451",
+      "display": "消防設備",
+      "reading": "しょうぼうせつび"
+    },
+    {
+      "id": "reviewed-practical-20261203-452",
+      "display": "排煙設備",
+      "reading": "はいえんせつび"
+    },
+    {
+      "id": "reviewed-practical-20261203-453",
+      "display": "配電盤",
+      "reading": "はいでんばん"
+    },
+    {
+      "id": "reviewed-practical-20261203-454",
+      "display": "分電盤",
+      "reading": "ぶんでんばん"
+    },
+    {
+      "id": "reviewed-practical-20261203-455",
+      "display": "制御盤",
+      "reading": "せいぎょばん"
+    },
+    {
+      "id": "reviewed-practical-20261203-456",
+      "display": "熱交換器",
+      "reading": "ねつこうかんき"
+    },
+    {
+      "id": "reviewed-practical-20261203-457",
+      "display": "冷却塔",
+      "reading": "れいきゃくとう"
+    },
+    {
+      "id": "reviewed-practical-20261203-458",
+      "display": "冷凍機",
+      "reading": "れいとうき"
+    },
+    {
+      "id": "reviewed-practical-20261203-459",
+      "display": "送風機",
+      "reading": "そうふうき"
+    },
+    {
+      "id": "reviewed-practical-20261203-460",
+      "display": "圧縮機",
+      "reading": "あっしゅくき"
+    },
+    {
+      "id": "reviewed-practical-20261203-461",
+      "display": "循環ポンプ",
+      "reading": "じゅんかんポンプ"
+    },
+    {
+      "id": "reviewed-practical-20261203-462",
+      "display": "温度センサー",
+      "reading": "おんどセンサー"
+    },
+    {
+      "id": "reviewed-practical-20261203-463",
+      "display": "圧力計",
+      "reading": "あつりょくけい"
+    },
+    {
+      "id": "reviewed-practical-20261203-464",
+      "display": "流量計",
+      "reading": "りゅうりょうけい"
+    },
+    {
+      "id": "reviewed-practical-20261203-465",
+      "display": "制御弁",
+      "reading": "せいぎょべん"
+    },
+    {
+      "id": "reviewed-practical-20261203-466",
+      "display": "逆止弁",
+      "reading": "ぎゃくしべん"
+    },
+    {
+      "id": "reviewed-practical-20261203-467",
+      "display": "断熱材",
+      "reading": "だんねつざい"
+    },
+    {
+      "id": "reviewed-practical-20261203-468",
+      "display": "配管工事",
+      "reading": "はいかんこうじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-469",
+      "display": "施工図",
+      "reading": "せこうず"
+    },
+    {
+      "id": "reviewed-practical-20261203-470",
+      "display": "竣工図",
+      "reading": "しゅんこうず"
+    },
+    {
+      "id": "reviewed-practical-20261203-471",
+      "display": "故障診断",
+      "reading": "こしょうしんだん"
+    },
+    {
+      "id": "reviewed-practical-20261203-472",
+      "display": "定期点検",
+      "reading": "ていきてんけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-473",
+      "display": "保守点検",
+      "reading": "ほしゅてんけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-474",
+      "display": "予防保全",
+      "reading": "よぼうほぜん"
+    },
+    {
+      "id": "reviewed-practical-20261203-475",
+      "display": "事後保全",
+      "reading": "じごほぜん"
+    },
+    {
+      "id": "reviewed-practical-20261203-476",
+      "display": "交換部品",
+      "reading": "こうかんぶひん"
+    },
+    {
+      "id": "reviewed-practical-20261203-477",
+      "display": "予備部品",
+      "reading": "よびぶひん"
+    },
+    {
+      "id": "reviewed-practical-20261203-478",
+      "display": "消耗部品",
+      "reading": "しょうもうぶひん"
+    },
+    {
+      "id": "reviewed-practical-20261203-479",
+      "display": "修理依頼",
+      "reading": "しゅうりいらい"
+    },
+    {
+      "id": "reviewed-practical-20261203-480",
+      "display": "修理費用",
+      "reading": "しゅうりひよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-481",
+      "display": "出張修理",
+      "reading": "しゅっちょうしゅうり"
+    },
+    {
+      "id": "reviewed-practical-20261203-482",
+      "display": "点検記録",
+      "reading": "てんけんきろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-483",
+      "display": "作業報告書",
+      "reading": "さぎょうほうこくしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-484",
+      "display": "故障原因",
+      "reading": "こしょうげんいん"
+    },
+    {
+      "id": "reviewed-practical-20261203-485",
+      "display": "動作確認",
+      "reading": "どうさかくにん"
+    },
+    {
+      "id": "reviewed-practical-20261203-486",
+      "display": "異常音",
+      "reading": "いじょうおん"
+    },
+    {
+      "id": "reviewed-practical-20261203-487",
+      "display": "絶縁抵抗",
+      "reading": "ぜつえんていこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-488",
+      "display": "漏電遮断器",
+      "reading": "ろうでんしゃだんき"
+    },
+    {
+      "id": "reviewed-practical-20261203-489",
+      "display": "応急処置",
+      "reading": "おうきゅうしょち"
+    },
+    {
+      "id": "reviewed-practical-20261203-490",
+      "display": "再発防止",
+      "reading": "さいはつぼうし"
+    },
+    {
+      "id": "reviewed-practical-20261203-491",
+      "display": "保守契約",
+      "reading": "ほしゅけいやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-492",
+      "display": "製造番号",
+      "reading": "せいぞうばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-493",
+      "display": "降水確率",
+      "reading": "こうすいかくりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-494",
+      "display": "体感温度",
+      "reading": "たいかんおんど"
+    },
+    {
+      "id": "reviewed-practical-20261203-495",
+      "display": "最高気温",
+      "reading": "さいこうきおん"
+    },
+    {
+      "id": "reviewed-practical-20261203-496",
+      "display": "最低気温",
+      "reading": "さいていきおん"
+    },
+    {
+      "id": "reviewed-practical-20261203-497",
+      "display": "気象情報",
+      "reading": "きしょうじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-498",
+      "display": "週間予報",
+      "reading": "しゅうかんよほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-499",
+      "display": "気圧配置",
+      "reading": "きあつはいち"
+    },
+    {
+      "id": "reviewed-practical-20261203-500",
+      "display": "温暖前線",
+      "reading": "おんだんぜんせん"
+    },
+    {
+      "id": "reviewed-practical-20261203-501",
+      "display": "局地的大雨",
+      "reading": "きょくちてきおおあめ"
+    },
+    {
+      "id": "reviewed-practical-20261203-502",
+      "display": "線状降水帯",
+      "reading": "せんじょうこうすいたい"
+    },
+    {
+      "id": "reviewed-practical-20261203-503",
+      "display": "猛暑日",
+      "reading": "もうしょび"
+    },
+    {
+      "id": "reviewed-practical-20261203-504",
+      "display": "紫外線指数",
+      "reading": "しがいせんしすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-505",
+      "display": "花粉情報",
+      "reading": "かふんじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-506",
+      "display": "積雪量",
+      "reading": "せきせつりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-507",
+      "display": "路面凍結",
+      "reading": "ろめんとうけつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-508",
+      "display": "水位上昇",
+      "reading": "すいいじょうしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-509",
+      "display": "洗顔フォーム",
+      "reading": "せんがんフォーム"
+    },
+    {
+      "id": "reviewed-practical-20261203-510",
+      "display": "化粧下地",
+      "reading": "けしょうしたじ"
+    },
+    {
+      "id": "reviewed-practical-20261203-511",
+      "display": "基礎化粧品",
+      "reading": "きそけしょうひん"
+    },
+    {
+      "id": "reviewed-practical-20261203-512",
+      "display": "保湿クリーム",
+      "reading": "ほしつクリーム"
+    },
+    {
+      "id": "reviewed-practical-20261203-513",
+      "display": "乾燥肌",
+      "reading": "かんそうはだ"
+    },
+    {
+      "id": "reviewed-practical-20261203-514",
+      "display": "脂性肌",
+      "reading": "しせいはだ"
+    },
+    {
+      "id": "reviewed-practical-20261203-515",
+      "display": "混合肌",
+      "reading": "こんごうはだ"
+    },
+    {
+      "id": "reviewed-practical-20261203-516",
+      "display": "角質ケア",
+      "reading": "かくしつケア"
+    },
+    {
+      "id": "reviewed-practical-20261203-517",
+      "display": "毛穴汚れ",
+      "reading": "けあなよごれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-518",
+      "display": "皮脂分泌",
+      "reading": "ひしぶんぴつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-519",
+      "display": "化粧落とし",
+      "reading": "けしょうおとし"
+    },
+    {
+      "id": "reviewed-practical-20261203-520",
+      "display": "二重まぶた",
+      "reading": "ふたえまぶた"
+    },
+    {
+      "id": "reviewed-practical-20261203-521",
+      "display": "つけまつげ",
+      "reading": "つけまつげ"
+    },
+    {
+      "id": "reviewed-practical-20261203-522",
+      "display": "詰め替えボトル",
+      "reading": "つめかえボトル"
+    },
+    {
+      "id": "reviewed-practical-20261203-523",
+      "display": "頭皮ケア",
+      "reading": "とうひケア"
+    },
+    {
+      "id": "reviewed-practical-20261203-524",
+      "display": "白髪染め",
+      "reading": "しらがぞめ"
+    },
+    {
+      "id": "reviewed-practical-20261203-525",
+      "display": "縮毛矯正",
+      "reading": "しゅくもうきょうせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-526",
+      "display": "電気シェーバー",
+      "reading": "でんきシェーバー"
+    },
+    {
+      "id": "reviewed-practical-20261203-527",
+      "display": "制汗剤",
+      "reading": "せいかんざい"
+    },
+    {
+      "id": "reviewed-practical-20261203-528",
+      "display": "歓送迎会",
+      "reading": "かんそうげいかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-529",
+      "display": "懇親会",
+      "reading": "こんしんかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-530",
+      "display": "親睦会",
+      "reading": "しんぼくかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-531",
+      "display": "新年会",
+      "reading": "しんねんかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-532",
+      "display": "近所付き合い",
+      "reading": "きんじょづきあい"
+    },
+    {
+      "id": "reviewed-practical-20261203-533",
+      "display": "お付き合い",
+      "reading": "おつきあい"
+    },
+    {
+      "id": "reviewed-practical-20261203-534",
+      "display": "お裾分け",
+      "reading": "おすそわけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-535",
+      "display": "お祝い事",
+      "reading": "おいわいごと"
+    },
+    {
+      "id": "reviewed-practical-20261203-536",
+      "display": "結婚祝い",
+      "reading": "けっこんいわい"
+    },
+    {
+      "id": "reviewed-practical-20261203-537",
+      "display": "動物病院",
+      "reading": "どうぶつびょういん"
+    },
+    {
+      "id": "reviewed-practical-20261203-538",
+      "display": "獣医師",
+      "reading": "じゅういし"
+    },
+    {
+      "id": "reviewed-practical-20261203-539",
+      "display": "愛玩動物",
+      "reading": "あいがんどうぶつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-540",
+      "display": "飼育環境",
+      "reading": "しいくかんきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-541",
+      "display": "予防注射",
+      "reading": "よぼうちゅうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-542",
+      "display": "混合ワクチン",
+      "reading": "こんごうワクチン"
+    },
+    {
+      "id": "reviewed-practical-20261203-543",
+      "display": "狂犬病予防注射",
+      "reading": "きょうけんびょうよぼうちゅうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-544",
+      "display": "去勢手術",
+      "reading": "きょせいしゅじゅつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-545",
+      "display": "避妊手術",
+      "reading": "ひにんしゅじゅつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-546",
+      "display": "健康管理",
+      "reading": "けんこうかんり"
+    },
+    {
+      "id": "reviewed-practical-20261203-547",
+      "display": "ペット保険",
+      "reading": "ペットほけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-548",
+      "display": "マイクロチップ",
+      "reading": "マイクロチップ"
+    },
+    {
+      "id": "reviewed-practical-20261203-549",
+      "display": "迷子札",
+      "reading": "まいごふだ"
+    },
+    {
+      "id": "reviewed-practical-20261203-550",
+      "display": "登録証明書",
+      "reading": "とうろくしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-551",
+      "display": "飼育放棄",
+      "reading": "しいくほうき"
+    },
+    {
+      "id": "reviewed-practical-20261203-552",
+      "display": "保護犬",
+      "reading": "ほごけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-553",
+      "display": "保護猫",
+      "reading": "ほごねこ"
+    },
+    {
+      "id": "reviewed-practical-20261203-554",
+      "display": "里親募集",
+      "reading": "さとおやぼしゅう"
+    },
+    {
+      "id": "reviewed-practical-20261203-555",
+      "display": "譲渡会",
+      "reading": "じょうとかい"
+    },
+    {
+      "id": "reviewed-practical-20261203-556",
+      "display": "療法食",
+      "reading": "りょうほうしょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-557",
+      "display": "給餌器",
+      "reading": "きゅうじき"
+    },
+    {
+      "id": "reviewed-practical-20261203-558",
+      "display": "猫砂",
+      "reading": "ねこすな"
     }
   ]
 }
