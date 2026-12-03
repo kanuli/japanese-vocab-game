@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sqlite3
+import subprocess
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -89,6 +90,87 @@ def parse_prebuilt_baseline() -> list[dict]:
         if item["key"] not in seen:
             seen.add(item["key"]); unique.append(item)
     return unique
+
+
+def published_advanced_entries() -> dict[str, dict]:
+    """Read exact previously shipped advanced rows before the generator overwrites them.
+
+    The source is the checked-out HEAD Git object, not a mutable remote response.
+    This is a narrowly scoped retention mechanism, not a way to fabricate new words.
+    """
+    try:
+        text = subprocess.check_output(
+            ["git", "show", "HEAD:data/advanced_vocab.js"],
+            cwd=ROOT, text=True, encoding="utf-8",
+        )
+    except (OSError, subprocess.CalledProcessError) as exc:
+        raise RuntimeError("cannot verify published advanced keyspace from HEAD") from exc
+    marker = ",T="
+    start = text.find(marker)
+    if start < 0:
+        raise RuntimeError("cannot read previously shipped advanced vocabulary payload")
+    rows = json.JSONDecoder().raw_decode(text[start + len(marker):])[0]
+    if not isinstance(rows, list) or len(rows) < 20000:
+        raise RuntimeError("published advanced vocabulary unexpectedly incomplete")
+    result = {}
+    for x in rows:
+        if not isinstance(x, list) or len(x) < 8:
+            raise RuntimeError("invalid published advanced vocabulary row")
+        level, reading, kanji, meaning, pos = map(lambda v: str(v or ""), x[:5])
+        display = kanji or reading
+        if not reading or not display or not meaning or level not in VALID_LEVELS:
+            raise RuntimeError("invalid published lexical evidence")
+        key = f"{reading}|{display}"
+        if key in result:
+            raise RuntimeError(f"duplicate published advanced entry: {key}")
+        result[key] = {
+            "level": level, "reading": reading, "kanji": kanji, "display": display,
+            "meaning": meaning, "pos": pos or "other", "rank": 999999999,
+            "key": key, "entry_id": str(x[6]) if x[6] else None,
+            "meaning_source": "retained-published-tomoshi-jmdict",
+            "level_source": str(x[5]) if x[5] else "published-level-retained",
+            "common": False, "form_common": False,
+            "quality_label": "PUBLISHED-KEY-RETENTION",
+        }
+    return result
+
+
+def retain_published_keys(
+    baseline: list[dict], added: list[dict], core_rows: list[dict],
+    published: dict[str, dict], safe_pool: list[dict],
+) -> tuple[list[dict], list[dict]]:
+    """Never evict an already-shipped key solely due to candidate ranking drift.
+
+    Reserve capacity by removing only unshipped new candidates, never an old key.
+    The existing workflow's complete core+advanced loss guard remains mandatory.
+    """
+    core_keys = {f"{x['reading']}|{x['display']}" for x in core_rows}
+    current = core_keys | {x["key"] for x in baseline} | {x["key"] for x in added}
+    missing = sorted(set(published) - current)
+    if not missing:
+        return added, []
+    new_only = [x["key"] for x in reversed(added) if x["key"] not in published]
+    if len(new_only) < len(missing):
+        raise RuntimeError(
+            f"cannot preserve all shipped advanced keys within target: "
+            f"missing={len(missing)} removable_new={len(new_only)}"
+        )
+    remove_keys = set(new_only[:len(missing)])
+    kept = [x for x in added if x["key"] not in remove_keys]
+    safe_by_key = {x["key"]: x for x in safe_pool}
+    preserved = [safe_by_key.get(k, published[k]) for k in missing]
+    if any(not x["meaning"] or x["level"] not in VALID_LEVELS for x in preserved):
+        raise RuntimeError("published preservation lacks reviewed lexical evidence")
+    kept.extend(preserved)
+    final_keys = core_keys | {x["key"] for x in baseline} | {x["key"] for x in kept}
+    if not set(published) <= final_keys or len(kept) != len(added):
+        raise RuntimeError("published exact-key preservation regression")
+    print(json.dumps({
+        "publishedRetention": len(preserved),
+        "restoredKeys": missing,
+        "newCandidatesReplaced": sorted(remove_keys),
+    }, ensure_ascii=False))
+    return kept, preserved
 
 
 def parse_core_overlay() -> list[dict]:
@@ -462,6 +544,7 @@ def main()->int:
         raise RuntimeError("Run exact build and core refinement before Stage 1 expansion")
     baseline=parse_prebuilt_baseline()
     core_rows=parse_core_overlay()
+    published=published_advanced_entries()
     blocked={f"{x['reading']}|{x['display']}" for x in core_rows}|{x["key"] for x in baseline}
     conn=sqlite3.connect(str(DB_PATH))
     safe, ambiguous, source_stats=make_full_corpus_candidates(conn,blocked)
@@ -469,7 +552,9 @@ def main()->int:
     if len(safe)<needed:
         raise RuntimeError(f"Stage 1 target unavailable after full-corpus evidence gate: baseline={len(baseline):,}, safe supplement={len(safe):,}, need={needed:,}, target={TARGET:,}")
     added=safe[:needed]
+    added,preserved=retain_published_keys(baseline,added,core_rows,published,safe)
     selected=baseline+added
+    source_stats["publishedExactKeysRetained"]=len(preserved)
     write_bundle(selected,len(core_rows),source_stats)
     reaudit(selected,added,safe,ambiguous,source_stats)
     return 0
