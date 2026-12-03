@@ -27,26 +27,28 @@ function compactReason(err){
 
 // Diagnostic categories only: never expose tokens, user text or raw server bodies.
 function plamoFailureReason(err){
+  const target = err?.plamoTarget === 'zh-hant' ? '繁中：' :
+                 err?.plamoTarget === 'en' ? 'English：' : '';
   const message=String(err?.message||'');
   const http=message.match(/PLaMo HTTP\s+(\d{3})/i);
-  if(/Sign in to Supabase/i.test(message))return '需要登入 Supabase';
+  if(/Sign in to Supabase/i.test(message))return target+'需要登入 Supabase';
   if(http){
     const code=Number(http[1]);
-    if(code===401)return 'HTTP 401：登入驗證失效，請重新登入';
-    if(code===403)return 'HTTP 403：存取遭拒';
-    if(code===404)return 'HTTP 404：NAS API 路由不存在';
-    if(code===429)return 'HTTP 429：請求過多';
-    if([500,502,503,504].includes(code))return 'HTTP '+code+'：伺服器／模型上游暫時不可用';
-    return 'HTTP '+code;
+    if(code===401)return target+'HTTP 401：登入驗證失效，請重新登入';
+    if(code===403)return target+'HTTP 403：存取遭拒';
+    if(code===404)return target+'HTTP 404：NAS API 路由不存在';
+    if(code===429)return target+'HTTP 429：請求過多';
+    if([500,502,503,504].includes(code))return target+'HTTP '+code+'：伺服器／模型上游暫時不可用';
+    return target+'HTTP '+code;
   }
-  if(err?.name==='AbortError')return '請求逾時（90 秒）';
+  if(err?.name==='AbortError')return target+'請求逾時（90 秒）';
   if(/Failed to fetch|NetworkError|Load failed/i.test(message))
-    return '瀏覽器無法連接 PLaMo API（網絡／TLS／CORS）';
+    return target+'瀏覽器無法連接 PLaMo API（網絡／TLS／CORS）';
   if(/endpoint.*not configured|endpoint unavailable/i.test(message))
-    return 'PLaMo API 設定／路由不可用';
+    return target+'PLaMo API 設定／路由不可用';
   if(/Empty PLaMo translation|Incomplete PLaMo bilingual/i.test(message))
-    return '翻譯回應不完整';
-  return '其他翻譯錯誤';
+    return target+'翻譯回應不完整';
+  return target+'其他翻譯錯誤';
 }
 
 function startChromeTranslator(target){
@@ -133,10 +135,21 @@ async function translateBilingual(text){
   if(preferPlamo){
     try{
       if(!window.JapanesePlamoTranslator?.available?.())throw Error('PLaMo endpoint unavailable');
-      const [zh,en]=await Promise.all([
-        window.JapanesePlamoTranslator.translate(text,'zh-hant'),
-        window.JapanesePlamoTranslator.translate(text,'en')
-      ]);
+      // One GPU-backed model: serialize both requests to avoid transient
+      // overload at the NAS gateway / Windows inference bridge.
+      let zh,en;
+      try {
+        zh=await window.JapanesePlamoTranslator.translate(text,'zh-hant');
+      } catch(err) {
+        if(err && typeof err==='object') err.plamoTarget='zh-hant';
+        throw err;
+      }
+      try {
+        en=await window.JapanesePlamoTranslator.translate(text,'en');
+      } catch(err) {
+        if(err && typeof err==='object') err.plamoTarget='en';
+        throw err;
+      }
       if(!String(zh||'').trim()||!String(en||'').trim())throw Error('Incomplete PLaMo bilingual response');
       return{zh:zh.trim(),en:en.trim(),provider:'plamo'};
     }catch(err){
