@@ -1,15 +1,12 @@
 {
   "version": 1,
   "signatureVersion": 2,
-  "status": "error",
-  "checkedAt": "2026-11-30T12:19:51Z",
+  "status": "ok",
+  "checkedAt": "2026-12-07T12:07:21Z",
   "sourceCount": 10,
-  "reachableCount": 8,
+  "reachableCount": 10,
   "changedSources": [],
-  "errors": [
-    "jlpt-levels",
-    "jlpt-samples"
-  ],
+  "errors": [],
   "teacherReviewRequired": false,
   "policy": "TEACHER_ROBOT_MAINTENANCE.md",
   "sources": [
@@ -25,13 +22,13 @@
         "mocktest"
       ],
       "purpose": "Official competence descriptions and level framing",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 9148,
+      "semanticChars": 1762,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "586617eb8164c84eecbc8b50f73b3c9678fe0ad592390b380b5b078010c1039d",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30001 milliseconds"
+      "error": null
     },
     {
       "id": "jlpt-samples",
@@ -46,13 +43,13 @@
         "mocktest"
       ],
       "purpose": "Official item types and sample-test structure",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 9148,
+      "semanticChars": 1762,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "586617eb8164c84eecbc8b50f73b3c9678fe0ad592390b380b5b078010c1039d",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30002 milliseconds"
+      "error": null
     },
     {
       "id": "jf-standard",
@@ -67,7 +64,7 @@
       ],
       "purpose": "Can-do and CEFR-aligned communicative competence",
       "reachable": true,
-      "bytes": 20012,
+      "bytes": 20008,
       "semanticChars": 3925,
       "signatureVersion": 2,
       "sha256": "555d0a81d923a337c541a3988543b1666ab955225019527160550045edd572ed",
