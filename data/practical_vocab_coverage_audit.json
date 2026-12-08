@@ -1,5 +1,5 @@
 {
-  "version": "20261208-practical-scene-v7",
+  "version": "20261208-practical-scene-v8",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10531,
@@ -8,21 +8,21 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 823
+    "data/vocab_common_fixups.js": 835
   },
-  "uniqueInventoryKeys": 33327,
+  "uniqueInventoryKeys": 33339,
   "totals": {
     "total": 826,
-    "exact": 803,
+    "exact": 815,
     "variant": 6,
     "reading_review": 0,
-    "missing": 12,
+    "missing": 0,
     "phrase_only": 5
   },
   "uniqueCandidateKeys": 794,
   "approvedBatch": {
-    "expected": 667,
-    "passed": 667,
+    "expected": 679,
+    "passed": 679,
     "failed": 0
   },
   "groups": [
@@ -7183,10 +7183,10 @@
       "label": "招聘・報名・人數統計",
       "counts": {
         "total": 8,
-        "exact": 1,
+        "exact": 8,
         "variant": 0,
         "reading_review": 0,
-        "missing": 7,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -7201,37 +7201,58 @@
         {
           "display": "採用人数",
           "reading": "さいようにんずう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "募集人数",
           "reading": "ぼしゅうにんずう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "参加者数",
           "reading": "さんかしゃすう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "受験者数",
           "reading": "じゅけんしゃすう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "合格者数",
           "reading": "ごうかくしゃすう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "利用者数",
           "reading": "りようしゃすう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "来場者数",
           "reading": "らいじょうしゃすう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -7240,10 +7261,10 @@
       "label": "人際・動作方式（～方）",
       "counts": {
         "total": 8,
-        "exact": 3,
+        "exact": 8,
         "variant": 0,
         "reading_review": 0,
-        "missing": 5,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -7266,22 +7287,34 @@
         {
           "display": "聞き方",
           "reading": "ききかた",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "伝え方",
           "reading": "つたえかた",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "教え方",
           "reading": "おしえかた",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "断り方",
           "reading": "ことわりかた",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "扱い方",
@@ -7294,7 +7327,10 @@
         {
           "display": "付き合い方",
           "reading": "つきあいかた",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     }

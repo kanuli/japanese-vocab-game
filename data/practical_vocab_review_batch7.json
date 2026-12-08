@@ -1,0 +1,195 @@
+{
+  "version": "20261208-practical-review-batch7",
+  "staging": false,
+  "baseVersion": "20261208-practical-scene-v7",
+  "scope": "12 missing exact compounds; linguistic review of reading, Traditional Chinese meanings and POS; study-band estimates, not official JLPT levels",
+  "counts": {
+    "reviewed": 12,
+    "approved": 12,
+    "alreadyCovered": 0,
+    "phraseOnly": 0,
+    "readingReview": 0
+  },
+  "items": [
+    {
+      "id": "reviewed-practical-20261203-668",
+      "display": "採用人数",
+      "reading": "さいようにんずう",
+      "meaning": "錄用人數；聘用人數",
+      "level": "N2",
+      "category": "職場・勞動",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-669",
+      "display": "募集人数",
+      "reading": "ぼしゅうにんずう",
+      "meaning": "招募名額；募集人數",
+      "level": "N2",
+      "category": "職場・勞動",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-670",
+      "display": "参加者数",
+      "reading": "さんかしゃすう",
+      "meaning": "參加者人數",
+      "level": "N3",
+      "category": "社會・活動",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-671",
+      "display": "受験者数",
+      "reading": "じゅけんしゃすう",
+      "meaning": "應考人數；考生人數",
+      "level": "N2",
+      "category": "教育・考試",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-672",
+      "display": "合格者数",
+      "reading": "ごうかくしゃすう",
+      "meaning": "合格人數；通過考試的人數",
+      "level": "N3",
+      "category": "教育・考試",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-673",
+      "display": "利用者数",
+      "reading": "りようしゃすう",
+      "meaning": "使用者人數；服務使用人數",
+      "level": "N3",
+      "category": "社會・統計",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-674",
+      "display": "来場者数",
+      "reading": "らいじょうしゃすう",
+      "meaning": "到場人數；入場人數",
+      "level": "N2",
+      "category": "社會・活動",
+      "group": "participant_counts",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-675",
+      "display": "聞き方",
+      "reading": "ききかた",
+      "meaning": "聆聽方式；詢問方法",
+      "level": "N4",
+      "category": "人際關係・社交",
+      "group": "interaction_methods",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-676",
+      "display": "伝え方",
+      "reading": "つたえかた",
+      "meaning": "傳達方法；表達方式",
+      "level": "N3",
+      "category": "人際關係・社交",
+      "group": "interaction_methods",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-677",
+      "display": "教え方",
+      "reading": "おしえかた",
+      "meaning": "教導方法；教學方式",
+      "level": "N4",
+      "category": "教育・學習",
+      "group": "interaction_methods",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-678",
+      "display": "断り方",
+      "reading": "ことわりかた",
+      "meaning": "拒絕的方法；婉拒方式",
+      "level": "N3",
+      "category": "人際關係・社交",
+      "group": "interaction_methods",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    },
+    {
+      "id": "reviewed-practical-20261203-679",
+      "display": "付き合い方",
+      "reading": "つきあいかた",
+      "meaning": "交往方式；相處方法；與事物打交道的方式",
+      "level": "N3",
+      "category": "人際關係・社交",
+      "group": "interaction_methods",
+      "pos": [
+        "名詞"
+      ],
+      "decision": "approved",
+      "coverage": "missing-before-admission",
+      "reviewBasis": "lexical and compound-formation review"
+    }
+  ]
+}

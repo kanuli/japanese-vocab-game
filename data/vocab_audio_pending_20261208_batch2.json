@@ -1,0 +1,117 @@
+{
+  "status": "pending-nas-and-hosted-exact-key-preflight",
+  "baselineRevision": "2f762492fa2afb89091b7eb956f926424c3eb593",
+  "scope": "Only these twelve approved practical compounds; previous two-key batch separate; no regeneration or overwrite of existing NAS recordings",
+  "expectedNewRuntimeKeys": 12,
+  "maximumVoiceLinks": 636,
+  "items": [
+    {
+      "key": "さいようにんずう|採用人数",
+      "reading": "さいようにんずう",
+      "display": "採用人数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ぼしゅうにんずう|募集人数",
+      "reading": "ぼしゅうにんずう",
+      "display": "募集人数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さんかしゃすう|参加者数",
+      "reading": "さんかしゃすう",
+      "display": "参加者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅけんしゃすう|受験者数",
+      "reading": "じゅけんしゃすう",
+      "display": "受験者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ごうかくしゃすう|合格者数",
+      "reading": "ごうかくしゃすう",
+      "display": "合格者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようしゃすう|利用者数",
+      "reading": "りようしゃすう",
+      "display": "利用者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "らいじょうしゃすう|来場者数",
+      "reading": "らいじょうしゃすう",
+      "display": "来場者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ききかた|聞き方",
+      "reading": "ききかた",
+      "display": "聞き方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "つたえかた|伝え方",
+      "reading": "つたえかた",
+      "display": "伝え方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "おしえかた|教え方",
+      "reading": "おしえかた",
+      "display": "教え方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ことわりかた|断り方",
+      "reading": "ことわりかた",
+      "display": "断り方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "つきあいかた|付き合い方",
+      "reading": "つきあいかた",
+      "display": "付き合い方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    }
+  ]
+}
