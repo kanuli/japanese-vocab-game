@@ -1,0 +1,136 @@
+name: December 8 two-key audio candidate (isolated)
+on:
+  push:
+    branches: [audio/20261208-two-key-candidate]
+    paths: ['.github/workflows/audio-20261208-two-key-candidate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: audio-20261208-two-key-candidate
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact-key NAS and hosted catalog preflight (read only)
+        run: |
+          python - <<'PY'
+          import concurrent.futures, json, urllib.request, urllib.parse, urllib.error
+          from pathlib import Path
+          NAS='https://kanu-rustdesk.synology.me:8443'
+          keys=[('おうぼしゃすう','応募者数','dec08-001'),('せっしかた','接し方','dec08-002')]
+          voices={'supertonic3':{x:{} for x in ['F1','F2','F3','F4','F5','M1','M2','M3','M4','M5']},'voicevox':json.loads(Path('word-voicevox-catalog.json').read_text())['speakers']}
+          assert len(voices['voicevox'])==43
+          paths={'supertonic3':['word-supertonic3-catalog.json','word-supertonic3-delta-catalog.json','word-supertonic3-runtime-delta-catalog.json'],'voicevox':['word-voicevox-catalog.json','word-voicevox-delta-catalog.json']}
+          def req(path,allow404=False):
+              try:
+                  with urllib.request.urlopen(NAS+path,timeout=20) as f:
+                      return json.load(f)
+              except urllib.error.HTTPError as e:
+                  if allow404 and e.code==404:
+                      d=json.load(e)
+                      if isinstance(d,dict) and d.get('detail'): return {'results':[]}
+                  raise
+          def query(reading,display,engine,voice,allow404=False):
+              d=req('/api/v1/vocabulary/'+urllib.parse.quote(display)+'?'+urllib.parse.urlencode({'engine':engine,'voice':voice}),allow404)
+              assert isinstance(d.get('results'),list),'unexpected NAS response'
+              rows=[r for r in d['results'] if r.get('word')==display and r.get('reading')==reading]
+              assert len(rows)<=1, 'ambiguous exact NAS key'
+              if not rows:return False
+              audios=rows[0].get('audios')
+              assert isinstance(audios,list),'invalid NAS audio response'
+              return any(a.get('engine')==engine and a.get('voice')==voice and a.get('audio_url') for a in audios)
+          # A failed or inaccessible NAS is a hard blocker, never evidence of a gap.
+          assert query('ふかい','深い','supertonic3','F1'),'NAS known-good baseline failed'
+          for e,files in paths.items():
+              for f in files:
+                  c=json.loads(Path(f).read_text())
+                  assert c['status']=='ready'
+                  for r,d,_ in keys:assert r+'|'+d not in c['words'], 'Hosted key now exists: re-audit rather than regenerate'
+          tasks=[(e,v,r,d,wid) for e,vs in voices.items() for v in vs for r,d,wid in keys]
+          def check(t):
+              e,v,r,d,wid=t
+              return dict(engine=e,voice=v,reading=r,display=d,id=wid,key=r+'|'+d,present=query(r,d,e,v,True))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as p: rows=list(p.map(check,tasks))
+          assert len(rows)==106
+          out=Path('dec08-candidate');out.mkdir(exist_ok=False)
+          (out/'preflight.json').write_text(json.dumps({'scope':'two exact lexical keys only','nasBaseline':'PASS','rows':rows,'missing':sum(not x['present'] for x in rows)},ensure_ascii=False,indent=2))
+          print('NAS preflight PASS; missing',sum(not x['present'] for x in rows))
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned Supertonic and encoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --quiet 'supertonic==1.2.2'
+      - name: Start official VOICEVOX 0.26.0
+        run: |
+          set -euo pipefail
+          if ! python -c "import json; raise SystemExit(0 if any(not x['present'] and x['engine']=='voicevox' for x in json.load(open('dec08-candidate/preflight.json'))['rows']) else 1)"; then exit 0; fi
+          image=''
+          for tag in cpu-ubuntu20.04-0.26.0 cpu-ubuntu22.04-0.26.0 cpu-ubuntu24.04-0.26.0 cpu-0.26.0; do
+            if docker manifest inspect "voicevox/voicevox_engine:$tag" >/dev/null 2>&1; then image="voicevox/voicevox_engine:$tag"; break; fi
+          done
+          test -n "$image"
+          docker pull "$image"
+          docker run --rm -d --name voicevox-dec08 -p 127.0.0.1:50021:50021 "$image"
+          for i in $(seq 1 120); do
+            if curl -fsS http://127.0.0.1:50021/version >/tmp/voicevox-version.json; then break; fi
+            sleep 2
+          done
+          python -c "import json; assert json.load(open('/tmp/voicevox-version.json'))=='0.26.0'"
+      - name: Generate missing pairs only using existing production generators
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,sys,tarfile,hashlib
+          from pathlib import Path
+          root=Path('dec08-candidate'); p=json.loads((root/'preflight.json').read_text())
+          voices=json.loads(Path('word-voicevox-catalog.json').read_text())['speakers']
+          pending=[x for x in p['rows'] if not x['present']]
+          expected={(x['engine'],x['voice'],x['id']) for x in pending}
+          assert len(expected)==len(pending)<=106
+          actual=set(); manifests=[]
+          for e,v in sorted({(x['engine'],x['voice']) for x in pending}):
+              rows=[x for x in pending if x['engine']==e and x['voice']==v]
+              dst=root/e/v;dst.mkdir(parents=True,exist_ok=False)
+              cat=dst/'source.json'
+              cat.write_text(json.dumps({'shardCount':1,'items':[dict(id=x['id'],reading=x['reading'],written=x['display'],shard=0) for x in rows]},ensure_ascii=False))
+              env=dict(os.environ,CATALOG=str(cat),SHARD='0')
+              if e=='supertonic3':
+                  env.update(VOICE=v,OUT_DIR=str(dst))
+                  script='scripts/generate_word_supertonic_shard.py'
+              else:
+                  m=voices[v];env.update(SPEAKER_KEY=v,SPEAKER_NAME=m['speaker'],STYLE_ID=str(m['styleId']),STYLE_NAME=m['style'],OUTPUT_DIR=str(dst))
+                  script='scripts/generate_word_voicevox_shard.py'
+              subprocess.run([sys.executable,script],env=env,check=True)
+              tar=dst/(v+'-shard0.tar'); mf=dst/(v+'-shard0.json')
+              meta=json.loads(mf.read_text()); assert meta['count']==len(rows)
+              with tarfile.open(tar) as tf:
+                  members={Path(m.name).stem:m for m in tf.getmembers() if m.isfile()}
+                  assert set(members)=={x['id'] for x in rows}==set(meta['members'])
+                  for x in rows:
+                      m=members[x['id']];assert meta['members'][x['id']]==[m.offset_data,m.size] and m.size>400
+                      b=tf.extractfile(m).read();assert len(b)==m.size
+                      subprocess.run(['ffmpeg','-v','error','-f','mp3','-i','pipe:0','-f','null','-'],input=b,check=True)
+                      actual.add((e,v,x['id']))
+              manifests.append({'engine':e,'voice':v,'path':str(tar.relative_to(root)),'sha256':hashlib.sha256(tar.read_bytes()).hexdigest(),'count':len(rows)})
+          assert actual==expected
+          (root/'candidate-validation.json').write_text(json.dumps({'status':'candidate-validated','recordings':len(actual),'expected':len(expected),'existingPairsSkipped':106-len(actual),'assets':manifests,'productionModified':False},indent=2))
+          print('CANDIDATE GENERATION AND DECODE PASS',len(actual))
+          PY
+      - name: Preserve preflight and candidate artifact only
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: december08-two-key-candidate
+          path: dec08-candidate/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Stop candidate VOICEVOX
+        if: always()
+        run: docker stop voicevox-dec08 || true
