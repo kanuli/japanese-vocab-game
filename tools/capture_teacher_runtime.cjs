@@ -18,7 +18,7 @@ const {chromium}=require(process.cwd()+'/node_modules/playwright');
   });
   // Audit every approved batch-8 lexical row and every reviewed spelling alias in the real wordlist UI.
   const reviewed=JSON.parse(fs.readFileSync('data/practical_vocab_review_batch8.json','utf8')).items;
-  if(reviewed.length!==138)throw Error('unexpected batch 8 review count');
+  if(reviewed.length!==138||new Set(reviewed.map(x=>x.reading+'|'+x.display)).size!==138)throw Error('unexpected batch 8 review key count');
   const lexical=await page.evaluate(items=>{
    const rows=new Map(window.WA.words.map(w=>[w.reading+'|'+(w.kanji||w.displayWord||w.reading),w]));
    return items.filter(x=>{const w=rows.get(x.reading+'|'+x.display);return !w||w.meaning!==x.meaning||w.level!==x.level||!w.estimated||JSON.stringify(window.WordlistPOS.labels(w))!==JSON.stringify(x.pos);}).map(x=>x.display);
