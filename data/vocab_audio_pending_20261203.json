@@ -1,9 +1,9 @@
 {
   "status": "audio-generation-pending",
   "scope": "actual browser canonical exact keys versus ready hosted word catalogs; no reading-only fallback counted; NAS/audio bytes not independently checked",
-  "runtimeRows": 33335,
-  "supertonic3MissingKeys": 806,
-  "voicevoxMissingKeys": 13008,
+  "runtimeRows": 33337,
+  "supertonic3MissingKeys": 808,
+  "voicevoxMissingKeys": 13010,
   "items": [
     {
       "key": "ああ|吁",
@@ -8010,6 +8010,15 @@
       "reading": "おうぼしゃ",
       "display": "応募者",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "おうぼしゃすう|応募者数",
+      "reading": "おうぼしゃすう",
+      "display": "応募者数",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -48826,6 +48835,15 @@
       "reading": "せっし",
       "display": "摂氏",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "せっしかた|接し方",
+      "reading": "せっしかた",
+      "display": "接し方",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
