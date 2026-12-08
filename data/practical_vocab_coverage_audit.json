@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v6",
+  "version": "20261208-practical-scene-v7",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10531,
@@ -8,22 +8,22 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 736
+    "data/vocab_common_fixups.js": 823
   },
-  "uniqueInventoryKeys": 33240,
+  "uniqueInventoryKeys": 33327,
   "totals": {
-    "total": 810,
-    "exact": 799,
+    "total": 826,
+    "exact": 803,
     "variant": 6,
     "reading_review": 0,
-    "missing": 0,
+    "missing": 12,
     "phrase_only": 5
   },
-  "uniqueCandidateKeys": 778,
+  "uniqueCandidateKeys": 794,
   "approvedBatch": {
-    "expected": 665,
-    "passed": 665,
-    "failed": []
+    "expected": 667,
+    "passed": 667,
+    "failed": 0
   },
   "groups": [
     {
@@ -7175,6 +7175,126 @@
           "sources": [
             "data/vocab_common_fixups.js"
           ]
+        }
+      ]
+    },
+    {
+      "id": "participant_counts",
+      "label": "招聘・報名・人數統計",
+      "counts": {
+        "total": 8,
+        "exact": 1,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 7,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "応募者数",
+          "reading": "おうぼしゃすう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "採用人数",
+          "reading": "さいようにんずう",
+          "status": "missing"
+        },
+        {
+          "display": "募集人数",
+          "reading": "ぼしゅうにんずう",
+          "status": "missing"
+        },
+        {
+          "display": "参加者数",
+          "reading": "さんかしゃすう",
+          "status": "missing"
+        },
+        {
+          "display": "受験者数",
+          "reading": "じゅけんしゃすう",
+          "status": "missing"
+        },
+        {
+          "display": "合格者数",
+          "reading": "ごうかくしゃすう",
+          "status": "missing"
+        },
+        {
+          "display": "利用者数",
+          "reading": "りようしゃすう",
+          "status": "missing"
+        },
+        {
+          "display": "来場者数",
+          "reading": "らいじょうしゃすう",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "interaction_methods",
+      "label": "人際・動作方式（～方）",
+      "counts": {
+        "total": 8,
+        "exact": 3,
+        "variant": 0,
+        "reading_review": 0,
+        "missing": 5,
+        "phrase_only": 0
+      },
+      "items": [
+        {
+          "display": "接し方",
+          "reading": "せっしかた",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "話し方",
+          "reading": "はなしかた",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "聞き方",
+          "reading": "ききかた",
+          "status": "missing"
+        },
+        {
+          "display": "伝え方",
+          "reading": "つたえかた",
+          "status": "missing"
+        },
+        {
+          "display": "教え方",
+          "reading": "おしえかた",
+          "status": "missing"
+        },
+        {
+          "display": "断り方",
+          "reading": "ことわりかた",
+          "status": "missing"
+        },
+        {
+          "display": "扱い方",
+          "reading": "あつかいかた",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "付き合い方",
+          "reading": "つきあいかた",
+          "status": "missing"
         }
       ]
     }
