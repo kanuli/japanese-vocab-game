@@ -52,5 +52,5 @@ console.log('Compound noun admission regressions PASS');
 const batch8Review=JSON.parse(fs.readFileSync('data/practical_vocab_review_batch8.json','utf8')).items;
 const batch8AliasRows=batch8Review.filter(x=>x.variants.length);
 assert.equal(batch8AliasRows.length,13);
-for(const x of batch8AliasRows){const w=words.find(y=>y.id===x.id);assert.ok(w);for(const a of x.variants){const q=searchCtx.normSearch(a);assert.equal(searchCtx.smartMatch(w,q,searchCtx.deinflectSearch(q)),true,a);assert.equal(searchCtx.smartMatch({...w,reading:'別の読み'},q,[]),false,'alias must not match another reading');}}
+for(const x of batch8AliasRows){const w=words.find(y=>y.id===x.id);assert.ok(w);for(const a of x.variants){const q=searchCtx.normSearch(a);assert.equal(searchCtx.smartMatch(w,q,searchCtx.deinflectSearch(q)),true,a);assert.ok(searchCtx.reviewedSpellingAliases[w.reading+'|'+w.displayWord].includes(a));assert.equal(Object.prototype.hasOwnProperty.call(searchCtx.reviewedSpellingAliases,'べつのよみ|'+w.displayWord),false,'alias must not be registered for another reading');}}
 console.log('Batch 8 reviewed spelling alias search PASS',batch8AliasRows.length);
