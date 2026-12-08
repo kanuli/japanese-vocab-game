@@ -1,5 +1,5 @@
 {
-  "version": "20261208-practical-scene-v8",
+  "version": "20261208-practical-scene-v9",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -3782,6 +3782,1189 @@
           "reading": "つきあいかた"
         }
       ]
+    },
+    {
+      "id": "compound_quantity",
+      "label": "人數・比率・金額",
+      "items": [
+        {
+          "display": "応募件数",
+          "reading": "おうぼけんすう"
+        },
+        {
+          "display": "申込件数",
+          "reading": "もうしこみけんすう",
+          "variants": [
+            "申込み件数",
+            "申し込み件数"
+          ]
+        },
+        {
+          "display": "登録者数",
+          "reading": "とうろくしゃすう"
+        },
+        {
+          "display": "閲覧数",
+          "reading": "えつらんすう"
+        },
+        {
+          "display": "再生回数",
+          "reading": "さいせいかいすう"
+        },
+        {
+          "display": "利用回数",
+          "reading": "りようかいすう"
+        },
+        {
+          "display": "出席率",
+          "reading": "しゅっせきりつ"
+        },
+        {
+          "display": "合格率",
+          "reading": "ごうかくりつ"
+        },
+        {
+          "display": "採用率",
+          "reading": "さいようりつ"
+        },
+        {
+          "display": "失業率",
+          "reading": "しつぎょうりつ"
+        },
+        {
+          "display": "参加率",
+          "reading": "さんかりつ"
+        },
+        {
+          "display": "支払額",
+          "reading": "しはらいがく",
+          "variants": [
+            "支払い額"
+          ]
+        },
+        {
+          "display": "請求額",
+          "reading": "せいきゅうがく"
+        },
+        {
+          "display": "返金額",
+          "reading": "へんきんがく"
+        },
+        {
+          "display": "利用料金",
+          "reading": "りようりょうきん"
+        }
+      ]
+    },
+    {
+      "id": "compound_method_kata",
+      "label": "動詞連用形＋方",
+      "items": [
+        {
+          "display": "選び方",
+          "reading": "えらびかた"
+        },
+        {
+          "display": "調べ方",
+          "reading": "しらべかた"
+        },
+        {
+          "display": "覚え方",
+          "reading": "おぼえかた"
+        },
+        {
+          "display": "捉え方",
+          "reading": "とらえかた",
+          "variants": [
+            "とらえ方"
+          ]
+        },
+        {
+          "display": "見分け方",
+          "reading": "みわけかた"
+        },
+        {
+          "display": "頼み方",
+          "reading": "たのみかた"
+        },
+        {
+          "display": "謝り方",
+          "reading": "あやまりかた"
+        },
+        {
+          "display": "褒め方",
+          "reading": "ほめかた",
+          "variants": [
+            "ほめ方"
+          ]
+        },
+        {
+          "display": "叱り方",
+          "reading": "しかりかた",
+          "variants": [
+            "しかり方"
+          ]
+        },
+        {
+          "display": "誘い方",
+          "reading": "さそいかた"
+        },
+        {
+          "display": "答え方",
+          "reading": "こたえかた"
+        },
+        {
+          "display": "呼び方",
+          "reading": "よびかた"
+        },
+        {
+          "display": "受け取り方",
+          "reading": "うけとりかた",
+          "variants": [
+            "受取り方"
+          ]
+        },
+        {
+          "display": "過ごし方",
+          "reading": "すごしかた"
+        },
+        {
+          "display": "歩き方",
+          "reading": "あるきかた"
+        },
+        {
+          "display": "走り方",
+          "reading": "はしりかた"
+        }
+      ]
+    },
+    {
+      "id": "compound_time",
+      "label": "時間・期限・期間",
+      "items": [
+        {
+          "display": "待ち時間",
+          "reading": "まちじかん"
+        },
+        {
+          "display": "所要時間",
+          "reading": "しょようじかん"
+        },
+        {
+          "display": "利用時間",
+          "reading": "りようじかん"
+        },
+        {
+          "display": "到着時刻",
+          "reading": "とうちゃくじこく"
+        },
+        {
+          "display": "出発時刻",
+          "reading": "しゅっぱつじこく"
+        },
+        {
+          "display": "申込期限",
+          "reading": "もうしこみきげん",
+          "variants": [
+            "申込み期限",
+            "申し込み期限"
+          ]
+        },
+        {
+          "display": "有効期限",
+          "reading": "ゆうこうきげん"
+        },
+        {
+          "display": "募集期間",
+          "reading": "ぼしゅうきかん"
+        },
+        {
+          "display": "利用期間",
+          "reading": "りようきかん"
+        }
+      ]
+    },
+    {
+      "id": "compound_documents",
+      "label": "文件・證明・手續",
+      "items": [
+        {
+          "display": "届出書",
+          "reading": "とどけでしょ",
+          "variants": [
+            "届け出書"
+          ]
+        },
+        {
+          "display": "確認書",
+          "reading": "かくにんしょ"
+        },
+        {
+          "display": "同意書",
+          "reading": "どういしょ"
+        },
+        {
+          "display": "承諾書",
+          "reading": "しょうだくしょ"
+        },
+        {
+          "display": "在職証明書",
+          "reading": "ざいしょくしょうめいしょ"
+        },
+        {
+          "display": "参加証",
+          "reading": "さんかしょう"
+        },
+        {
+          "display": "受付番号",
+          "reading": "うけつけばんごう",
+          "variants": [
+            "受け付け番号"
+          ]
+        },
+        {
+          "display": "問い合わせ先",
+          "reading": "といあわせさき",
+          "variants": [
+            "問合せ先",
+            "問合わせ先"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compound_work",
+      "label": "職場・人事",
+      "items": [
+        {
+          "display": "採用担当者",
+          "reading": "さいようたんとうしゃ"
+        },
+        {
+          "display": "求人情報",
+          "reading": "きゅうじんじょうほう"
+        },
+        {
+          "display": "募集要項",
+          "reading": "ぼしゅうようこう"
+        },
+        {
+          "display": "応募資格",
+          "reading": "おうぼしかく"
+        },
+        {
+          "display": "応募条件",
+          "reading": "おうぼじょうけん"
+        },
+        {
+          "display": "選考結果",
+          "reading": "せんこうけっか"
+        },
+        {
+          "display": "面接官",
+          "reading": "めんせつかん"
+        },
+        {
+          "display": "勤務先",
+          "reading": "きんむさき"
+        },
+        {
+          "display": "勤務形態",
+          "reading": "きんむけいたい"
+        },
+        {
+          "display": "雇用形態",
+          "reading": "こようけいたい"
+        },
+        {
+          "display": "研修期間",
+          "reading": "けんしゅうきかん"
+        },
+        {
+          "display": "退職理由",
+          "reading": "たいしょくりゆう"
+        },
+        {
+          "display": "退職手続き",
+          "reading": "たいしょくてつづき",
+          "variants": [
+            "退職手続"
+          ]
+        },
+        {
+          "display": "業務内容",
+          "reading": "ぎょうむないよう"
+        }
+      ]
+    },
+    {
+      "id": "compound_transport",
+      "label": "交通・旅行",
+      "items": [
+        {
+          "display": "乗車時間",
+          "reading": "じょうしゃじかん"
+        },
+        {
+          "display": "乗車位置",
+          "reading": "じょうしゃいち"
+        },
+        {
+          "display": "乗換駅",
+          "reading": "のりかええき",
+          "variants": [
+            "乗換え駅",
+            "乗り換え駅"
+          ]
+        },
+        {
+          "display": "発車時刻",
+          "reading": "はっしゃじこく"
+        },
+        {
+          "display": "運行状況",
+          "reading": "うんこうじょうきょう"
+        },
+        {
+          "display": "運休情報",
+          "reading": "うんきゅうじょうほう"
+        },
+        {
+          "display": "交通情報",
+          "reading": "こうつうじょうほう"
+        },
+        {
+          "display": "連泊料金",
+          "reading": "れんぱくりょうきん"
+        },
+        {
+          "display": "空室状況",
+          "reading": "くうしつじょうきょう"
+        }
+      ]
+    },
+    {
+      "id": "compound_medical",
+      "label": "醫療・健康",
+      "items": [
+        {
+          "display": "受診予約",
+          "reading": "じゅしんよやく"
+        },
+        {
+          "display": "診察時間",
+          "reading": "しんさつじかん"
+        },
+        {
+          "display": "検査結果",
+          "reading": "けんさけっか"
+        },
+        {
+          "display": "診断結果",
+          "reading": "しんだんけっか"
+        },
+        {
+          "display": "治療費",
+          "reading": "ちりょうひ"
+        },
+        {
+          "display": "診察料",
+          "reading": "しんさつりょう"
+        },
+        {
+          "display": "医療費",
+          "reading": "いりょうひ"
+        },
+        {
+          "display": "服薬指導",
+          "reading": "ふくやくしどう"
+        },
+        {
+          "display": "既往歴",
+          "reading": "きおうれき"
+        },
+        {
+          "display": "睡眠不足",
+          "reading": "すいみんぶそく"
+        }
+      ]
+    },
+    {
+      "id": "compound_shopping",
+      "label": "購物・交易",
+      "items": [
+        {
+          "display": "商品価格",
+          "reading": "しょうひんかかく"
+        },
+        {
+          "display": "希望小売価格",
+          "reading": "きぼうこうりかかく"
+        },
+        {
+          "display": "購入履歴",
+          "reading": "こうにゅうりれき"
+        },
+        {
+          "display": "注文番号",
+          "reading": "ちゅうもんばんごう"
+        },
+        {
+          "display": "注文内容",
+          "reading": "ちゅうもんないよう"
+        },
+        {
+          "display": "返品条件",
+          "reading": "へんぴんじょうけん"
+        },
+        {
+          "display": "送料負担",
+          "reading": "そうりょうふたん"
+        },
+        {
+          "display": "在庫状況",
+          "reading": "ざいこじょうきょう"
+        },
+        {
+          "display": "配達予定日",
+          "reading": "はいたつよていび"
+        },
+        {
+          "display": "購入者",
+          "reading": "こうにゅうしゃ"
+        }
+      ]
+    },
+    {
+      "id": "compound_digital",
+      "label": "數碼・資料",
+      "items": [
+        {
+          "display": "登録情報",
+          "reading": "とうろくじょうほう"
+        },
+        {
+          "display": "登録内容",
+          "reading": "とうろくないよう"
+        },
+        {
+          "display": "登録画面",
+          "reading": "とうろくがめん"
+        },
+        {
+          "display": "確認画面",
+          "reading": "かくにんがめん"
+        },
+        {
+          "display": "入力欄",
+          "reading": "にゅうりょくらん"
+        },
+        {
+          "display": "検索結果",
+          "reading": "けんさくけっか"
+        },
+        {
+          "display": "閲覧履歴",
+          "reading": "えつらんりれき"
+        },
+        {
+          "display": "更新履歴",
+          "reading": "こうしんりれき"
+        },
+        {
+          "display": "接続状況",
+          "reading": "せつぞくじょうきょう"
+        },
+        {
+          "display": "容量不足",
+          "reading": "ようりょうぶそく"
+        },
+        {
+          "display": "認証番号",
+          "reading": "にんしょうばんごう"
+        }
+      ]
+    },
+    {
+      "id": "compound_study",
+      "label": "學習・考試",
+      "items": [
+        {
+          "display": "学習時間",
+          "reading": "がくしゅうじかん"
+        },
+        {
+          "display": "学習内容",
+          "reading": "がくしゅうないよう"
+        },
+        {
+          "display": "学習方法",
+          "reading": "がくしゅうほうほう"
+        },
+        {
+          "display": "学習効果",
+          "reading": "がくしゅうこうか"
+        },
+        {
+          "display": "理解度",
+          "reading": "りかいど"
+        },
+        {
+          "display": "達成度",
+          "reading": "たっせいど"
+        },
+        {
+          "display": "正答率",
+          "reading": "せいとうりつ"
+        },
+        {
+          "display": "得点率",
+          "reading": "とくてんりつ"
+        },
+        {
+          "display": "試験会場",
+          "reading": "しけんかいじょう"
+        },
+        {
+          "display": "試験結果",
+          "reading": "しけんけっか"
+        },
+        {
+          "display": "試験日程",
+          "reading": "しけんにってい"
+        },
+        {
+          "display": "試験時間",
+          "reading": "しけんじかん"
+        },
+        {
+          "display": "受験資格",
+          "reading": "じゅけんしかく"
+        },
+        {
+          "display": "合格発表",
+          "reading": "ごうかくはっぴょう"
+        }
+      ]
+    },
+    {
+      "id": "compound_engineering",
+      "label": "工程・設備",
+      "items": [
+        {
+          "display": "設備管理",
+          "reading": "せつびかんり"
+        },
+        {
+          "display": "設備点検",
+          "reading": "せつびてんけん"
+        },
+        {
+          "display": "点検項目",
+          "reading": "てんけんこうもく"
+        },
+        {
+          "display": "点検結果",
+          "reading": "てんけんけっか"
+        },
+        {
+          "display": "故障箇所",
+          "reading": "こしょうかしょ",
+          "variants": [
+            "故障個所"
+          ]
+        },
+        {
+          "display": "作業手順",
+          "reading": "さぎょうてじゅん"
+        },
+        {
+          "display": "作業内容",
+          "reading": "さぎょうないよう"
+        },
+        {
+          "display": "安全対策",
+          "reading": "あんぜんたいさく"
+        },
+        {
+          "display": "運転状態",
+          "reading": "うんてんじょうたい"
+        },
+        {
+          "display": "消費電力",
+          "reading": "しょうひでんりょく"
+        },
+        {
+          "display": "電力使用量",
+          "reading": "でんりょくしようりょう"
+        }
+      ]
+    },
+    {
+      "id": "compound_communication",
+      "label": "聯絡・生活管理",
+      "items": [
+        {
+          "display": "連絡方法",
+          "reading": "れんらくほうほう"
+        },
+        {
+          "display": "連絡事項",
+          "reading": "れんらくじこう"
+        },
+        {
+          "display": "注意事項",
+          "reading": "ちゅういじこう"
+        },
+        {
+          "display": "確認事項",
+          "reading": "かくにんじこう"
+        },
+        {
+          "display": "変更内容",
+          "reading": "へんこうないよう"
+        },
+        {
+          "display": "変更理由",
+          "reading": "へんこうりゆう"
+        },
+        {
+          "display": "利用目的",
+          "reading": "りようもくてき"
+        },
+        {
+          "display": "使用目的",
+          "reading": "しようもくてき"
+        },
+        {
+          "display": "使用方法",
+          "reading": "しようほうほう"
+        },
+        {
+          "display": "利用条件",
+          "reading": "りようじょうけん"
+        },
+        {
+          "display": "使用禁止",
+          "reading": "しようきんし"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_verbmono",
+      "label": "動詞連用形＋物・事",
+      "items": [
+        {
+          "display": "届け物",
+          "reading": "とどけもの"
+        },
+        {
+          "display": "探し物",
+          "reading": "さがしもの"
+        },
+        {
+          "display": "預かり物",
+          "reading": "あずかりもの"
+        },
+        {
+          "display": "贈り物",
+          "reading": "おくりもの"
+        },
+        {
+          "display": "頼まれ事",
+          "reading": "たのまれごと"
+        },
+        {
+          "display": "考え事",
+          "reading": "かんがえごと"
+        },
+        {
+          "display": "困り事",
+          "reading": "こまりごと",
+          "variants": [
+            "困りごと"
+          ]
+        },
+        {
+          "display": "悩み事",
+          "reading": "なやみごと",
+          "variants": [
+            "悩みごと"
+          ]
+        },
+        {
+          "display": "習い事",
+          "reading": "ならいごと"
+        },
+        {
+          "display": "頼み事",
+          "reading": "たのみごと",
+          "variants": [
+            "頼みごと"
+          ]
+        },
+        {
+          "display": "忘れ物",
+          "reading": "わすれもの"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_destination",
+      "label": "動詞連用形・名詞＋先・元・口",
+      "items": [
+        {
+          "display": "勤め先",
+          "reading": "つとめさき"
+        },
+        {
+          "display": "送付先",
+          "reading": "そうふさき"
+        },
+        {
+          "display": "送り先",
+          "reading": "おくりさき"
+        },
+        {
+          "display": "提出先",
+          "reading": "ていしゅつさき"
+        },
+        {
+          "display": "申込先",
+          "reading": "もうしこみさき",
+          "variants": [
+            "申込み先",
+            "申し込み先"
+          ]
+        },
+        {
+          "display": "購入元",
+          "reading": "こうにゅうもと"
+        },
+        {
+          "display": "発行元",
+          "reading": "はっこうもと"
+        },
+        {
+          "display": "販売元",
+          "reading": "はんばいもと"
+        },
+        {
+          "display": "乗り口",
+          "reading": "のりぐち"
+        },
+        {
+          "display": "非常口",
+          "reading": "ひじょうぐち"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_fee",
+      "label": "金額・費用・手數料",
+      "items": [
+        {
+          "display": "入会金",
+          "reading": "にゅうかいきん"
+        },
+        {
+          "display": "月会費",
+          "reading": "げっかいひ"
+        },
+        {
+          "display": "解約料",
+          "reading": "かいやくりょう"
+        },
+        {
+          "display": "延滞金",
+          "reading": "えんたいきん"
+        },
+        {
+          "display": "追加料金",
+          "reading": "ついかりょうきん"
+        },
+        {
+          "display": "事務手数料",
+          "reading": "じむてすうりょう"
+        },
+        {
+          "display": "再発行手数料",
+          "reading": "さいはっこうてすうりょう"
+        },
+        {
+          "display": "返金手数料",
+          "reading": "へんきんてすうりょう"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_ability",
+      "label": "～力・～性・～度",
+      "items": [
+        {
+          "display": "判断力",
+          "reading": "はんだんりょく"
+        },
+        {
+          "display": "集中力",
+          "reading": "しゅうちゅうりょく"
+        },
+        {
+          "display": "読解力",
+          "reading": "どっかいりょく"
+        },
+        {
+          "display": "表現力",
+          "reading": "ひょうげんりょく"
+        },
+        {
+          "display": "記憶力",
+          "reading": "きおくりょく"
+        },
+        {
+          "display": "対応力",
+          "reading": "たいおうりょく"
+        },
+        {
+          "display": "実用性",
+          "reading": "じつようせい"
+        },
+        {
+          "display": "安全性",
+          "reading": "あんぜんせい"
+        },
+        {
+          "display": "耐久性",
+          "reading": "たいきゅうせい"
+        },
+        {
+          "display": "信頼性",
+          "reading": "しんらいせい"
+        },
+        {
+          "display": "満足度",
+          "reading": "まんぞくど"
+        },
+        {
+          "display": "認知度",
+          "reading": "にんちど"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_lack",
+      "label": "～不足・～過剰・～不良",
+      "items": [
+        {
+          "display": "人手不足",
+          "reading": "ひとでぶそく"
+        },
+        {
+          "display": "資金不足",
+          "reading": "しきんぶそく"
+        },
+        {
+          "display": "栄養不足",
+          "reading": "えいようぶそく"
+        },
+        {
+          "display": "水分不足",
+          "reading": "すいぶんぶそく"
+        },
+        {
+          "display": "説明不足",
+          "reading": "せつめいぶそく"
+        },
+        {
+          "display": "確認不足",
+          "reading": "かくにんぶそく"
+        },
+        {
+          "display": "供給不足",
+          "reading": "きょうきゅうぶそく"
+        },
+        {
+          "display": "供給過剰",
+          "reading": "きょうきゅうかじょう"
+        },
+        {
+          "display": "在庫過剰",
+          "reading": "ざいこかじょう"
+        },
+        {
+          "display": "接触不良",
+          "reading": "せっしょくふりょう"
+        },
+        {
+          "display": "消化不良",
+          "reading": "しょうかふりょう"
+        },
+        {
+          "display": "通信不良",
+          "reading": "つうしんふりょう"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_person",
+      "label": "～者・～員・～係",
+      "items": [
+        {
+          "display": "担当者",
+          "reading": "たんとうしゃ"
+        },
+        {
+          "display": "責任者",
+          "reading": "せきにんしゃ"
+        },
+        {
+          "display": "関係者",
+          "reading": "かんけいしゃ"
+        },
+        {
+          "display": "申請者",
+          "reading": "しんせいしゃ"
+        },
+        {
+          "display": "登録者",
+          "reading": "とうろくしゃ"
+        },
+        {
+          "display": "受講者",
+          "reading": "じゅこうしゃ"
+        },
+        {
+          "display": "同行者",
+          "reading": "どうこうしゃ"
+        },
+        {
+          "display": "同伴者",
+          "reading": "どうはんしゃ"
+        },
+        {
+          "display": "従業員",
+          "reading": "じゅうぎょういん"
+        },
+        {
+          "display": "係員",
+          "reading": "かかりいん"
+        },
+        {
+          "display": "案内係",
+          "reading": "あんないがかり"
+        },
+        {
+          "display": "受付係",
+          "reading": "うけつけがかり"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_location",
+      "label": "～所・～場・～室・～館",
+      "items": [
+        {
+          "display": "集合場所",
+          "reading": "しゅうごうばしょ"
+        },
+        {
+          "display": "喫煙所",
+          "reading": "きつえんじょ"
+        },
+        {
+          "display": "待合室",
+          "reading": "まちあいしつ"
+        },
+        {
+          "display": "更衣室",
+          "reading": "こういしつ"
+        },
+        {
+          "display": "休憩室",
+          "reading": "きゅうけいしつ"
+        },
+        {
+          "display": "駐輪場",
+          "reading": "ちゅうりんじょう"
+        },
+        {
+          "display": "保管場所",
+          "reading": "ほかんばしょ"
+        },
+        {
+          "display": "荷物置き場",
+          "reading": "にもつおきば"
+        },
+        {
+          "display": "資料館",
+          "reading": "しりょうかん"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_process",
+      "label": "～手続・～申請・～届",
+      "items": [
+        {
+          "display": "入会手続き",
+          "reading": "にゅうかいてつづき",
+          "variants": [
+            "入会手続"
+          ]
+        },
+        {
+          "display": "解約手続き",
+          "reading": "かいやくてつづき",
+          "variants": [
+            "解約手続"
+          ]
+        },
+        {
+          "display": "変更手続き",
+          "reading": "へんこうてつづき",
+          "variants": [
+            "変更手続"
+          ]
+        },
+        {
+          "display": "更新手続き",
+          "reading": "こうしんてつづき",
+          "variants": [
+            "更新手続"
+          ]
+        },
+        {
+          "display": "住所変更",
+          "reading": "じゅうしょへんこう"
+        },
+        {
+          "display": "再発行申請",
+          "reading": "さいはっこうしんせい"
+        },
+        {
+          "display": "休暇申請",
+          "reading": "きゅうかしんせい"
+        },
+        {
+          "display": "利用申請",
+          "reading": "りようしんせい"
+        },
+        {
+          "display": "休学届",
+          "reading": "きゅうがくとどけ"
+        },
+        {
+          "display": "欠席届",
+          "reading": "けっせきとどけ"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_mechanism",
+      "label": "～装置・～機・～器・～計",
+      "items": [
+        {
+          "display": "制御装置",
+          "reading": "せいぎょそうち"
+        },
+        {
+          "display": "換気装置",
+          "reading": "かんきそうち"
+        },
+        {
+          "display": "安全装置",
+          "reading": "あんぜんそうち"
+        },
+        {
+          "display": "検知器",
+          "reading": "けんちき"
+        },
+        {
+          "display": "測定器",
+          "reading": "そくていき"
+        },
+        {
+          "display": "充電器",
+          "reading": "じゅうでんき"
+        },
+        {
+          "display": "除湿機",
+          "reading": "じょしつき"
+        },
+        {
+          "display": "加湿器",
+          "reading": "かしつき"
+        },
+        {
+          "display": "空気清浄機",
+          "reading": "くうきせいじょうき"
+        },
+        {
+          "display": "温湿度計",
+          "reading": "おんしつどけい"
+        },
+        {
+          "display": "電力計",
+          "reading": "でんりょくけい"
+        }
+      ]
+    },
+    {
+      "id": "compound_next_state",
+      "label": "～中・～済み・～待ち・～予定",
+      "items": [
+        {
+          "display": "工事中",
+          "reading": "こうじちゅう"
+        },
+        {
+          "display": "準備中",
+          "reading": "じゅんびちゅう"
+        },
+        {
+          "display": "受付中",
+          "reading": "うけつけちゅう"
+        },
+        {
+          "display": "使用中",
+          "reading": "しようちゅう"
+        },
+        {
+          "display": "点検中",
+          "reading": "てんけんちゅう"
+        },
+        {
+          "display": "修理中",
+          "reading": "しゅうりちゅう"
+        },
+        {
+          "display": "予約済み",
+          "reading": "よやくずみ"
+        },
+        {
+          "display": "支払済み",
+          "reading": "しはらいずみ",
+          "variants": [
+            "支払い済み"
+          ]
+        },
+        {
+          "display": "確認済み",
+          "reading": "かくにんずみ"
+        },
+        {
+          "display": "順番待ち",
+          "reading": "じゅんばんまち"
+        },
+        {
+          "display": "入荷待ち",
+          "reading": "にゅうかまち"
+        },
+        {
+          "display": "発送予定",
+          "reading": "はっそうよてい"
+        }
+      ]
     }
   ],
   "approvedBatch": [
@@ -7179,6 +8362,696 @@
       "id": "reviewed-practical-20261203-679",
       "display": "付き合い方",
       "reading": "つきあいかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-680",
+      "display": "応募件数",
+      "reading": "おうぼけんすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-681",
+      "display": "申込件数",
+      "reading": "もうしこみけんすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-682",
+      "display": "登録者数",
+      "reading": "とうろくしゃすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-683",
+      "display": "閲覧数",
+      "reading": "えつらんすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-684",
+      "display": "再生回数",
+      "reading": "さいせいかいすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-685",
+      "display": "利用回数",
+      "reading": "りようかいすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-686",
+      "display": "出席率",
+      "reading": "しゅっせきりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-687",
+      "display": "合格率",
+      "reading": "ごうかくりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-688",
+      "display": "採用率",
+      "reading": "さいようりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-689",
+      "display": "失業率",
+      "reading": "しつぎょうりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-690",
+      "display": "参加率",
+      "reading": "さんかりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-691",
+      "display": "支払額",
+      "reading": "しはらいがく"
+    },
+    {
+      "id": "reviewed-practical-20261203-692",
+      "display": "請求額",
+      "reading": "せいきゅうがく"
+    },
+    {
+      "id": "reviewed-practical-20261203-693",
+      "display": "返金額",
+      "reading": "へんきんがく"
+    },
+    {
+      "id": "reviewed-practical-20261203-694",
+      "display": "利用料金",
+      "reading": "りようりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-695",
+      "display": "選び方",
+      "reading": "えらびかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-696",
+      "display": "調べ方",
+      "reading": "しらべかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-697",
+      "display": "覚え方",
+      "reading": "おぼえかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-698",
+      "display": "捉え方",
+      "reading": "とらえかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-699",
+      "display": "見分け方",
+      "reading": "みわけかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-700",
+      "display": "頼み方",
+      "reading": "たのみかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-701",
+      "display": "謝り方",
+      "reading": "あやまりかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-702",
+      "display": "褒め方",
+      "reading": "ほめかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-703",
+      "display": "叱り方",
+      "reading": "しかりかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-704",
+      "display": "誘い方",
+      "reading": "さそいかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-705",
+      "display": "答え方",
+      "reading": "こたえかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-706",
+      "display": "呼び方",
+      "reading": "よびかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-707",
+      "display": "受け取り方",
+      "reading": "うけとりかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-708",
+      "display": "過ごし方",
+      "reading": "すごしかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-709",
+      "display": "歩き方",
+      "reading": "あるきかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-710",
+      "display": "走り方",
+      "reading": "はしりかた"
+    },
+    {
+      "id": "reviewed-practical-20261203-711",
+      "display": "待ち時間",
+      "reading": "まちじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-712",
+      "display": "所要時間",
+      "reading": "しょようじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-713",
+      "display": "利用時間",
+      "reading": "りようじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-714",
+      "display": "到着時刻",
+      "reading": "とうちゃくじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-715",
+      "display": "出発時刻",
+      "reading": "しゅっぱつじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-716",
+      "display": "申込期限",
+      "reading": "もうしこみきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-717",
+      "display": "有効期限",
+      "reading": "ゆうこうきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-718",
+      "display": "募集期間",
+      "reading": "ぼしゅうきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-719",
+      "display": "利用期間",
+      "reading": "りようきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-720",
+      "display": "届出書",
+      "reading": "とどけでしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-721",
+      "display": "確認書",
+      "reading": "かくにんしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-722",
+      "display": "同意書",
+      "reading": "どういしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-723",
+      "display": "承諾書",
+      "reading": "しょうだくしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-724",
+      "display": "在職証明書",
+      "reading": "ざいしょくしょうめいしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-725",
+      "display": "参加証",
+      "reading": "さんかしょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-726",
+      "display": "受付番号",
+      "reading": "うけつけばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-727",
+      "display": "問い合わせ先",
+      "reading": "といあわせさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-728",
+      "display": "採用担当者",
+      "reading": "さいようたんとうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-729",
+      "display": "求人情報",
+      "reading": "きゅうじんじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-730",
+      "display": "募集要項",
+      "reading": "ぼしゅうようこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-731",
+      "display": "応募資格",
+      "reading": "おうぼしかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-732",
+      "display": "応募条件",
+      "reading": "おうぼじょうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-733",
+      "display": "選考結果",
+      "reading": "せんこうけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-734",
+      "display": "面接官",
+      "reading": "めんせつかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-735",
+      "display": "勤務先",
+      "reading": "きんむさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-736",
+      "display": "勤務形態",
+      "reading": "きんむけいたい"
+    },
+    {
+      "id": "reviewed-practical-20261203-737",
+      "display": "雇用形態",
+      "reading": "こようけいたい"
+    },
+    {
+      "id": "reviewed-practical-20261203-738",
+      "display": "研修期間",
+      "reading": "けんしゅうきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-739",
+      "display": "退職理由",
+      "reading": "たいしょくりゆう"
+    },
+    {
+      "id": "reviewed-practical-20261203-740",
+      "display": "退職手続き",
+      "reading": "たいしょくてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-741",
+      "display": "業務内容",
+      "reading": "ぎょうむないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-742",
+      "display": "乗車時間",
+      "reading": "じょうしゃじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-743",
+      "display": "乗車位置",
+      "reading": "じょうしゃいち"
+    },
+    {
+      "id": "reviewed-practical-20261203-744",
+      "display": "乗換駅",
+      "reading": "のりかええき"
+    },
+    {
+      "id": "reviewed-practical-20261203-745",
+      "display": "発車時刻",
+      "reading": "はっしゃじこく"
+    },
+    {
+      "id": "reviewed-practical-20261203-746",
+      "display": "運行状況",
+      "reading": "うんこうじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-747",
+      "display": "運休情報",
+      "reading": "うんきゅうじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-748",
+      "display": "交通情報",
+      "reading": "こうつうじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-749",
+      "display": "連泊料金",
+      "reading": "れんぱくりょうきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-750",
+      "display": "空室状況",
+      "reading": "くうしつじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-751",
+      "display": "受診予約",
+      "reading": "じゅしんよやく"
+    },
+    {
+      "id": "reviewed-practical-20261203-752",
+      "display": "診察時間",
+      "reading": "しんさつじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-753",
+      "display": "検査結果",
+      "reading": "けんさけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-754",
+      "display": "診断結果",
+      "reading": "しんだんけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-755",
+      "display": "治療費",
+      "reading": "ちりょうひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-756",
+      "display": "診察料",
+      "reading": "しんさつりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-757",
+      "display": "医療費",
+      "reading": "いりょうひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-758",
+      "display": "服薬指導",
+      "reading": "ふくやくしどう"
+    },
+    {
+      "id": "reviewed-practical-20261203-759",
+      "display": "既往歴",
+      "reading": "きおうれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-760",
+      "display": "睡眠不足",
+      "reading": "すいみんぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-761",
+      "display": "商品価格",
+      "reading": "しょうひんかかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-762",
+      "display": "希望小売価格",
+      "reading": "きぼうこうりかかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-763",
+      "display": "購入履歴",
+      "reading": "こうにゅうりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-764",
+      "display": "注文番号",
+      "reading": "ちゅうもんばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-765",
+      "display": "注文内容",
+      "reading": "ちゅうもんないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-766",
+      "display": "返品条件",
+      "reading": "へんぴんじょうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-767",
+      "display": "送料負担",
+      "reading": "そうりょうふたん"
+    },
+    {
+      "id": "reviewed-practical-20261203-768",
+      "display": "在庫状況",
+      "reading": "ざいこじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-769",
+      "display": "配達予定日",
+      "reading": "はいたつよていび"
+    },
+    {
+      "id": "reviewed-practical-20261203-770",
+      "display": "購入者",
+      "reading": "こうにゅうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-771",
+      "display": "登録情報",
+      "reading": "とうろくじょうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-772",
+      "display": "登録内容",
+      "reading": "とうろくないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-773",
+      "display": "登録画面",
+      "reading": "とうろくがめん"
+    },
+    {
+      "id": "reviewed-practical-20261203-774",
+      "display": "確認画面",
+      "reading": "かくにんがめん"
+    },
+    {
+      "id": "reviewed-practical-20261203-775",
+      "display": "入力欄",
+      "reading": "にゅうりょくらん"
+    },
+    {
+      "id": "reviewed-practical-20261203-776",
+      "display": "検索結果",
+      "reading": "けんさくけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-777",
+      "display": "閲覧履歴",
+      "reading": "えつらんりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-778",
+      "display": "更新履歴",
+      "reading": "こうしんりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-779",
+      "display": "接続状況",
+      "reading": "せつぞくじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-780",
+      "display": "容量不足",
+      "reading": "ようりょうぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-781",
+      "display": "認証番号",
+      "reading": "にんしょうばんごう"
+    },
+    {
+      "id": "reviewed-practical-20261203-782",
+      "display": "学習時間",
+      "reading": "がくしゅうじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-783",
+      "display": "学習内容",
+      "reading": "がくしゅうないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-784",
+      "display": "学習方法",
+      "reading": "がくしゅうほうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-785",
+      "display": "学習効果",
+      "reading": "がくしゅうこうか"
+    },
+    {
+      "id": "reviewed-practical-20261203-786",
+      "display": "理解度",
+      "reading": "りかいど"
+    },
+    {
+      "id": "reviewed-practical-20261203-787",
+      "display": "達成度",
+      "reading": "たっせいど"
+    },
+    {
+      "id": "reviewed-practical-20261203-788",
+      "display": "正答率",
+      "reading": "せいとうりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-789",
+      "display": "得点率",
+      "reading": "とくてんりつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-790",
+      "display": "試験会場",
+      "reading": "しけんかいじょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-791",
+      "display": "試験結果",
+      "reading": "しけんけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-792",
+      "display": "試験日程",
+      "reading": "しけんにってい"
+    },
+    {
+      "id": "reviewed-practical-20261203-793",
+      "display": "試験時間",
+      "reading": "しけんじかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-794",
+      "display": "受験資格",
+      "reading": "じゅけんしかく"
+    },
+    {
+      "id": "reviewed-practical-20261203-795",
+      "display": "合格発表",
+      "reading": "ごうかくはっぴょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-796",
+      "display": "設備管理",
+      "reading": "せつびかんり"
+    },
+    {
+      "id": "reviewed-practical-20261203-797",
+      "display": "設備点検",
+      "reading": "せつびてんけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-798",
+      "display": "点検項目",
+      "reading": "てんけんこうもく"
+    },
+    {
+      "id": "reviewed-practical-20261203-799",
+      "display": "点検結果",
+      "reading": "てんけんけっか"
+    },
+    {
+      "id": "reviewed-practical-20261203-800",
+      "display": "故障箇所",
+      "reading": "こしょうかしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-801",
+      "display": "作業手順",
+      "reading": "さぎょうてじゅん"
+    },
+    {
+      "id": "reviewed-practical-20261203-802",
+      "display": "作業内容",
+      "reading": "さぎょうないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-803",
+      "display": "安全対策",
+      "reading": "あんぜんたいさく"
+    },
+    {
+      "id": "reviewed-practical-20261203-804",
+      "display": "運転状態",
+      "reading": "うんてんじょうたい"
+    },
+    {
+      "id": "reviewed-practical-20261203-805",
+      "display": "消費電力",
+      "reading": "しょうひでんりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-806",
+      "display": "電力使用量",
+      "reading": "でんりょくしようりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-807",
+      "display": "連絡方法",
+      "reading": "れんらくほうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-808",
+      "display": "連絡事項",
+      "reading": "れんらくじこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-809",
+      "display": "注意事項",
+      "reading": "ちゅういじこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-810",
+      "display": "確認事項",
+      "reading": "かくにんじこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-811",
+      "display": "変更内容",
+      "reading": "へんこうないよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-812",
+      "display": "変更理由",
+      "reading": "へんこうりゆう"
+    },
+    {
+      "id": "reviewed-practical-20261203-813",
+      "display": "利用目的",
+      "reading": "りようもくてき"
+    },
+    {
+      "id": "reviewed-practical-20261203-814",
+      "display": "使用目的",
+      "reading": "しようもくてき"
+    },
+    {
+      "id": "reviewed-practical-20261203-815",
+      "display": "使用方法",
+      "reading": "しようほうほう"
+    },
+    {
+      "id": "reviewed-practical-20261203-816",
+      "display": "利用条件",
+      "reading": "りようじょうけん"
+    },
+    {
+      "id": "reviewed-practical-20261203-817",
+      "display": "使用禁止",
+      "reading": "しようきんし"
     }
   ]
 }

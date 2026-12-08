@@ -1,0 +1,1251 @@
+{
+  "status": "pending-nas-and-hosted-exact-key-preflight",
+  "baselineRevision": "3a6d245d919f38bf5e61f92701587d29dc43595d",
+  "scope": "Only newly approved compound keys. Do not regenerate or overwrite existing NAS audio. Previous batches separate.",
+  "expectedNewRuntimeKeys": 138,
+  "maximumVoiceLinks": 7314,
+  "items": [
+    {
+      "key": "おうぼけんすう|応募件数",
+      "reading": "おうぼけんすう",
+      "display": "応募件数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "もうしこみけんすう|申込件数",
+      "reading": "もうしこみけんすう",
+      "display": "申込件数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とうろくしゃすう|登録者数",
+      "reading": "とうろくしゃすう",
+      "display": "登録者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "えつらんすう|閲覧数",
+      "reading": "えつらんすう",
+      "display": "閲覧数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さいせいかいすう|再生回数",
+      "reading": "さいせいかいすう",
+      "display": "再生回数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようかいすう|利用回数",
+      "reading": "りようかいすう",
+      "display": "利用回数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しゅっせきりつ|出席率",
+      "reading": "しゅっせきりつ",
+      "display": "出席率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ごうかくりつ|合格率",
+      "reading": "ごうかくりつ",
+      "display": "合格率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さいようりつ|採用率",
+      "reading": "さいようりつ",
+      "display": "採用率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しつぎょうりつ|失業率",
+      "reading": "しつぎょうりつ",
+      "display": "失業率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さんかりつ|参加率",
+      "reading": "さんかりつ",
+      "display": "参加率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しはらいがく|支払額",
+      "reading": "しはらいがく",
+      "display": "支払額",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せいきゅうがく|請求額",
+      "reading": "せいきゅうがく",
+      "display": "請求額",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんきんがく|返金額",
+      "reading": "へんきんがく",
+      "display": "返金額",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようりょうきん|利用料金",
+      "reading": "りようりょうきん",
+      "display": "利用料金",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "えらびかた|選び方",
+      "reading": "えらびかた",
+      "display": "選び方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しらべかた|調べ方",
+      "reading": "しらべかた",
+      "display": "調べ方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "おぼえかた|覚え方",
+      "reading": "おぼえかた",
+      "display": "覚え方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とらえかた|捉え方",
+      "reading": "とらえかた",
+      "display": "捉え方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "みわけかた|見分け方",
+      "reading": "みわけかた",
+      "display": "見分け方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たのみかた|頼み方",
+      "reading": "たのみかた",
+      "display": "頼み方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "あやまりかた|謝り方",
+      "reading": "あやまりかた",
+      "display": "謝り方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ほめかた|褒め方",
+      "reading": "ほめかた",
+      "display": "褒め方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しかりかた|叱り方",
+      "reading": "しかりかた",
+      "display": "叱り方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さそいかた|誘い方",
+      "reading": "さそいかた",
+      "display": "誘い方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こたえかた|答え方",
+      "reading": "こたえかた",
+      "display": "答え方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "よびかた|呼び方",
+      "reading": "よびかた",
+      "display": "呼び方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うけとりかた|受け取り方",
+      "reading": "うけとりかた",
+      "display": "受け取り方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "すごしかた|過ごし方",
+      "reading": "すごしかた",
+      "display": "過ごし方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "あるきかた|歩き方",
+      "reading": "あるきかた",
+      "display": "歩き方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はしりかた|走り方",
+      "reading": "はしりかた",
+      "display": "走り方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "まちじかん|待ち時間",
+      "reading": "まちじかん",
+      "display": "待ち時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しょようじかん|所要時間",
+      "reading": "しょようじかん",
+      "display": "所要時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようじかん|利用時間",
+      "reading": "りようじかん",
+      "display": "利用時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とうちゃくじこく|到着時刻",
+      "reading": "とうちゃくじこく",
+      "display": "到着時刻",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しゅっぱつじこく|出発時刻",
+      "reading": "しゅっぱつじこく",
+      "display": "出発時刻",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "もうしこみきげん|申込期限",
+      "reading": "もうしこみきげん",
+      "display": "申込期限",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ゆうこうきげん|有効期限",
+      "reading": "ゆうこうきげん",
+      "display": "有効期限",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ぼしゅうきかん|募集期間",
+      "reading": "ぼしゅうきかん",
+      "display": "募集期間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようきかん|利用期間",
+      "reading": "りようきかん",
+      "display": "利用期間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とどけでしょ|届出書",
+      "reading": "とどけでしょ",
+      "display": "届出書",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かくにんしょ|確認書",
+      "reading": "かくにんしょ",
+      "display": "確認書",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "どういしょ|同意書",
+      "reading": "どういしょ",
+      "display": "同意書",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しょうだくしょ|承諾書",
+      "reading": "しょうだくしょ",
+      "display": "承諾書",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ざいしょくしょうめいしょ|在職証明書",
+      "reading": "ざいしょくしょうめいしょ",
+      "display": "在職証明書",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さんかしょう|参加証",
+      "reading": "さんかしょう",
+      "display": "参加証",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うけつけばんごう|受付番号",
+      "reading": "うけつけばんごう",
+      "display": "受付番号",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "といあわせさき|問い合わせ先",
+      "reading": "といあわせさき",
+      "display": "問い合わせ先",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さいようたんとうしゃ|採用担当者",
+      "reading": "さいようたんとうしゃ",
+      "display": "採用担当者",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きゅうじんじょうほう|求人情報",
+      "reading": "きゅうじんじょうほう",
+      "display": "求人情報",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ぼしゅうようこう|募集要項",
+      "reading": "ぼしゅうようこう",
+      "display": "募集要項",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "おうぼしかく|応募資格",
+      "reading": "おうぼしかく",
+      "display": "応募資格",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "おうぼじょうけん|応募条件",
+      "reading": "おうぼじょうけん",
+      "display": "応募条件",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せんこうけっか|選考結果",
+      "reading": "せんこうけっか",
+      "display": "選考結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "めんせつかん|面接官",
+      "reading": "めんせつかん",
+      "display": "面接官",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きんむさき|勤務先",
+      "reading": "きんむさき",
+      "display": "勤務先",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きんむけいたい|勤務形態",
+      "reading": "きんむけいたい",
+      "display": "勤務形態",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こようけいたい|雇用形態",
+      "reading": "こようけいたい",
+      "display": "雇用形態",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "けんしゅうきかん|研修期間",
+      "reading": "けんしゅうきかん",
+      "display": "研修期間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たいしょくりゆう|退職理由",
+      "reading": "たいしょくりゆう",
+      "display": "退職理由",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たいしょくてつづき|退職手続き",
+      "reading": "たいしょくてつづき",
+      "display": "退職手続き",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ぎょうむないよう|業務内容",
+      "reading": "ぎょうむないよう",
+      "display": "業務内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じょうしゃじかん|乗車時間",
+      "reading": "じょうしゃじかん",
+      "display": "乗車時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じょうしゃいち|乗車位置",
+      "reading": "じょうしゃいち",
+      "display": "乗車位置",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "のりかええき|乗換駅",
+      "reading": "のりかええき",
+      "display": "乗換駅",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はっしゃじこく|発車時刻",
+      "reading": "はっしゃじこく",
+      "display": "発車時刻",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うんこうじょうきょう|運行状況",
+      "reading": "うんこうじょうきょう",
+      "display": "運行状況",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うんきゅうじょうほう|運休情報",
+      "reading": "うんきゅうじょうほう",
+      "display": "運休情報",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうつうじょうほう|交通情報",
+      "reading": "こうつうじょうほう",
+      "display": "交通情報",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "れんぱくりょうきん|連泊料金",
+      "reading": "れんぱくりょうきん",
+      "display": "連泊料金",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "くうしつじょうきょう|空室状況",
+      "reading": "くうしつじょうきょう",
+      "display": "空室状況",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅしんよやく|受診予約",
+      "reading": "じゅしんよやく",
+      "display": "受診予約",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しんさつじかん|診察時間",
+      "reading": "しんさつじかん",
+      "display": "診察時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "けんさけっか|検査結果",
+      "reading": "けんさけっか",
+      "display": "検査結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しんだんけっか|診断結果",
+      "reading": "しんだんけっか",
+      "display": "診断結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ちりょうひ|治療費",
+      "reading": "ちりょうひ",
+      "display": "治療費",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しんさつりょう|診察料",
+      "reading": "しんさつりょう",
+      "display": "診察料",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "いりょうひ|医療費",
+      "reading": "いりょうひ",
+      "display": "医療費",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ふくやくしどう|服薬指導",
+      "reading": "ふくやくしどう",
+      "display": "服薬指導",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きおうれき|既往歴",
+      "reading": "きおうれき",
+      "display": "既往歴",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "すいみんぶそく|睡眠不足",
+      "reading": "すいみんぶそく",
+      "display": "睡眠不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しょうひんかかく|商品価格",
+      "reading": "しょうひんかかく",
+      "display": "商品価格",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きぼうこうりかかく|希望小売価格",
+      "reading": "きぼうこうりかかく",
+      "display": "希望小売価格",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうにゅうりれき|購入履歴",
+      "reading": "こうにゅうりれき",
+      "display": "購入履歴",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ちゅうもんばんごう|注文番号",
+      "reading": "ちゅうもんばんごう",
+      "display": "注文番号",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ちゅうもんないよう|注文内容",
+      "reading": "ちゅうもんないよう",
+      "display": "注文内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんぴんじょうけん|返品条件",
+      "reading": "へんぴんじょうけん",
+      "display": "返品条件",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "そうりょうふたん|送料負担",
+      "reading": "そうりょうふたん",
+      "display": "送料負担",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ざいこじょうきょう|在庫状況",
+      "reading": "ざいこじょうきょう",
+      "display": "在庫状況",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はいたつよていび|配達予定日",
+      "reading": "はいたつよていび",
+      "display": "配達予定日",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうにゅうしゃ|購入者",
+      "reading": "こうにゅうしゃ",
+      "display": "購入者",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とうろくじょうほう|登録情報",
+      "reading": "とうろくじょうほう",
+      "display": "登録情報",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とうろくないよう|登録内容",
+      "reading": "とうろくないよう",
+      "display": "登録内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とうろくがめん|登録画面",
+      "reading": "とうろくがめん",
+      "display": "登録画面",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かくにんがめん|確認画面",
+      "reading": "かくにんがめん",
+      "display": "確認画面",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にゅうりょくらん|入力欄",
+      "reading": "にゅうりょくらん",
+      "display": "入力欄",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "けんさくけっか|検索結果",
+      "reading": "けんさくけっか",
+      "display": "検索結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "えつらんりれき|閲覧履歴",
+      "reading": "えつらんりれき",
+      "display": "閲覧履歴",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうしんりれき|更新履歴",
+      "reading": "こうしんりれき",
+      "display": "更新履歴",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せつぞくじょうきょう|接続状況",
+      "reading": "せつぞくじょうきょう",
+      "display": "接続状況",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ようりょうぶそく|容量不足",
+      "reading": "ようりょうぶそく",
+      "display": "容量不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にんしょうばんごう|認証番号",
+      "reading": "にんしょうばんごう",
+      "display": "認証番号",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "がくしゅうじかん|学習時間",
+      "reading": "がくしゅうじかん",
+      "display": "学習時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "がくしゅうないよう|学習内容",
+      "reading": "がくしゅうないよう",
+      "display": "学習内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "がくしゅうほうほう|学習方法",
+      "reading": "がくしゅうほうほう",
+      "display": "学習方法",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "がくしゅうこうか|学習効果",
+      "reading": "がくしゅうこうか",
+      "display": "学習効果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りかいど|理解度",
+      "reading": "りかいど",
+      "display": "理解度",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たっせいど|達成度",
+      "reading": "たっせいど",
+      "display": "達成度",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せいとうりつ|正答率",
+      "reading": "せいとうりつ",
+      "display": "正答率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "とくてんりつ|得点率",
+      "reading": "とくてんりつ",
+      "display": "得点率",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しけんかいじょう|試験会場",
+      "reading": "しけんかいじょう",
+      "display": "試験会場",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しけんけっか|試験結果",
+      "reading": "しけんけっか",
+      "display": "試験結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しけんにってい|試験日程",
+      "reading": "しけんにってい",
+      "display": "試験日程",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しけんじかん|試験時間",
+      "reading": "しけんじかん",
+      "display": "試験時間",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅけんしかく|受験資格",
+      "reading": "じゅけんしかく",
+      "display": "受験資格",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ごうかくはっぴょう|合格発表",
+      "reading": "ごうかくはっぴょう",
+      "display": "合格発表",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せつびかんり|設備管理",
+      "reading": "せつびかんり",
+      "display": "設備管理",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せつびてんけん|設備点検",
+      "reading": "せつびてんけん",
+      "display": "設備点検",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "てんけんこうもく|点検項目",
+      "reading": "てんけんこうもく",
+      "display": "点検項目",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "てんけんけっか|点検結果",
+      "reading": "てんけんけっか",
+      "display": "点検結果",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こしょうかしょ|故障箇所",
+      "reading": "こしょうかしょ",
+      "display": "故障箇所",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さぎょうてじゅん|作業手順",
+      "reading": "さぎょうてじゅん",
+      "display": "作業手順",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さぎょうないよう|作業内容",
+      "reading": "さぎょうないよう",
+      "display": "作業内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "あんぜんたいさく|安全対策",
+      "reading": "あんぜんたいさく",
+      "display": "安全対策",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うんてんじょうたい|運転状態",
+      "reading": "うんてんじょうたい",
+      "display": "運転状態",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しょうひでんりょく|消費電力",
+      "reading": "しょうひでんりょく",
+      "display": "消費電力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "でんりょくしようりょう|電力使用量",
+      "reading": "でんりょくしようりょう",
+      "display": "電力使用量",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "れんらくほうほう|連絡方法",
+      "reading": "れんらくほうほう",
+      "display": "連絡方法",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "れんらくじこう|連絡事項",
+      "reading": "れんらくじこう",
+      "display": "連絡事項",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ちゅういじこう|注意事項",
+      "reading": "ちゅういじこう",
+      "display": "注意事項",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かくにんじこう|確認事項",
+      "reading": "かくにんじこう",
+      "display": "確認事項",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんこうないよう|変更内容",
+      "reading": "へんこうないよう",
+      "display": "変更内容",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんこうりゆう|変更理由",
+      "reading": "へんこうりゆう",
+      "display": "変更理由",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようもくてき|利用目的",
+      "reading": "りようもくてき",
+      "display": "利用目的",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しようもくてき|使用目的",
+      "reading": "しようもくてき",
+      "display": "使用目的",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しようほうほう|使用方法",
+      "reading": "しようほうほう",
+      "display": "使用方法",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようじょうけん|利用条件",
+      "reading": "りようじょうけん",
+      "display": "利用条件",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しようきんし|使用禁止",
+      "reading": "しようきんし",
+      "display": "使用禁止",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    }
+  ]
+}

@@ -1,0 +1,1974 @@
+{
+  "version": "20261208-practical-review-batch8",
+  "staging": false,
+  "baselineRevision": "3a6d245d919f38bf5e61f92701587d29dc43595d",
+  "scope": "138 compound noun candidates; lexical reading, Traditional Chinese meaning, nominal usage, estimated JLPT, and explicitly enumerated spelling variants. Not official JLPT levels or individual external dictionary certification.",
+  "counts": {
+    "reviewed": 138,
+    "approved": 138
+  },
+  "items": [
+    {
+      "group": "compound_quantity",
+      "display": "応募件数",
+      "reading": "おうぼけんすう",
+      "meaning": "申請宗數；應徵件數（不一定等於人數）",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-680"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "申込件数",
+      "reading": "もうしこみけんすう",
+      "meaning": "報名件數；申請宗數",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "申込み件数",
+        "申し込み件数"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-681"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "登録者数",
+      "reading": "とうろくしゃすう",
+      "meaning": "登記人數；註冊用戶數",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-682"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "閲覧数",
+      "reading": "えつらんすう",
+      "meaning": "瀏覽次數；閱覽量",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-683"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "再生回数",
+      "reading": "さいせいかいすう",
+      "meaning": "播放次數",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-684"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "利用回数",
+      "reading": "りようかいすう",
+      "meaning": "使用次數",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-685"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "出席率",
+      "reading": "しゅっせきりつ",
+      "meaning": "出席率",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-686"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "合格率",
+      "reading": "ごうかくりつ",
+      "meaning": "合格率；通過率",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-687"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "採用率",
+      "reading": "さいようりつ",
+      "meaning": "錄用比例；採用比例（依統計口徑）",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-688"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "失業率",
+      "reading": "しつぎょうりつ",
+      "meaning": "失業率",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-689"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "参加率",
+      "reading": "さんかりつ",
+      "meaning": "參與率；參加比例",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-690"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "支払額",
+      "reading": "しはらいがく",
+      "meaning": "支付金額",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "支払い額"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-691"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "請求額",
+      "reading": "せいきゅうがく",
+      "meaning": "請款金額；帳單金額",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-692"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "返金額",
+      "reading": "へんきんがく",
+      "meaning": "退款金額",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-693"
+    },
+    {
+      "group": "compound_quantity",
+      "display": "利用料金",
+      "reading": "りようりょうきん",
+      "meaning": "使用費；服務收費",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-694"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "選び方",
+      "reading": "えらびかた",
+      "meaning": "選擇方法",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-695"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "調べ方",
+      "reading": "しらべかた",
+      "meaning": "查找方法；調查方法",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-696"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "覚え方",
+      "reading": "おぼえかた",
+      "meaning": "記憶方法",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-697"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "捉え方",
+      "reading": "とらえかた",
+      "meaning": "理解方式；看待事物的方法；捕捉方法",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "とらえ方"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-698"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "見分け方",
+      "reading": "みわけかた",
+      "meaning": "辨別方法；區分方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-699"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "頼み方",
+      "reading": "たのみかた",
+      "meaning": "請求方式；拜託別人的方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-700"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "謝り方",
+      "reading": "あやまりかた",
+      "meaning": "道歉方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-701"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "褒め方",
+      "reading": "ほめかた",
+      "meaning": "稱讚方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "ほめ方"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-702"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "叱り方",
+      "reading": "しかりかた",
+      "meaning": "責備方式；訓斥方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "しかり方"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-703"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "誘い方",
+      "reading": "さそいかた",
+      "meaning": "邀請方式；邀約方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-704"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "答え方",
+      "reading": "こたえかた",
+      "meaning": "回答方式",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-705"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "呼び方",
+      "reading": "よびかた",
+      "meaning": "稱呼方式；呼叫方法",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-706"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "受け取り方",
+      "reading": "うけとりかた",
+      "meaning": "接收方法；理解或看待的方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "受取り方"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-707"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "過ごし方",
+      "reading": "すごしかた",
+      "meaning": "度過時間的方式；生活方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-708"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "歩き方",
+      "reading": "あるきかた",
+      "meaning": "步行方式；走路姿勢",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-709"
+    },
+    {
+      "group": "compound_method_kata",
+      "display": "走り方",
+      "reading": "はしりかた",
+      "meaning": "跑步方式；跑姿",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-710"
+    },
+    {
+      "group": "compound_time",
+      "display": "待ち時間",
+      "reading": "まちじかん",
+      "meaning": "等候時間",
+      "level": "N4",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-711"
+    },
+    {
+      "group": "compound_time",
+      "display": "所要時間",
+      "reading": "しょようじかん",
+      "meaning": "所需時間；需時",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-712"
+    },
+    {
+      "group": "compound_time",
+      "display": "利用時間",
+      "reading": "りようじかん",
+      "meaning": "使用時間；可使用時段",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-713"
+    },
+    {
+      "group": "compound_time",
+      "display": "到着時刻",
+      "reading": "とうちゃくじこく",
+      "meaning": "抵達時刻",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-714"
+    },
+    {
+      "group": "compound_time",
+      "display": "出発時刻",
+      "reading": "しゅっぱつじこく",
+      "meaning": "出發時刻",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-715"
+    },
+    {
+      "group": "compound_time",
+      "display": "申込期限",
+      "reading": "もうしこみきげん",
+      "meaning": "報名截止期限；申請期限",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "申込み期限",
+        "申し込み期限"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-716"
+    },
+    {
+      "group": "compound_time",
+      "display": "有効期限",
+      "reading": "ゆうこうきげん",
+      "meaning": "有效期限",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-717"
+    },
+    {
+      "group": "compound_time",
+      "display": "募集期間",
+      "reading": "ぼしゅうきかん",
+      "meaning": "招募期間；接受報名的期間",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-718"
+    },
+    {
+      "group": "compound_time",
+      "display": "利用期間",
+      "reading": "りようきかん",
+      "meaning": "使用期間",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-719"
+    },
+    {
+      "group": "compound_documents",
+      "display": "届出書",
+      "reading": "とどけでしょ",
+      "meaning": "申報表；通知申報文件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "届け出書"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-720"
+    },
+    {
+      "group": "compound_documents",
+      "display": "確認書",
+      "reading": "かくにんしょ",
+      "meaning": "確認書；確認事項的文件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-721"
+    },
+    {
+      "group": "compound_documents",
+      "display": "同意書",
+      "reading": "どういしょ",
+      "meaning": "同意書",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-722"
+    },
+    {
+      "group": "compound_documents",
+      "display": "承諾書",
+      "reading": "しょうだくしょ",
+      "meaning": "承諾書；書面允許文件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-723"
+    },
+    {
+      "group": "compound_documents",
+      "display": "在職証明書",
+      "reading": "ざいしょくしょうめいしょ",
+      "meaning": "在職證明書",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-724"
+    },
+    {
+      "group": "compound_documents",
+      "display": "参加証",
+      "reading": "さんかしょう",
+      "meaning": "參加證；參與證明或識別證",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-725"
+    },
+    {
+      "group": "compound_documents",
+      "display": "受付番号",
+      "reading": "うけつけばんごう",
+      "meaning": "受理編號；登記號碼",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "受け付け番号"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-726"
+    },
+    {
+      "group": "compound_documents",
+      "display": "問い合わせ先",
+      "reading": "といあわせさき",
+      "meaning": "查詢聯絡處；查詢對象或聯絡方式",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "問合せ先",
+        "問合わせ先"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-727"
+    },
+    {
+      "group": "compound_work",
+      "display": "採用担当者",
+      "reading": "さいようたんとうしゃ",
+      "meaning": "招聘負責人；人事招聘人員",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-728"
+    },
+    {
+      "group": "compound_work",
+      "display": "求人情報",
+      "reading": "きゅうじんじょうほう",
+      "meaning": "招聘資訊；職位空缺資訊",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-729"
+    },
+    {
+      "group": "compound_work",
+      "display": "募集要項",
+      "reading": "ぼしゅうようこう",
+      "meaning": "招募簡章；募集須知",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-730"
+    },
+    {
+      "group": "compound_work",
+      "display": "応募資格",
+      "reading": "おうぼしかく",
+      "meaning": "申請資格；應徵資格",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-731"
+    },
+    {
+      "group": "compound_work",
+      "display": "応募条件",
+      "reading": "おうぼじょうけん",
+      "meaning": "申請條件；應徵條件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-732"
+    },
+    {
+      "group": "compound_work",
+      "display": "選考結果",
+      "reading": "せんこうけっか",
+      "meaning": "甄選結果",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-733"
+    },
+    {
+      "group": "compound_work",
+      "display": "面接官",
+      "reading": "めんせつかん",
+      "meaning": "面試官",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-734"
+    },
+    {
+      "group": "compound_work",
+      "display": "勤務先",
+      "reading": "きんむさき",
+      "meaning": "任職單位；工作場所",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-735"
+    },
+    {
+      "group": "compound_work",
+      "display": "勤務形態",
+      "reading": "きんむけいたい",
+      "meaning": "工作模式；勤務形式",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-736"
+    },
+    {
+      "group": "compound_work",
+      "display": "雇用形態",
+      "reading": "こようけいたい",
+      "meaning": "僱用形式；聘用類型",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-737"
+    },
+    {
+      "group": "compound_work",
+      "display": "研修期間",
+      "reading": "けんしゅうきかん",
+      "meaning": "培訓期間；研修期間",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-738"
+    },
+    {
+      "group": "compound_work",
+      "display": "退職理由",
+      "reading": "たいしょくりゆう",
+      "meaning": "離職原因",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-739"
+    },
+    {
+      "group": "compound_work",
+      "display": "退職手続き",
+      "reading": "たいしょくてつづき",
+      "meaning": "離職手續",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "退職手続"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-740"
+    },
+    {
+      "group": "compound_work",
+      "display": "業務内容",
+      "reading": "ぎょうむないよう",
+      "meaning": "工作內容；業務內容",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-741"
+    },
+    {
+      "group": "compound_transport",
+      "display": "乗車時間",
+      "reading": "じょうしゃじかん",
+      "meaning": "乘車時間（乘車時點或乘車所需時間，依語境）",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-742"
+    },
+    {
+      "group": "compound_transport",
+      "display": "乗車位置",
+      "reading": "じょうしゃいち",
+      "meaning": "上車位置；候車乘車位置",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-743"
+    },
+    {
+      "group": "compound_transport",
+      "display": "乗換駅",
+      "reading": "のりかええき",
+      "meaning": "轉乘車站",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "乗換え駅",
+        "乗り換え駅"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-744"
+    },
+    {
+      "group": "compound_transport",
+      "display": "発車時刻",
+      "reading": "はっしゃじこく",
+      "meaning": "發車時刻",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-745"
+    },
+    {
+      "group": "compound_transport",
+      "display": "運行状況",
+      "reading": "うんこうじょうきょう",
+      "meaning": "交通工具運行情況",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-746"
+    },
+    {
+      "group": "compound_transport",
+      "display": "運休情報",
+      "reading": "うんきゅうじょうほう",
+      "meaning": "停駛資訊；停運消息",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-747"
+    },
+    {
+      "group": "compound_transport",
+      "display": "交通情報",
+      "reading": "こうつうじょうほう",
+      "meaning": "交通資訊；路況資訊",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-748"
+    },
+    {
+      "group": "compound_transport",
+      "display": "連泊料金",
+      "reading": "れんぱくりょうきん",
+      "meaning": "連續住宿多晚的費用",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-749"
+    },
+    {
+      "group": "compound_transport",
+      "display": "空室状況",
+      "reading": "くうしつじょうきょう",
+      "meaning": "空房情況；房間供應情況",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-750"
+    },
+    {
+      "group": "compound_medical",
+      "display": "受診予約",
+      "reading": "じゅしんよやく",
+      "meaning": "就診預約",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-751"
+    },
+    {
+      "group": "compound_medical",
+      "display": "診察時間",
+      "reading": "しんさつじかん",
+      "meaning": "診症時間；診察時段或所需時間",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-752"
+    },
+    {
+      "group": "compound_medical",
+      "display": "検査結果",
+      "reading": "けんさけっか",
+      "meaning": "檢查結果；化驗結果",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-753"
+    },
+    {
+      "group": "compound_medical",
+      "display": "診断結果",
+      "reading": "しんだんけっか",
+      "meaning": "診斷結果",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-754"
+    },
+    {
+      "group": "compound_medical",
+      "display": "治療費",
+      "reading": "ちりょうひ",
+      "meaning": "治療費用",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-755"
+    },
+    {
+      "group": "compound_medical",
+      "display": "診察料",
+      "reading": "しんさつりょう",
+      "meaning": "診症費；診察費",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-756"
+    },
+    {
+      "group": "compound_medical",
+      "display": "医療費",
+      "reading": "いりょうひ",
+      "meaning": "醫療費用",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-757"
+    },
+    {
+      "group": "compound_medical",
+      "display": "服薬指導",
+      "reading": "ふくやくしどう",
+      "meaning": "用藥指導；服藥指導",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-758"
+    },
+    {
+      "group": "compound_medical",
+      "display": "既往歴",
+      "reading": "きおうれき",
+      "meaning": "既往病史；過往疾病紀錄",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-759"
+    },
+    {
+      "group": "compound_medical",
+      "display": "睡眠不足",
+      "reading": "すいみんぶそく",
+      "meaning": "睡眠不足",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-760"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "商品価格",
+      "reading": "しょうひんかかく",
+      "meaning": "商品價格",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-761"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "希望小売価格",
+      "reading": "きぼうこうりかかく",
+      "meaning": "建議零售價格",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-762"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "購入履歴",
+      "reading": "こうにゅうりれき",
+      "meaning": "購買紀錄",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-763"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "注文番号",
+      "reading": "ちゅうもんばんごう",
+      "meaning": "訂單編號",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-764"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "注文内容",
+      "reading": "ちゅうもんないよう",
+      "meaning": "訂單內容",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-765"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "返品条件",
+      "reading": "へんぴんじょうけん",
+      "meaning": "退貨條件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-766"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "送料負担",
+      "reading": "そうりょうふたん",
+      "meaning": "運費負擔；承擔運費",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-767"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "在庫状況",
+      "reading": "ざいこじょうきょう",
+      "meaning": "庫存狀況；存貨情況",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-768"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "配達予定日",
+      "reading": "はいたつよていび",
+      "meaning": "預定送達日期",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-769"
+    },
+    {
+      "group": "compound_shopping",
+      "display": "購入者",
+      "reading": "こうにゅうしゃ",
+      "meaning": "購買者；買方",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-770"
+    },
+    {
+      "group": "compound_digital",
+      "display": "登録情報",
+      "reading": "とうろくじょうほう",
+      "meaning": "已登記資訊；註冊資料",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-771"
+    },
+    {
+      "group": "compound_digital",
+      "display": "登録内容",
+      "reading": "とうろくないよう",
+      "meaning": "登記內容；註冊內容",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-772"
+    },
+    {
+      "group": "compound_digital",
+      "display": "登録画面",
+      "reading": "とうろくがめん",
+      "meaning": "註冊畫面；登記介面",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-773"
+    },
+    {
+      "group": "compound_digital",
+      "display": "確認画面",
+      "reading": "かくにんがめん",
+      "meaning": "確認畫面",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-774"
+    },
+    {
+      "group": "compound_digital",
+      "display": "入力欄",
+      "reading": "にゅうりょくらん",
+      "meaning": "輸入欄位",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-775"
+    },
+    {
+      "group": "compound_digital",
+      "display": "検索結果",
+      "reading": "けんさくけっか",
+      "meaning": "搜尋結果",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-776"
+    },
+    {
+      "group": "compound_digital",
+      "display": "閲覧履歴",
+      "reading": "えつらんりれき",
+      "meaning": "瀏覽紀錄；閱覽紀錄",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-777"
+    },
+    {
+      "group": "compound_digital",
+      "display": "更新履歴",
+      "reading": "こうしんりれき",
+      "meaning": "更新紀錄",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-778"
+    },
+    {
+      "group": "compound_digital",
+      "display": "接続状況",
+      "reading": "せつぞくじょうきょう",
+      "meaning": "連線情況；連接狀態",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-779"
+    },
+    {
+      "group": "compound_digital",
+      "display": "容量不足",
+      "reading": "ようりょうぶそく",
+      "meaning": "容量不足；儲存空間不足（依語境）",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-780"
+    },
+    {
+      "group": "compound_digital",
+      "display": "認証番号",
+      "reading": "にんしょうばんごう",
+      "meaning": "驗證號碼；認證編號",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-781"
+    },
+    {
+      "group": "compound_study",
+      "display": "学習時間",
+      "reading": "がくしゅうじかん",
+      "meaning": "學習時間",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-782"
+    },
+    {
+      "group": "compound_study",
+      "display": "学習内容",
+      "reading": "がくしゅうないよう",
+      "meaning": "學習內容",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-783"
+    },
+    {
+      "group": "compound_study",
+      "display": "学習方法",
+      "reading": "がくしゅうほうほう",
+      "meaning": "學習方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-784"
+    },
+    {
+      "group": "compound_study",
+      "display": "学習効果",
+      "reading": "がくしゅうこうか",
+      "meaning": "學習效果",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-785"
+    },
+    {
+      "group": "compound_study",
+      "display": "理解度",
+      "reading": "りかいど",
+      "meaning": "理解程度",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-786"
+    },
+    {
+      "group": "compound_study",
+      "display": "達成度",
+      "reading": "たっせいど",
+      "meaning": "達成程度",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-787"
+    },
+    {
+      "group": "compound_study",
+      "display": "正答率",
+      "reading": "せいとうりつ",
+      "meaning": "答對率；正確答案比例",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-788"
+    },
+    {
+      "group": "compound_study",
+      "display": "得点率",
+      "reading": "とくてんりつ",
+      "meaning": "得分率；所得分數佔滿分比例",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-789"
+    },
+    {
+      "group": "compound_study",
+      "display": "試験会場",
+      "reading": "しけんかいじょう",
+      "meaning": "考試場地；試場",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-790"
+    },
+    {
+      "group": "compound_study",
+      "display": "試験結果",
+      "reading": "しけんけっか",
+      "meaning": "考試結果",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-791"
+    },
+    {
+      "group": "compound_study",
+      "display": "試験日程",
+      "reading": "しけんにってい",
+      "meaning": "考試日程",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-792"
+    },
+    {
+      "group": "compound_study",
+      "display": "試験時間",
+      "reading": "しけんじかん",
+      "meaning": "考試時間；考試時長",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-793"
+    },
+    {
+      "group": "compound_study",
+      "display": "受験資格",
+      "reading": "じゅけんしかく",
+      "meaning": "應考資格",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-794"
+    },
+    {
+      "group": "compound_study",
+      "display": "合格発表",
+      "reading": "ごうかくはっぴょう",
+      "meaning": "公布合格結果；放榜",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-795"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "設備管理",
+      "reading": "せつびかんり",
+      "meaning": "設備管理；設施管理",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-796"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "設備点検",
+      "reading": "せつびてんけん",
+      "meaning": "設備檢查",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-797"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "点検項目",
+      "reading": "てんけんこうもく",
+      "meaning": "檢查項目",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-798"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "点検結果",
+      "reading": "てんけんけっか",
+      "meaning": "檢查結果；設備點檢結果",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-799"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "故障箇所",
+      "reading": "こしょうかしょ",
+      "meaning": "故障部位；故障位置",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "故障個所"
+      ],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-800"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "作業手順",
+      "reading": "さぎょうてじゅん",
+      "meaning": "作業程序；操作步驟",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-801"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "作業内容",
+      "reading": "さぎょうないよう",
+      "meaning": "作業內容",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-802"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "安全対策",
+      "reading": "あんぜんたいさく",
+      "meaning": "安全措施；安全對策",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-803"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "運転状態",
+      "reading": "うんてんじょうたい",
+      "meaning": "運轉狀態；運行狀態",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-804"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "消費電力",
+      "reading": "しょうひでんりょく",
+      "meaning": "耗電功率（通常以 W 或 kW 表示）",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-805"
+    },
+    {
+      "group": "compound_engineering",
+      "display": "電力使用量",
+      "reading": "でんりょくしようりょう",
+      "meaning": "電力使用量；用電量（通常以 kWh 表示）",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-806"
+    },
+    {
+      "group": "compound_communication",
+      "display": "連絡方法",
+      "reading": "れんらくほうほう",
+      "meaning": "聯絡方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-807"
+    },
+    {
+      "group": "compound_communication",
+      "display": "連絡事項",
+      "reading": "れんらくじこう",
+      "meaning": "聯絡事項；需通知的事項",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-808"
+    },
+    {
+      "group": "compound_communication",
+      "display": "注意事項",
+      "reading": "ちゅういじこう",
+      "meaning": "注意事項",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-809"
+    },
+    {
+      "group": "compound_communication",
+      "display": "確認事項",
+      "reading": "かくにんじこう",
+      "meaning": "確認事項；需要核對的事項",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-810"
+    },
+    {
+      "group": "compound_communication",
+      "display": "変更内容",
+      "reading": "へんこうないよう",
+      "meaning": "變更內容",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-811"
+    },
+    {
+      "group": "compound_communication",
+      "display": "変更理由",
+      "reading": "へんこうりゆう",
+      "meaning": "變更原因",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-812"
+    },
+    {
+      "group": "compound_communication",
+      "display": "利用目的",
+      "reading": "りようもくてき",
+      "meaning": "使用目的；服務利用目的",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-813"
+    },
+    {
+      "group": "compound_communication",
+      "display": "使用目的",
+      "reading": "しようもくてき",
+      "meaning": "使用目的",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-814"
+    },
+    {
+      "group": "compound_communication",
+      "display": "使用方法",
+      "reading": "しようほうほう",
+      "meaning": "使用方法",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-815"
+    },
+    {
+      "group": "compound_communication",
+      "display": "利用条件",
+      "reading": "りようじょうけん",
+      "meaning": "使用條件；服務利用條件",
+      "level": "N2",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-816"
+    },
+    {
+      "group": "compound_communication",
+      "display": "使用禁止",
+      "reading": "しようきんし",
+      "meaning": "禁止使用",
+      "level": "N3",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherSameReading": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-817"
+    }
+  ]
+}
