@@ -1,5 +1,5 @@
 {
-  "version": "20261203-practical-scene-v6",
+  "version": "20261208-practical-scene-v7",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -3706,6 +3706,82 @@
           "reading": "ほんにんかくにんしょるい"
         }
       ]
+    },
+    {
+      "id": "participant_counts",
+      "label": "招聘・報名・人數統計",
+      "items": [
+        {
+          "display": "応募者数",
+          "reading": "おうぼしゃすう"
+        },
+        {
+          "display": "採用人数",
+          "reading": "さいようにんずう"
+        },
+        {
+          "display": "募集人数",
+          "reading": "ぼしゅうにんずう"
+        },
+        {
+          "display": "参加者数",
+          "reading": "さんかしゃすう"
+        },
+        {
+          "display": "受験者数",
+          "reading": "じゅけんしゃすう"
+        },
+        {
+          "display": "合格者数",
+          "reading": "ごうかくしゃすう"
+        },
+        {
+          "display": "利用者数",
+          "reading": "りようしゃすう"
+        },
+        {
+          "display": "来場者数",
+          "reading": "らいじょうしゃすう"
+        }
+      ]
+    },
+    {
+      "id": "interaction_methods",
+      "label": "人際・動作方式（～方）",
+      "items": [
+        {
+          "display": "接し方",
+          "reading": "せっしかた"
+        },
+        {
+          "display": "話し方",
+          "reading": "はなしかた"
+        },
+        {
+          "display": "聞き方",
+          "reading": "ききかた"
+        },
+        {
+          "display": "伝え方",
+          "reading": "つたえかた"
+        },
+        {
+          "display": "教え方",
+          "reading": "おしえかた"
+        },
+        {
+          "display": "断り方",
+          "reading": "ことわりかた"
+        },
+        {
+          "display": "扱い方",
+          "reading": "あつかいかた"
+        },
+        {
+          "display": "付き合い方",
+          "reading": "つきあいかた"
+        }
+      ]
     }
   ],
   "approvedBatch": [
@@ -7033,6 +7109,16 @@
       "id": "reviewed-practical-20261203-665",
       "display": "申請書類",
       "reading": "しんせいしょるい"
+    },
+    {
+      "id": "reviewed-practical-20261203-666",
+      "display": "応募者数",
+      "reading": "おうぼしゃすう"
+    },
+    {
+      "id": "reviewed-practical-20261203-667",
+      "display": "接し方",
+      "reading": "せっしかた"
     }
   ]
 }

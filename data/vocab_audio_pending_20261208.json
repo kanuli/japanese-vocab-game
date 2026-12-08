@@ -1,0 +1,27 @@
+{
+  "status": "pending-nas-and-hosted-exact-key-preflight",
+  "baselineRevision": "85e2e3913c641a6c279fc151b9a85bc68e18422e",
+  "scope": "Only the two December 8 approved keys. Do not regenerate the December 3 batch. Verify current NAS and hosted mappings before generation; adverbial search is not a new vocabulary entry.",
+  "expectedNewRuntimeKeys": 2,
+  "maximumVoiceLinks": 106,
+  "items": [
+    {
+      "key": "おうぼしゃすう|応募者数",
+      "reading": "おうぼしゃすう",
+      "display": "応募者数",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せっしかた|接し方",
+      "reading": "せっしかた",
+      "display": "接し方",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    }
+  ]
+}
