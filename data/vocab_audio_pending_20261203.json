@@ -1,9 +1,9 @@
 {
   "status": "audio-generation-pending",
   "scope": "actual browser canonical exact keys versus ready hosted word catalogs; no reading-only fallback counted; NAS/audio bytes not independently checked",
-  "runtimeRows": 33337,
-  "supertonic3MissingKeys": 808,
-  "voicevoxMissingKeys": 13010,
+  "runtimeRows": 33349,
+  "supertonic3MissingKeys": 820,
+  "voicevoxMissingKeys": 13022,
   "items": [
     {
       "key": "ああ|吁",
@@ -8745,6 +8745,15 @@
       ]
     },
     {
+      "key": "おしえかた|教え方",
+      "reading": "おしえかた",
+      "display": "教え方",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "おしかけにょうぼう|押し掛け女房",
       "reading": "おしかけにょうぼう",
       "display": "押し掛け女房",
@@ -16892,6 +16901,15 @@
       "reading": "ききいる",
       "display": "聞き入る",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ききかた|聞き方",
+      "reading": "ききかた",
+      "display": "聞き方",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -29133,6 +29151,15 @@
       ]
     },
     {
+      "key": "ことわりかた|断り方",
+      "reading": "ことわりかた",
+      "display": "断り方",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "こどうぐ|小道具",
       "reading": "こどうぐ",
       "display": "小道具",
@@ -30067,6 +30094,15 @@
       "reading": "こネタ",
       "display": "小ネタ",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "ごうかくしゃすう|合格者数",
+      "reading": "ごうかくしゃすう",
+      "display": "合格者数",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -31601,6 +31637,15 @@
       ]
     },
     {
+      "key": "さいようにんずう|採用人数",
+      "reading": "さいようにんずう",
+      "display": "採用人数",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "さいらい|再来",
       "reading": "さいらい",
       "display": "再来",
@@ -32800,6 +32845,15 @@
       "reading": "さんかくかんけい",
       "display": "三角関係",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "さんかしゃすう|参加者数",
+      "reading": "さんかしゃすう",
+      "display": "参加者数",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -44202,6 +44256,15 @@
       "reading": "じゅけん",
       "display": "授権",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "じゅけんしゃすう|受験者数",
+      "reading": "じゅけんしゃすう",
+      "display": "受験者数",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -59628,6 +59691,15 @@
       ]
     },
     {
+      "key": "つきあいかた|付き合い方",
+      "reading": "つきあいかた",
+      "display": "付き合い方",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "つきおとし|突き落とし",
       "reading": "つきおとし",
       "display": "突き落とし",
@@ -59906,6 +59978,15 @@
       "reading": "つた",
       "display": "蔦",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "つたえかた|伝え方",
+      "reading": "つたえかた",
+      "display": "伝え方",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
@@ -83341,6 +83422,15 @@
       ]
     },
     {
+      "key": "ぼしゅうにんずう|募集人数",
+      "reading": "ぼしゅうにんずう",
+      "display": "募集人数",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "ぼせいあい|母性愛",
       "reading": "ぼせいあい",
       "display": "母性愛",
@@ -91514,6 +91604,15 @@
       ]
     },
     {
+      "key": "らいじょうしゃすう|来場者数",
+      "reading": "らいじょうしゃすう",
+      "display": "来場者数",
+      "missingCatalogs": [
+        "supertonic3",
+        "voicevox"
+      ]
+    },
+    {
       "key": "らいせ|来世",
       "reading": "らいせ",
       "display": "来世",
@@ -93079,6 +93178,15 @@
       "reading": "りようし",
       "display": "理容師",
       "missingCatalogs": [
+        "voicevox"
+      ]
+    },
+    {
+      "key": "りようしゃすう|利用者数",
+      "reading": "りようしゃすう",
+      "display": "利用者数",
+      "missingCatalogs": [
+        "supertonic3",
         "voicevox"
       ]
     },
