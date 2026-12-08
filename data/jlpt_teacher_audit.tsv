@@ -2853,6 +2853,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 あやまって	誤って	N4	D	estimated	model+frequency+world-distribution	1	3442	1857140	{}
 あやまる	謝る	N4	A	direct	core+waller-lineage-corroborated	1	15042	1323010	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 ありふれた	ありふれた	N4	D	estimated	model+frequency+world-distribution	1	24831	1541010	{}
+あるきかた	歩き方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-709"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 あるじ	主	N4	D	estimated	model+frequency+world-distribution	1	26085	2427550	{}
 あれだけ	あれだけ	N4	D	estimated	model+frequency+world-distribution	1	25578	1981440	{}
 あわせる	合わせる	N4	A	direct	manual-secondary-exact	1	3583	1284480	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
@@ -2963,6 +2964,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 えだ	枝	N4	A	direct	core+waller-lineage-corroborated	1	2123	1310530	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 えほん	絵本	N4	B	direct	core-exact	1	3489	1202380	"{""core-deck-exact"":""N4"",""existing-direct"":""N4""}"
 えみ	笑み	N4	D	estimated	model+frequency+world-distribution	1	4617	1351370	{}
+えらびかた	選び方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-695"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 えんりょ	遠慮	N4	A	direct	manual-secondary-exact	1	8839	1178450	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 お	緒	N4	D	estimated	model+frequency+world-distribution	1	5595	1343610	{}
 おいおい	おいおい	N4	D	estimated	model+frequency+world-distribution	1	25462	1631660	{}
@@ -3025,6 +3027,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 おはなし	お話	N4	D	estimated	model+frequency+world-distribution	1	26107	2581590	{}
 おば	伯母	N4	B	direct	existing-direct-exact-row	1	9684	1607100	"{""existing-direct"":""N4""}"
 おば	叔母	N4	B	direct	existing-direct-exact-row	1	9684	1607100	"{""existing-direct"":""N4""}"
+おぼえかた	覚え方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-697"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 おまけに	おまけに	N4	D	estimated	model+frequency+world-distribution	1	22474	1001480	{}
 おまつり	お祭り	N4	B	direct	waller-lineage-exact	0		1604135	"{""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 おみせ	お店	N4	D	estimated	model+frequency+world-distribution	1	26258	2842661	{}
@@ -3322,6 +3325,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こしょう	故障	N4	A	direct	manual-secondary-exact	1	2080	1267180	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 こじま	小島	N4	D	estimated	model+frequency+world-distribution	1	2676	1348550	{}
 こたえ	答	N4	B	direct	waller-lineage-exact	1	1794	1449530	"{""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4""}"
+こたえかた	答え方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-705"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こっかいぎいん	国会議員	N4	D	estimated	model+frequency+world-distribution	1	631	1286250	{}
 こつずい	骨髄	N4	D	estimated	model+frequency+world-distribution	1	2604	1288610	{}
 こと	こと	N4	B	direct	waller-lineage-exact	0		2524270	"{""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
@@ -3487,6 +3491,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しょとくぜい	所得税	N4	D	estimated	model+frequency+world-distribution	1	1211	1343370	{}
 しらせ	知らせ	N4	A	direct	manual-secondary-exact	1	24453	1420400	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しらせる	知らせる	N4	A	direct	core+waller-lineage-corroborated	1	24454	1420410	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
+しらべかた	調べ方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-696"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しらべる	調べる	N4	A	direct	core+waller-lineage-corroborated	1	19724	1429060	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 しりょう	資料	N4	A	direct	manual-secondary-exact	1	660	1312820	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 しれいかん	司令官	N4	D	estimated	model+frequency+world-distribution	1	1157	1306720	{}
@@ -4037,6 +4042,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 はこぶ	運ぶ	N4	A	direct	core+waller-lineage-corroborated	1	2488	1172660	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 はしたない	はしたない	N4	D	estimated	model+frequency+world-distribution	1	25349	1611190	{}
 はしり	走り	N4	D	estimated	model+frequency+world-distribution	1	4190	1402420	{}
+はしりかた	走り方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-710"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 はず	はず	N4	A	direct	manual-secondary-exact	1	19728	1476430	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 はず	筈	N4	A	direct	manual-secondary-exact	1	19728	1476430	"{""manual-secondary-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 はずかしい	恥ずかしい	N4	A	direct	core+waller-lineage-corroborated	1	13171	1421630	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
@@ -4210,6 +4216,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 まち	街	N4	A	direct	manual-secondary-exact	1	979	1603990	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N5""}"
 まちがい	間違い	N4	A	direct	manual-secondary-exact	1	3031	1215320	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 まちがう	間違う	N4	A	direct	manual-secondary-exact	1	15111	1611610	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+まちじかん	待ち時間	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-711"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 まったく	全く	N4	A	direct	manual-secondary-exact	1	24351	1394800	"{""manual-secondary-exact"":""N4"",""core-deck-exact"":""N4"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 まったり	まったり	N4	D	estimated	model+frequency+world-distribution	1	25683	2038220	{}
 まつ	末	N4	D	estimated	model+frequency+world-distribution	1	24782	1525260	{}
@@ -4337,6 +4344,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 よせ	寄せ	N4	D	estimated	model+frequency+world-distribution	1	5460	1219550	{}
 よちよち	よちよち	N4	D	estimated	model+frequency+world-distribution	1	22869	1013170	{}
 よてい	予定	N4	A	direct	core+waller-lineage-corroborated	1	431	1543240	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
+よびかた	呼び方	N4	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-706"",""sourceLevel"":""N4"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 よみかた	読み方	N4	B	direct	core-exact	1	9548	1456330	"{""core-deck-exact"":""N4"",""existing-direct"":""N4""}"
 よやく	予約	N4	A	direct	core+waller-lineage-corroborated	1	2877	1543750	"{""core-deck-exact"":""N4"",""openjlpt-exact"":""N4"",""waller-exact"":""N4"",""existing-direct"":""N4"",""waller-entry-context"":""N4""}"
 よやとう	与野党	N4	D	estimated	model+frequency+world-distribution	1	928	1544880	{}
@@ -5650,6 +5658,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 あやつり	操り	N3	D	estimated	model+frequency+world-distribution	1	15227	1400000	{}
 あやまり	誤り	N3	A	direct	manual-secondary-exact	1	3083	1271290	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 あやまり	謝り	N3	D	estimated	model+frequency+world-distribution	1	15471	1857150	{}
+あやまりかた	謝り方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-701"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 あゆ	鮎	N3	D	estimated	model+frequency+world-distribution	1	17423	1586720	{}
 あら	粗	N3	B	direct	waller-lineage-exact	0		1586730	"{""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 あらうみ	荒海	N3	D	estimated	model+frequency+world-distribution	1	19837	1281550	{}
@@ -6090,8 +6099,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 うけいれる	受け入れる	N3	A	direct	manual-secondary-exact	1	3634	1329670	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 うけおい	請負	N3	D	estimated	model+frequency+world-distribution	1	10212	1751540	{}
 うけつけじかん	受付時間	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2850775	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2850775""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+うけつけばんごう	受付番号	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-726"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 うけつける	受け付ける	N3	A	direct	manual-secondary-exact	1	16903	1329690	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 うけとり	受け取り	N3	A	direct	manual-secondary-exact	1	6543	1329770	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""waller-exact"":""N1"",""existing-direct"":""N2""}"
+うけとりかた	受け取り方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-707"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 うけとる	受け取る	N3	A	direct	core+waller-lineage-corroborated	1	5577	1329650	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 うげん	右舷	N3	D	estimated	model+frequency+world-distribution	1	16051	1171110	{}
 うご	雨後	N3	D	estimated	model+frequency+world-distribution	1	17798	1816210	{}
@@ -6797,6 +6808,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 かくち	各地	N3	A	direct	manual-secondary-exact	1	23752	1205100	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 かくとう	格闘	N3	D	estimated	model+frequency+world-distribution	1	7879	1205440	{}
 かくない	閣内	N3	D	estimated	model+frequency+world-distribution	1	7304	1613990	{}
+かくにんがめん	確認画面	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-774"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 かくにんメール	確認メール	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2840805	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2840805""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 かくねんりょう	核燃料	N3	D	estimated	model+frequency+world-distribution	1	3020	1205630	{}
 かくほう	確報	N3	D	estimated	model+frequency+world-distribution	1	19787	1205930	{}
@@ -7255,6 +7267,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 がくしゃ	学舎	N3	D	estimated	model+frequency+world-distribution	1	16072	1206790	{}
 がくしゅう	学習	N3	A	direct	core+waller-lineage-corroborated	1	1038	1206820	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 がくしゅうけいかく	学習計画	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+がくしゅうこうか	学習効果	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-785"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+がくしゅうじかん	学習時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-782"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+がくしゅうないよう	学習内容	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-783"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+がくしゅうほうほう	学習方法	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-784"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 がくしょう	楽章	N3	D	estimated	model+frequency+world-distribution	1	10293	1207400	{}
 がくせい	学制	N3	D	estimated	model+frequency+world-distribution	1	17301	1761180	{}
 がくせき	学籍	N3	D	estimated	model+frequency+world-distribution	1	18852	1206940	{}
@@ -7765,6 +7781,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 きんにくつう	筋肉痛	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1241820	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""1241820""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 きんぱく	金箔	N3	D	estimated	model+frequency+world-distribution	1	17013	1243130	{}
 きんぼし	金星	N3	D	estimated	model+frequency+world-distribution	1	8285	1682220	{}
+きんむさき	勤務先	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-735"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 きんゆ	禁輸	N3	D	estimated	model+frequency+world-distribution	1	4013	1241670	{}
 きんゆうきかん	金融機関	N3	D	estimated	model+frequency+world-distribution	1	1077	1243300	{}
 きんよう	緊要	N3	D	estimated	model+frequency+world-distribution	1	17956	1241920	{}
@@ -8170,6 +8187,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 けんこく	建国	N3	D	estimated	model+frequency+world-distribution	1	5009	1257380	{}
 けんごう	剣豪	N3	D	estimated	model+frequency+world-distribution	1	22106	1256830	{}
 けんさ	検査	N3	A	direct	core+waller-lineage-corroborated	1	594	1257890	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+けんさくけっか	検索結果	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-776"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+けんさけっか	検査結果	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-753"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 けんざい	建材	N3	D	estimated	model+frequency+world-distribution	1	8419	1257400	{}
 けんざい	顕在	N3	D	estimated	model+frequency+world-distribution	1	8425	1260620	{}
 けんし	検視	N3	D	estimated	model+frequency+world-distribution	1	9285	2855481	{}
@@ -8498,6 +8517,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こうつうきかん	交通機関	N3	A	direct	manual-secondary-exact	1	7931	1272320	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 こうつうけいアイシーカード	交通系ICカード	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 こうつうじこ	交通事故	N3	B	direct	core-exact	1	3085	1272350	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
+こうつうじょうほう	交通情報	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-748"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こうつうひ	交通費	N3	B	direct	core-exact	1	6986	1272410	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 こうてい	公定	N3	D	estimated	model+frequency+world-distribution	1	9864	1274300	{}
 こうてい	校庭	N3	A	direct	manual-secondary-exact	1	7939	1279600	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
@@ -8819,6 +8839,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ごうかく	合格	N3	A	direct	core+waller-lineage-corroborated	1	2098	1284600	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 ごうかくしゃすう	合格者数	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 ごうかくつうち	合格通知	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+ごうかくはっぴょう	合格発表	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-795"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+ごうかくりつ	合格率	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-687"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ごうかん	強姦	N3	D	estimated	model+frequency+world-distribution	1	17007	1236210	{}
 ごうき	剛毅	N3	D	estimated	model+frequency+world-distribution	1	18896	1284080	{}
 ごうきゅう	号泣	N3	D	estimated	model+frequency+world-distribution	1	17524	1284250	{}
@@ -8929,6 +8951,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さいじん	才人	N3	D	estimated	model+frequency+world-distribution	1	22122	1294550	{}
 さいする	際する	N3	D	estimated	model+frequency+world-distribution	1	20269	1296310	{}
 さいせい	再生	N3	A	direct	manual-secondary-exact	1	1611	1292960	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+さいせいかいすう	再生回数	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-684"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さいせき	砕石	N3	D	estimated	model+frequency+world-distribution	1	21165	1295210	{}
 さいそく	細則	N3	D	estimated	model+frequency+world-distribution	1	19630	1768400	{}
 さいた	最多	N3	B	direct	core-exact	1	1968	1657750	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
@@ -8991,6 +9014,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さきやす	先安	N3	D	estimated	model+frequency+world-distribution	1	10440	1387350	{}
 さきゆき	先行き	N3	D	estimated	model+frequency+world-distribution	1	3867	1580990	{}
 さぎょう	作業	N3	A	direct	manual-secondary-exact	1	170	1297540	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+さぎょうないよう	作業内容	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-802"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さく	昨	N3	B	direct	waller-lineage-exact	0		1298200	"{""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 さく	策	N3	A	direct	manual-secondary-exact	1	6035	1298260	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 さくが	作画	N3	D	estimated	model+frequency+world-distribution	1	19638	1798320	{}
@@ -9037,6 +9061,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 させつ	左折	N3	B	direct	core-exact	1	21984	1290930	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 させん	左遷	N3	D	estimated	model+frequency+world-distribution	1	20148	1290940	{}
 さそい	誘い	N3	B	direct	core-exact	1	6728	1541840	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
+さそいかた	誘い方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-704"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さた	沙汰	N3	D	estimated	model+frequency+world-distribution	1	21659	1291480	{}
 さだめ	定め	N3	D	estimated	model+frequency+world-distribution	1	12085	1633740	{}
 さち	幸	N3	D	estimated	model+frequency+world-distribution	1	12812	1278370	{}
@@ -9114,6 +9139,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さんかく	参画	N3	D	estimated	model+frequency+world-distribution	1	7971	1302120	{}
 さんかしゃすう	参加者数	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 さんかひ	参加費	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2055510	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2055510""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+さんかりつ	参加率	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-690"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さんかん	山間	N3	D	estimated	model+frequency+world-distribution	1	5547	1302810	{}
 さんが	参賀	N3	D	estimated	model+frequency+world-distribution	1	16115	1302130	{}
 さんが	山河	N3	D	estimated	model+frequency+world-distribution	1	15889	1755240	{}
@@ -9275,6 +9301,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しかばね	屍	N3	D	estimated	model+frequency+world-distribution	1	20586	1853420	{}
 しかも	しかも	N3	A	direct	manual-secondary-exact	1	24730	1506050	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3""}"
 しかも	然も	N3	B	direct	existing-direct-exact-row	1	24730	1506050	"{""existing-direct"":""N3""}"
+しかりかた	叱り方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-703"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しかる	叱る	N3	A	direct	core+waller-lineage-corroborated	1	24112	1319580	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しかん	士官	N3	D	estimated	model+frequency+world-distribution	1	7504	1307430	{}
 しかん	弛緩	N3	D	estimated	model+frequency+world-distribution	1	16736	1581650	{}
@@ -9302,6 +9329,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しぐれ	時雨	N3	D	estimated	model+frequency+world-distribution	1	15512	1315880	{}
 しけつ	止血	N3	D	estimated	model+frequency+world-distribution	1	20774	1310690	{}
 しけん	私権	N3	D	estimated	model+frequency+world-distribution	1	21917	1768190	{}
+しけんかいじょう	試験会場	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-790"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+しけんけっか	試験結果	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-791"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+しけんじかん	試験時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-793"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+しけんにってい	試験日程	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-792"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しげき	刺激	N3	A	direct	manual-secondary-exact	1	2422	1594190	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しげみ	茂み	N3	D	estimated	model+frequency+world-distribution	1	19038	1533730	{}
 しげん	資源	N3	A	direct	core+waller-lineage-corroborated	1	1170	1312720	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
@@ -9696,6 +9727,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しゅっしんしゃ	出身者	N3	D	estimated	model+frequency+world-distribution	1	3149	1339280	{}
 しゅっせい	出征	N3	D	estimated	model+frequency+world-distribution	1	18008	1339390	{}
 しゅっせきかくにん	出席確認	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+しゅっせきりつ	出席率	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-686"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しゅっそう	出走	N3	D	estimated	model+frequency+world-distribution	1	8763	1659360	{}
 しゅったい	出来	N3	D	estimated	model+frequency+world-distribution	1	4121	1340420	{}
 しゅっちょう	出張	N3	A	direct	manual-secondary-exact	1	3150	1339660	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
@@ -9703,6 +9735,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しゅってい	出廷	N3	D	estimated	model+frequency+world-distribution	1	16621	1339770	{}
 しゅってん	出典	N3	D	estimated	model+frequency+world-distribution	1	16129	1339790	{}
 しゅっとう	出頭	N3	D	estimated	model+frequency+world-distribution	1	6075	1339870	{}
+しゅっぱつじこく	出発時刻	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-715"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しゅっぱつよていじこく	出発予定時刻	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2620160	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2620160""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 しゅっぱつロビー	出発ロビー	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 しゅっぱん	出版	N3	A	direct	manual-secondary-exact	1	1209	1340030	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
@@ -9836,6 +9869,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しょうひしゃ	消費者	N3	B	direct	core-exact	1	707	1350300	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 しょうひょう	商標	N3	D	estimated	model+frequency+world-distribution	1	6560	1347290	{}
 しょうひん	商品	N3	A	direct	core+waller-lineage-corroborated	1	251	1347310	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+しょうひんかかく	商品価格	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-761"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しょうび	焦眉	N3	D	estimated	model+frequency+world-distribution	1	18652	1656690	{}
 しょうびょう	傷病	N3	D	estimated	model+frequency+world-distribution	1	17061	1345900	{}
 しょうふう	松風	N3	D	estimated	model+frequency+world-distribution	1	18204	1649470	{}
@@ -9950,6 +9984,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しょぼう	書房	N3	D	estimated	model+frequency+world-distribution	1	3649	1344160	{}
 しょもつ	書物	N3	A	direct	manual-secondary-exact	1	6556	1344150	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しょよう	所用	N3	D	estimated	model+frequency+world-distribution	1	17558	1343450	{}
+しょようじかん	所要時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-712"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しょり	処理	N3	A	direct	manual-secondary-exact	1	700	1342510	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しょりん	書林	N3	D	estimated	model+frequency+world-distribution	1	20961	1701760	{}
 しょるい	書類	N3	A	direct	core+waller-lineage-corroborated	1	2164	1344200	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
@@ -9957,7 +9992,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しよう	仕様	N3	A	direct	manual-secondary-exact	1	5072	1305500	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 しよう	使用	N3	A	direct	core+waller-lineage-corroborated	1	652	1306200	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しよう	試用	N3	D	estimated	model+frequency+world-distribution	1	17995	1312550	{}
+しようきんし	使用禁止	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-817"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しようとする	しようとする	N3	D	estimated	model+frequency+world-distribution	1	26103	2537250	{}
+しようほうほう	使用方法	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-815"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+しようもくてき	使用目的	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-814"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しよく	私欲	N3	D	estimated	model+frequency+world-distribution	1	16835	1768070	{}
 しらいと	白糸	N3	D	estimated	model+frequency+world-distribution	1	19653	1841290	{}
 しらうめ	白梅	N3	D	estimated	model+frequency+world-distribution	1	21027	1841480	{}
@@ -10032,6 +10070,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しんこく	深刻	N3	A	direct	manual-secondary-exact	1	720	1362730	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しんさつ	診察	N3	A	direct	core+waller-lineage-corroborated	1	6098	1365460	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 しんさつけん	診察券	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1705630	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""1705630""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+しんさつじかん	診察時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-752"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しんざん	新参	N3	D	estimated	model+frequency+world-distribution	1	15200	1361870	{}
 しんしき	新式	N3	D	estimated	model+frequency+world-distribution	1	18946	1361910	{}
 しんしつ	寝室	N3	D	estimated	model+frequency+world-distribution	1	6568	1360140	{}
@@ -10416,7 +10455,9 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 じょうし	上司	N3	A	direct	manual-secondary-exact	1	2683	1353260	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 じょうしき	常識	N3	A	direct	manual-secondary-exact	1	2177	1356000	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 じょうしゃ	乗車	N3	A	direct	manual-secondary-exact	1	7056	1355270	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+じょうしゃいち	乗車位置	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-743"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 じょうしゃぐち	乗車口	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1355300	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""1355300""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+じょうしゃじかん	乗車時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-742"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 じょうしゃりょうきん	乗車料金	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 じょうしゅ	城主	N3	D	estimated	model+frequency+world-distribution	1	15695	1355750	{}
 じょうしょく	常食	N3	D	estimated	model+frequency+world-distribution	1	19560	1635600	{}
@@ -10559,6 +10600,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 すいま	睡魔	N3	D	estimated	model+frequency+world-distribution	1	21401	1654370	{}
 すいみゃく	水脈	N3	D	estimated	model+frequency+world-distribution	1	15382	1657110	{}
 すいみん	睡眠	N3	A	direct	manual-secondary-exact	1	3175	1372370	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+すいみんぶそく	睡眠不足	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-760"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 すいもん	水門	N3	D	estimated	model+frequency+world-distribution	1	16644	1372160	{}
 すいりょう	推量	N3	D	estimated	model+frequency+world-distribution	1	24275	1371230	{}
 すいりょく	水力	N3	D	estimated	model+frequency+world-distribution	1	9017	1372260	{}
@@ -10592,6 +10634,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 すぐれる	優れる	N3	A	direct	manual-secondary-exact	1	24828	1539080	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 すこしずつ	少しずつ	N3	D	estimated	model+frequency+world-distribution	1	24192	1348880	{}
 すこしも	少しも	N3	A	direct	core+waller-lineage-corroborated	1	24193	1348900	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+すごしかた	過ごし方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-708"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 すさまじい	凄まじい	N3	D	estimated	model+frequency+world-distribution	1	25151	1595640	{}
 すし	寿司	N3	D	estimated	model+frequency+world-distribution	1	16483	1595650	{}
 すじ	筋	N3	A	direct	manual-secondary-exact	1	99	1241750	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
@@ -11505,6 +11548,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 たねうま	種馬	N3	D	estimated	model+frequency+world-distribution	1	20486	1652430	{}
 たねん	多年	N3	D	estimated	model+frequency+world-distribution	1	15230	1407950	{}
 たのしげ	楽しげ	N3	D	estimated	model+frequency+world-distribution	1	20000	1597140	{}
+たのみかた	頼み方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-700"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 たは	他派	N3	D	estimated	model+frequency+world-distribution	1	8074	1407340	{}
 たば	束	N3	A	direct	core+waller-lineage-corroborated	1	8537	1404450	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 たばね	束ね	N3	D	estimated	model+frequency+world-distribution	1	18964	1404470	{}
@@ -11748,6 +11792,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ちゃや	茶屋	N3	D	estimated	model+frequency+world-distribution	1	9516	1422620	{}
 ちゃーはん	チャーハン	N3	B	direct	core-exact	1	29873	1568950	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 ちゅう	注	N3	A	direct	core+waller-lineage-corroborated	1	5681	1426520	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+ちゅういじこう	注意事項	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-809"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ちゅうえつ	中越	N3	D	estimated	model+frequency+world-distribution	1	7362	2849423	{}
 ちゅうおう	中央	N3	A	direct	manual-secondary-exact	1	330	1423430	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 ちゅうおう	中欧	N3	D	estimated	model+frequency+world-distribution	1	8558	1423550	{}
@@ -11798,6 +11843,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ちゅうぼう	厨房	N3	D	estimated	model+frequency+world-distribution	1	16446	1370550	{}
 ちゅうもく	注目	N3	A	direct	manual-secondary-exact	1	1305	1426670	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 ちゅうもん	注文	N3	A	direct	core+waller-lineage-corroborated	1	1765	1426650	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+ちゅうもんないよう	注文内容	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-765"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+ちゅうもんばんごう	注文番号	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-764"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ちゅうもんひょう	注文票	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 ちゅうよう	中葉	N3	D	estimated	model+frequency+world-distribution	1	19437	1425530	{}
 ちゅうりゅう	中流	N3	D	estimated	model+frequency+world-distribution	1	8090	1425600	{}
@@ -11888,6 +11935,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ちらし	散らし	N3	B	direct	core-exact	1	20152	1303440	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 ちらばる	散らばる	N3	D	estimated	model+frequency+world-distribution	1	20153	1303480	{}
 ちり	塵	N3	B	direct	waller-lineage-exact	1	24270	1369910	"{""openjlpt-exact"":""N3""}"
+ちりょうひ	治療費	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-755"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ちりょく	知力	N3	D	estimated	model+frequency+world-distribution	1	18972	1420720	{}
 ちん	珍	N3	D	estimated	model+frequency+world-distribution	1	7612	1431840	{}
 ちんあつ	鎮圧	N3	D	estimated	model+frequency+world-distribution	1	8565	1432040	{}
@@ -12236,6 +12284,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 とい	問い	N3	B	direct	waller-lineage-exact	1	3352	1535930	"{""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 とい	樋	N3	D	estimated	model+frequency+world-distribution	1	17153	1485620	{}
 といあわせ	問い合わせ	N3	A	direct	manual-secondary-exact	1	480	1598590	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+といあわせさき	問い合わせ先	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-727"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 という	と言う	N3	D	estimated	model+frequency+world-distribution	1	25544	1922760	{}
 といえば	と言えば	N3	D	estimated	model+frequency+world-distribution	1	22726	1008850	{}
 といた	戸板	N3	D	estimated	model+frequency+world-distribution	1	16574	1267070	{}
@@ -12305,6 +12354,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 とうだい	当代	N3	D	estimated	model+frequency+world-distribution	1	15444	1783920	{}
 とうち	倒置	N3	D	estimated	model+frequency+world-distribution	1	24541	1445930	{}
 とうち	当地	N3	D	estimated	model+frequency+world-distribution	1	2944	1661600	{}
+とうちゃくじこく	到着時刻	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-714"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とうちゃくよていじこく	到着予定時刻	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2620150	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2620150""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 とうちゃくロビー	到着ロビー	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2854440	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2854440""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 とうちょう	登庁	N3	D	estimated	model+frequency+world-distribution	1	21377	1619750	{}
@@ -12340,6 +12390,9 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 とうりょう	棟梁	N3	D	estimated	model+frequency+world-distribution	1	18059	1448380	{}
 とうるい	盗塁	N3	D	estimated	model+frequency+world-distribution	1	5206	1448560	{}
 とうるい	糖類	N3	D	estimated	model+frequency+world-distribution	1	17712	1629110	{}
+とうろくがめん	登録画面	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-773"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+とうろくじょうほう	登録情報	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-771"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+とうろくないよう	登録内容	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-772"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とえい	都営	N3	D	estimated	model+frequency+world-distribution	1	6838	1700920	{}
 とおあさ	遠浅	N3	D	estimated	model+frequency+world-distribution	1	22037	1178240	{}
 とおう	渡欧	N3	D	estimated	model+frequency+world-distribution	1	21440	1739660	{}
@@ -12928,6 +12981,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 にゅうまく	入幕	N3	D	estimated	model+frequency+world-distribution	1	10033	1466750	{}
 にゅうもん	入門	N3	B	direct	core-exact	1	4743	1466790	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 にゅうりょく	入力	N3	B	direct	core-exact	1	6662	1466850	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
+にゅうりょくらん	入力欄	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-775"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 にょうさん	尿酸	N3	D	estimated	model+frequency+world-distribution	1	19935	1467060	{}
 にょにん	女人	N3	D	estimated	model+frequency+world-distribution	1	16132	1345230	{}
 によって	に依って	N3	D	estimated	model+frequency+world-distribution	1	22761	1009640	{}
@@ -13096,6 +13150,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 のり	海苔	N3	B	direct	core-exact	1	17834	1201620	"{""core-deck-exact"":""N3"",""existing-direct"":""N3"",""core-deck-normalized"":""N3""}"
 のりかえ	乗り換え	N3	A	direct	manual-secondary-exact	1	9678	1600460	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""waller-exact"":""N1"",""existing-direct"":""N2""}"
 のりかえあんない	乗り換え案内	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2826339	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2826339""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+のりかええき	乗換駅	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-744"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 のりつぎ	乗り継ぎ	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2011410	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2011410""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 のりつぎじかん	乗り継ぎ時間	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 のりつぎびん	乗り継ぎ便	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2224710	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""2224710""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
@@ -13139,6 +13194,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 はいた	排他	N3	D	estimated	model+frequency+world-distribution	1	9569	1472420	{}
 はいたつ	配達	N3	A	direct	core+waller-lineage-corroborated	1	5229	1473140	"{""core-deck-exact"":""N3"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 はいたつにちじ	配達日時	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+はいたつよていび	配達予定日	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-769"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 はいでん	拝殿	N3	D	estimated	model+frequency+world-distribution	1	18632	1625530	{}
 はいにち	排日	N3	D	estimated	model+frequency+world-distribution	1	24618	1472450	{}
 はいにん	背任	N3	D	estimated	model+frequency+world-distribution	1	3296	1472840	{}
@@ -13237,6 +13293,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 はっこう	発効	N3	D	estimated	model+frequency+world-distribution	1	4259	1477380	{}
 はっこう	発行	N3	A	direct	manual-secondary-exact	1	854	1477390	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 はっしゃ	発車	N3	A	direct	manual-secondary-exact	1	11771	1477500	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+はっしゃじこく	発車時刻	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-745"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 はっしょう	発祥	N3	D	estimated	model+frequency+world-distribution	1	8130	1477520	{}
 はっしょく	発色	N3	D	estimated	model+frequency+world-distribution	1	21301	1477550	{}
 はっしん	発進	N3	D	estimated	model+frequency+world-distribution	1	26392	1477610	{}
@@ -14066,6 +14123,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 へんきんてつづき	返金手続き	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 へんきんほしょう	返金保証	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 へんこう	変更	N3	A	direct	manual-secondary-exact	1	1393	1511040	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
+へんこうないよう	変更内容	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-811"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+へんこうりゆう	変更理由	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-812"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 へんさち	偏差値	N3	D	estimated	model+frequency+world-distribution	1	3420	1611480	{}
 へんし	変死	N3	D	estimated	model+frequency+world-distribution	1	15779	1511080	{}
 へんしん	変心	N3	D	estimated	model+frequency+world-distribution	1	20848	1511170	{}
@@ -14257,6 +14316,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ほぼ	ほぼ	N3	A	direct	manual-secondary-exact	1	7712	1551940	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 ほぼ	略	N3	B	direct	waller-lineage-exact	1	7712	1551940	"{""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 ほまれ	誉れ	N3	D	estimated	model+frequency+world-distribution	1	21342	1544900	{}
+ほめかた	褒め方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-702"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ほめる	褒める	N3	A	direct	core+waller-lineage-corroborated	1	18363	1603550	"{""core-deck-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N4""}"
 ほら	ほら	N3	B	direct	core-exact	1	22820	1011710	"{""core-deck-exact"":""N3"",""existing-direct"":""N3""}"
 ほら	洞	N3	D	estimated	model+frequency+world-distribution	1	6187	1453850	{}
@@ -14627,6 +14687,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 みる	看る	N3	D	estimated	model+frequency+world-distribution	1	23784	1213770	{}
 みろく	弥勒	N3	D	estimated	model+frequency+world-distribution	1	18752	1910950	{}
 みわく	魅惑	N3	D	estimated	model+frequency+world-distribution	1	16473	1528170	{}
+みわけかた	見分け方	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-699"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 みんい	民意	N3	D	estimated	model+frequency+world-distribution	1	4788	1528580	{}
 みんぎょう	民業	N3	D	estimated	model+frequency+world-distribution	1	15785	1528670	{}
 みんぐ	民具	N3	D	estimated	model+frequency+world-distribution	1	20983	1752680	{}
@@ -14782,6 +14843,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 めんじょう	免状	N3	D	estimated	model+frequency+world-distribution	1	15304	1533210	{}
 めんせき	免責	N3	D	estimated	model+frequency+world-distribution	1	10095	1533260	{}
 めんせつ	面接	N3	A	direct	manual-secondary-exact	1	3349	1533510	"{""manual-secondary-exact"":""N3"",""core-deck-exact"":""N3"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+めんせつかん	面接官	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-734"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 めんぜいてつづき	免税手続き	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 めんぜいてん	免税店	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1823120	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[""1823120""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 めんぜいカウンター	免税カウンター	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
@@ -15421,9 +15483,14 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 りょっか	緑化	N3	D	estimated	model+frequency+world-distribution	1	7323	1644860	{}
 りょてい	旅程	N3	D	estimated	model+frequency+world-distribution	1	22246	1553240	{}
 りょひ	旅費	N3	D	estimated	model+frequency+world-distribution	1	6736	1553250	{}
+りようかいすう	利用回数	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-685"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+りようきかん	利用期間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-719"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 りようしゃ	利用者	N3	D	estimated	model+frequency+world-distribution	1	1906	1549670	{}
 りようしゃすう	利用者数	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+りようじかん	利用時間	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-713"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 りようせいげん	利用制限	N3	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N3"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+りようもくてき	利用目的	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-813"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+りようりょうきん	利用料金	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-694"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 りりく	離陸	N3	D	estimated	model+frequency+world-distribution	1	7711	1550970	{}
 りりつ	利率	N3	D	estimated	model+frequency+world-distribution	1	4813	1549680	{}
 りろ	理路	N3	D	estimated	model+frequency+world-distribution	1	20931	1644440	{}
@@ -15528,6 +15595,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 れんぽう	連峰	N3	D	estimated	model+frequency+world-distribution	1	10118	1559780	{}
 れんめい	連名	N3	D	estimated	model+frequency+world-distribution	1	9269	1781740	{}
 れんよう	連用	N3	D	estimated	model+frequency+world-distribution	1	4823	1559880	{}
+れんらくほうほう	連絡方法	N3	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-807"",""sourceLevel"":""N3"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 れんり	連理	N3	D	estimated	model+frequency+world-distribution	1	17250	1636980	{}
 ろう	労	N3	D	estimated	model+frequency+world-distribution	1	11070	1560210	{}
 ろう	蝋	N3	D	estimated	model+frequency+world-distribution	1	17203	1561230	{}
@@ -16764,6 +16832,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 あんごうか	暗号化	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1154440	"{""runtimeSources"":[""advanced_words_curated""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1154440""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 あんしんかん	安心感	N2	D	estimated	model+frequency+world-distribution	1	7757	1613240	{}
 あんぜんそうち	安全装置	N2	D	estimated	model+frequency+world-distribution	1	13542	1757210	{}
+あんぜんたいさく	安全対策	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-803"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 あんぜんちたい	安全地帯	N2	D	estimated	model+frequency+world-distribution	1	13231	1154020	{}
 あんぜんべん	安全弁	N2	D	estimated	model+frequency+world-distribution	1	21361	1586950	{}
 あんぜんピン	安全ピン	N2	D	estimated	model+frequency+world-distribution	1	22408	1970720	{}
@@ -17096,6 +17165,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 いりゅう	慰留	N2	D	estimated	model+frequency+world-distribution	1	11820	1156960	{}
 いりゅうひん	遺留品	N2	D	estimated	model+frequency+world-distribution	1	13688	1159660	{}
 いりょう	衣料	N2	A	direct	manual-secondary-exact	1	3454	1158830	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+いりょうひ	医療費	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-757"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 いりょうひん	衣料品	N2	D	estimated	model+frequency+world-distribution	1	25896	2144400	{}
 いる	炒る	N2	B	direct	waller-lineage-exact	1	21739	1391500	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 いるか	イルカ	N2	B	direct	core-exact	1	23736	1201670	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
@@ -17320,10 +17390,13 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 うわむく	上向く	N2	D	estimated	model+frequency+world-distribution	1	15324	1580380	{}
 うんえい	運営	N2	A	direct	manual-secondary-exact	1	512	1172690	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 うんが	運河	N2	B	direct	waller-lineage-exact	1	7376	1172710	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+うんきゅうじょうほう	運休情報	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-747"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+うんこうじょうきょう	運行状況	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-746"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 うんさんむしょう	雲散霧消	N2	D	estimated	model+frequency+world-distribution	1	18832	1173190	{}
 うんちん	運賃	N2	A	direct	manual-secondary-exact	1	2489	1172820	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 うんてんさいかい	運転再開	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2800100	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2800100""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 うんてんし	運転士	N2	D	estimated	model+frequency+world-distribution	1	23641	1172840	{}
+うんてんじょうたい	運転状態	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-804"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 うんてんみあわせ	運転見合わせ	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2823630	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2823630""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 うんてんめんきょ	運転免許	N2	D	estimated	model+frequency+world-distribution	1	23642	1172900	{}
 うんでいのさ	雲泥の差	N2	D	estimated	model+frequency+world-distribution	1	19763	1173240	{}
@@ -17379,6 +17452,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 えそらごと	絵空事	N2	D	estimated	model+frequency+world-distribution	1	21049	1977250	{}
 えっと	えっと	N2	B	direct	existing-direct-exact-row	1	22466	1001150	"{""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 えつらん	閲覧	N2	A	direct	manual-secondary-exact	1	7852	1175380	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+えつらんすう	閲覧数	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-683"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+えつらんりれき	閲覧履歴	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-777"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 えて	得手	N2	B	direct	core-exact	0		1454550	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 えてして	えてして	N2	B	direct	core-exact	0		2101640	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 えど	江戸	N2	B	direct	core-exact	1	1118	1279870	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
@@ -17491,8 +17566,11 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 おうなつ	押捺	N2	D	estimated	model+frequency+world-distribution	1	14633	1180530	{}
 おうひ	王妃	N2	D	estimated	model+frequency+world-distribution	1	10738	1181670	{}
 おうべい	欧米	N2	A	direct	core+waller-lineage-corroborated	1	25278	1609390	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+おうぼけんすう	応募件数	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-680"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+おうぼしかく	応募資格	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-731"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 おうぼしゃ	応募者	N2	D	estimated	model+frequency+world-distribution	1	23660	1180040	{}
 おうぼしゃすう	応募者数	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+おうぼじょうけん	応募条件	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-732"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 おおあきない	大商い	N2	D	estimated	model+frequency+world-distribution	1	7830	1861890	{}
 おおあざ	大字	N2	D	estimated	model+frequency+world-distribution	1	14313	1413950	{}
 おおあたり	大当たり	N2	D	estimated	model+frequency+world-distribution	1	11650	1785660	{}
@@ -18004,6 +18082,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 かくとく	獲得	N2	A	direct	manual-secondary-exact	1	1528	1205750	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 かくど	確度	N2	B	direct	core-exact	1	18735	1819590	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 かくど	角度	N2	A	direct	core+waller-lineage-corroborated	1	3977	1206190	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+かくにんしょ	確認書	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-721"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+かくにんじこう	確認事項	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-810"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 かくねん	隔年	N2	D	estimated	model+frequency+world-distribution	1	12297	1206410	{}
 かくのう	格納	N2	D	estimated	model+frequency+world-distribution	1	11847	1205460	{}
 かくのうこ	格納庫	N2	D	estimated	model+frequency+world-distribution	1	14643	1205470	{}
@@ -18558,6 +18638,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 きえいる	消え入る	N2	D	estimated	model+frequency+world-distribution	1	21197	1350070	{}
 きおう	気負う	N2	D	estimated	model+frequency+world-distribution	1	19563	1639610	{}
 きおうしょう	既往症	N2	D	estimated	model+frequency+world-distribution	1	21137	1220340	{}
+きおうれき	既往歴	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-759"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 きおくれ	気後れ	N2	B	direct	core-exact	1	20709	1222160	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 きおち	気落ち	N2	D	estimated	model+frequency+world-distribution	1	14428	1618040	{}
 きかいか	機械化	N2	D	estimated	model+frequency+world-distribution	1	10307	1220820	{}
@@ -18726,6 +18807,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 きほんきゅう	基本給	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1756680	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1756680""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 きほんりょうきん	基本料金	N2	D	estimated	model+frequency+world-distribution	1	25900	2144830	{}
 きぼ	規模	N2	A	direct	manual-secondary-exact	1	80	1223090	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+きぼうこうりかかく	希望小売価格	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-762"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 きぼうてき	希望的	N2	D	estimated	model+frequency+world-distribution	1	19634	1780780	{}
 きぼうほう	喜望峰	N2	D	estimated	model+frequency+world-distribution	1	17818	1950710	{}
 きぼり	木彫り	N2	D	estimated	model+frequency+world-distribution	1	17660	1534780	{}
@@ -18772,6 +18854,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 きゅうしんりょく	求心力	N2	D	estimated	model+frequency+world-distribution	1	4978	1229490	{}
 きゅうじき	給餌器	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 きゅうじん	求人	N2	B	direct	core-exact	1	3520	1229500	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+きゅうじんじょうほう	求人情報	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-729"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 きゅうじんひょう	求人票	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2871285	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2871285""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 きゅうすいじょ	給水所	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1683870	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1683870""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 きゅうすいせい	吸水性	N2	D	estimated	model+frequency+world-distribution	1	21416	1683320	{}
@@ -18980,6 +19063,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 きんぴん	金品	N2	D	estimated	model+frequency+world-distribution	1	10643	1630360	{}
 きんみゃく	金脈	N2	D	estimated	model+frequency+world-distribution	1	10776	1243210	{}
 きんむ	勤務	N2	A	direct	manual-secondary-exact	1	1073	1241070	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+きんむけいたい	勤務形態	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-736"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 きんむじかん	勤務時間	N2	D	estimated	model+frequency+world-distribution	1	25556	1933470	{}
 きんゆう	金融	N2	A	direct	independent-teacher-anchor	1	100	1243290	"{""teacher-anchor"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N3"",""waller-exact"":""N3"",""existing-direct"":""N3"",""waller-entry-context"":""N3""}"
 きんゆうしじょう	金融市場	N2	D	estimated	model+frequency+world-distribution	1	5859	1630390	{}
@@ -19038,6 +19122,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ぎょうせいそしょう	行政訴訟	N2	D	estimated	model+frequency+world-distribution	1	10177	1631430	{}
 ぎょうせき	業績	N2	A	direct	manual-secondary-exact	1	1071	1239460	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 ぎょうむ	業務	N2	A	direct	manual-secondary-exact	1	577	1239540	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+ぎょうむないよう	業務内容	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-741"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ぎょうむほうこく	業務報告	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 ぎょうれつ	行列	N2	A	direct	core+waller-lineage-corroborated	1	5035	1282220	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 ぎょかいるい	魚介類	N2	D	estimated	model+frequency+world-distribution	1	7430	1233120	{}
@@ -19062,6 +19147,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 くいもの	食い物	N2	D	estimated	model+frequency+world-distribution	1	15371	1640430	{}
 くうかん	空間	N2	B	direct	core-exact	1	1569	1245450	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 くうしつ	空室	N2	D	estimated	model+frequency+world-distribution	1	14455	1649450	{}
+くうしつじょうきょう	空室状況	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-750"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 くうそう	空想	N2	A	direct	core+waller-lineage-corroborated	1	10781	1245730	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 くうちゅう	空中	N2	A	direct	manual-secondary-exact	1	3059	1245790	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 くうちゅうぶんかい	空中分解	N2	D	estimated	model+frequency+world-distribution	1	13995	1675340	{}
@@ -19360,6 +19446,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 けんしゅ	堅守	N2	D	estimated	model+frequency+world-distribution	1	13038	1639310	{}
 けんしゅう	研修	N2	A	direct	core+waller-lineage-corroborated	1	1097	1258660	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 けんしゅういん	研修員	N2	D	estimated	model+frequency+world-distribution	1	16562	1258670	{}
+けんしゅうきかん	研修期間	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-738"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 けんしん	検診	N2	B	direct	core-exact	1	4519	1256350	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 けんしんてき	献身的	N2	D	estimated	model+frequency+world-distribution	1	15871	1714900	{}
 けんじきょく	検事局	N2	D	estimated	model+frequency+world-distribution	1	21939	1814540	{}
@@ -19609,6 +19696,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こうしんこく	後進国	N2	D	estimated	model+frequency+world-distribution	1	17513	1269790	{}
 こうしんじょ	興信所	N2	D	estimated	model+frequency+world-distribution	1	22091	1238320	{}
 こうしんりょう	更新料	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2666140	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2666140""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+こうしんりれき	更新履歴	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-778"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こうじちゅう	工事中	N2	D	estimated	model+frequency+world-distribution	1	23982	1278150	{}
 こうじつ	口実	N2	A	direct	manual-secondary-exact	1	6016	1276220	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 こうじゅつ	公述	N2	D	estimated	model+frequency+world-distribution	1	12082	1631190	{}
@@ -19683,6 +19771,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こうなご	小女子	N2	D	estimated	model+frequency+world-distribution	1	14067	1984260	{}
 こうなん	硬軟	N2	D	estimated	model+frequency+world-distribution	1	12340	1280630	{}
 こうにゅう	購入	N2	A	direct	manual-secondary-exact	1	629	1282440	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+こうにゅうしゃ	購入者	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-770"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+こうにゅうりれき	購入履歴	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-763"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こうにんかいけいし	公認会計士	N2	D	estimated	model+frequency+world-distribution	1	10813	1274460	{}
 こうねつひ	光熱費	N2	A	direct	manual-secondary-exact	1	15035	1273110	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 こうねん	光年	N2	D	estimated	model+frequency+world-distribution	1	12336	1273120	{}
@@ -19832,6 +19922,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こしくだけ	腰砕け	N2	D	estimated	model+frequency+world-distribution	1	19564	1640200	{}
 こしょう	胡椒	N2	B	direct	waller-lineage-exact	1	23941	1267600	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 こしょううけつけ	故障受付	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+こしょうかしょ	故障箇所	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-800"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こしょうげんいん	故障原因	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 こしょうしんだん	故障診断	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 こしらえる	拵える	N2	A	direct	manual-secondary-exact	1	24933	1567390	"{""manual-secondary-exact"":""N2"",""waller-exact"":""N1"",""existing-direct"":""N2""}"
@@ -19938,6 +20029,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 こもりうた	子守歌	N2	D	estimated	model+frequency+world-distribution	1	11907	1307950	{}
 こもんじょ	古文書	N2	D	estimated	model+frequency+world-distribution	1	9178	1578500	{}
 こゆうめいし	固有名詞	N2	D	estimated	model+frequency+world-distribution	1	14698	1266750	{}
+こようけいたい	雇用形態	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-737"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 こようけいやく	雇用契約	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1934740	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1934740""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 こようけいやくしょ	雇用契約書	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 こようほけん	雇用保険	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1685800	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1685800""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
@@ -20139,7 +20231,9 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さいみんじゅつ	催眠術	N2	D	estimated	model+frequency+world-distribution	1	21661	1292240	{}
 さいゆうぐう	最優遇	N2	D	estimated	model+frequency+world-distribution	1	6350	1657770	{}
 さいよう	採用	N2	A	direct	manual-secondary-exact	1	644	1294890	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+さいようたんとうしゃ	採用担当者	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-728"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さいようにんずう	採用人数	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+さいようりつ	採用率	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-688"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さいスタート	再スタート	N2	D	estimated	model+frequency+world-distribution	1	25824	2132860	{}
 さえ	さえ	N2	B	direct	core-exact	1	22598	1005120	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 さおとめ	早乙女	N2	D	estimated	model+frequency+world-distribution	1	6376	1844500	{}
@@ -20172,6 +20266,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さきゅう	砂丘	N2	D	estimated	model+frequency+world-distribution	1	13305	1291520	{}
 さぎし	詐欺師	N2	D	estimated	model+frequency+world-distribution	1	16111	1291700	{}
 さぎょうかんきょう	作業環境	N2	D	estimated	model+frequency+world-distribution	1	26066	2345340	{}
+さぎょうてじゅん	作業手順	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-801"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さぎょうほうこくしょ	作業報告書	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 さく	割く	N2	B	direct	existing-direct-exact-row	1	23758	1207730	"{""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 さく	裂く	N2	B	direct	waller-lineage-exact	1	23758	1207730	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
@@ -20285,6 +20380,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 さんかく	三角	N2	A	direct	manual-secondary-exact	1	6036	1299970	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 さんかくかんけい	三角関係	N2	D	estimated	model+frequency+world-distribution	1	15177	1299980	{}
 さんかくけい	三角形	N2	D	estimated	model+frequency+world-distribution	1	9656	1579380	{}
+さんかしょう	参加証	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-725"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 さんかぼうしざい	酸化防止剤	N2	D	estimated	model+frequency+world-distribution	1	21168	1304310	{}
 さんかん	参観	N2	B	direct	core-exact	1	10835	1302180	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 さんかんおう	三冠王	N2	D	estimated	model+frequency+world-distribution	1	13089	1814190	{}
@@ -20345,8 +20441,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ざいがく	在学	N2	A	direct	core+waller-lineage-corroborated	1	4071	1296440	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 ざいがくしょうめいしょ	在学証明書	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1936000	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1936000""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 ざいこう	在校	N2	D	estimated	model+frequency+world-distribution	1	12542	1620160	{}
+ざいこじょうきょう	在庫状況	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-768"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ざいごうぐんじん	在郷軍人	N2	D	estimated	model+frequency+world-distribution	1	21897	1741240	{}
 ざいしつ	材質	N2	B	direct	core-exact	1	7963	1296650	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+ざいしょくしょうめいしょ	在職証明書	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-724"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ざいじょう	罪状	N2	D	estimated	model+frequency+world-distribution	1	12824	1296740	{}
 ざいせいとうゆうし	財政投融資	N2	D	estimated	model+frequency+world-distribution	1	6830	1657830	{}
 ざいせいなん	財政難	N2	D	estimated	model+frequency+world-distribution	1	8454	1296900	{}
@@ -20566,6 +20664,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しっぴつ	執筆	N2	A	direct	manual-secondary-exact	1	3622	1319710	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 しっぷやく	湿布薬	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2834160	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2834160""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 しつぎょうほけん	失業保険	N2	D	estimated	model+frequency+world-distribution	1	15187	1319890	{}
+しつぎょうりつ	失業率	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-689"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しつけ	しつけ	N2	B	direct+conflict	core-exact	1	24983	1573410	"{""core-deck-exact"":""N2"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 しつげん	失言	N2	D	estimated	model+frequency+world-distribution	1	13799	1319950	{}
 しつこい	執拗い	N2	B	direct	existing-direct-exact-row	1	22612	1005550	"{""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
@@ -20606,6 +20705,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しはい	賜杯	N2	D	estimated	model+frequency+world-distribution	1	11618	1658350	{}
 しはいてき	支配的	N2	D	estimated	model+frequency+world-distribution	1	6863	1801050	{}
 しはいにん	支配人	N2	B	direct	core-exact	1	6342	1646570	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+しはらいがく	支払額	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-691"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しはらいじょうけん	支払条件	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 しはらいずみ	支払い済み	N2	D	estimated	model+frequency+world-distribution	1	21494	1881230	{}
 しはらいほうほう	支払い方法	N2	D	estimated	model+frequency+world-distribution	1	26236	2838992	{}
@@ -20920,6 +21020,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しょうそくすじ	消息筋	N2	D	estimated	model+frequency+world-distribution	1	4615	1350260	{}
 しょうぞく	装束	N2	D	estimated	model+frequency+world-distribution	1	12410	1402350	{}
 しょうたい	正体	N2	B	direct	core-exact	1	7081	1377530	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+しょうだくしょ	承諾書	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-723"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しょうちくばい	松竹梅	N2	D	estimated	model+frequency+world-distribution	1	22153	1349920	{}
 しょうちゅう	焼酎	N2	D	estimated	model+frequency+world-distribution	1	13633	1350670	{}
 しょうちゅうがくせい	小中学生	N2	D	estimated	model+frequency+world-distribution	1	26041	2251990	{}
@@ -20947,6 +21048,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しょうひきげん	消費期限	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2233960	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2233960""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 しょうひざい	消費財	N2	D	estimated	model+frequency+world-distribution	1	7342	1743290	{}
 しょうひせいかつセンター	消費生活センター	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2855518	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2855518""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+しょうひでんりょく	消費電力	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-805"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しょうひん	賞品	N2	A	direct	manual-secondary-exact	1	8020	1351960	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 しょうひんけん	商品券	N2	D	estimated	model+frequency+world-distribution	1	9455	1347330	{}
 しょうひんめい	商品名	N2	D	estimated	model+frequency+world-distribution	1	25534	1882980	{}
@@ -21115,6 +21217,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しんさい	震災	N2	D	estimated	model+frequency+world-distribution	1	11940	1366360	{}
 しんさく	新作	N2	B	direct	core-exact	1	2184	1361850	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 しんさつしつ	診察室	N2	D	estimated	model+frequency+world-distribution	1	15406	1705640	{}
+しんさつりょう	診察料	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-756"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しんさん	辛酸	N2	D	estimated	model+frequency+world-distribution	1	14283	1365900	{}
 しんしきょうてい	紳士協定	N2	D	estimated	model+frequency+world-distribution	1	17567	1364960	{}
 しんしてき	紳士的	N2	D	estimated	model+frequency+world-distribution	1	20549	1765600	{}
@@ -21151,6 +21254,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 しんたくとうち	信託統治	N2	D	estimated	model+frequency+world-distribution	1	15918	1813190	{}
 しんだい	寝台	N2	B	direct	waller-lineage-exact	1	11537	1580570	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 しんだい	身代	N2	D	estimated	model+frequency+world-distribution	1	13043	1646750	{}
+しんだんけっか	診断結果	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-754"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 しんちく	新築	N2	A	direct	manual-secondary-exact	1	4632	1362160	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 しんちくマンション	新築マンション	N2	D	estimated	model+frequency+world-distribution	1	26476	2851269	{}
 しんちゅう	進駐	N2	D	estimated	model+frequency+world-distribution	1	12383	1366130	{}
@@ -21429,6 +21533,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 じゅくご	熟語	N2	B	direct	waller-lineage-exact	1	13632	1337830	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 じゅくせい	塾生	N2	D	estimated	model+frequency+world-distribution	1	11923	1337790	{}
 じゅくどく	熟読	N2	B	direct	core-exact	1	21711	1337900	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+じゅけんしかく	受験資格	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-794"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 じゅけんしゃすう	受験者数	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 じゅこう	受講	N2	B	direct	core-exact	1	3635	1329760	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 じゅこうりょう	受講料	N2	D	estimated	model+frequency+world-distribution	1	26481	2851682	{}
@@ -21440,6 +21545,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 じゅしん	受診	N2	B	direct	core-exact	1	10195	1659140	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 じゅしんき	受信機	N2	D	estimated	model+frequency+world-distribution	1	8004	1329830	{}
 じゅしんしゃ	受信者	N2	D	estimated	model+frequency+world-distribution	1	15190	1329840	{}
+じゅしんよやく	受診予約	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-751"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 じゅじゅ	授受	N2	B	direct	core-exact	1	4110	1330330	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 じゅず	数珠	N2	D	estimated	model+frequency+world-distribution	1	14289	1373080	{}
 じゅせい	受精	N2	D	estimated	model+frequency+world-distribution	1	11596	1635910	{}
@@ -21798,6 +21904,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 せいき	性器	N2	D	estimated	model+frequency+world-distribution	1	12878	1375300	{}
 せいき	盛期	N2	D	estimated	model+frequency+world-distribution	1	13546	1764560	{}
 せいきまつ	世紀末	N2	D	estimated	model+frequency+world-distribution	1	6105	1374000	{}
+せいきゅうがく	請求額	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-692"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 せいきゅうけん	請求権	N2	D	estimated	model+frequency+world-distribution	1	5880	1751490	{}
 せいきゅうしょ	請求書	N2	B	direct	core-exact	1	24309	1381330	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 せいきょういく	性教育	N2	D	estimated	model+frequency+world-distribution	1	8040	1375320	{}
@@ -21882,6 +21989,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 せいとうせいじ	政党政治	N2	D	estimated	model+frequency+world-distribution	1	9737	1735510	{}
 せいとうは	正統派	N2	D	estimated	model+frequency+world-distribution	1	12879	1377730	{}
 せいとうぼうえい	正当防衛	N2	D	estimated	model+frequency+world-distribution	1	10899	1377690	{}
+せいとうりつ	正答率	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-788"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 せいどう	制動	N2	D	estimated	model+frequency+world-distribution	1	13370	1374890	{}
 せいどうき	青銅器	N2	D	estimated	model+frequency+world-distribution	1	15886	1750340	{}
 せいなん	西南	N2	D	estimated	model+frequency+world-distribution	1	10902	1380990	{}
@@ -21974,10 +22082,13 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 せつえい	設営	N2	D	estimated	model+frequency+world-distribution	1	12397	1386010	{}
 せつじょ	切除	N2	D	estimated	model+frequency+world-distribution	1	11950	1385090	{}
 せつぞく	接続	N2	A	direct	core+waller-lineage-corroborated	1	7088	1385480	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+せつぞくじょうきょう	接続状況	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-779"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 せつぞくびん	接続便	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2664590	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2664590""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 せつぞくふりょう	接続不良	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 せつだん	切断	N2	D	estimated	model+frequency+world-distribution	1	11740	1385120	{}
 せつでん	節電	N2	B	direct	core-exact	1	18027	1386310	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+せつびかんり	設備管理	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-796"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+せつびてんけん	設備点検	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-797"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 せつめいしょ	説明書	N2	D	estimated	model+frequency+world-distribution	1	9489	1386470	{}
 せつめいせきにん	説明責任	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2062750	"{""runtimeSources"":[""advanced_words_curated""],""legacyLevel"":""N1"",""exactEvidence"":{},""tomoshiEntryIds"":[""2062750""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 せつめいぶん	説明文	N2	D	estimated	model+frequency+world-distribution	1	16855	1802690	{}
@@ -22028,6 +22139,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 せんこう	先行	N2	A	direct	manual-secondary-exact	1	2214	1387640	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 せんこう	線香	N2	D	estimated	model+frequency+world-distribution	1	12893	1391840	{}
 せんこう	選考	N2	A	direct	manual-secondary-exact	1	1261	1392240	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+せんこうけっか	選考結果	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-733"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 せんご	戦後	N2	B	direct	core-exact	1	486	1607450	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 せんさい	繊細	N2	B	direct	core-exact	1	6603	1391930	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 せんさばんべつ	千差万別	N2	D	estimated	model+frequency+world-distribution	1	13841	1388840	{}
@@ -22273,6 +22385,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 そうりょう	総量	N2	B	direct	core-exact	1	3707	1401850	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 そうりょう	送料	N2	A	direct	core+waller-lineage-corroborated	1	7100	1402870	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 そうりょうじ	総領事	N2	D	estimated	model+frequency+world-distribution	1	5656	1401870	{}
+そうりょうふたん	送料負担	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-767"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 そうりょく	走力	N2	D	estimated	model+frequency+world-distribution	1	12631	1953360	{}
 そえもの	添え物	N2	D	estimated	model+frequency+world-distribution	1	21005	1804810	{}
 そえる	添える	N2	A	direct	manual-secondary-exact	1	25157	1596490	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
@@ -22452,8 +22565,10 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 たいしょくきん	退職金	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1661130	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1661130""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 たいしょくしょうめいしょ	退職証明書	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 たいしょくてあて	退職手当	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+たいしょくてつづき	退職手続き	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-740"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 たいしょくとどけ	退職届	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2834708	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2834708""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 たいしょくねがい	退職願	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2731760	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2731760""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+たいしょくりゆう	退職理由	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-739"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 たいしん	耐震	N2	D	estimated	model+frequency+world-distribution	1	11974	1410370	{}
 たいじ	退治	N2	A	direct	manual-secondary-exact	1	9508	1411390	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 たいじゅ	大樹	N2	D	estimated	model+frequency+world-distribution	1	14314	1414020	{}
@@ -22586,6 +22701,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 たちよる	立ち寄る	N2	A	direct	manual-secondary-exact	1	11064	1551300	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 たっきゅうびん	宅急便	N2	D	estimated	model+frequency+world-distribution	1	24429	1415760	{}
 たっせい	達成	N2	A	direct	manual-secondary-exact	1	2246	1416260	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+たっせいど	達成度	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-787"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 たつ	発つ	N2	B	direct	waller-lineage-exact	0		2857436	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 たつじん	達人	N2	D	estimated	model+frequency+world-distribution	1	10932	1416250	{}
 たつせ	立つ瀬	N2	D	estimated	model+frequency+world-distribution	1	21864	1661380	{}
@@ -23451,6 +23567,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 てんけいてき	典型的	N2	B	direct	core-exact	1	6643	1438090	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 てんけん	点検	N2	A	direct	manual-secondary-exact	1	3261	1441540	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 てんけんきろく	点検記録	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+てんけんけっか	点検結果	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-799"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+てんけんこうもく	点検項目	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-798"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 てんこう	転校	N2	A	direct	manual-secondary-exact	1	12923	1441140	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 てんこく	篆刻	N2	D	estimated	model+frequency+world-distribution	1	12075	1628540	{}
 てんしゅかく	天守閣	N2	D	estimated	model+frequency+world-distribution	1	14802	1439320	{}
@@ -23567,6 +23685,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 でんぶん	伝聞	N2	D	estimated	model+frequency+world-distribution	1	14327	1442420	{}
 でんりゅう	電流	N2	B	direct	waller-lineage-exact	1	7145	1443790	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 でんりょく	電力	N2	A	direct	core+waller-lineage-corroborated	1	1320	1443810	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+でんりょくしようりょう	電力使用量	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-806"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 でんわき	電話機	N2	D	estimated	model+frequency+world-distribution	1	6177	1443870	{}
 でんわぐち	電話口	N2	D	estimated	model+frequency+world-distribution	1	14500	1766040	{}
 でんわせん	電話線	N2	D	estimated	model+frequency+world-distribution	1	12924	1443900	{}
@@ -23653,6 +23772,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 とうれい	答礼	N2	D	estimated	model+frequency+world-distribution	1	14932	1661760	{}
 とうろく	登録	N2	A	direct	manual-secondary-exact	1	1321	1444810	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 とうろくしゃ	登録者	N2	D	estimated	model+frequency+world-distribution	1	25561	1943640	{}
+とうろくしゃすう	登録者数	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-682"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とうろくしょうひょう	登録商標	N2	D	estimated	model+frequency+world-distribution	1	24535	1444820	{}
 とうろくしょうめいしょ	登録証明書	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 とうろくばんごう	登録番号	N2	D	estimated	model+frequency+world-distribution	1	25562	1943650	{}
@@ -23696,6 +23816,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 とくてい	特定	N2	A	direct	core+waller-lineage-corroborated	1	1336	1455210	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 とくていしょうとりひきほう	特定商取引法	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2827857	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2827857""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 とくてん	得点	N2	A	direct	manual-secondary-exact	1	1335	1454590	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+とくてんりつ	得点率	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-789"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とくばい	特売	N2	A	direct	core+waller-lineage-corroborated	1	12700	1455250	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 とくひつ	特筆	N2	D	estimated	model+frequency+world-distribution	1	10966	1455260	{}
 とくべつかかく	特別価格	N2	D	estimated	model+frequency+world-distribution	1	26279	2847661	{}
@@ -23749,6 +23870,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ととのう	整う	N2	A	direct	core+waller-lineage-corroborated	1	13215	1598800	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 ととのえる	整える	N2	A	direct	manual-secondary-exact	1	24291	1376140	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 とどけさき	届け先	N2	B	direct	core-exact	0		1457230	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+とどけでしょ	届出書	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-720"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とどけでる	届け出る	N2	B	direct	core-exact	1	16195	1457220	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 とどまる	止まる	N2	A	direct	manual-secondary-exact	1	26133	2657130	"{""manual-secondary-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N2""}"
 とどめる	とどめる	N2	B	direct+conflict	core-exact	1	21102	1598820	"{""core-deck-exact"":""N2"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
@@ -23799,6 +23921,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ともばたらき	共働き	N2	A	direct	manual-secondary-exact	1	5973	1234760	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 とやかく	とやかく	N2	B	direct	core-exact	0		1444040	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 とらい	渡来	N2	D	estimated	model+frequency+world-distribution	1	12925	1444730	{}
+とらえかた	捉え方	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-698"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 とらえる	捉える	N2	B	direct	existing-direct-exact-row	1	12740	1598960	"{""existing-direct"":""N2""}"
 とらえる	捕らえる	N2	A	direct	manual-secondary-exact	1	12740	1598960	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""waller-exact"":""N1"",""existing-direct"":""N2""}"
 とらわれる	捕らわれる	N2	B	direct	core-exact	1	20204	1598970	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
@@ -23862,6 +23985,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 どう	銅	N2	A	direct	manual-secondary-exact	1	2904	1582390	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2""}"
 どうあげ	胴上げ	N2	D	estimated	model+frequency+world-distribution	1	11440	1454040	{}
 どうい	同意	N2	A	direct	manual-secondary-exact	1	2790	1451850	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+どういしょ	同意書	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-722"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 どうかく	同格	N2	B	direct	waller-lineage-exact	1	14805	1452000	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 どうかせん	導火線	N2	D	estimated	model+frequency+world-distribution	1	17121	1453690	{}
 どうが	動画	N2	B	direct	core-exact	1	9540	1451290	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
@@ -24314,6 +24438,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 にんげんドック	人間ドック	N2	D	estimated	model+frequency+world-distribution	1	11597	1638750	{}
 にんさんぷ	妊産婦	N2	D	estimated	model+frequency+world-distribution	1	16683	1467340	{}
 にんしき	認識	N2	A	direct	manual-secondary-exact	1	847	1467550	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
+にんしょうばんごう	認証番号	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-781"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 にんじゃ	忍者	N2	D	estimated	model+frequency+world-distribution	1	12934	1467470	{}
 にんじょうみ	人情味	N2	D	estimated	model+frequency+world-distribution	1	17568	1368230	{}
 にんそう	人相	N2	D	estimated	model+frequency+world-distribution	1	14577	1368530	{}
@@ -25268,6 +25393,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ふくみ	含み	N2	B	direct	core-exact	1	2522	1216850	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 ふくみしさん	含み資産	N2	D	estimated	model+frequency+world-distribution	1	15864	1681820	{}
 ふくめる	含める	N2	A	direct	core+waller-lineage-corroborated	1	23800	1216890	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+ふくやくしどう	服薬指導	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-758"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ふくよう	服用	N2	D	estimated	model+frequency+world-distribution	1	10532	1501010	{}
 ふくらます	膨らます	N2	A	direct	core+waller-lineage-corroborated	1	8633	1519970	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 ふくらむ	膨らむ	N2	A	direct	core+waller-lineage-corroborated	1	8634	1519990	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
@@ -25606,6 +25732,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 へんきょう	辺境	N2	D	estimated	model+frequency+world-distribution	1	10545	1512100	{}
 へんきょく	編曲	N2	D	estimated	model+frequency+world-distribution	1	12027	1511970	{}
 へんきん	返金	N2	B	direct	core-exact	1	18345	1512200	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+へんきんがく	返金額	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-693"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 へんけい	変形	N2	B	direct	core-exact	1	7205	1510980	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 へんげん	変幻	N2	D	estimated	model+frequency+world-distribution	1	14369	1511010	{}
 へんこう	偏向	N2	D	estimated	model+frequency+world-distribution	1	12473	1510400	{}
@@ -25626,6 +25753,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 へんでんしょ	変電所	N2	D	estimated	model+frequency+world-distribution	1	14843	1511440	{}
 へんとう	返答	N2	A	direct	manual-secondary-exact	1	9604	1512290	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N2"",""openjlpt-exact"":""N1"",""waller-exact"":""N1"",""existing-direct"":""N1"",""waller-entry-context"":""N1""}"
 へんぴん	返品	N2	B	direct	core-exact	1	13666	1512300	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
+へんぴんじょうけん	返品条件	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-766"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 へんれき	遍歴	N2	D	estimated	model+frequency+world-distribution	1	14372	1512340	{}
 べいさく	米作	N2	D	estimated	model+frequency+world-distribution	1	12971	1508950	{}
 べいさん	米産	N2	D	estimated	model+frequency+world-distribution	1	13531	1723770	{}
@@ -25869,7 +25997,9 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ぼこう	母港	N2	D	estimated	model+frequency+world-distribution	1	12029	1515050	{}
 ぼこくご	母国語	N2	D	estimated	model+frequency+world-distribution	1	24750	1515070	{}
 ぼしけんこうてちょう	母子健康手帳	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		1783050	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""1783050""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+ぼしゅうきかん	募集期間	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-718"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ぼしゅうにんずう	募集人数	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+ぼしゅうようこう	募集要項	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-730"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ぼせいあい	母性愛	N2	D	estimated	model+frequency+world-distribution	1	20850	1515140	{}
 ぼせき	墓石	N2	D	estimated	model+frequency+world-distribution	1	10598	1584030	{}
 ぼぜん	墓前	N2	D	estimated	model+frequency+world-distribution	1	13991	1670680	{}
@@ -26407,6 +26537,8 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 もうしあわせ	申し合わせ	N2	D	estimated	model+frequency+world-distribution	1	7296	1605120	{}
 もうしあわせる	申し合わせる	N2	D	estimated	model+frequency+world-distribution	1	18017	1362870	{}
 もうしいれ	申し入れ	N2	D	estimated	model+frequency+world-distribution	1	4377	1605130	{}
+もうしこみきげん	申込期限	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-716"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
+もうしこみけんすう	申込件数	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-681"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 もうしこみしょ	申込書	N2	D	estimated	model+frequency+world-distribution	1	25240	1605150	{}
 もうしご	申し子	N2	D	estimated	model+frequency+world-distribution	1	15701	1362900	{}
 もうしたて	申し立て	N2	D	estimated	model+frequency+world-distribution	1	4378	1605160	{}
@@ -26685,6 +26817,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ゆうげんがいしゃ	有限会社	N2	D	estimated	model+frequency+world-distribution	1	12041	1541260	{}
 ゆうこう	友好	N2	B	direct	waller-lineage-exact	1	1413	1540080	"{""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 ゆうこうかつよう	有効活用	N2	D	estimated	model+frequency+world-distribution	1	26340	2870719	{}
+ゆうこうきげん	有効期限	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-717"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ゆうこく	夕刻	N2	D	estimated	model+frequency+world-distribution	1	10565	1542710	{}
 ゆうさんそうんどう	有酸素運動	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2513290	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2513290""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 ゆうし	有史	N2	B	direct	core-exact	1	19154	1745280	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
@@ -26802,6 +26935,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 ようやく	要約	N2	B	direct	core-exact	1	13220	1605860	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 ようりょう	容量	N2	B	direct	core-exact	1	5291	1545450	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 ようりょう	要領	N2	A	direct	manual-secondary-exact	1	5789	1546850	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
+ようりょうぶそく	容量不足	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-780"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ようれい	用例	N2	D	estimated	model+frequency+world-distribution	1	14137	1546440	{}
 ようろう	養老	N2	D	estimated	model+frequency+world-distribution	1	11655	1794180	{}
 ようろういん	養老院	N2	D	estimated	model+frequency+world-distribution	1	24846	1547240	{}
@@ -26963,6 +27097,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 らんぼう	乱暴	N2	A	direct	core+waller-lineage-corroborated	1	8660	1549100	"{""core-deck-exact"":""N2"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 らんみゃく	乱脈	N2	D	estimated	model+frequency+world-distribution	1	13933	1549110	{}
 りあげ	利上げ	N2	D	estimated	model+frequency+world-distribution	1	6852	1758130	{}
+りかいど	理解度	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-786"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 りかがく	理化学	N2	D	estimated	model+frequency+world-distribution	1	19049	1549890	{}
 りがい	利害	N2	A	direct	manual-secondary-exact	1	3851	1549500	"{""manual-secondary-exact"":""N2"",""core-deck-exact"":""N1"",""openjlpt-exact"":""N2"",""waller-exact"":""N2"",""existing-direct"":""N2"",""waller-entry-context"":""N2""}"
 りがいかんけい	利害関係	N2	D	estimated	model+frequency+world-distribution	1	10694	1758370	{}
@@ -27073,6 +27208,7 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 りようかち	利用価値	N2	D	estimated	model+frequency+world-distribution	1	15431	1758230	{}
 りようきやく	利用規約	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2831622	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2831622""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 りようし	理容師	N2	D	estimated	model+frequency+world-distribution	1	18599	1550150	{}
+りようじょうけん	利用条件	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-816"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 りようたんまつ	利用端末	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0			"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
 りようほうほう	利用方法	N2	D	estimated	model+frequency+world-distribution	1	26234	2838960	{}
 りようめいさい	利用明細	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2839118	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2839118""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
@@ -27140,9 +27276,11 @@ reading	display	level	grade	status	basis	common	frequency_rank	entry_id	evidence
 れんばい	廉売	N2	D	estimated	model+frequency+world-distribution	1	12499	1558660	{}
 れんぱ	連破	N2	D	estimated	model+frequency+world-distribution	1	14429	1618600	{}
 れんぱく	連泊	N2	D	estimated	runtime-estimate:legacy-weak-prior-no-direct-evidence	0		2827506	"{""runtimeSources"":[""vocab_common_fixups""],""legacyLevel"":""N2"",""exactEvidence"":{},""tomoshiEntryIds"":[""2827506""],""tomoshiAmbiguous"":false,""tomoshiLevelConflict"":[],""tomoshiLevelSources"":[]}"
+れんぱくりょうきん	連泊料金	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-749"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 れんぱつ	連発	N2	D	estimated	model+frequency+world-distribution	1	11528	1559760	{}
 れんや	連夜	N2	D	estimated	model+frequency+world-distribution	1	12599	1781820	{}
 れんらくさき	連絡先	N2	D	estimated	model+frequency+world-distribution	1	24885	1559930	{}
+れんらくじこう	連絡事項	N2	D	estimated	runtime-estimate:direct-reviewed-lexical-supplement-no-direct-level-evidence				"{""source"":""data/vocab_common_fixups.js"",""id"":""reviewed-practical-20261203-808"",""sourceLevel"":""N2"",""levelPolicy"":""study estimate only; no independent JLPT source claimed""}"
 ろうか	老化	N2	B	direct	core-exact	1	7303	1612310	"{""core-deck-exact"":""N2"",""existing-direct"":""N2""}"
 ろうかく	楼閣	N2	D	estimated	model+frequency+world-distribution	1	11071	1560750	{}
 ろうがんきょう	老眼鏡	N2	D	estimated	model+frequency+world-distribution	1	21396	1644540	{}
