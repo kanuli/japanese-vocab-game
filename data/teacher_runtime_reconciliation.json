@@ -1,843 +1,435 @@
 {
   "status": "verified-local-chromium-exact-key-and-level",
-  "previousAuditRows": 33349,
-  "previousCanonicalKeys": 33349,
-  "actualRuntimeRows": 33487,
-  "newAuditedRows": 138,
+  "previousAuditRows": 33487,
+  "previousCanonicalKeys": 33487,
+  "actualRuntimeRows": 33557,
+  "newAuditedRows": 70,
   "inlineAnnotationRows": 0,
   "normalizedDuplicateRowsRemoved": 0,
   "collisionGroups": [],
   "newRows": [
     {
-      "key": "おうぼけんすう|応募件数",
+      "key": "とどけもの|届け物",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-680",
-      "level": "N2"
-    },
-    {
-      "key": "もうしこみけんすう|申込件数",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-681",
-      "level": "N2"
-    },
-    {
-      "key": "とうろくしゃすう|登録者数",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-682",
-      "level": "N2"
-    },
-    {
-      "key": "えつらんすう|閲覧数",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-683",
-      "level": "N2"
-    },
-    {
-      "key": "さいせいかいすう|再生回数",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-684",
+      "id": "reviewed-practical-20261203-818",
       "level": "N3"
     },
     {
-      "key": "りようかいすう|利用回数",
+      "key": "あずかりもの|預かり物",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-685",
+      "id": "reviewed-practical-20261203-819",
       "level": "N3"
     },
     {
-      "key": "しゅっせきりつ|出席率",
+      "key": "たのまれごと|頼まれ事",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-686",
+      "id": "reviewed-practical-20261203-820",
       "level": "N3"
     },
     {
-      "key": "ごうかくりつ|合格率",
+      "key": "こまりごと|困り事",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-687",
+      "id": "reviewed-practical-20261203-821",
       "level": "N3"
     },
     {
-      "key": "さいようりつ|採用率",
+      "key": "なやみごと|悩み事",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-688",
-      "level": "N2"
-    },
-    {
-      "key": "しつぎょうりつ|失業率",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-689",
-      "level": "N2"
-    },
-    {
-      "key": "さんかりつ|参加率",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-690",
+      "id": "reviewed-practical-20261203-822",
       "level": "N3"
     },
     {
-      "key": "しはらいがく|支払額",
+      "key": "たのみごと|頼み事",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-691",
-      "level": "N2"
-    },
-    {
-      "key": "せいきゅうがく|請求額",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-692",
-      "level": "N2"
-    },
-    {
-      "key": "へんきんがく|返金額",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-693",
-      "level": "N2"
-    },
-    {
-      "key": "りようりょうきん|利用料金",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-694",
+      "id": "reviewed-practical-20261203-823",
       "level": "N3"
     },
     {
-      "key": "えらびかた|選び方",
+      "key": "そうふさき|送付先",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-695",
-      "level": "N4"
-    },
-    {
-      "key": "しらべかた|調べ方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-696",
-      "level": "N4"
-    },
-    {
-      "key": "おぼえかた|覚え方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-697",
-      "level": "N4"
-    },
-    {
-      "key": "とらえかた|捉え方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-698",
+      "id": "reviewed-practical-20261203-824",
       "level": "N2"
     },
     {
-      "key": "みわけかた|見分け方",
+      "key": "ていしゅつさき|提出先",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-699",
+      "id": "reviewed-practical-20261203-825",
+      "level": "N2"
+    },
+    {
+      "key": "もうしこみさき|申込先",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-826",
       "level": "N3"
     },
     {
-      "key": "たのみかた|頼み方",
+      "key": "こうにゅうもと|購入元",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-700",
+      "id": "reviewed-practical-20261203-827",
+      "level": "N2"
+    },
+    {
+      "key": "はっこうもと|発行元",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-828",
+      "level": "N2"
+    },
+    {
+      "key": "はんばいもと|販売元",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-829",
+      "level": "N2"
+    },
+    {
+      "key": "のりぐち|乗り口",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-830",
       "level": "N3"
     },
     {
-      "key": "あやまりかた|謝り方",
+      "key": "にゅうかいきん|入会金",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-701",
+      "id": "reviewed-practical-20261203-831",
       "level": "N3"
     },
     {
-      "key": "ほめかた|褒め方",
+      "key": "げっかいひ|月会費",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-702",
+      "id": "reviewed-practical-20261203-832",
       "level": "N3"
     },
     {
-      "key": "しかりかた|叱り方",
+      "key": "かいやくりょう|解約料",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-703",
+      "id": "reviewed-practical-20261203-833",
+      "level": "N2"
+    },
+    {
+      "key": "えんたいきん|延滞金",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-834",
+      "level": "N2"
+    },
+    {
+      "key": "じむてすうりょう|事務手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-835",
+      "level": "N2"
+    },
+    {
+      "key": "さいはっこうてすうりょう|再発行手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-836",
+      "level": "N2"
+    },
+    {
+      "key": "へんきんてすうりょう|返金手数料",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-837",
+      "level": "N2"
+    },
+    {
+      "key": "はんだんりょく|判断力",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-838",
+      "level": "N2"
+    },
+    {
+      "key": "どっかいりょく|読解力",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-839",
       "level": "N3"
     },
     {
-      "key": "さそいかた|誘い方",
+      "key": "ひょうげんりょく|表現力",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-704",
+      "id": "reviewed-practical-20261203-840",
       "level": "N3"
     },
     {
-      "key": "こたえかた|答え方",
+      "key": "きおくりょく|記憶力",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-705",
-      "level": "N4"
-    },
-    {
-      "key": "よびかた|呼び方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-706",
-      "level": "N4"
-    },
-    {
-      "key": "うけとりかた|受け取り方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-707",
+      "id": "reviewed-practical-20261203-841",
       "level": "N3"
     },
     {
-      "key": "すごしかた|過ごし方",
+      "key": "たいおうりょく|対応力",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-708",
+      "id": "reviewed-practical-20261203-842",
+      "level": "N2"
+    },
+    {
+      "key": "じつようせい|実用性",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-843",
+      "level": "N2"
+    },
+    {
+      "key": "あんぜんせい|安全性",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-844",
+      "level": "N2"
+    },
+    {
+      "key": "まんぞくど|満足度",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-845",
+      "level": "N2"
+    },
+    {
+      "key": "にんちど|認知度",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-846",
+      "level": "N2"
+    },
+    {
+      "key": "しきんぶそく|資金不足",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-847",
+      "level": "N2"
+    },
+    {
+      "key": "えいようぶそく|栄養不足",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-848",
       "level": "N3"
     },
     {
-      "key": "あるきかた|歩き方",
+      "key": "すいぶんぶそく|水分不足",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-709",
-      "level": "N4"
-    },
-    {
-      "key": "はしりかた|走り方",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-710",
-      "level": "N4"
-    },
-    {
-      "key": "まちじかん|待ち時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-711",
-      "level": "N4"
-    },
-    {
-      "key": "しょようじかん|所要時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-712",
+      "id": "reviewed-practical-20261203-849",
       "level": "N3"
     },
     {
-      "key": "りようじかん|利用時間",
+      "key": "せつめいぶそく|説明不足",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-713",
+      "id": "reviewed-practical-20261203-850",
       "level": "N3"
     },
     {
-      "key": "とうちゃくじこく|到着時刻",
+      "key": "かくにんぶそく|確認不足",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-714",
+      "id": "reviewed-practical-20261203-851",
       "level": "N3"
     },
     {
-      "key": "しゅっぱつじこく|出発時刻",
+      "key": "きょうきゅうぶそく|供給不足",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-715",
+      "id": "reviewed-practical-20261203-852",
+      "level": "N2"
+    },
+    {
+      "key": "きょうきゅうかじょう|供給過剰",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-853",
+      "level": "N2"
+    },
+    {
+      "key": "ざいこかじょう|在庫過剰",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-854",
+      "level": "N2"
+    },
+    {
+      "key": "せっしょくふりょう|接触不良",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-855",
+      "level": "N2"
+    },
+    {
+      "key": "しょうかふりょう|消化不良",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-856",
+      "level": "N2"
+    },
+    {
+      "key": "つうしんふりょう|通信不良",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-857",
+      "level": "N2"
+    },
+    {
+      "key": "しんせいしゃ|申請者",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-858",
       "level": "N3"
     },
     {
-      "key": "もうしこみきげん|申込期限",
+      "key": "じゅこうしゃ|受講者",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-716",
+      "id": "reviewed-practical-20261203-859",
       "level": "N2"
     },
     {
-      "key": "ゆうこうきげん|有効期限",
+      "key": "どうこうしゃ|同行者",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-717",
+      "id": "reviewed-practical-20261203-860",
       "level": "N2"
     },
     {
-      "key": "ぼしゅうきかん|募集期間",
+      "key": "うけつけがかり|受付係",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-718",
-      "level": "N2"
-    },
-    {
-      "key": "りようきかん|利用期間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-719",
+      "id": "reviewed-practical-20261203-861",
       "level": "N3"
     },
     {
-      "key": "とどけでしょ|届出書",
+      "key": "しゅうごうばしょ|集合場所",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-720",
-      "level": "N2"
-    },
-    {
-      "key": "かくにんしょ|確認書",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-721",
-      "level": "N2"
-    },
-    {
-      "key": "どういしょ|同意書",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-722",
-      "level": "N2"
-    },
-    {
-      "key": "しょうだくしょ|承諾書",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-723",
-      "level": "N2"
-    },
-    {
-      "key": "ざいしょくしょうめいしょ|在職証明書",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-724",
-      "level": "N2"
-    },
-    {
-      "key": "さんかしょう|参加証",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-725",
-      "level": "N2"
-    },
-    {
-      "key": "うけつけばんごう|受付番号",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-726",
+      "id": "reviewed-practical-20261203-862",
       "level": "N3"
     },
     {
-      "key": "といあわせさき|問い合わせ先",
+      "key": "きつえんじょ|喫煙所",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-727",
+      "id": "reviewed-practical-20261203-863",
       "level": "N3"
     },
     {
-      "key": "さいようたんとうしゃ|採用担当者",
+      "key": "きゅうけいしつ|休憩室",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-728",
-      "level": "N2"
-    },
-    {
-      "key": "きゅうじんじょうほう|求人情報",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-729",
-      "level": "N2"
-    },
-    {
-      "key": "ぼしゅうようこう|募集要項",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-730",
-      "level": "N2"
-    },
-    {
-      "key": "おうぼしかく|応募資格",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-731",
-      "level": "N2"
-    },
-    {
-      "key": "おうぼじょうけん|応募条件",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-732",
-      "level": "N2"
-    },
-    {
-      "key": "せんこうけっか|選考結果",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-733",
-      "level": "N2"
-    },
-    {
-      "key": "めんせつかん|面接官",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-734",
+      "id": "reviewed-practical-20261203-864",
       "level": "N3"
     },
     {
-      "key": "きんむさき|勤務先",
+      "key": "ほかんばしょ|保管場所",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-735",
+      "id": "reviewed-practical-20261203-865",
       "level": "N3"
     },
     {
-      "key": "きんむけいたい|勤務形態",
+      "key": "にもつおきば|荷物置き場",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-736",
-      "level": "N2"
-    },
-    {
-      "key": "こようけいたい|雇用形態",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-737",
-      "level": "N2"
-    },
-    {
-      "key": "けんしゅうきかん|研修期間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-738",
-      "level": "N2"
-    },
-    {
-      "key": "たいしょくりゆう|退職理由",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-739",
-      "level": "N2"
-    },
-    {
-      "key": "たいしょくてつづき|退職手続き",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-740",
-      "level": "N2"
-    },
-    {
-      "key": "ぎょうむないよう|業務内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-741",
-      "level": "N2"
-    },
-    {
-      "key": "じょうしゃじかん|乗車時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-742",
+      "id": "reviewed-practical-20261203-866",
       "level": "N3"
     },
     {
-      "key": "じょうしゃいち|乗車位置",
+      "key": "しりょうかん|資料館",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-743",
+      "id": "reviewed-practical-20261203-867",
       "level": "N3"
     },
     {
-      "key": "のりかええき|乗換駅",
+      "key": "にゅうかいてつづき|入会手続き",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-744",
+      "id": "reviewed-practical-20261203-868",
       "level": "N3"
     },
     {
-      "key": "はっしゃじこく|発車時刻",
+      "key": "かいやくてつづき|解約手続き",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-745",
+      "id": "reviewed-practical-20261203-869",
+      "level": "N2"
+    },
+    {
+      "key": "へんこうてつづき|変更手続き",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-870",
       "level": "N3"
     },
     {
-      "key": "うんこうじょうきょう|運行状況",
+      "key": "こうしんてつづき|更新手続き",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-746",
-      "level": "N2"
-    },
-    {
-      "key": "うんきゅうじょうほう|運休情報",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-747",
-      "level": "N2"
-    },
-    {
-      "key": "こうつうじょうほう|交通情報",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-748",
+      "id": "reviewed-practical-20261203-871",
       "level": "N3"
     },
     {
-      "key": "れんぱくりょうきん|連泊料金",
+      "key": "じゅうしょへんこう|住所変更",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-749",
-      "level": "N2"
-    },
-    {
-      "key": "くうしつじょうきょう|空室状況",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-750",
-      "level": "N2"
-    },
-    {
-      "key": "じゅしんよやく|受診予約",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-751",
-      "level": "N2"
-    },
-    {
-      "key": "しんさつじかん|診察時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-752",
+      "id": "reviewed-practical-20261203-872",
       "level": "N3"
     },
     {
-      "key": "けんさけっか|検査結果",
+      "key": "さいはっこうしんせい|再発行申請",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-753",
+      "id": "reviewed-practical-20261203-873",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうかしんせい|休暇申請",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-874",
+      "level": "N2"
+    },
+    {
+      "key": "りようしんせい|利用申請",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-875",
+      "level": "N2"
+    },
+    {
+      "key": "きゅうがくとどけ|休学届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-876",
+      "level": "N2"
+    },
+    {
+      "key": "けっせきとどけ|欠席届",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-877",
+      "level": "N2"
+    },
+    {
+      "key": "せいぎょそうち|制御装置",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-878",
+      "level": "N2"
+    },
+    {
+      "key": "かんきそうち|換気装置",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-879",
+      "level": "N2"
+    },
+    {
+      "key": "けんちき|検知器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-880",
+      "level": "N2"
+    },
+    {
+      "key": "じょしつき|除湿機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-881",
+      "level": "N2"
+    },
+    {
+      "key": "かしつき|加湿器",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-882",
+      "level": "N2"
+    },
+    {
+      "key": "くうきせいじょうき|空気清浄機",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-883",
+      "level": "N2"
+    },
+    {
+      "key": "おんしつどけい|温湿度計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-884",
+      "level": "N2"
+    },
+    {
+      "key": "でんりょくけい|電力計",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-885",
+      "level": "N2"
+    },
+    {
+      "key": "じゅんばんまち|順番待ち",
+      "source": "fixup",
+      "id": "reviewed-practical-20261203-886",
       "level": "N3"
     },
     {
-      "key": "しんだんけっか|診断結果",
+      "key": "にゅうかまち|入荷待ち",
       "source": "fixup",
-      "id": "reviewed-practical-20261203-754",
+      "id": "reviewed-practical-20261203-887",
       "level": "N2"
-    },
-    {
-      "key": "ちりょうひ|治療費",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-755",
-      "level": "N3"
-    },
-    {
-      "key": "しんさつりょう|診察料",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-756",
-      "level": "N2"
-    },
-    {
-      "key": "いりょうひ|医療費",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-757",
-      "level": "N2"
-    },
-    {
-      "key": "ふくやくしどう|服薬指導",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-758",
-      "level": "N2"
-    },
-    {
-      "key": "きおうれき|既往歴",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-759",
-      "level": "N2"
-    },
-    {
-      "key": "すいみんぶそく|睡眠不足",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-760",
-      "level": "N3"
-    },
-    {
-      "key": "しょうひんかかく|商品価格",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-761",
-      "level": "N3"
-    },
-    {
-      "key": "きぼうこうりかかく|希望小売価格",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-762",
-      "level": "N2"
-    },
-    {
-      "key": "こうにゅうりれき|購入履歴",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-763",
-      "level": "N2"
-    },
-    {
-      "key": "ちゅうもんばんごう|注文番号",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-764",
-      "level": "N3"
-    },
-    {
-      "key": "ちゅうもんないよう|注文内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-765",
-      "level": "N3"
-    },
-    {
-      "key": "へんぴんじょうけん|返品条件",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-766",
-      "level": "N2"
-    },
-    {
-      "key": "そうりょうふたん|送料負担",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-767",
-      "level": "N2"
-    },
-    {
-      "key": "ざいこじょうきょう|在庫状況",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-768",
-      "level": "N2"
-    },
-    {
-      "key": "はいたつよていび|配達予定日",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-769",
-      "level": "N3"
-    },
-    {
-      "key": "こうにゅうしゃ|購入者",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-770",
-      "level": "N2"
-    },
-    {
-      "key": "とうろくじょうほう|登録情報",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-771",
-      "level": "N3"
-    },
-    {
-      "key": "とうろくないよう|登録内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-772",
-      "level": "N3"
-    },
-    {
-      "key": "とうろくがめん|登録画面",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-773",
-      "level": "N3"
-    },
-    {
-      "key": "かくにんがめん|確認画面",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-774",
-      "level": "N3"
-    },
-    {
-      "key": "にゅうりょくらん|入力欄",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-775",
-      "level": "N3"
-    },
-    {
-      "key": "けんさくけっか|検索結果",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-776",
-      "level": "N3"
-    },
-    {
-      "key": "えつらんりれき|閲覧履歴",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-777",
-      "level": "N2"
-    },
-    {
-      "key": "こうしんりれき|更新履歴",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-778",
-      "level": "N2"
-    },
-    {
-      "key": "せつぞくじょうきょう|接続状況",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-779",
-      "level": "N2"
-    },
-    {
-      "key": "ようりょうぶそく|容量不足",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-780",
-      "level": "N2"
-    },
-    {
-      "key": "にんしょうばんごう|認証番号",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-781",
-      "level": "N2"
-    },
-    {
-      "key": "がくしゅうじかん|学習時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-782",
-      "level": "N3"
-    },
-    {
-      "key": "がくしゅうないよう|学習内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-783",
-      "level": "N3"
-    },
-    {
-      "key": "がくしゅうほうほう|学習方法",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-784",
-      "level": "N3"
-    },
-    {
-      "key": "がくしゅうこうか|学習効果",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-785",
-      "level": "N3"
-    },
-    {
-      "key": "りかいど|理解度",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-786",
-      "level": "N2"
-    },
-    {
-      "key": "たっせいど|達成度",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-787",
-      "level": "N2"
-    },
-    {
-      "key": "せいとうりつ|正答率",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-788",
-      "level": "N2"
-    },
-    {
-      "key": "とくてんりつ|得点率",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-789",
-      "level": "N2"
-    },
-    {
-      "key": "しけんかいじょう|試験会場",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-790",
-      "level": "N3"
-    },
-    {
-      "key": "しけんけっか|試験結果",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-791",
-      "level": "N3"
-    },
-    {
-      "key": "しけんにってい|試験日程",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-792",
-      "level": "N3"
-    },
-    {
-      "key": "しけんじかん|試験時間",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-793",
-      "level": "N3"
-    },
-    {
-      "key": "じゅけんしかく|受験資格",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-794",
-      "level": "N2"
-    },
-    {
-      "key": "ごうかくはっぴょう|合格発表",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-795",
-      "level": "N3"
-    },
-    {
-      "key": "せつびかんり|設備管理",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-796",
-      "level": "N2"
-    },
-    {
-      "key": "せつびてんけん|設備点検",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-797",
-      "level": "N2"
-    },
-    {
-      "key": "てんけんこうもく|点検項目",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-798",
-      "level": "N2"
-    },
-    {
-      "key": "てんけんけっか|点検結果",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-799",
-      "level": "N2"
-    },
-    {
-      "key": "こしょうかしょ|故障箇所",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-800",
-      "level": "N2"
-    },
-    {
-      "key": "さぎょうてじゅん|作業手順",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-801",
-      "level": "N2"
-    },
-    {
-      "key": "さぎょうないよう|作業内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-802",
-      "level": "N3"
-    },
-    {
-      "key": "あんぜんたいさく|安全対策",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-803",
-      "level": "N2"
-    },
-    {
-      "key": "うんてんじょうたい|運転状態",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-804",
-      "level": "N2"
-    },
-    {
-      "key": "しょうひでんりょく|消費電力",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-805",
-      "level": "N2"
-    },
-    {
-      "key": "でんりょくしようりょう|電力使用量",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-806",
-      "level": "N2"
-    },
-    {
-      "key": "れんらくほうほう|連絡方法",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-807",
-      "level": "N3"
-    },
-    {
-      "key": "れんらくじこう|連絡事項",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-808",
-      "level": "N2"
-    },
-    {
-      "key": "ちゅういじこう|注意事項",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-809",
-      "level": "N3"
-    },
-    {
-      "key": "かくにんじこう|確認事項",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-810",
-      "level": "N2"
-    },
-    {
-      "key": "へんこうないよう|変更内容",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-811",
-      "level": "N3"
-    },
-    {
-      "key": "へんこうりゆう|変更理由",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-812",
-      "level": "N3"
-    },
-    {
-      "key": "りようもくてき|利用目的",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-813",
-      "level": "N3"
-    },
-    {
-      "key": "しようもくてき|使用目的",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-814",
-      "level": "N3"
-    },
-    {
-      "key": "しようほうほう|使用方法",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-815",
-      "level": "N3"
-    },
-    {
-      "key": "りようじょうけん|利用条件",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-816",
-      "level": "N2"
-    },
-    {
-      "key": "しようきんし|使用禁止",
-      "source": "fixup",
-      "id": "reviewed-practical-20261203-817",
-      "level": "N3"
     }
   ],
   "levelCorrections": [],
-  "overlayKeys": 1476,
+  "overlayKeys": 1546,
   "policy": "Existing strongest evidence retained; alternatives recorded; new supplements remain provisional grade D; no N1 estimates."
 }
