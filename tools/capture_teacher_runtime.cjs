@@ -16,6 +16,26 @@ const {chromium}=require(process.cwd()+'/node_modules/playwright');
    const pack=w=>({key:key(w),id:w.id,reading:w.reading,display:w.kanji||w.displayWord||w.reading,meaning:w.meaning,level:w.level,estimated:w.estimated===true,levelSource:w.levelSource||'',teacherGrade:w.teacherGrade||'',teacherBasis:w.teacherBasis||''});
    return {words:window.WA.words.map(pack),fixups:(window.VOCAB_COMMON_FIXUPS||[]).map(pack),coreCount:window.WA.coreCount,overlay:window.VOCAB_TEACHER_RUNTIME_OVERLAY_META};
   });
+  // Audit every approved batch-8 lexical row and every reviewed spelling alias in the real wordlist UI.
+  const reviewed=JSON.parse(fs.readFileSync('data/practical_vocab_review_batch8.json','utf8')).items;
+  if(reviewed.length!==138)throw Error('unexpected batch 8 review count');
+  const lexical=await page.evaluate(items=>{
+   const rows=new Map(window.WA.words.map(w=>[w.reading+'|'+(w.kanji||w.displayWord||w.reading),w]));
+   return items.filter(x=>{const w=rows.get(x.reading+'|'+x.display);return !w||w.meaning!==x.meaning||w.level!==x.level||!w.estimated||JSON.stringify(window.WordlistPOS.labels(w))!==JSON.stringify(x.pos);}).map(x=>x.display);
+  },reviewed);
+  if(lexical.length)throw Error('batch 8 lexical mismatches '+JSON.stringify(lexical));
+  await page.evaluate(()=>{document.querySelectorAll('.level input').forEach(x=>x.checked=true);window.WA.available();});
+  const aliasRows=reviewed.filter(x=>x.variants.length);
+  if(aliasRows.length!==13)throw Error('unexpected batch 8 alias count');
+  let aliasCount=0;
+  for(const item of aliasRows)for(const alias of item.variants){
+   await page.locator('#search').fill(alias);
+   const matched=await page.evaluate(x=>(window.WA.listView||[]).filter(w=>w.reading===x.reading&&(w.kanji||w.displayWord||w.reading)===x.display).length,item);
+   if(matched!==1)throw Error('alias search failed '+alias+' -> '+item.display+' matches='+matched);
+   aliasCount++;
+  }
+  await page.locator('#search').fill('');
+  console.log('BATCH 8 BROWSER LEXICAL PASS',reviewed.length,'ALIAS GROUPS PASS',aliasRows.length,'ALIASES PASS',aliasCount);
   if(errors.length)throw Error('browser errors '+errors.join(' | '));
   if(snapshot.coreCount<10000)throw Error('upstream core underfilled '+snapshot.coreCount);
   const keys=new Set(snapshot.words.map(w=>w.key));

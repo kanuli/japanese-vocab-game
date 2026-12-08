@@ -77,8 +77,13 @@ function adverbialQueryMatch(w,q){
   var base=q.slice(0,-1)+'い';
   return [w.kanji,w.displayWord,w.reading].map(normSearch).some(function(f){return f===base;});
 }
+// Reviewed spelling aliases: exact reading + written form only, never extra vocabulary rows.
+var reviewedSpellingAliases={"もうしこみけんすう|申込件数":["申込み件数","申し込み件数"],"しはらいがく|支払額":["支払い額"],"とらえかた|捉え方":["とらえ方"],"ほめかた|褒め方":["ほめ方"],"しかりかた|叱り方":["しかり方"],"うけとりかた|受け取り方":["受取り方"],"もうしこみきげん|申込期限":["申込み期限","申し込み期限"],"とどけでしょ|届出書":["届け出書"],"うけつけばんごう|受付番号":["受け付け番号"],"といあわせさき|問い合わせ先":["問合せ先","問合わせ先"],"たいしょくてつづき|退職手続き":["退職手続"],"のりかええき|乗換駅":["乗換え駅","乗り換え駅"],"こしょうかしょ|故障箇所":["故障個所"]};
 function smartMatch(w,q,variants){
   if(adverbialQueryMatch(w,q))return true;
+  var aliasKey=String(w.reading||'')+'|'+String(w.kanji||w.displayWord||w.reading||'');
+  var aliases=Object.prototype.hasOwnProperty.call(reviewedSpellingAliases,aliasKey)?reviewedSpellingAliases[aliasKey]:[];
+  if(q&&aliases.some(function(a){return normSearch(a)===q;}))return true;
   if(!q)return true;
   var jp=[w.kanji,w.displayWord,w.reading].map(normSearch).filter(Boolean),i,j,f,v;
   for(i=0;i<jp.length;i++){
