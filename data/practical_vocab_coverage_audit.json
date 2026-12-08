@@ -1,5 +1,5 @@
 {
-  "version": "20261208-practical-scene-v9",
+  "version": "20261208-practical-scene-v10",
   "scope": "Repository source inventory (not live browser, upstream CSV or NAS). Core verified keys plus additive vocabulary source files. NFKC and kana reading normalization; no automatic synonyms; explicit variants only. Audio independent; no auto-publish.",
   "sourceRows": {
     "data/vocab_core_verified.js": 10531,
@@ -8,21 +8,21 @@
     "data/coverage_deferred_manual.js": 185,
     "data/coverage_sourcecheck_manual.js": 66,
     "data/coverage_postreview_manual.js": 1,
-    "data/vocab_common_fixups.js": 973
+    "data/vocab_common_fixups.js": 1043
   },
-  "uniqueInventoryKeys": 33477,
+  "uniqueInventoryKeys": 33547,
   "totals": {
     "total": 1071,
-    "exact": 982,
+    "exact": 1052,
     "variant": 7,
     "reading_review": 0,
-    "missing": 77,
-    "phrase_only": 5
+    "missing": 0,
+    "phrase_only": 12
   },
   "uniqueCandidateKeys": 1039,
   "approvedBatch": {
-    "expected": 817,
-    "passed": 817,
+    "expected": 887,
+    "passed": 887,
     "failed": 0
   },
   "groups": [
@@ -8654,17 +8654,20 @@
       "label": "動詞連用形＋物・事",
       "counts": {
         "total": 11,
-        "exact": 5,
+        "exact": 11,
         "variant": 0,
         "reading_review": 0,
-        "missing": 6,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
         {
           "display": "届け物",
           "reading": "とどけもの",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "探し物",
@@ -8677,7 +8680,10 @@
         {
           "display": "預かり物",
           "reading": "あずかりもの",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "贈り物",
@@ -8690,7 +8696,13 @@
         {
           "display": "頼まれ事",
           "reading": "たのまれごと",
-          "status": "missing"
+          "variants": [
+            "頼まれごと"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "考え事",
@@ -8706,7 +8718,10 @@
           "variants": [
             "困りごと"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "悩み事",
@@ -8714,7 +8729,10 @@
           "variants": [
             "悩みごと"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "習い事",
@@ -8730,7 +8748,10 @@
           "variants": [
             "頼みごと"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "忘れ物",
@@ -8747,10 +8768,10 @@
       "label": "動詞連用形・名詞＋先・元・口",
       "counts": {
         "total": 10,
-        "exact": 3,
+        "exact": 10,
         "variant": 0,
         "reading_review": 0,
-        "missing": 7,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -8765,7 +8786,10 @@
         {
           "display": "送付先",
           "reading": "そうふさき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "送り先",
@@ -8778,7 +8802,10 @@
         {
           "display": "提出先",
           "reading": "ていしゅつさき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "申込先",
@@ -8787,27 +8814,45 @@
             "申込み先",
             "申し込み先"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "購入元",
           "reading": "こうにゅうもと",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "発行元",
           "reading": "はっこうもと",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "販売元",
           "reading": "はんばいもと",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "乗り口",
           "reading": "のりぐち",
-          "status": "missing"
+          "variants": [
+            "乗口"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "非常口",
@@ -8824,32 +8869,44 @@
       "label": "金額・費用・手數料",
       "counts": {
         "total": 8,
-        "exact": 1,
+        "exact": 8,
         "variant": 0,
         "reading_review": 0,
-        "missing": 7,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
         {
           "display": "入会金",
           "reading": "にゅうかいきん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "月会費",
           "reading": "げっかいひ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "解約料",
           "reading": "かいやくりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "延滞金",
           "reading": "えんたいきん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "追加料金",
@@ -8862,17 +8919,26 @@
         {
           "display": "事務手数料",
           "reading": "じむてすうりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "再発行手数料",
           "reading": "さいはっこうてすうりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "返金手数料",
           "reading": "へんきんてすうりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -8881,17 +8947,20 @@
       "label": "～力・～性・～度",
       "counts": {
         "total": 12,
-        "exact": 3,
+        "exact": 12,
         "variant": 0,
         "reading_review": 0,
-        "missing": 9,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
         {
           "display": "判断力",
           "reading": "はんだんりょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "集中力",
@@ -8904,32 +8973,50 @@
         {
           "display": "読解力",
           "reading": "どっかいりょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "表現力",
           "reading": "ひょうげんりょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "記憶力",
           "reading": "きおくりょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "対応力",
           "reading": "たいおうりょく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "実用性",
           "reading": "じつようせい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "安全性",
           "reading": "あんぜんせい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "耐久性",
@@ -8950,12 +9037,18 @@
         {
           "display": "満足度",
           "reading": "まんぞくど",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "認知度",
           "reading": "にんちど",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -8964,10 +9057,10 @@
       "label": "～不足・～過剰・～不良",
       "counts": {
         "total": 12,
-        "exact": 1,
+        "exact": 12,
         "variant": 0,
         "reading_review": 0,
-        "missing": 11,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -8982,57 +9075,90 @@
         {
           "display": "資金不足",
           "reading": "しきんぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "栄養不足",
           "reading": "えいようぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "水分不足",
           "reading": "すいぶんぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "説明不足",
           "reading": "せつめいぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "確認不足",
           "reading": "かくにんぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "供給不足",
           "reading": "きょうきゅうぶそく",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "供給過剰",
           "reading": "きょうきゅうかじょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "在庫過剰",
           "reading": "ざいこかじょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "接触不良",
           "reading": "せっしょくふりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "消化不良",
           "reading": "しょうかふりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "通信不良",
           "reading": "つうしんふりょう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -9041,10 +9167,10 @@
       "label": "～者・～員・～係",
       "counts": {
         "total": 12,
-        "exact": 8,
+        "exact": 12,
         "variant": 0,
         "reading_review": 0,
-        "missing": 4,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -9075,7 +9201,10 @@
         {
           "display": "申請者",
           "reading": "しんせいしゃ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "登録者",
@@ -9088,12 +9217,18 @@
         {
           "display": "受講者",
           "reading": "じゅこうしゃ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "同行者",
           "reading": "どうこうしゃ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "同伴者",
@@ -9130,7 +9265,13 @@
         {
           "display": "受付係",
           "reading": "うけつけがかり",
-          "status": "missing"
+          "variants": [
+            "受け付け係"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -9139,22 +9280,28 @@
       "label": "～所・～場・～室・～館",
       "counts": {
         "total": 9,
-        "exact": 3,
+        "exact": 9,
         "variant": 0,
         "reading_review": 0,
-        "missing": 6,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
         {
           "display": "集合場所",
           "reading": "しゅうごうばしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "喫煙所",
           "reading": "きつえんじょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "待合室",
@@ -9175,7 +9322,10 @@
         {
           "display": "休憩室",
           "reading": "きゅうけいしつ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "駐輪場",
@@ -9188,17 +9338,29 @@
         {
           "display": "保管場所",
           "reading": "ほかんばしょ",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "荷物置き場",
           "reading": "にもつおきば",
-          "status": "missing"
+          "variants": [
+            "荷物置場"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "資料館",
           "reading": "しりょうかん",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -9207,10 +9369,10 @@
       "label": "～手続・～申請・～届",
       "counts": {
         "total": 10,
-        "exact": 0,
+        "exact": 10,
         "variant": 0,
         "reading_review": 0,
-        "missing": 10,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
@@ -9220,7 +9382,10 @@
           "variants": [
             "入会手続"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "解約手続き",
@@ -9228,7 +9393,10 @@
           "variants": [
             "解約手続"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "変更手続き",
@@ -9236,7 +9404,10 @@
           "variants": [
             "変更手続"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "更新手続き",
@@ -9244,37 +9415,64 @@
           "variants": [
             "更新手続"
           ],
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "住所変更",
           "reading": "じゅうしょへんこう",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "再発行申請",
           "reading": "さいはっこうしんせい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "休暇申請",
           "reading": "きゅうかしんせい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "利用申請",
           "reading": "りようしんせい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "休学届",
           "reading": "きゅうがくとどけ",
-          "status": "missing"
+          "variants": [
+            "休学届け"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "欠席届",
           "reading": "けっせきとどけ",
-          "status": "missing"
+          "variants": [
+            "欠席届け"
+          ],
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -9283,22 +9481,28 @@
       "label": "～装置・～機・～器・～計",
       "counts": {
         "total": 11,
-        "exact": 3,
+        "exact": 11,
         "variant": 0,
         "reading_review": 0,
-        "missing": 8,
+        "missing": 0,
         "phrase_only": 0
       },
       "items": [
         {
           "display": "制御装置",
           "reading": "せいぎょそうち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "換気装置",
           "reading": "かんきそうち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "安全装置",
@@ -9311,7 +9515,10 @@
         {
           "display": "検知器",
           "reading": "けんちき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "測定器",
@@ -9332,27 +9539,42 @@
         {
           "display": "除湿機",
           "reading": "じょしつき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "加湿器",
           "reading": "かしつき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "空気清浄機",
           "reading": "くうきせいじょうき",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "温湿度計",
           "reading": "おんしつどけい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "電力計",
           "reading": "でんりょくけい",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         }
       ]
     },
@@ -9361,11 +9583,11 @@
       "label": "～中・～済み・～待ち・～予定",
       "counts": {
         "total": 12,
-        "exact": 2,
+        "exact": 4,
         "variant": 1,
         "reading_review": 0,
-        "missing": 9,
-        "phrase_only": 0
+        "missing": 0,
+        "phrase_only": 7
       },
       "items": [
         {
@@ -9379,7 +9601,8 @@
         {
           "display": "準備中",
           "reading": "じゅんびちゅう",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "受付中",
@@ -9392,22 +9615,26 @@
         {
           "display": "使用中",
           "reading": "しようちゅう",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "点検中",
           "reading": "てんけんちゅう",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "修理中",
           "reading": "しゅうりちゅう",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "予約済み",
           "reading": "よやくずみ",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "支払済み",
@@ -9424,22 +9651,30 @@
         {
           "display": "確認済み",
           "reading": "かくにんずみ",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         },
         {
           "display": "順番待ち",
           "reading": "じゅんばんまち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "入荷待ち",
           "reading": "にゅうかまち",
-          "status": "missing"
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
         },
         {
           "display": "発送予定",
           "reading": "はっそうよてい",
-          "status": "missing"
+          "disposition": "phrase_only",
+          "status": "phrase_only"
         }
       ]
     }

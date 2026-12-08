@@ -36,6 +36,25 @@ const {chromium}=require(process.cwd()+'/node_modules/playwright');
   }
   await page.locator('#search').fill('');
   console.log('BATCH 8 BROWSER LEXICAL PASS',reviewed.length,'ALIAS GROUPS PASS',aliasRows.length,'ALIASES PASS',aliasCount);
+  // Batch 9: verify approved exact lexical rows and real browser searches.
+  const batch9=JSON.parse(fs.readFileSync('data/practical_vocab_review_batch9.json','utf8')).items;
+  const admitted=batch9.filter(x=>x.decision==='approved'), phrases=batch9.filter(x=>x.decision==='phrase_only');
+  if(batch9.length!==77||admitted.length!==70||phrases.length!==7||snapshot.words.length<33557)throw Error('batch 9 count or runtime underfill '+snapshot.words.length);
+  const problems=await page.evaluate(({admitted,phrases})=>{
+   const rows=new Map(window.WA.words.map(w=>[w.reading+'|'+(w.kanji||w.displayWord||w.reading),w]));
+   const bad=admitted.filter(x=>{const w=rows.get(x.reading+'|'+x.display);return !w||w.meaning!==x.meaning||w.level!==x.level||!w.estimated||JSON.stringify(window.WordlistPOS.labels(w))!==JSON.stringify(x.pos);}).map(x=>x.display);
+   return bad.concat(phrases.filter(x=>rows.has(x.reading+'|'+x.display)).map(x=>'unexpected phrase '+x.display));
+  },{admitted,phrases});
+  if(problems.length)throw Error('batch 9 lexical problems '+JSON.stringify(problems));
+  let alias9=0;
+  for(const item of admitted)for(const alias of [...item.variants,...item.otherReadings]){
+   await page.locator('#search').fill(alias);
+   const n=await page.evaluate(x=>(window.WA.listView||[]).filter(w=>w.reading===x.reading&&(w.kanji||w.displayWord||w.reading)===x.display).length,item);
+   if(n!==1)throw Error('batch 9 alias search failed '+alias+' -> '+item.display);
+   alias9++;
+  }
+  await page.locator('#search').fill('');
+  console.log('BATCH 9 BROWSER LEXICAL PASS',admitted.length,'PHRASE EXCLUSIONS PASS',phrases.length,'ALIASES PASS',alias9);
   if(errors.length)throw Error('browser errors '+errors.join(' | '));
   if(snapshot.coreCount<10000)throw Error('upstream core underfilled '+snapshot.coreCount);
   const keys=new Set(snapshot.words.map(w=>w.key));

@@ -54,3 +54,9 @@ const batch8AliasRows=batch8Review.filter(x=>x.variants.length);
 assert.equal(batch8AliasRows.length,13);
 for(const x of batch8AliasRows){const w=words.find(y=>y.id===x.id);assert.ok(w);for(const a of x.variants){const q=searchCtx.normSearch(a);assert.equal(searchCtx.smartMatch(w,q,searchCtx.deinflectSearch(q)),true,a);assert.ok(searchCtx.reviewedSpellingAliases[w.reading+'|'+w.displayWord].includes(a));assert.equal(Object.prototype.hasOwnProperty.call(searchCtx.reviewedSpellingAliases,'べつのよみ|'+w.displayWord),false,'alias must not be registered for another reading');}}
 console.log('Batch 8 reviewed spelling alias search PASS',batch8AliasRows.length);
+
+// Batch 9: exact admission, approved lexical metadata and alternative search.
+const review9=JSON.parse(fs.readFileSync('data/practical_vocab_review_batch9.json','utf8')).items;
+assert.equal(review9.length,77);assert.equal(review9.filter(x=>x.decision==='approved').length,70);assert.equal(review9.filter(x=>x.decision==='phrase_only').length,7);
+for(const x of review9){const matching=merged.filter(w=>w.reading===x.reading&&w.displayWord===x.display);if(x.decision==='phrase_only'){assert.equal(matching.length,0);continue;}assert.equal(matching.length,1);const w=matching[0];assert.equal(w.id,x.id);assert.equal(w.meaning,x.meaning);assert.equal(w.level,x.level);assert.deepEqual(POS.labels(w),Array.from(x.pos));for(const a of [...x.variants,...x.otherReadings]){const q=searchCtx.normSearch(a);assert.equal(searchCtx.smartMatch(w,q,searchCtx.deinflectSearch(q)),true,a);}}
+console.log('Batch 9 lexical admission and phrase exclusions PASS');

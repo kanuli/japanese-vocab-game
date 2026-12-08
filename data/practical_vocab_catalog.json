@@ -1,5 +1,5 @@
 {
-  "version": "20261208-practical-scene-v9",
+  "version": "20261208-practical-scene-v10",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -4472,7 +4472,10 @@
         },
         {
           "display": "頼まれ事",
-          "reading": "たのまれごと"
+          "reading": "たのまれごと",
+          "variants": [
+            "頼まれごと"
+          ]
         },
         {
           "display": "考え事",
@@ -4551,7 +4554,10 @@
         },
         {
           "display": "乗り口",
-          "reading": "のりぐち"
+          "reading": "のりぐち",
+          "variants": [
+            "乗口"
+          ]
         },
         {
           "display": "非常口",
@@ -4755,7 +4761,10 @@
         },
         {
           "display": "受付係",
-          "reading": "うけつけがかり"
+          "reading": "うけつけがかり",
+          "variants": [
+            "受け付け係"
+          ]
         }
       ]
     },
@@ -4793,7 +4802,10 @@
         },
         {
           "display": "荷物置き場",
-          "reading": "にもつおきば"
+          "reading": "にもつおきば",
+          "variants": [
+            "荷物置場"
+          ]
         },
         {
           "display": "資料館",
@@ -4851,11 +4863,17 @@
         },
         {
           "display": "休学届",
-          "reading": "きゅうがくとどけ"
+          "reading": "きゅうがくとどけ",
+          "variants": [
+            "休学届け"
+          ]
         },
         {
           "display": "欠席届",
-          "reading": "けっせきとどけ"
+          "reading": "けっせきとどけ",
+          "variants": [
+            "欠席届け"
+          ]
         }
       ]
     },
@@ -4919,7 +4937,8 @@
         },
         {
           "display": "準備中",
-          "reading": "じゅんびちゅう"
+          "reading": "じゅんびちゅう",
+          "disposition": "phrase_only"
         },
         {
           "display": "受付中",
@@ -4927,19 +4946,23 @@
         },
         {
           "display": "使用中",
-          "reading": "しようちゅう"
+          "reading": "しようちゅう",
+          "disposition": "phrase_only"
         },
         {
           "display": "点検中",
-          "reading": "てんけんちゅう"
+          "reading": "てんけんちゅう",
+          "disposition": "phrase_only"
         },
         {
           "display": "修理中",
-          "reading": "しゅうりちゅう"
+          "reading": "しゅうりちゅう",
+          "disposition": "phrase_only"
         },
         {
           "display": "予約済み",
-          "reading": "よやくずみ"
+          "reading": "よやくずみ",
+          "disposition": "phrase_only"
         },
         {
           "display": "支払済み",
@@ -4950,7 +4973,8 @@
         },
         {
           "display": "確認済み",
-          "reading": "かくにんずみ"
+          "reading": "かくにんずみ",
+          "disposition": "phrase_only"
         },
         {
           "display": "順番待ち",
@@ -4962,7 +4986,8 @@
         },
         {
           "display": "発送予定",
-          "reading": "はっそうよてい"
+          "reading": "はっそうよてい",
+          "disposition": "phrase_only"
         }
       ]
     }
@@ -9052,6 +9077,356 @@
       "id": "reviewed-practical-20261203-817",
       "display": "使用禁止",
       "reading": "しようきんし"
+    },
+    {
+      "id": "reviewed-practical-20261203-818",
+      "display": "届け物",
+      "reading": "とどけもの"
+    },
+    {
+      "id": "reviewed-practical-20261203-819",
+      "display": "預かり物",
+      "reading": "あずかりもの"
+    },
+    {
+      "id": "reviewed-practical-20261203-820",
+      "display": "頼まれ事",
+      "reading": "たのまれごと"
+    },
+    {
+      "id": "reviewed-practical-20261203-821",
+      "display": "困り事",
+      "reading": "こまりごと"
+    },
+    {
+      "id": "reviewed-practical-20261203-822",
+      "display": "悩み事",
+      "reading": "なやみごと"
+    },
+    {
+      "id": "reviewed-practical-20261203-823",
+      "display": "頼み事",
+      "reading": "たのみごと"
+    },
+    {
+      "id": "reviewed-practical-20261203-824",
+      "display": "送付先",
+      "reading": "そうふさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-825",
+      "display": "提出先",
+      "reading": "ていしゅつさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-826",
+      "display": "申込先",
+      "reading": "もうしこみさき"
+    },
+    {
+      "id": "reviewed-practical-20261203-827",
+      "display": "購入元",
+      "reading": "こうにゅうもと"
+    },
+    {
+      "id": "reviewed-practical-20261203-828",
+      "display": "発行元",
+      "reading": "はっこうもと"
+    },
+    {
+      "id": "reviewed-practical-20261203-829",
+      "display": "販売元",
+      "reading": "はんばいもと"
+    },
+    {
+      "id": "reviewed-practical-20261203-830",
+      "display": "乗り口",
+      "reading": "のりぐち"
+    },
+    {
+      "id": "reviewed-practical-20261203-831",
+      "display": "入会金",
+      "reading": "にゅうかいきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-832",
+      "display": "月会費",
+      "reading": "げっかいひ"
+    },
+    {
+      "id": "reviewed-practical-20261203-833",
+      "display": "解約料",
+      "reading": "かいやくりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-834",
+      "display": "延滞金",
+      "reading": "えんたいきん"
+    },
+    {
+      "id": "reviewed-practical-20261203-835",
+      "display": "事務手数料",
+      "reading": "じむてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-836",
+      "display": "再発行手数料",
+      "reading": "さいはっこうてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-837",
+      "display": "返金手数料",
+      "reading": "へんきんてすうりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-838",
+      "display": "判断力",
+      "reading": "はんだんりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-839",
+      "display": "読解力",
+      "reading": "どっかいりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-840",
+      "display": "表現力",
+      "reading": "ひょうげんりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-841",
+      "display": "記憶力",
+      "reading": "きおくりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-842",
+      "display": "対応力",
+      "reading": "たいおうりょく"
+    },
+    {
+      "id": "reviewed-practical-20261203-843",
+      "display": "実用性",
+      "reading": "じつようせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-844",
+      "display": "安全性",
+      "reading": "あんぜんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-845",
+      "display": "満足度",
+      "reading": "まんぞくど"
+    },
+    {
+      "id": "reviewed-practical-20261203-846",
+      "display": "認知度",
+      "reading": "にんちど"
+    },
+    {
+      "id": "reviewed-practical-20261203-847",
+      "display": "資金不足",
+      "reading": "しきんぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-848",
+      "display": "栄養不足",
+      "reading": "えいようぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-849",
+      "display": "水分不足",
+      "reading": "すいぶんぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-850",
+      "display": "説明不足",
+      "reading": "せつめいぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-851",
+      "display": "確認不足",
+      "reading": "かくにんぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-852",
+      "display": "供給不足",
+      "reading": "きょうきゅうぶそく"
+    },
+    {
+      "id": "reviewed-practical-20261203-853",
+      "display": "供給過剰",
+      "reading": "きょうきゅうかじょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-854",
+      "display": "在庫過剰",
+      "reading": "ざいこかじょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-855",
+      "display": "接触不良",
+      "reading": "せっしょくふりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-856",
+      "display": "消化不良",
+      "reading": "しょうかふりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-857",
+      "display": "通信不良",
+      "reading": "つうしんふりょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-858",
+      "display": "申請者",
+      "reading": "しんせいしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-859",
+      "display": "受講者",
+      "reading": "じゅこうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-860",
+      "display": "同行者",
+      "reading": "どうこうしゃ"
+    },
+    {
+      "id": "reviewed-practical-20261203-861",
+      "display": "受付係",
+      "reading": "うけつけがかり"
+    },
+    {
+      "id": "reviewed-practical-20261203-862",
+      "display": "集合場所",
+      "reading": "しゅうごうばしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-863",
+      "display": "喫煙所",
+      "reading": "きつえんじょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-864",
+      "display": "休憩室",
+      "reading": "きゅうけいしつ"
+    },
+    {
+      "id": "reviewed-practical-20261203-865",
+      "display": "保管場所",
+      "reading": "ほかんばしょ"
+    },
+    {
+      "id": "reviewed-practical-20261203-866",
+      "display": "荷物置き場",
+      "reading": "にもつおきば"
+    },
+    {
+      "id": "reviewed-practical-20261203-867",
+      "display": "資料館",
+      "reading": "しりょうかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-868",
+      "display": "入会手続き",
+      "reading": "にゅうかいてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-869",
+      "display": "解約手続き",
+      "reading": "かいやくてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-870",
+      "display": "変更手続き",
+      "reading": "へんこうてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-871",
+      "display": "更新手続き",
+      "reading": "こうしんてつづき"
+    },
+    {
+      "id": "reviewed-practical-20261203-872",
+      "display": "住所変更",
+      "reading": "じゅうしょへんこう"
+    },
+    {
+      "id": "reviewed-practical-20261203-873",
+      "display": "再発行申請",
+      "reading": "さいはっこうしんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-874",
+      "display": "休暇申請",
+      "reading": "きゅうかしんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-875",
+      "display": "利用申請",
+      "reading": "りようしんせい"
+    },
+    {
+      "id": "reviewed-practical-20261203-876",
+      "display": "休学届",
+      "reading": "きゅうがくとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-877",
+      "display": "欠席届",
+      "reading": "けっせきとどけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-878",
+      "display": "制御装置",
+      "reading": "せいぎょそうち"
+    },
+    {
+      "id": "reviewed-practical-20261203-879",
+      "display": "換気装置",
+      "reading": "かんきそうち"
+    },
+    {
+      "id": "reviewed-practical-20261203-880",
+      "display": "検知器",
+      "reading": "けんちき"
+    },
+    {
+      "id": "reviewed-practical-20261203-881",
+      "display": "除湿機",
+      "reading": "じょしつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-882",
+      "display": "加湿器",
+      "reading": "かしつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-883",
+      "display": "空気清浄機",
+      "reading": "くうきせいじょうき"
+    },
+    {
+      "id": "reviewed-practical-20261203-884",
+      "display": "温湿度計",
+      "reading": "おんしつどけい"
+    },
+    {
+      "id": "reviewed-practical-20261203-885",
+      "display": "電力計",
+      "reading": "でんりょくけい"
+    },
+    {
+      "id": "reviewed-practical-20261203-886",
+      "display": "順番待ち",
+      "reading": "じゅんばんまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-887",
+      "display": "入荷待ち",
+      "reading": "にゅうかまち"
     }
   ]
 }

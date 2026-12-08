@@ -1,0 +1,1137 @@
+{
+  "version": "20261208-batch9",
+  "baselineRevision": "fa2fde01b34f74badcf5917767514dc3bb16ccc0",
+  "scope": "77 candidate compound forms; practical lexical review, provisional JLPT estimates. Status phrases audited separately; no individual external dictionary certification claimed.",
+  "counts": {
+    "reviewed": 77,
+    "approved": 70,
+    "phrase_only": 7
+  },
+  "references": [
+    {
+      "display": "乗り口",
+      "url": "https://kotobank.jp/word/%E4%B9%97%E5%8F%A3-2073292",
+      "note": "Both のりくち and のりぐち; boarding entrance sense."
+    },
+    {
+      "display": "乗り口",
+      "url": "https://www.iwate-resource-bank.jp/nihongo/index.php?action_page_doc=true&id=15&l=",
+      "note": "のりぐち boarding usage."
+    },
+    {
+      "display": "頼み事",
+      "url": "https://kotobank.jp/word/%E9%A0%BC%E3%81%BF%E4%BA%8B-2060249"
+    },
+    {
+      "display": "月会費",
+      "url": "https://www.1101.com/otona/2003-10-31.html",
+      "note": "げっかいひ usage; つきかいひ also reported."
+    }
+  ],
+  "items": [
+    {
+      "group": "compound_next_verbmono",
+      "display": "届け物",
+      "reading": "とどけもの",
+      "level": "N3",
+      "meaning": "送交的物品；送來的物件",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-818"
+    },
+    {
+      "group": "compound_next_verbmono",
+      "display": "預かり物",
+      "reading": "あずかりもの",
+      "level": "N3",
+      "meaning": "代為保管的物品",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-819"
+    },
+    {
+      "group": "compound_next_verbmono",
+      "display": "頼まれ事",
+      "reading": "たのまれごと",
+      "level": "N3",
+      "meaning": "受人委託的事情",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "頼まれごと"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-820"
+    },
+    {
+      "group": "compound_next_verbmono",
+      "display": "困り事",
+      "reading": "こまりごと",
+      "level": "N3",
+      "meaning": "令人困擾的事情；難題",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "困りごと"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-821"
+    },
+    {
+      "group": "compound_next_verbmono",
+      "display": "悩み事",
+      "reading": "なやみごと",
+      "level": "N3",
+      "meaning": "煩惱的事情；心事",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "悩みごと"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-822"
+    },
+    {
+      "group": "compound_next_verbmono",
+      "display": "頼み事",
+      "reading": "たのみごと",
+      "level": "N3",
+      "meaning": "請託的事情；請求",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "頼みごと"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-823"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "送付先",
+      "reading": "そうふさき",
+      "level": "N2",
+      "meaning": "寄送目的地；收件地址或對象",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-824"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "提出先",
+      "reading": "ていしゅつさき",
+      "level": "N2",
+      "meaning": "提交文件的對象或機構",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-825"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "申込先",
+      "reading": "もうしこみさき",
+      "level": "N3",
+      "meaning": "報名或申請的受理處",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "申込み先",
+        "申し込み先"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-826"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "購入元",
+      "reading": "こうにゅうもと",
+      "level": "N2",
+      "meaning": "購入來源；原購買商戶",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-827"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "発行元",
+      "reading": "はっこうもと",
+      "level": "N2",
+      "meaning": "發行機構；發行者",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-828"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "販売元",
+      "reading": "はんばいもと",
+      "level": "N2",
+      "meaning": "銷售商；負責銷售的機構",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-829"
+    },
+    {
+      "group": "compound_next_destination",
+      "display": "乗り口",
+      "reading": "のりぐち",
+      "level": "N3",
+      "meaning": "乘車、登船等的入口",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "乗口"
+      ],
+      "otherReadings": [
+        "のりくち"
+      ],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-830"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "入会金",
+      "reading": "にゅうかいきん",
+      "level": "N3",
+      "meaning": "入會費；加入會員時繳付的一次性費用",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-831"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "月会費",
+      "reading": "げっかいひ",
+      "level": "N3",
+      "meaning": "每月會費",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [
+        "つきかいひ"
+      ],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-832"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "解約料",
+      "reading": "かいやくりょう",
+      "level": "N2",
+      "meaning": "解約費；終止合約所需支付的費用",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-833"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "延滞金",
+      "reading": "えんたいきん",
+      "level": "N2",
+      "meaning": "逾期付款的附加費用；滯納金",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-834"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "事務手数料",
+      "reading": "じむてすうりょう",
+      "level": "N2",
+      "meaning": "行政手續費",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-835"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "再発行手数料",
+      "reading": "さいはっこうてすうりょう",
+      "level": "N2",
+      "meaning": "補發或重新發行的手續費",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-836"
+    },
+    {
+      "group": "compound_next_fee",
+      "display": "返金手数料",
+      "reading": "へんきんてすうりょう",
+      "level": "N2",
+      "meaning": "退款手續費",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-837"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "判断力",
+      "reading": "はんだんりょく",
+      "level": "N2",
+      "meaning": "判斷能力",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-838"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "読解力",
+      "reading": "どっかいりょく",
+      "level": "N3",
+      "meaning": "閱讀理解能力",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-839"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "表現力",
+      "reading": "ひょうげんりょく",
+      "level": "N3",
+      "meaning": "表達能力；表現能力",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-840"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "記憶力",
+      "reading": "きおくりょく",
+      "level": "N3",
+      "meaning": "記憶能力",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-841"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "対応力",
+      "reading": "たいおうりょく",
+      "level": "N2",
+      "meaning": "應對能力；處理情況的能力",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-842"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "実用性",
+      "reading": "じつようせい",
+      "level": "N2",
+      "meaning": "實用性",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-843"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "安全性",
+      "reading": "あんぜんせい",
+      "level": "N2",
+      "meaning": "安全性；安全程度",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-844"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "満足度",
+      "reading": "まんぞくど",
+      "level": "N2",
+      "meaning": "滿意程度",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-845"
+    },
+    {
+      "group": "compound_next_ability",
+      "display": "認知度",
+      "reading": "にんちど",
+      "level": "N2",
+      "meaning": "認知程度；知名度",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-846"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "資金不足",
+      "reading": "しきんぶそく",
+      "level": "N2",
+      "meaning": "資金不足；缺乏資金",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-847"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "栄養不足",
+      "reading": "えいようぶそく",
+      "level": "N3",
+      "meaning": "營養攝取不足",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-848"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "水分不足",
+      "reading": "すいぶんぶそく",
+      "level": "N3",
+      "meaning": "水分不足；攝取水分不足",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-849"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "説明不足",
+      "reading": "せつめいぶそく",
+      "level": "N3",
+      "meaning": "說明不充分",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-850"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "確認不足",
+      "reading": "かくにんぶそく",
+      "level": "N3",
+      "meaning": "核對或確認不充分",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-851"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "供給不足",
+      "reading": "きょうきゅうぶそく",
+      "level": "N2",
+      "meaning": "供應不足",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-852"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "供給過剰",
+      "reading": "きょうきゅうかじょう",
+      "level": "N2",
+      "meaning": "供應過剩",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-853"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "在庫過剰",
+      "reading": "ざいこかじょう",
+      "level": "N2",
+      "meaning": "庫存過剩",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-854"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "接触不良",
+      "reading": "せっしょくふりょう",
+      "level": "N2",
+      "meaning": "接觸不良；電氣接點接觸不良",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-855"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "消化不良",
+      "reading": "しょうかふりょう",
+      "level": "N2",
+      "meaning": "消化不良；比喻未能充分理解或吸收",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-856"
+    },
+    {
+      "group": "compound_next_lack",
+      "display": "通信不良",
+      "reading": "つうしんふりょう",
+      "level": "N2",
+      "meaning": "通訊不良；連線或訊號異常",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-857"
+    },
+    {
+      "group": "compound_next_person",
+      "display": "申請者",
+      "reading": "しんせいしゃ",
+      "level": "N3",
+      "meaning": "申請人",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-858"
+    },
+    {
+      "group": "compound_next_person",
+      "display": "受講者",
+      "reading": "じゅこうしゃ",
+      "level": "N2",
+      "meaning": "修讀課程或參加講座的人",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-859"
+    },
+    {
+      "group": "compound_next_person",
+      "display": "同行者",
+      "reading": "どうこうしゃ",
+      "level": "N2",
+      "meaning": "同行者；一同前往的人",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-860"
+    },
+    {
+      "group": "compound_next_person",
+      "display": "受付係",
+      "reading": "うけつけがかり",
+      "level": "N3",
+      "meaning": "接待或受理登記的工作人員",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "受け付け係"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-861"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "集合場所",
+      "reading": "しゅうごうばしょ",
+      "level": "N3",
+      "meaning": "集合地點",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-862"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "喫煙所",
+      "reading": "きつえんじょ",
+      "level": "N3",
+      "meaning": "吸煙區；指定吸煙場所",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-863"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "休憩室",
+      "reading": "きゅうけいしつ",
+      "level": "N3",
+      "meaning": "休息室",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-864"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "保管場所",
+      "reading": "ほかんばしょ",
+      "level": "N3",
+      "meaning": "保管地點；存放場所",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-865"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "荷物置き場",
+      "reading": "にもつおきば",
+      "level": "N3",
+      "meaning": "放置行李或物品的地方",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "荷物置場"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-866"
+    },
+    {
+      "group": "compound_next_location",
+      "display": "資料館",
+      "reading": "しりょうかん",
+      "level": "N3",
+      "meaning": "資料館；收藏及展示資料的設施",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-867"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "入会手続き",
+      "reading": "にゅうかいてつづき",
+      "level": "N3",
+      "meaning": "入會手續",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "入会手続"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-868"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "解約手続き",
+      "reading": "かいやくてつづき",
+      "level": "N2",
+      "meaning": "解約手續；終止合約的程序",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "解約手続"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-869"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "変更手続き",
+      "reading": "へんこうてつづき",
+      "level": "N3",
+      "meaning": "變更手續",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "変更手続"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-870"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "更新手続き",
+      "reading": "こうしんてつづき",
+      "level": "N3",
+      "meaning": "更新或續期手續",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "更新手続"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-871"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "住所変更",
+      "reading": "じゅうしょへんこう",
+      "level": "N3",
+      "meaning": "更改住址；地址變更",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-872"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "再発行申請",
+      "reading": "さいはっこうしんせい",
+      "level": "N2",
+      "meaning": "補發申請；重新發行申請",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-873"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "休暇申請",
+      "reading": "きゅうかしんせい",
+      "level": "N2",
+      "meaning": "休假申請",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-874"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "利用申請",
+      "reading": "りようしんせい",
+      "level": "N2",
+      "meaning": "使用服務或設施的申請",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-875"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "休学届",
+      "reading": "きゅうがくとどけ",
+      "level": "N2",
+      "meaning": "休學申報表；休學通知文件",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "休学届け"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-876"
+    },
+    {
+      "group": "compound_next_process",
+      "display": "欠席届",
+      "reading": "けっせきとどけ",
+      "level": "N2",
+      "meaning": "缺席申報表；缺席通知文件",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [
+        "欠席届け"
+      ],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-877"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "制御装置",
+      "reading": "せいぎょそうち",
+      "level": "N2",
+      "meaning": "控制裝置",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-878"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "換気装置",
+      "reading": "かんきそうち",
+      "level": "N2",
+      "meaning": "通風裝置；換氣設備",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-879"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "検知器",
+      "reading": "けんちき",
+      "level": "N2",
+      "meaning": "偵測器；檢知裝置",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-880"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "除湿機",
+      "reading": "じょしつき",
+      "level": "N2",
+      "meaning": "抽濕機；除濕機",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-881"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "加湿器",
+      "reading": "かしつき",
+      "level": "N2",
+      "meaning": "加濕器",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-882"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "空気清浄機",
+      "reading": "くうきせいじょうき",
+      "level": "N2",
+      "meaning": "空氣清新機；空氣淨化器",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-883"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "温湿度計",
+      "reading": "おんしつどけい",
+      "level": "N2",
+      "meaning": "溫濕度計",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-884"
+    },
+    {
+      "group": "compound_next_mechanism",
+      "display": "電力計",
+      "reading": "でんりょくけい",
+      "level": "N2",
+      "meaning": "電功率計；測量電功率的儀表",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-885"
+    },
+    {
+      "group": "compound_next_state",
+      "display": "準備中",
+      "reading": "じゅんびちゅう",
+      "level": "N3",
+      "meaning": "正在準備；尚未準備完成",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「中」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "使用中",
+      "reading": "しようちゅう",
+      "level": "N3",
+      "meaning": "正在使用",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「中」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "点検中",
+      "reading": "てんけんちゅう",
+      "level": "N2",
+      "meaning": "正在檢查或例行檢點",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「中」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "修理中",
+      "reading": "しゅうりちゅう",
+      "level": "N3",
+      "meaning": "正在維修",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「中」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "予約済み",
+      "reading": "よやくずみ",
+      "level": "N3",
+      "meaning": "已預約；已完成預訂",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「済み」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "確認済み",
+      "reading": "かくにんずみ",
+      "level": "N3",
+      "meaning": "已確認；已核對",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞＋接尾辞「済み」",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    },
+    {
+      "group": "compound_next_state",
+      "display": "順番待ち",
+      "reading": "じゅんばんまち",
+      "level": "N3",
+      "meaning": "等候輪次；排隊等候",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-886"
+    },
+    {
+      "group": "compound_next_state",
+      "display": "入荷待ち",
+      "reading": "にゅうかまち",
+      "level": "N2",
+      "meaning": "等候到貨；等待補貨",
+      "pos": [
+        "名詞"
+      ],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "approved",
+      "id": "reviewed-practical-20261203-887"
+    },
+    {
+      "group": "compound_next_state",
+      "display": "発送予定",
+      "reading": "はっそうよてい",
+      "level": "N3",
+      "meaning": "預定寄出；預計發貨",
+      "pos": [],
+      "variants": [],
+      "otherReadings": [],
+      "decision": "phrase_only",
+      "expressionType": "名詞句・狀態表現",
+      "reason": "Productive status expression, retained in practical phrase audit only."
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "status": "pending-nas-and-hosted-exact-key-preflight",
+  "baselineRevision": "fa2fde01b34f74badcf5917767514dc3bb16ccc0",
+  "scope": "Only approved batch-9 noun keys; phrase-only items excluded; preserve NAS audio.",
+  "expectedNewRuntimeKeys": 70,
+  "maximumVoiceLinks": 3710,
+  "items": [
+    {
+      "key": "とどけもの|届け物",
+      "reading": "とどけもの",
+      "display": "届け物",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "あずかりもの|預かり物",
+      "reading": "あずかりもの",
+      "display": "預かり物",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たのまれごと|頼まれ事",
+      "reading": "たのまれごと",
+      "display": "頼まれ事",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こまりごと|困り事",
+      "reading": "こまりごと",
+      "display": "困り事",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "なやみごと|悩み事",
+      "reading": "なやみごと",
+      "display": "悩み事",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たのみごと|頼み事",
+      "reading": "たのみごと",
+      "display": "頼み事",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "そうふさき|送付先",
+      "reading": "そうふさき",
+      "display": "送付先",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ていしゅつさき|提出先",
+      "reading": "ていしゅつさき",
+      "display": "提出先",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "もうしこみさき|申込先",
+      "reading": "もうしこみさき",
+      "display": "申込先",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうにゅうもと|購入元",
+      "reading": "こうにゅうもと",
+      "display": "購入元",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はっこうもと|発行元",
+      "reading": "はっこうもと",
+      "display": "発行元",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はんばいもと|販売元",
+      "reading": "はんばいもと",
+      "display": "販売元",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "のりぐち|乗り口",
+      "reading": "のりぐち",
+      "display": "乗り口",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にゅうかいきん|入会金",
+      "reading": "にゅうかいきん",
+      "display": "入会金",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "げっかいひ|月会費",
+      "reading": "げっかいひ",
+      "display": "月会費",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かいやくりょう|解約料",
+      "reading": "かいやくりょう",
+      "display": "解約料",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "えんたいきん|延滞金",
+      "reading": "えんたいきん",
+      "display": "延滞金",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じむてすうりょう|事務手数料",
+      "reading": "じむてすうりょう",
+      "display": "事務手数料",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さいはっこうてすうりょう|再発行手数料",
+      "reading": "さいはっこうてすうりょう",
+      "display": "再発行手数料",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんきんてすうりょう|返金手数料",
+      "reading": "へんきんてすうりょう",
+      "display": "返金手数料",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "はんだんりょく|判断力",
+      "reading": "はんだんりょく",
+      "display": "判断力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "どっかいりょく|読解力",
+      "reading": "どっかいりょく",
+      "display": "読解力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ひょうげんりょく|表現力",
+      "reading": "ひょうげんりょく",
+      "display": "表現力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きおくりょく|記憶力",
+      "reading": "きおくりょく",
+      "display": "記憶力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "たいおうりょく|対応力",
+      "reading": "たいおうりょく",
+      "display": "対応力",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じつようせい|実用性",
+      "reading": "じつようせい",
+      "display": "実用性",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "あんぜんせい|安全性",
+      "reading": "あんぜんせい",
+      "display": "安全性",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "まんぞくど|満足度",
+      "reading": "まんぞくど",
+      "display": "満足度",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にんちど|認知度",
+      "reading": "にんちど",
+      "display": "認知度",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しきんぶそく|資金不足",
+      "reading": "しきんぶそく",
+      "display": "資金不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "えいようぶそく|栄養不足",
+      "reading": "えいようぶそく",
+      "display": "栄養不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "すいぶんぶそく|水分不足",
+      "reading": "すいぶんぶそく",
+      "display": "水分不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せつめいぶそく|説明不足",
+      "reading": "せつめいぶそく",
+      "display": "説明不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かくにんぶそく|確認不足",
+      "reading": "かくにんぶそく",
+      "display": "確認不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きょうきゅうぶそく|供給不足",
+      "reading": "きょうきゅうぶそく",
+      "display": "供給不足",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きょうきゅうかじょう|供給過剰",
+      "reading": "きょうきゅうかじょう",
+      "display": "供給過剰",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ざいこかじょう|在庫過剰",
+      "reading": "ざいこかじょう",
+      "display": "在庫過剰",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せっしょくふりょう|接触不良",
+      "reading": "せっしょくふりょう",
+      "display": "接触不良",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しょうかふりょう|消化不良",
+      "reading": "しょうかふりょう",
+      "display": "消化不良",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "つうしんふりょう|通信不良",
+      "reading": "つうしんふりょう",
+      "display": "通信不良",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しんせいしゃ|申請者",
+      "reading": "しんせいしゃ",
+      "display": "申請者",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅこうしゃ|受講者",
+      "reading": "じゅこうしゃ",
+      "display": "受講者",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "どうこうしゃ|同行者",
+      "reading": "どうこうしゃ",
+      "display": "同行者",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "うけつけがかり|受付係",
+      "reading": "うけつけがかり",
+      "display": "受付係",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しゅうごうばしょ|集合場所",
+      "reading": "しゅうごうばしょ",
+      "display": "集合場所",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きつえんじょ|喫煙所",
+      "reading": "きつえんじょ",
+      "display": "喫煙所",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きゅうけいしつ|休憩室",
+      "reading": "きゅうけいしつ",
+      "display": "休憩室",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "ほかんばしょ|保管場所",
+      "reading": "ほかんばしょ",
+      "display": "保管場所",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にもつおきば|荷物置き場",
+      "reading": "にもつおきば",
+      "display": "荷物置き場",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "しりょうかん|資料館",
+      "reading": "しりょうかん",
+      "display": "資料館",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にゅうかいてつづき|入会手続き",
+      "reading": "にゅうかいてつづき",
+      "display": "入会手続き",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かいやくてつづき|解約手続き",
+      "reading": "かいやくてつづき",
+      "display": "解約手続き",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "へんこうてつづき|変更手続き",
+      "reading": "へんこうてつづき",
+      "display": "変更手続き",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "こうしんてつづき|更新手続き",
+      "reading": "こうしんてつづき",
+      "display": "更新手続き",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅうしょへんこう|住所変更",
+      "reading": "じゅうしょへんこう",
+      "display": "住所変更",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "さいはっこうしんせい|再発行申請",
+      "reading": "さいはっこうしんせい",
+      "display": "再発行申請",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きゅうかしんせい|休暇申請",
+      "reading": "きゅうかしんせい",
+      "display": "休暇申請",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "りようしんせい|利用申請",
+      "reading": "りようしんせい",
+      "display": "利用申請",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "きゅうがくとどけ|休学届",
+      "reading": "きゅうがくとどけ",
+      "display": "休学届",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "けっせきとどけ|欠席届",
+      "reading": "けっせきとどけ",
+      "display": "欠席届",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "せいぎょそうち|制御装置",
+      "reading": "せいぎょそうち",
+      "display": "制御装置",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かんきそうち|換気装置",
+      "reading": "かんきそうち",
+      "display": "換気装置",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "けんちき|検知器",
+      "reading": "けんちき",
+      "display": "検知器",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じょしつき|除湿機",
+      "reading": "じょしつき",
+      "display": "除湿機",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "かしつき|加湿器",
+      "reading": "かしつき",
+      "display": "加湿器",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "くうきせいじょうき|空気清浄機",
+      "reading": "くうきせいじょうき",
+      "display": "空気清浄機",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "おんしつどけい|温湿度計",
+      "reading": "おんしつどけい",
+      "display": "温湿度計",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "でんりょくけい|電力計",
+      "reading": "でんりょくけい",
+      "display": "電力計",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "じゅんばんまち|順番待ち",
+      "reading": "じゅんばんまち",
+      "display": "順番待ち",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    },
+    {
+      "key": "にゅうかまち|入荷待ち",
+      "reading": "にゅうかまち",
+      "display": "入荷待ち",
+      "engines": {
+        "supertonic3": 10,
+        "voicevox": 43
+      }
+    }
+  ]
+}
