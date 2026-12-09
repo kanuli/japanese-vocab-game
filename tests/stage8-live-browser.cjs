@@ -47,9 +47,22 @@ async function verify(){
   const alias=[['子ども向け','子供向け'],['送料込','送料込み'],['支払い明細','支払明細'],['税抜き','税抜'],['返信待ち','返信待ち']];
   for(const [q,canonical] of alias){
     await page.locator('#search').fill(q);
-    await page.waitForFunction(c=>Array.isArray(window.WA?.listView)&&window.WA.listView.some(w=>(w.kanji||w.displayWord||w.reading)===c),canonical,{timeout:10000});
-    const rows=await page.locator('#vocabBody').innerText();
-    if(!rows.includes(canonical))throw Error('search DOM missing '+canonical+' for '+q);
+    try{
+      await page.waitForFunction(([query,canonical])=>{
+        if(document.getElementById('search')?.value!==query)return false;
+        const rows=[...document.querySelectorAll('#vocabBody tr')];
+        return rows.some(row=>row.querySelector('td.word-cell')?.textContent?.trim()===canonical);
+      },[q,canonical],{timeout:12000});
+    }catch(e){
+      const debug=await page.evaluate(()=>({
+        query:document.getElementById('search')?.value,
+        summary:document.getElementById('summary')?.textContent,
+        viewLength:window.WA?.listView?.length,
+        firstViews:(window.WA?.listView||[]).slice(0,5).map(w=>({reading:w.reading,display:w.kanji||w.displayWord})),
+        tbody:document.getElementById('vocabBody')?.innerHTML?.slice(0,1200)
+      }));
+      throw Error('search DOM missing '+canonical+' for '+q+'; '+JSON.stringify(debug)+'; '+String(e));
+    }
     console.log('STAGE8_PUBLIC_SEARCH=PASS '+q+' -> '+canonical);
   }
   console.log('STAGE8_PUBLIC_BROWSER=PASS '+JSON.stringify(out));
