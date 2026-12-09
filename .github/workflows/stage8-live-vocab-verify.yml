@@ -1,0 +1,33 @@
+name: Stage 8 GitHub Pages vocabulary deployment verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/stage8-live-browser.cjs'
+      - '.github/workflows/stage8-live-vocab-verify.yml'
+      - 'wordlist.html'
+      - 'wordlist.js'
+      - 'advanced_words.js'
+      - 'data/vocab_common_fixups.js'
+
+permissions:
+  contents: read
+
+jobs:
+  stage8-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned Playwright browser
+        run: |
+          PW_VERSION=$(tr -d '[:space:]' < maintenance-playwright-version.txt)
+          npm init -y >/dev/null 2>&1
+          npm install --silent "playwright@$PW_VERSION"
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Verify public Pages and browser search (read-only)
+        run: node tests/stage8-live-browser.cjs
