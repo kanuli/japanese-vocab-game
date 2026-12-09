@@ -1,6 +1,6 @@
 {
-  "version": "20261210-stage8c-compound-pos-variants-reviewed-v3",
-  "status": "POS_AND_VARIANTS_REVIEWED_STAGING_WITH_EXISTING_ALIAS_REDIRECT",
+  "version": "20261210-stage8d-source-admission-v1",
+  "status": "GITHUB_VOCAB_ADMISSION_PENDING_CI_AND_LIVE_TEST",
   "scope": "57 previously missing exact keys; checked Japanese spelling/reading, Traditional Chinese contextual meaning and nominal vs status-expression decision. JLPT labels are estimates, not JLPT's official word list; variant candidates must be separately confirmed before alias insertion.",
   "sourceAuditPath": "data/compound_stage8_coverage_audit_20261210.json",
   "sourceAuditBlobSha": "14e281cb19212497cb324607d5fa84086ab7aaa0",
@@ -1393,7 +1393,7 @@
     "deferred": 0,
     "policy": "Search aliases only; do not create duplicate lexical records. Existing 税抜 is primary for 税抜き and must remain unchanged."
   },
-  "admissionStatus": "DEFERRED_NOT_IN_FIXUPS_NOT_IN_NAS_NOT_IN_LIVE_RUNTIME",
+  "admissionStatus": "GITHUB_TEXT_SOURCE_ADMITTED_NAS_NOT_SYNCED",
   "reviewedRuntimeIdRange": [
     "reviewed-practical-20261203-888",
     "reviewed-practical-20261203-935"
@@ -1403,5 +1403,18 @@
     "phraseOnly": 8,
     "existingHeadwordAlias": 1,
     "total": 57
+  },
+  "releasePolicy": {
+    "textEntries": 48,
+    "aliasesForNewEntries": 3,
+    "aliasExistingCanonical": 1,
+    "existingHeadword": "ぜいぬき|税抜",
+    "phraseOnlyExcluded": 8,
+    "audio": "PENDING_NOT_GENERATED_NO_AUDIO_CLAIM",
+    "nasSqlite": "NOT_MODIFIED_BY_GITHUB_DEPLOYMENT",
+    "baselineRuntime": 33557,
+    "expectedRuntimeAfterTextAdmission": 33605,
+    "expectedNewAudioPairsWhenGenerated": 2544,
+    "releaseType": "text-only"
   }
 }

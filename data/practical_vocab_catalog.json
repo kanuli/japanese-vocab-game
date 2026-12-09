@@ -1,5 +1,5 @@
 {
-  "version": "20261208-practical-scene-v10",
+  "version": "20261210-practical-scene-v11-stage8",
   "policy": "Independent curated practical-scene candidates; thematic reference sources, not copied definitions or official JLPT levels. Exact form + reading; explicitly supplied spelling variants only. Unverified items are review-only.",
   "references": [
     {
@@ -4990,6 +4990,397 @@
           "disposition": "phrase_only"
         }
       ]
+    },
+    {
+      "id": "status_zumi",
+      "label": "～済み（狀態完成）",
+      "items": [
+        {
+          "display": "支払い済み",
+          "reading": "しはらいずみ"
+        },
+        {
+          "display": "予約済み",
+          "reading": "よやくずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "登録済み",
+          "reading": "とうろくずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "申請済み",
+          "reading": "しんせいずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "発送済み",
+          "reading": "はっそうずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "入金済み",
+          "reading": "にゅうきんずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "確認済み",
+          "reading": "かくにんずみ",
+          "disposition": "phrase_only"
+        },
+        {
+          "display": "点検済み",
+          "reading": "てんけんずみ",
+          "disposition": "phrase_only"
+        }
+      ]
+    },
+    {
+      "id": "wait_machi",
+      "label": "～待ち（等待／處理狀態）",
+      "items": [
+        {
+          "display": "返信待ち",
+          "reading": "へんしんまち"
+        },
+        {
+          "display": "承認待ち",
+          "reading": "しょうにんまち"
+        },
+        {
+          "display": "審査待ち",
+          "reading": "しんさまち"
+        },
+        {
+          "display": "配送待ち",
+          "reading": "はいそうまち"
+        },
+        {
+          "display": "発送待ち",
+          "reading": "はっそうまち"
+        },
+        {
+          "display": "結果待ち",
+          "reading": "けっかまち"
+        },
+        {
+          "display": "返事待ち",
+          "reading": "へんじまち"
+        },
+        {
+          "display": "支払い待ち",
+          "reading": "しはらいまち"
+        }
+      ]
+    },
+    {
+      "id": "omission_wasure",
+      "label": "～忘れ（遺漏）",
+      "items": [
+        {
+          "display": "買い忘れ",
+          "reading": "かいわすれ"
+        },
+        {
+          "display": "言い忘れ",
+          "reading": "いいわすれ"
+        },
+        {
+          "display": "書き忘れ",
+          "reading": "かきわすれ"
+        },
+        {
+          "display": "飲み忘れ",
+          "reading": "のみわすれ"
+        },
+        {
+          "display": "消し忘れ",
+          "reading": "けしわすれ"
+        },
+        {
+          "display": "送り忘れ",
+          "reading": "おくりわすれ"
+        },
+        {
+          "display": "閉め忘れ",
+          "reading": "しめわすれ"
+        },
+        {
+          "display": "忘れ物",
+          "reading": "わすれもの"
+        }
+      ]
+    },
+    {
+      "id": "redo_naoshi",
+      "label": "～直し（重新執行）",
+      "items": [
+        {
+          "display": "やり直し",
+          "reading": "やりなおし"
+        },
+        {
+          "display": "書き直し",
+          "reading": "かきなおし"
+        },
+        {
+          "display": "作り直し",
+          "reading": "つくりなおし"
+        },
+        {
+          "display": "読み直し",
+          "reading": "よみなおし"
+        },
+        {
+          "display": "見直し",
+          "reading": "みなおし"
+        },
+        {
+          "display": "撮り直し",
+          "reading": "とりなおし"
+        },
+        {
+          "display": "考え直し",
+          "reading": "かんがえなおし"
+        },
+        {
+          "display": "塗り直し",
+          "reading": "ぬりなおし"
+        }
+      ]
+    },
+    {
+      "id": "mistake_chigai",
+      "label": "～間違い・～違い（誤差）",
+      "items": [
+        {
+          "display": "聞き間違い",
+          "reading": "ききまちがい"
+        },
+        {
+          "display": "書き間違い",
+          "reading": "かきまちがい"
+        },
+        {
+          "display": "見間違い",
+          "reading": "みまちがい"
+        },
+        {
+          "display": "言い間違い",
+          "reading": "いいまちがい"
+        },
+        {
+          "display": "思い違い",
+          "reading": "おもいちがい"
+        },
+        {
+          "display": "勘違い",
+          "reading": "かんちがい"
+        },
+        {
+          "display": "人違い",
+          "reading": "ひとちがい"
+        },
+        {
+          "display": "手違い",
+          "reading": "てちがい"
+        }
+      ]
+    },
+    {
+      "id": "audience_use",
+      "label": "～向け・～用（對象及用途）",
+      "items": [
+        {
+          "display": "初心者向け",
+          "reading": "しょしんしゃむけ"
+        },
+        {
+          "display": "子供向け",
+          "reading": "こどもむけ"
+        },
+        {
+          "display": "法人向け",
+          "reading": "ほうじんむけ"
+        },
+        {
+          "display": "旅行者向け",
+          "reading": "りょこうしゃむけ"
+        },
+        {
+          "display": "家庭用",
+          "reading": "かていよう"
+        },
+        {
+          "display": "業務用",
+          "reading": "ぎょうむよう"
+        },
+        {
+          "display": "非常用",
+          "reading": "ひじょうよう"
+        },
+        {
+          "display": "携帯用",
+          "reading": "けいたいよう"
+        }
+      ]
+    },
+    {
+      "id": "inclusion_terms",
+      "label": "～付き・～込み（附帶及價格）",
+      "items": [
+        {
+          "display": "朝食付き",
+          "reading": "ちょうしょくつき"
+        },
+        {
+          "display": "保証付き",
+          "reading": "ほしょうつき"
+        },
+        {
+          "display": "送料込み",
+          "reading": "そうりょうこみ"
+        },
+        {
+          "display": "税込み",
+          "reading": "ぜいこみ"
+        },
+        {
+          "display": "税抜き",
+          "reading": "ぜいぬき",
+          "variants": [
+            "税抜"
+          ]
+        },
+        {
+          "display": "食事付き",
+          "reading": "しょくじつき"
+        },
+        {
+          "display": "条件付き",
+          "reading": "じょうけんつき"
+        },
+        {
+          "display": "予約不要",
+          "reading": "よやくふよう",
+          "disposition": "phrase_only"
+        }
+      ]
+    },
+    {
+      "id": "history_details",
+      "label": "～履歴・～明細（履歷與明細）",
+      "items": [
+        {
+          "display": "購入履歴",
+          "reading": "こうにゅうりれき"
+        },
+        {
+          "display": "注文履歴",
+          "reading": "ちゅうもんりれき"
+        },
+        {
+          "display": "利用履歴",
+          "reading": "りようりれき"
+        },
+        {
+          "display": "通話履歴",
+          "reading": "つうわりれき"
+        },
+        {
+          "display": "検索履歴",
+          "reading": "けんさくりれき"
+        },
+        {
+          "display": "取引履歴",
+          "reading": "とりひきりれき"
+        },
+        {
+          "display": "利用明細",
+          "reading": "りようめいさい"
+        },
+        {
+          "display": "支払明細",
+          "reading": "しはらいめいさい"
+        }
+      ]
+    },
+    {
+      "id": "deadline_period",
+      "label": "～期限・～期間（期限與期間）",
+      "items": [
+        {
+          "display": "提出期限",
+          "reading": "ていしゅつきげん"
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん"
+        },
+        {
+          "display": "有効期限",
+          "reading": "ゆうこうきげん"
+        },
+        {
+          "display": "使用期限",
+          "reading": "しようきげん"
+        },
+        {
+          "display": "返却期限",
+          "reading": "へんきゃくきげん"
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん"
+        },
+        {
+          "display": "契約期間",
+          "reading": "けいやくきかん"
+        },
+        {
+          "display": "保存期間",
+          "reading": "ほぞんきかん"
+        }
+      ]
+    },
+    {
+      "id": "status_records",
+      "label": "～状況・～記録（狀況與紀錄）",
+      "items": [
+        {
+          "display": "申請状況",
+          "reading": "しんせいじょうきょう"
+        },
+        {
+          "display": "配送状況",
+          "reading": "はいそうじょうきょう"
+        },
+        {
+          "display": "混雑状況",
+          "reading": "こんざつじょうきょう"
+        },
+        {
+          "display": "審査状況",
+          "reading": "しんさじょうきょう"
+        },
+        {
+          "display": "点検記録",
+          "reading": "てんけんきろく"
+        },
+        {
+          "display": "作業記録",
+          "reading": "さぎょうきろく"
+        },
+        {
+          "display": "故障履歴",
+          "reading": "こしょうりれき"
+        },
+        {
+          "display": "修理履歴",
+          "reading": "しゅうりりれき"
+        }
+      ]
     }
   ],
   "approvedBatch": [
@@ -9427,6 +9818,246 @@
       "id": "reviewed-practical-20261203-887",
       "display": "入荷待ち",
       "reading": "にゅうかまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-888",
+      "display": "返信待ち",
+      "reading": "へんしんまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-889",
+      "display": "承認待ち",
+      "reading": "しょうにんまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-890",
+      "display": "審査待ち",
+      "reading": "しんさまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-891",
+      "display": "配送待ち",
+      "reading": "はいそうまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-892",
+      "display": "発送待ち",
+      "reading": "はっそうまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-893",
+      "display": "結果待ち",
+      "reading": "けっかまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-894",
+      "display": "返事待ち",
+      "reading": "へんじまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-895",
+      "display": "支払い待ち",
+      "reading": "しはらいまち"
+    },
+    {
+      "id": "reviewed-practical-20261203-896",
+      "display": "買い忘れ",
+      "reading": "かいわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-897",
+      "display": "言い忘れ",
+      "reading": "いいわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-898",
+      "display": "書き忘れ",
+      "reading": "かきわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-899",
+      "display": "飲み忘れ",
+      "reading": "のみわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-900",
+      "display": "消し忘れ",
+      "reading": "けしわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-901",
+      "display": "送り忘れ",
+      "reading": "おくりわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-902",
+      "display": "閉め忘れ",
+      "reading": "しめわすれ"
+    },
+    {
+      "id": "reviewed-practical-20261203-903",
+      "display": "作り直し",
+      "reading": "つくりなおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-904",
+      "display": "読み直し",
+      "reading": "よみなおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-905",
+      "display": "撮り直し",
+      "reading": "とりなおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-906",
+      "display": "考え直し",
+      "reading": "かんがえなおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-907",
+      "display": "塗り直し",
+      "reading": "ぬりなおし"
+    },
+    {
+      "id": "reviewed-practical-20261203-908",
+      "display": "聞き間違い",
+      "reading": "ききまちがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-909",
+      "display": "書き間違い",
+      "reading": "かきまちがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-910",
+      "display": "見間違い",
+      "reading": "みまちがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-911",
+      "display": "言い間違い",
+      "reading": "いいまちがい"
+    },
+    {
+      "id": "reviewed-practical-20261203-912",
+      "display": "子供向け",
+      "reading": "こどもむけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-913",
+      "display": "法人向け",
+      "reading": "ほうじんむけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-914",
+      "display": "旅行者向け",
+      "reading": "りょこうしゃむけ"
+    },
+    {
+      "id": "reviewed-practical-20261203-915",
+      "display": "家庭用",
+      "reading": "かていよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-916",
+      "display": "業務用",
+      "reading": "ぎょうむよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-917",
+      "display": "非常用",
+      "reading": "ひじょうよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-918",
+      "display": "携帯用",
+      "reading": "けいたいよう"
+    },
+    {
+      "id": "reviewed-practical-20261203-919",
+      "display": "送料込み",
+      "reading": "そうりょうこみ"
+    },
+    {
+      "id": "reviewed-practical-20261203-920",
+      "display": "食事付き",
+      "reading": "しょくじつき"
+    },
+    {
+      "id": "reviewed-practical-20261203-921",
+      "display": "注文履歴",
+      "reading": "ちゅうもんりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-922",
+      "display": "利用履歴",
+      "reading": "りようりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-923",
+      "display": "通話履歴",
+      "reading": "つうわりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-924",
+      "display": "検索履歴",
+      "reading": "けんさくりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-925",
+      "display": "取引履歴",
+      "reading": "とりひきりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-926",
+      "display": "支払明細",
+      "reading": "しはらいめいさい"
+    },
+    {
+      "id": "reviewed-practical-20261203-927",
+      "display": "使用期限",
+      "reading": "しようきげん"
+    },
+    {
+      "id": "reviewed-practical-20261203-928",
+      "display": "契約期間",
+      "reading": "けいやくきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-929",
+      "display": "保存期間",
+      "reading": "ほぞんきかん"
+    },
+    {
+      "id": "reviewed-practical-20261203-930",
+      "display": "申請状況",
+      "reading": "しんせいじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-931",
+      "display": "混雑状況",
+      "reading": "こんざつじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-932",
+      "display": "審査状況",
+      "reading": "しんさじょうきょう"
+    },
+    {
+      "id": "reviewed-practical-20261203-933",
+      "display": "作業記録",
+      "reading": "さぎょうきろく"
+    },
+    {
+      "id": "reviewed-practical-20261203-934",
+      "display": "故障履歴",
+      "reading": "こしょうりれき"
+    },
+    {
+      "id": "reviewed-practical-20261203-935",
+      "display": "修理履歴",
+      "reading": "しゅうりりれき"
     }
   ]
 }
