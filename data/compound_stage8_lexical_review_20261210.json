@@ -1,0 +1,924 @@
+{
+  "version": "20261210-stage8b-compound-lexical-review-v1",
+  "status": "REVIEWED_STAGING_ONLY_NOT_RUNTIME_ADMITTED",
+  "scope": "57 previously missing exact keys; checked Japanese spelling/reading, Traditional Chinese contextual meaning and nominal vs status-expression decision. JLPT labels are estimates, not JLPT's official word list; variant candidates must be separately confirmed before alias insertion.",
+  "sourceAuditPath": "data/compound_stage8_coverage_audit_20261210.json",
+  "sourceAuditBlobSha": "14e281cb19212497cb324607d5fa84086ab7aaa0",
+  "reviewed": 57,
+  "counts": {
+    "phrase_only": 8,
+    "approved": 49
+  },
+  "limitations": [
+    "Not individual dictionary-certified entries",
+    "POS classifications are contextual and require validation against wordlist-pos.js before runtime admission",
+    "Main site and NAS runtime unchanged; no audio generated",
+    "Do not treat productive ～済み and 予約不要 status forms as independently published nouns"
+  ],
+  "items": [
+    {
+      "id": "stage8-reviewed-20261210-001",
+      "group": "status_zumi",
+      "display": "予約済み",
+      "reading": "よやくずみ",
+      "meaning": "已預約",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-002",
+      "group": "status_zumi",
+      "display": "登録済み",
+      "reading": "とうろくずみ",
+      "meaning": "已登記；已註冊",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-003",
+      "group": "status_zumi",
+      "display": "申請済み",
+      "reading": "しんせいずみ",
+      "meaning": "已提交申請",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-004",
+      "group": "status_zumi",
+      "display": "発送済み",
+      "reading": "はっそうずみ",
+      "meaning": "已寄出；已發貨",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-005",
+      "group": "status_zumi",
+      "display": "入金済み",
+      "reading": "にゅうきんずみ",
+      "meaning": "款項已入帳",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-006",
+      "group": "status_zumi",
+      "display": "確認済み",
+      "reading": "かくにんずみ",
+      "meaning": "已確認",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-007",
+      "group": "status_zumi",
+      "display": "点検済み",
+      "reading": "てんけんずみ",
+      "meaning": "已完成檢查",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-008",
+      "group": "wait_machi",
+      "display": "返信待ち",
+      "reading": "へんしんまち",
+      "meaning": "等待回覆",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-009",
+      "group": "wait_machi",
+      "display": "承認待ち",
+      "reading": "しょうにんまち",
+      "meaning": "等待批准",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-010",
+      "group": "wait_machi",
+      "display": "審査待ち",
+      "reading": "しんさまち",
+      "meaning": "等待審核",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-011",
+      "group": "wait_machi",
+      "display": "配送待ち",
+      "reading": "はいそうまち",
+      "meaning": "等待配送",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-012",
+      "group": "wait_machi",
+      "display": "発送待ち",
+      "reading": "はっそうまち",
+      "meaning": "等待發貨",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-013",
+      "group": "wait_machi",
+      "display": "結果待ち",
+      "reading": "けっかまち",
+      "meaning": "等待結果",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-014",
+      "group": "wait_machi",
+      "display": "返事待ち",
+      "reading": "へんじまち",
+      "meaning": "等候答覆",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-015",
+      "group": "wait_machi",
+      "display": "支払い待ち",
+      "reading": "しはらいまち",
+      "meaning": "等待付款",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-016",
+      "group": "omission_wasure",
+      "display": "買い忘れ",
+      "reading": "かいわすれ",
+      "meaning": "忘記購買；漏買",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-017",
+      "group": "omission_wasure",
+      "display": "言い忘れ",
+      "reading": "いいわすれ",
+      "meaning": "忘記說明；漏說",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-018",
+      "group": "omission_wasure",
+      "display": "書き忘れ",
+      "reading": "かきわすれ",
+      "meaning": "忘記書寫；漏寫",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-019",
+      "group": "omission_wasure",
+      "display": "飲み忘れ",
+      "reading": "のみわすれ",
+      "meaning": "忘記服藥或飲用",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-020",
+      "group": "omission_wasure",
+      "display": "消し忘れ",
+      "reading": "けしわすれ",
+      "meaning": "忘記關掉或刪除",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-021",
+      "group": "omission_wasure",
+      "display": "送り忘れ",
+      "reading": "おくりわすれ",
+      "meaning": "忘記寄出或發送",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-022",
+      "group": "omission_wasure",
+      "display": "閉め忘れ",
+      "reading": "しめわすれ",
+      "meaning": "忘記關閉門窗等",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-023",
+      "group": "redo_naoshi",
+      "display": "作り直し",
+      "reading": "つくりなおし",
+      "meaning": "重新製作",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-024",
+      "group": "redo_naoshi",
+      "display": "読み直し",
+      "reading": "よみなおし",
+      "meaning": "重新閱讀",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-025",
+      "group": "redo_naoshi",
+      "display": "撮り直し",
+      "reading": "とりなおし",
+      "meaning": "重新拍攝",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-026",
+      "group": "redo_naoshi",
+      "display": "考え直し",
+      "reading": "かんがえなおし",
+      "meaning": "重新考慮",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-027",
+      "group": "redo_naoshi",
+      "display": "塗り直し",
+      "reading": "ぬりなおし",
+      "meaning": "重新塗刷",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-028",
+      "group": "mistake_chigai",
+      "display": "聞き間違い",
+      "reading": "ききまちがい",
+      "meaning": "聽錯；誤聽",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-029",
+      "group": "mistake_chigai",
+      "display": "書き間違い",
+      "reading": "かきまちがい",
+      "meaning": "寫錯；筆誤",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-030",
+      "group": "mistake_chigai",
+      "display": "見間違い",
+      "reading": "みまちがい",
+      "meaning": "看錯；認錯所見",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-031",
+      "group": "mistake_chigai",
+      "display": "言い間違い",
+      "reading": "いいまちがい",
+      "meaning": "說錯；口誤",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-032",
+      "group": "audience_use",
+      "display": "子供向け",
+      "reading": "こどもむけ",
+      "meaning": "面向兒童；適合兒童",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [
+        "子ども向け"
+      ],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-033",
+      "group": "audience_use",
+      "display": "法人向け",
+      "reading": "ほうじんむけ",
+      "meaning": "面向法人或企業",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-034",
+      "group": "audience_use",
+      "display": "旅行者向け",
+      "reading": "りょこうしゃむけ",
+      "meaning": "面向旅客",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-035",
+      "group": "audience_use",
+      "display": "家庭用",
+      "reading": "かていよう",
+      "meaning": "家庭用途",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-036",
+      "group": "audience_use",
+      "display": "業務用",
+      "reading": "ぎょうむよう",
+      "meaning": "業務用途；商用",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-037",
+      "group": "audience_use",
+      "display": "非常用",
+      "reading": "ひじょうよう",
+      "meaning": "緊急備用；應急用途",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-038",
+      "group": "audience_use",
+      "display": "携帯用",
+      "reading": "けいたいよう",
+      "meaning": "攜帶用途；便攜式",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-039",
+      "group": "inclusion_terms",
+      "display": "送料込み",
+      "reading": "そうりょうこみ",
+      "meaning": "已包含運費",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [
+        "送料込"
+      ],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-040",
+      "group": "inclusion_terms",
+      "display": "税抜き",
+      "reading": "ぜいぬき",
+      "meaning": "未含稅；不連稅",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [
+        "税抜"
+      ],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-041",
+      "group": "inclusion_terms",
+      "display": "食事付き",
+      "reading": "しょくじつき",
+      "meaning": "附餐食；包餐",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-042",
+      "group": "inclusion_terms",
+      "display": "予約不要",
+      "reading": "よやくふよう",
+      "meaning": "無須預約",
+      "pos": [],
+      "usage": "狀態表現／非獨立詞條；保留學習標籤",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "phrase_only"
+    },
+    {
+      "id": "stage8-reviewed-20261210-043",
+      "group": "history_details",
+      "display": "注文履歴",
+      "reading": "ちゅうもんりれき",
+      "meaning": "訂單紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-044",
+      "group": "history_details",
+      "display": "利用履歴",
+      "reading": "りようりれき",
+      "meaning": "使用紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-045",
+      "group": "history_details",
+      "display": "通話履歴",
+      "reading": "つうわりれき",
+      "meaning": "通話紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-046",
+      "group": "history_details",
+      "display": "検索履歴",
+      "reading": "けんさくりれき",
+      "meaning": "搜尋紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-047",
+      "group": "history_details",
+      "display": "取引履歴",
+      "reading": "とりひきりれき",
+      "meaning": "交易紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-048",
+      "group": "history_details",
+      "display": "支払明細",
+      "reading": "しはらいめいさい",
+      "meaning": "付款明細",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [
+        "支払い明細"
+      ],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-049",
+      "group": "deadline_period",
+      "display": "使用期限",
+      "reading": "しようきげん",
+      "meaning": "使用期限；使用有效期",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-050",
+      "group": "deadline_period",
+      "display": "契約期間",
+      "reading": "けいやくきかん",
+      "meaning": "合約期間",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-051",
+      "group": "deadline_period",
+      "display": "保存期間",
+      "reading": "ほぞんきかん",
+      "meaning": "保存期間",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-052",
+      "group": "status_records",
+      "display": "申請状況",
+      "reading": "しんせいじょうきょう",
+      "meaning": "申請狀態",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-053",
+      "group": "status_records",
+      "display": "混雑状況",
+      "reading": "こんざつじょうきょう",
+      "meaning": "擁擠情況",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-054",
+      "group": "status_records",
+      "display": "審査状況",
+      "reading": "しんさじょうきょう",
+      "meaning": "審查進度與狀態",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-055",
+      "group": "status_records",
+      "display": "作業記録",
+      "reading": "さぎょうきろく",
+      "meaning": "作業紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N3",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-056",
+      "group": "status_records",
+      "display": "故障履歴",
+      "reading": "こしょうりれき",
+      "meaning": "故障歷史紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    },
+    {
+      "id": "stage8-reviewed-20261210-057",
+      "group": "status_records",
+      "display": "修理履歴",
+      "reading": "しゅうりりれき",
+      "meaning": "維修歷史紀錄",
+      "pos": [
+        "名詞"
+      ],
+      "usage": "名詞性複合表達；需保留構詞語境",
+      "level": "N2",
+      "levelEstimated": true,
+      "levelSource": "provisional-learner-estimate-not-official",
+      "variantCandidatesForSeparateCheck": [],
+      "decision": "approved"
+    }
+  ]
+}
