@@ -1,0 +1,652 @@
+{
+  "version": "20261210-stage8a-new-compound-patterns-v1",
+  "auditDate": "2026-12-10",
+  "phase": "STAGE_8A_INDEPENDENT_SOURCE_INVENTORY",
+  "auditStatus": "PASS_SOURCE_INVENTORY_ONLY",
+  "admissionStatus": "NOT_REVIEWED_NOT_ADMITTED",
+  "scope": "80 hand-curated new compound candidates across 10 productive patterns, compared by exact NFKC-normalized display and kana reading against 7 current repository vocabulary sources. No synonyms inferred. No live NAS/browser runtime assertion.",
+  "priorWork": {
+    "batch8Approved": 138,
+    "batch9Approved": 70,
+    "batch9PhraseOnly": 7,
+    "existingSceneGroups": 56,
+    "existingSceneCandidates": 1071,
+    "existingSceneMissing": 0
+  },
+  "sources": [
+    {
+      "path": "data/vocab_core_verified.js",
+      "blobSha": "5641f7b76635dd49facc1c83fb1d0fbc2b75de37",
+      "rowCount": 10531
+    },
+    {
+      "path": "data/advanced_vocab.js",
+      "blobSha": "70398b6ac59f6e05f1921fd6695b5bb399221e88",
+      "rowCount": 22000
+    },
+    {
+      "path": "advanced_words_curated.js",
+      "blobSha": "c459c5b1b644596cc7ddb09a353f7f2c3b8a60cc",
+      "rowCount": 140
+    },
+    {
+      "path": "data/coverage_deferred_manual.js",
+      "blobSha": "9105ef004bbeb0752ecbed60e5d5e37311e97d94",
+      "rowCount": 185
+    },
+    {
+      "path": "data/coverage_sourcecheck_manual.js",
+      "blobSha": "2ce47f5a02c924eea757efbd9edf12ba48d023c8",
+      "rowCount": 66
+    },
+    {
+      "path": "data/coverage_postreview_manual.js",
+      "blobSha": "abe83fee8d5729b6731e11cb7abc5be1ab065418",
+      "rowCount": 1
+    },
+    {
+      "path": "data/vocab_common_fixups.js",
+      "blobSha": "b3a68e7e59b8a5c6b1407968fa2915470a5954a3",
+      "rowCount": 1043
+    }
+  ],
+  "uniqueInventoryKeys": 33547,
+  "totals": {
+    "total": 80,
+    "exact": 23,
+    "reading_review": 0,
+    "missing": 57
+  },
+  "reviewPolicy": "Missing in repo source inventory is not an approval. Before any vocabulary release: verify written form, reading, Traditional Chinese gloss, actual lexical POS vs productive status phrase, variants, and estimated non-official JLPT level. No audio requirement for text admission; audio separately pending. Avoid duplicate exact keys. Preserve existing 33,557 runtime baseline and NAS.",
+  "groups": [
+    {
+      "id": "status_zumi",
+      "label": "～済み（狀態完成）",
+      "counts": {
+        "total": 8,
+        "exact": 1,
+        "reading_review": 0,
+        "missing": 7
+      },
+      "items": [
+        {
+          "display": "支払い済み",
+          "reading": "しはらいずみ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "予約済み",
+          "reading": "よやくずみ",
+          "status": "missing"
+        },
+        {
+          "display": "登録済み",
+          "reading": "とうろくずみ",
+          "status": "missing"
+        },
+        {
+          "display": "申請済み",
+          "reading": "しんせいずみ",
+          "status": "missing"
+        },
+        {
+          "display": "発送済み",
+          "reading": "はっそうずみ",
+          "status": "missing"
+        },
+        {
+          "display": "入金済み",
+          "reading": "にゅうきんずみ",
+          "status": "missing"
+        },
+        {
+          "display": "確認済み",
+          "reading": "かくにんずみ",
+          "status": "missing"
+        },
+        {
+          "display": "点検済み",
+          "reading": "てんけんずみ",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "wait_machi",
+      "label": "～待ち（等待／處理狀態）",
+      "counts": {
+        "total": 8,
+        "exact": 0,
+        "reading_review": 0,
+        "missing": 8
+      },
+      "items": [
+        {
+          "display": "返信待ち",
+          "reading": "へんしんまち",
+          "status": "missing"
+        },
+        {
+          "display": "承認待ち",
+          "reading": "しょうにんまち",
+          "status": "missing"
+        },
+        {
+          "display": "審査待ち",
+          "reading": "しんさまち",
+          "status": "missing"
+        },
+        {
+          "display": "配送待ち",
+          "reading": "はいそうまち",
+          "status": "missing"
+        },
+        {
+          "display": "発送待ち",
+          "reading": "はっそうまち",
+          "status": "missing"
+        },
+        {
+          "display": "結果待ち",
+          "reading": "けっかまち",
+          "status": "missing"
+        },
+        {
+          "display": "返事待ち",
+          "reading": "へんじまち",
+          "status": "missing"
+        },
+        {
+          "display": "支払い待ち",
+          "reading": "しはらいまち",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "omission_wasure",
+      "label": "～忘れ（遺漏）",
+      "counts": {
+        "total": 8,
+        "exact": 1,
+        "reading_review": 0,
+        "missing": 7
+      },
+      "items": [
+        {
+          "display": "買い忘れ",
+          "reading": "かいわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "言い忘れ",
+          "reading": "いいわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "書き忘れ",
+          "reading": "かきわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "飲み忘れ",
+          "reading": "のみわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "消し忘れ",
+          "reading": "けしわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "送り忘れ",
+          "reading": "おくりわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "閉め忘れ",
+          "reading": "しめわすれ",
+          "status": "missing"
+        },
+        {
+          "display": "忘れ物",
+          "reading": "わすれもの",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redo_naoshi",
+      "label": "～直し（重新執行）",
+      "counts": {
+        "total": 8,
+        "exact": 3,
+        "reading_review": 0,
+        "missing": 5
+      },
+      "items": [
+        {
+          "display": "やり直し",
+          "reading": "やりなおし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "書き直し",
+          "reading": "かきなおし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "作り直し",
+          "reading": "つくりなおし",
+          "status": "missing"
+        },
+        {
+          "display": "読み直し",
+          "reading": "よみなおし",
+          "status": "missing"
+        },
+        {
+          "display": "見直し",
+          "reading": "みなおし",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "撮り直し",
+          "reading": "とりなおし",
+          "status": "missing"
+        },
+        {
+          "display": "考え直し",
+          "reading": "かんがえなおし",
+          "status": "missing"
+        },
+        {
+          "display": "塗り直し",
+          "reading": "ぬりなおし",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "mistake_chigai",
+      "label": "～間違い・～違い（誤差）",
+      "counts": {
+        "total": 8,
+        "exact": 4,
+        "reading_review": 0,
+        "missing": 4
+      },
+      "items": [
+        {
+          "display": "聞き間違い",
+          "reading": "ききまちがい",
+          "status": "missing"
+        },
+        {
+          "display": "書き間違い",
+          "reading": "かきまちがい",
+          "status": "missing"
+        },
+        {
+          "display": "見間違い",
+          "reading": "みまちがい",
+          "status": "missing"
+        },
+        {
+          "display": "言い間違い",
+          "reading": "いいまちがい",
+          "status": "missing"
+        },
+        {
+          "display": "思い違い",
+          "reading": "おもいちがい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "勘違い",
+          "reading": "かんちがい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        },
+        {
+          "display": "人違い",
+          "reading": "ひとちがい",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "手違い",
+          "reading": "てちがい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_core_verified.js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audience_use",
+      "label": "～向け・～用（對象及用途）",
+      "counts": {
+        "total": 8,
+        "exact": 1,
+        "reading_review": 0,
+        "missing": 7
+      },
+      "items": [
+        {
+          "display": "初心者向け",
+          "reading": "しょしんしゃむけ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "子供向け",
+          "reading": "こどもむけ",
+          "status": "missing"
+        },
+        {
+          "display": "法人向け",
+          "reading": "ほうじんむけ",
+          "status": "missing"
+        },
+        {
+          "display": "旅行者向け",
+          "reading": "りょこうしゃむけ",
+          "status": "missing"
+        },
+        {
+          "display": "家庭用",
+          "reading": "かていよう",
+          "status": "missing"
+        },
+        {
+          "display": "業務用",
+          "reading": "ぎょうむよう",
+          "status": "missing"
+        },
+        {
+          "display": "非常用",
+          "reading": "ひじょうよう",
+          "status": "missing"
+        },
+        {
+          "display": "携帯用",
+          "reading": "けいたいよう",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "inclusion_terms",
+      "label": "～付き・～込み（附帶及價格）",
+      "counts": {
+        "total": 8,
+        "exact": 4,
+        "reading_review": 0,
+        "missing": 4
+      },
+      "items": [
+        {
+          "display": "朝食付き",
+          "reading": "ちょうしょくつき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証付き",
+          "reading": "ほしょうつき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "送料込み",
+          "reading": "そうりょうこみ",
+          "status": "missing"
+        },
+        {
+          "display": "税込み",
+          "reading": "ぜいこみ",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "税抜き",
+          "reading": "ぜいぬき",
+          "status": "missing"
+        },
+        {
+          "display": "食事付き",
+          "reading": "しょくじつき",
+          "status": "missing"
+        },
+        {
+          "display": "条件付き",
+          "reading": "じょうけんつき",
+          "status": "exact",
+          "sources": [
+            "data/advanced_vocab.js"
+          ]
+        },
+        {
+          "display": "予約不要",
+          "reading": "よやくふよう",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "history_details",
+      "label": "～履歴・～明細（履歷與明細）",
+      "counts": {
+        "total": 8,
+        "exact": 2,
+        "reading_review": 0,
+        "missing": 6
+      },
+      "items": [
+        {
+          "display": "購入履歴",
+          "reading": "こうにゅうりれき",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "注文履歴",
+          "reading": "ちゅうもんりれき",
+          "status": "missing"
+        },
+        {
+          "display": "利用履歴",
+          "reading": "りようりれき",
+          "status": "missing"
+        },
+        {
+          "display": "通話履歴",
+          "reading": "つうわりれき",
+          "status": "missing"
+        },
+        {
+          "display": "検索履歴",
+          "reading": "けんさくりれき",
+          "status": "missing"
+        },
+        {
+          "display": "取引履歴",
+          "reading": "とりひきりれき",
+          "status": "missing"
+        },
+        {
+          "display": "利用明細",
+          "reading": "りようめいさい",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "支払明細",
+          "reading": "しはらいめいさい",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "deadline_period",
+      "label": "～期限・～期間（期限與期間）",
+      "counts": {
+        "total": 8,
+        "exact": 5,
+        "reading_review": 0,
+        "missing": 3
+      },
+      "items": [
+        {
+          "display": "提出期限",
+          "reading": "ていしゅつきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "支払期限",
+          "reading": "しはらいきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "有効期限",
+          "reading": "ゆうこうきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "使用期限",
+          "reading": "しようきげん",
+          "status": "missing"
+        },
+        {
+          "display": "返却期限",
+          "reading": "へんきゃくきげん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "保証期間",
+          "reading": "ほしょうきかん",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "契約期間",
+          "reading": "けいやくきかん",
+          "status": "missing"
+        },
+        {
+          "display": "保存期間",
+          "reading": "ほぞんきかん",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "status_records",
+      "label": "～状況・～記録（狀況與紀錄）",
+      "counts": {
+        "total": 8,
+        "exact": 2,
+        "reading_review": 0,
+        "missing": 6
+      },
+      "items": [
+        {
+          "display": "申請状況",
+          "reading": "しんせいじょうきょう",
+          "status": "missing"
+        },
+        {
+          "display": "配送状況",
+          "reading": "はいそうじょうきょう",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "混雑状況",
+          "reading": "こんざつじょうきょう",
+          "status": "missing"
+        },
+        {
+          "display": "審査状況",
+          "reading": "しんさじょうきょう",
+          "status": "missing"
+        },
+        {
+          "display": "点検記録",
+          "reading": "てんけんきろく",
+          "status": "exact",
+          "sources": [
+            "data/vocab_common_fixups.js"
+          ]
+        },
+        {
+          "display": "作業記録",
+          "reading": "さぎょうきろく",
+          "status": "missing"
+        },
+        {
+          "display": "故障履歴",
+          "reading": "こしょうりれき",
+          "status": "missing"
+        },
+        {
+          "display": "修理履歴",
+          "reading": "しゅうりりれき",
+          "status": "missing"
+        }
+      ]
+    }
+  ]
+}
