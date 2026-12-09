@@ -1,6 +1,6 @@
 {
-  "version": "20261210-stage8b-compound-lexical-review-v1",
-  "status": "REVIEWED_STAGING_ONLY_NOT_RUNTIME_ADMITTED",
+  "version": "20261210-stage8c-compound-pos-variants-reviewed-v2",
+  "status": "POS_AND_VARIANTS_REVIEWED_STAGING_ONLY",
   "scope": "57 previously missing exact keys; checked Japanese spelling/reading, Traditional Chinese contextual meaning and nominal vs status-expression decision. JLPT labels are estimates, not JLPT's official word list; variant candidates must be separately confirmed before alias insertion.",
   "sourceAuditPath": "data/compound_stage8_coverage_audit_20261210.json",
   "sourceAuditBlobSha": "14e281cb19212497cb324607d5fa84086ab7aaa0",
@@ -13,7 +13,8 @@
     "Not individual dictionary-certified entries",
     "POS classifications are contextual and require validation against wordlist-pos.js before runtime admission",
     "Main site and NAS runtime unchanged; no audio generated",
-    "Do not treat productive ～済み and 予約不要 status forms as independently published nouns"
+    "Do not treat productive ～済み and 予約不要 status forms as independently published nouns",
+    "No production entry or search-alias code has yet been deployed; verifiedVariants become effective only after a future controlled admission. Authoritative individual dictionary certification is not claimed for all 49 generated compound constructions."
   ],
   "items": [
     {
@@ -28,7 +29,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-002",
@@ -42,7 +46,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-003",
@@ -56,7 +63,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-004",
@@ -70,7 +80,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-005",
@@ -84,7 +97,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-006",
@@ -98,7 +114,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-007",
@@ -112,7 +131,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-008",
@@ -128,7 +150,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-888",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-009",
@@ -144,7 +174,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-889",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-010",
@@ -160,7 +198,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-890",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-011",
@@ -176,7 +222,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-891",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-012",
@@ -192,7 +246,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-892",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-013",
@@ -208,7 +270,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-893",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-014",
@@ -224,7 +294,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-894",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-015",
@@ -240,7 +318,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-895",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-016",
@@ -256,7 +342,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-896",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-017",
@@ -272,7 +366,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-897",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-018",
@@ -288,7 +390,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-898",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-019",
@@ -304,7 +414,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-899",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-020",
@@ -320,7 +438,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-900",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-021",
@@ -336,7 +462,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-901",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-022",
@@ -352,7 +486,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-902",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-023",
@@ -368,7 +510,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-903",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-024",
@@ -384,7 +534,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-904",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-025",
@@ -400,7 +558,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-905",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-026",
@@ -416,7 +582,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-906",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-027",
@@ -432,7 +606,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-907",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-028",
@@ -448,7 +630,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-908",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-029",
@@ -464,7 +654,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-909",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-030",
@@ -480,7 +678,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-910",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-031",
@@ -496,7 +702,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-911",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "動詞連用形・接尾成分構成的名詞性表達；不是此詞條本身的動詞活用。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-032",
@@ -514,7 +728,21 @@
       "variantCandidatesForSeparateCheck": [
         "子ども向け"
       ],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-912",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [
+        "子ども向け"
+      ],
+      "verifiedVariantEvidence": [
+        "https://www.japandict.com/%E5%AD%90%E4%BE%9B%E5%90%91%E3%81%91",
+        "https://bunpro.jp/ja/grammar_points/272"
+      ],
+      "verifiedVariantNote": "同一讀音及對象含義，送り漢字/假名表記差；保持名詞＋の使用，不另建詞條。"
     },
     {
       "id": "stage8-reviewed-20261210-033",
@@ -530,7 +758,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-913",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-034",
@@ -546,7 +782,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-914",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-035",
@@ -562,7 +806,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-915",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-036",
@@ -578,7 +830,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-916",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-037",
@@ -594,7 +854,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-917",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-038",
@@ -610,7 +878,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-918",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性；可作対象・用途修飾（例：～向けの／～用の），不是な形容詞或動詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-039",
@@ -628,7 +904,21 @@
       "variantCandidatesForSeparateCheck": [
         "送料込"
       ],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-919",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性價格・條件表示；可作名詞修飾，不能機械推斷為い形容詞。",
+      "verifiedVariants": [
+        "送料込"
+      ],
+      "verifiedVariantEvidence": [
+        "https://fmmarche.jp/html/company.html",
+        "https://www.tkgje.jp/entries/09500/09559_zeikomi.html"
+      ],
+      "verifiedVariantNote": "送料込是省略送り仮名的商品標示，語義與送料込み一致；不把送料無料當同義異寫。"
     },
     {
       "id": "stage8-reviewed-20261210-040",
@@ -646,7 +936,21 @@
       "variantCandidatesForSeparateCheck": [
         "税抜"
       ],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-920",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性價格・條件表示；可作名詞修飾，不能機械推斷為い形容詞。",
+      "verifiedVariants": [
+        "税抜"
+      ],
+      "verifiedVariantEvidence": [
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6375.htm",
+        "https://www.keisan.nta.go.jp/r3yokuaru/shohizei/ippankazei/zeigakukeisan/keirishori.html"
+      ],
+      "verifiedVariantNote": "税抜是税抜き的省略送り仮名表記，價格未含稅；不可與税込み互換。"
     },
     {
       "id": "stage8-reviewed-20261210-041",
@@ -662,7 +966,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-921",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "名詞性價格・條件表示；可作名詞修飾，不能機械推斷為い形容詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-042",
@@ -676,7 +988,10 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "phrase_only"
+      "decision": "phrase_only",
+      "reviewedPOS": [],
+      "verifiedVariants": [],
+      "usageNote": "建構式狀態短語；保留場景學習，不以名詞詞條入庫。"
     },
     {
       "id": "stage8-reviewed-20261210-043",
@@ -692,7 +1007,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-922",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-044",
@@ -708,7 +1031,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-923",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-045",
@@ -724,7 +1055,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-924",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-046",
@@ -740,7 +1079,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-925",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-047",
@@ -756,7 +1103,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-926",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-048",
@@ -774,7 +1129,22 @@
       "variantCandidatesForSeparateCheck": [
         "支払い明細"
       ],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-927",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [
+        "支払い明細"
+      ],
+      "verifiedVariantEvidence": [
+        "https://www.freee.co.jp/kb/kb-deals/payment-statement/",
+        "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/billing-statement-04/",
+        "https://support.google.com/paymentscenter/answer/16275740?hl=ja"
+      ],
+      "verifiedVariantNote": "支払／支払い的表記差；支払い明細為說明性短語用法，作同讀音搜尋別名，不另建相同詞條。"
     },
     {
       "id": "stage8-reviewed-20261210-049",
@@ -790,7 +1160,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-928",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-050",
@@ -806,7 +1184,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-929",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-051",
@@ -822,7 +1208,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-930",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-052",
@@ -838,7 +1232,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-931",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-053",
@@ -854,7 +1256,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-932",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-054",
@@ -870,7 +1280,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-933",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-055",
@@ -886,7 +1304,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-934",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-056",
@@ -902,7 +1328,15 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-935",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     },
     {
       "id": "stage8-reviewed-20261210-057",
@@ -918,7 +1352,41 @@
       "levelEstimated": true,
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
-      "decision": "approved"
+      "decision": "approved",
+      "runtimeProposedId": "reviewed-practical-20261203-936",
+      "reviewedPOS": [
+        "名詞"
+      ],
+      "posEvidenceType": "morphology-and-attested-nominal-usage",
+      "usageNote": "複合名詞。",
+      "verifiedVariants": [],
+      "verifiedVariantEvidence": []
     }
+  ],
+  "posReview": {
+    "reviewed": 57,
+    "nounCandidates": 49,
+    "phraseOnly": 8,
+    "approvedPOSLabels": [
+      "名詞"
+    ],
+    "source": "morphology plus targeted Japanese lexical/form evidence; runtime uses wordlist-pos.js reviewed-practical ID grammar",
+    "notes": [
+      "～向け and ～用 are noun-like modifiers; do not map to な形容詞 automatically",
+      "～待ち/～忘れ/～直し and ～間違い are nominal forms, not standalone verb records",
+      "49 proposed IDs are reserved for later admission only; not active vocabulary entries",
+      "JLPT levels remain pedagogical estimates; no official JLPT fixed lexical list"
+    ]
+  },
+  "variantReview": {
+    "candidates": 4,
+    "verified": 4,
+    "deferred": 0,
+    "policy": "search-only alternate orthographies; never create duplicate exact-key vocabulary rows or substitute semantically related expressions"
+  },
+  "admissionStatus": "DEFERRED_NOT_IN_FIXUPS_NOT_IN_NAS_NOT_IN_LIVE_RUNTIME",
+  "reviewedRuntimeIdRange": [
+    "reviewed-practical-20261203-888",
+    "reviewed-practical-20261203-936"
   ]
 }
