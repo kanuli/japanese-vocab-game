@@ -14,6 +14,9 @@ on:
       - 'data/vocab_common_fixups.js'
       - 'tools/audit_practical_vocab_coverage.js'
       - 'tests/practical-vocab.test.js'
+      - 'tests/stage8-compound-review.test.js'
+      - 'data/compound_stage8_coverage_audit_20261210.json'
+      - 'data/compound_stage8_lexical_review_20261210.json'
       - 'wordlist-pos.js'
       - 'wordlist-conjugation.js'
       - '.github/workflows/audit-practical-vocab-coverage.yml'
@@ -32,6 +35,8 @@ jobs:
           node-version: '22'
       - name: Verify approved vocabulary and multi-POS
         run: node tests/practical-vocab.test.js
+      - name: Verify Stage 8 compound POS and spelling review (staging only)
+        run: node tests/stage8-compound-review.test.js
       - name: Generate read-only scene coverage review
         run: node tools/audit_practical_vocab_coverage.js --write
       - uses: actions/upload-artifact@v4
