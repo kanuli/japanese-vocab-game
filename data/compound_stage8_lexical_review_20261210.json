@@ -1,6 +1,6 @@
 {
-  "version": "20261210-stage8c-compound-pos-variants-reviewed-v2",
-  "status": "POS_AND_VARIANTS_REVIEWED_STAGING_ONLY",
+  "version": "20261210-stage8c-compound-pos-variants-reviewed-v3",
+  "status": "POS_AND_VARIANTS_REVIEWED_STAGING_WITH_EXISTING_ALIAS_REDIRECT",
   "scope": "57 previously missing exact keys; checked Japanese spelling/reading, Traditional Chinese contextual meaning and nominal vs status-expression decision. JLPT labels are estimates, not JLPT's official word list; variant candidates must be separately confirmed before alias insertion.",
   "sourceAuditPath": "data/compound_stage8_coverage_audit_20261210.json",
   "sourceAuditBlobSha": "14e281cb19212497cb324607d5fa84086ab7aaa0",
@@ -14,7 +14,7 @@
     "POS classifications are contextual and require validation against wordlist-pos.js before runtime admission",
     "Main site and NAS runtime unchanged; no audio generated",
     "Do not treat productive ～済み and 予約不要 status forms as independently published nouns",
-    "No production entry or search-alias code has yet been deployed; verifiedVariants become effective only after a future controlled admission. Authoritative individual dictionary certification is not claimed for all 49 generated compound constructions."
+    "Found an existing canonical ID for 税抜; original 49 proposals revised to 48 new noun candidates + 1 existing-headword alias. No production search-alias implementation has been deployed."
   ],
   "items": [
     {
@@ -936,21 +936,26 @@
       "variantCandidatesForSeparateCheck": [
         "税抜"
       ],
-      "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-920",
+      "decision": "alias_existing",
       "reviewedPOS": [
         "名詞"
       ],
       "posEvidenceType": "morphology-and-attested-nominal-usage",
-      "usageNote": "名詞性價格・條件表示；可作名詞修飾，不能機械推斷為い形容詞。",
-      "verifiedVariants": [
-        "税抜"
-      ],
+      "usageNote": "既存「税抜」と同一讀音、同一價格語義，僅保留「税抜き」為該既有詞條的搜尋異寫；不得新增第二詞條。",
+      "verifiedVariants": [],
       "verifiedVariantEvidence": [
         "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6375.htm",
         "https://www.keisan.nta.go.jp/r3yokuaru/shohizei/ippankazei/zeigakukeisan/keirishori.html"
       ],
-      "verifiedVariantNote": "税抜是税抜き的省略送り仮名表記，價格未含稅；不可與税込み互換。"
+      "verifiedVariantNote": "税抜是税抜き的省略送り仮名表記，價格未含稅；不可與税込み互換。",
+      "aliasOfExisting": {
+        "display": "税抜",
+        "reading": "ぜいぬき",
+        "runtimeId": "reviewed-practical-20261203-029",
+        "pos": [
+          "名詞"
+        ]
+      }
     },
     {
       "id": "stage8-reviewed-20261210-041",
@@ -967,7 +972,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-921",
+      "runtimeProposedId": "reviewed-practical-20261203-920",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1008,7 +1013,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-922",
+      "runtimeProposedId": "reviewed-practical-20261203-921",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1032,7 +1037,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-923",
+      "runtimeProposedId": "reviewed-practical-20261203-922",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1056,7 +1061,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-924",
+      "runtimeProposedId": "reviewed-practical-20261203-923",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1080,7 +1085,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-925",
+      "runtimeProposedId": "reviewed-practical-20261203-924",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1104,7 +1109,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-926",
+      "runtimeProposedId": "reviewed-practical-20261203-925",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1130,7 +1135,7 @@
         "支払い明細"
       ],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-927",
+      "runtimeProposedId": "reviewed-practical-20261203-926",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1161,7 +1166,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-928",
+      "runtimeProposedId": "reviewed-practical-20261203-927",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1185,7 +1190,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-929",
+      "runtimeProposedId": "reviewed-practical-20261203-928",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1209,7 +1214,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-930",
+      "runtimeProposedId": "reviewed-practical-20261203-929",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1233,7 +1238,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-931",
+      "runtimeProposedId": "reviewed-practical-20261203-930",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1257,7 +1262,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-932",
+      "runtimeProposedId": "reviewed-practical-20261203-931",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1281,7 +1286,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-933",
+      "runtimeProposedId": "reviewed-practical-20261203-932",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1305,7 +1310,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-934",
+      "runtimeProposedId": "reviewed-practical-20261203-933",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1329,7 +1334,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-935",
+      "runtimeProposedId": "reviewed-practical-20261203-934",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1353,7 +1358,7 @@
       "levelSource": "provisional-learner-estimate-not-official",
       "variantCandidatesForSeparateCheck": [],
       "decision": "approved",
-      "runtimeProposedId": "reviewed-practical-20261203-936",
+      "runtimeProposedId": "reviewed-practical-20261203-935",
       "reviewedPOS": [
         "名詞"
       ],
@@ -1365,28 +1370,38 @@
   ],
   "posReview": {
     "reviewed": 57,
-    "nounCandidates": 49,
+    "newNounCandidates": 48,
+    "existingNounAliasRedirects": 1,
     "phraseOnly": 8,
     "approvedPOSLabels": [
       "名詞"
     ],
-    "source": "morphology plus targeted Japanese lexical/form evidence; runtime uses wordlist-pos.js reviewed-practical ID grammar",
+    "source": "morphology plus targeted Japanese lexical/form evidence; future runtime uses wordlist-pos.js reviewed-practical ID grammar",
     "notes": [
       "～向け and ～用 are noun-like modifiers; do not map to な形容詞 automatically",
       "～待ち/～忘れ/～直し and ～間違い are nominal forms, not standalone verb records",
-      "49 proposed IDs are reserved for later admission only; not active vocabulary entries",
-      "JLPT levels remain pedagogical estimates; no official JLPT fixed lexical list"
+      "48 proposed IDs reserved for future admission only; no changes to the existing 887",
+      "The old exact vocabulary key ぜいぬき|税抜 (reviewed-practical-20261203-029) is the canonical existing headword; 税抜き is only a spelling alias",
+      "JLPT levels remain pedagogical estimates; not an official fixed lexical list"
     ]
   },
   "variantReview": {
-    "candidates": 4,
+    "spellingPairsReviewed": 4,
     "verified": 4,
+    "newHeadwordAliases": 3,
+    "existingCanonicalRedirects": 1,
     "deferred": 0,
-    "policy": "search-only alternate orthographies; never create duplicate exact-key vocabulary rows or substitute semantically related expressions"
+    "policy": "Search aliases only; do not create duplicate lexical records. Existing 税抜 is primary for 税抜き and must remain unchanged."
   },
   "admissionStatus": "DEFERRED_NOT_IN_FIXUPS_NOT_IN_NAS_NOT_IN_LIVE_RUNTIME",
   "reviewedRuntimeIdRange": [
     "reviewed-practical-20261203-888",
-    "reviewed-practical-20261203-936"
-  ]
+    "reviewed-practical-20261203-935"
+  ],
+  "reviewedCounts": {
+    "newNouns": 48,
+    "phraseOnly": 8,
+    "existingHeadwordAlias": 1,
+    "total": 57
+  }
 }
