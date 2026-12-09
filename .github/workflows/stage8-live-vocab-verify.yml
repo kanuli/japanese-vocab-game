@@ -10,6 +10,8 @@ on:
       - 'wordlist.js'
       - 'advanced_words.js'
       - 'data/vocab_common_fixups.js'
+      - 'data/vocab_teacher_runtime_overlay.js'
+      - 'data/jlpt_teacher_audit.tsv'
 
 permissions:
   contents: read
