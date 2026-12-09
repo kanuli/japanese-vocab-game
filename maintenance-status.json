@@ -2,10 +2,10 @@
   "version": 3,
   "status": "error",
   "statusSource": "health-status branch (not GitHub Pages source)",
-  "checkedAt": "2026-12-09T20:01:35Z",
-  "runId": 48392473126,
-  "auditedSha": "956d42521b9e3d989b3fd6acbac3900564fb1d98",
-  "liveSha": "956d42521b9e3d989b3fd6acbac3900564fb1d98",
+  "checkedAt": "2026-12-09T20:02:47Z",
+  "runId": 48392746206,
+  "auditedSha": "ce0ed3d703d02cbd926fb28c051223fa1709f713",
+  "liveSha": null,
   "deploymentAligned": false,
   "pages": 11,
   "conversation": {
@@ -34,7 +34,7 @@
     "browser": true,
     "live": false,
     "browserLocal": true,
-    "liveStatic": true,
+    "liveStatic": false,
     "liveBrowser": false,
     "revisionStillCurrent": false
   },
