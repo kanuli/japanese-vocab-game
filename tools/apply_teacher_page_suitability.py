@@ -5,20 +5,36 @@ import re
 html = Path('mocktest.html')
 s = html.read_text(encoding='utf-8')
 anchor = '<script src="./grammar-reference-expansion.js?v=20260826v1"></script>'
-loader = '<script src="./advanced_words.js?v=20260826v5teacher"></script>\n<script src="./wordaudio-data.js?v=20260827v3teacher"></script>\n'
-if loader not in s:
-    # Replace an earlier teacher loader version if present, otherwise insert it.
-    s = re.sub(r'<script src="\./advanced_words\.js\?v=[^"]+"></script>\s*<script src="\./wordaudio-data\.js\?v=[^"]+"></script>\s*', '', s, count=1)
+# Keep the Mock Test vocabulary loader on the same cache token as Wordlist.
+# Do not restore a historical token when the vocabulary update changes it.
+advanced_re = r'<script src="\./advanced_words\.js\?v=[^"\r\n]+"></script>'
+data_re = r'<script src="\./wordaudio-data\.js\?v=[^"\r\n]+"></script>'
+canonical = re.findall(advanced_re, Path('wordlist.html').read_text(encoding='utf-8'))
+if len(canonical) != 1:
+    raise SystemExit('wordlist.html vocabulary loader must be unique')
+for page in ('index.html', 'wordaudio.html'):
+    if re.findall(advanced_re, Path(page).read_text(encoding='utf-8')) != canonical:
+        raise SystemExit(page + ' vocabulary loader token mismatch')
+advanced = re.findall(advanced_re, s)
+data = re.findall(data_re, s)
+if len(advanced) == len(data) == 1:
+    if s.index(advanced[0]) >= s.index(data[0]) or s.index(data[0]) >= s.index(anchor):
+        raise SystemExit('mocktest.html vocabulary loader order mismatch')
+    s = s.replace(advanced[0], canonical[0], 1)
+elif not advanced and not data:
     if anchor not in s:
         raise SystemExit('mocktest.html grammar script anchor not found')
+    loader = canonical[0] + '\n<script src="./wordaudio-data.js?v=20260827v3teacher"></script>\n'
     s = s.replace(anchor, loader + anchor, 1)
+else:
+    raise SystemExit('mocktest.html vocabulary loader inventory mismatch')
 old_footer = 'Web vocabulary: 5mdld/anki-jlpt-decks；文法／例句：Hanabira。'
 new_footer = '詞彙優先使用本站與單字清單相同的教師校準 runtime；5mdld/anki-jlpt-decks 只在本地教師題庫無法載入時作備援。文法／例句：Hanabira。'
 if old_footer in s:
     s = s.replace(old_footer, new_footer, 1)
 elif new_footer not in s:
     raise SystemExit('mocktest.html source footer pattern not found')
-html.write_text(s, encoding='utf-8')
+html.write_text(s, encoding='utf-8', newline='\n')
 
 js = Path('mocktest.js')
 s = js.read_text(encoding='utf-8')
@@ -55,8 +71,21 @@ if old in s:
 elif 'function teacherRuntimeVocab()' not in s or "source:'teacher-runtime'" not in s:
     raise SystemExit('mocktest.js fetchVocab pattern not found')
 # Upgrade an already-integrated older wait function deterministically.
-s=re.sub(r'async function waitTeacherRuntime\(ms=\d+\)\{.*?\}\nasync function fetchVocab\(\)', new.split('\nasync function fetchVocab()')[0]+'\nasync function fetchVocab()', s, count=1, flags=re.S)
+s=re.sub(r'async function waitTeacherRuntime\(ms=\d+\)\{.*?\}\nasync function fetchVocab\(\)', 'async function waitTeacherRuntime(' + new.split('\nasync function waitTeacherRuntime(', 1)[1].split('\nasync function fetchVocab()', 1)[0] + '\nasync function fetchVocab()', s, count=1, flags=re.S)
 s=s.replace('const rows=Object.entries(FALLBACK_VOCAB).flatMap(([level,rows],i)=>rows.map((x,j)=>({id:`fbv-${level}-${j}`,level,word:x[0],reading:x[1],meaning:x[2],sentence:"",pos:""})));globalThis.MOCKTEST_VOCAB_META={source:\'built-in-fallback\',count:rows.length};return rows}',
             'const rows=teacherAlignedFallbackVocab();globalThis.MOCKTEST_VOCAB_META={source:\'built-in-fallback\',count:rows.length};return rows}')
-js.write_text(s, encoding='utf-8')
+# Previous runs inserted identical one-line helper definitions repeatedly.
+helpers = re.findall(r'^function teacherRuntimeVocab\(\)\{[^\n]*\}$', s, flags=re.M)
+if not helpers or len(set(helpers)) != 1:
+    raise SystemExit('teacherRuntimeVocab definitions differ or are absent')
+first = True
+lines = []
+for line in s.splitlines(keepends=True):
+    if line.rstrip('\r\n') == helpers[0]:
+        if not first:
+            continue
+        first = False
+    lines.append(line)
+s = ''.join(lines)
+js.write_text(s, encoding='utf-8', newline='\n')
 print('teacher page suitability integration applied')
