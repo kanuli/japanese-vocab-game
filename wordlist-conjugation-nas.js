@@ -52,6 +52,26 @@ async function fetchBytes(url,timeout){
     return {bytes:b,status:r.status};
   }finally{if(t)clearTimeout(t);}
 }
+async function fetchVocabularyResource(url,binary){
+  var first=binary?20000:15000,total=binary?26000:21000,deadline=Date.now()+total;
+  for(var attempt=0;attempt<2;attempt++){
+    var remaining=deadline-Date.now();
+    if(remaining<=0)throw new Error('NAS vocabulary resource deadline exceeded');
+    var c=new AbortController(),timer=setTimeout(function(){c.abort();},Math.min(first,remaining));
+    var retry=false;
+    try{
+      var r=await fetch(url,{cache:binary?'force-cache':'no-store',signal:c.signal});
+      if(!r.ok){var err=new Error('NAS HTTP '+r.status);err.retryable=[408,429,500,502,503,504].indexOf(r.status)>=0;throw err;}
+      if(binary){var b=await r.arrayBuffer();if(!b.byteLength)throw new Error('NAS audio empty');return {bytes:b,status:r.status};}
+      return await r.json();
+    }catch(err){
+      retry=attempt===0&&(c.signal.aborted||err.name==='AbortError'||err.name==='TypeError'||err.retryable===true)&&deadline-Date.now()>750;
+      if(!retry)throw err;
+    }finally{clearTimeout(timer);}
+    await new Promise(function(resolve){setTimeout(resolve,500);});
+  }
+  throw new Error('NAS vocabulary resource exhausted');
+}
 async function chooseVoice(engine,selected){
   if(selected&&selected!=='random')return selected;
   var d=await fetchJson(NAS_BASE+'/api/v1/voices',5000);
@@ -112,14 +132,14 @@ async function playVocabularyNas(W,text,w,engine,selected){
   var term=termOf(w);
   if(!term)throw new Error('NAS term unavailable');
   var lookupUrl=NAS_BASE+'/api/v1/vocabulary/'+encodeURIComponent(term)+'?engine='+encodeURIComponent(engine)+'&voice='+encodeURIComponent(voice);
-  var d=await fetchJson(lookupUrl,5000);
+  var d=await fetchVocabularyResource(lookupUrl,false);
   var row=chooseResult(d,w,text);
   var asset=chooseAsset(row,engine,voice);
   if(!asset||!asset.audio_url)throw new Error('NAS asset miss');
   var audioUrl=/^https?:\/\//i.test(asset.audio_url)?asset.audio_url:NAS_BASE+asset.audio_url;
   var st=el('voiceStatus');
   if(st)st.textContent='正在從 NAS Japanese API 讀取：'+readingOf(w,text)+'…';
-  var got=await fetchBytes(audioUrl,7000);
+  var got=await fetchVocabularyResource(audioUrl,true);
   var speed=Number(el('speed')&&el('speed').value||1);
   if(!Number.isFinite(speed)||speed<=0)speed=1;
   await playBytes(got.bytes,speed);
@@ -255,7 +275,13 @@ function install(){
     try{return await playVocabularyNas(W,text,overrideWord,engine,selected);}
     catch(err){
       console.warn('NAS primary word audio failed; using existing GitHub/HF fallback',err);
-      return baseSpeak.apply(W,arguments);
+      // The next delta layer must not repeat the same failed explicit-voice NAS request.
+      // Restrict the marker to this invocation and the exact original word object.
+      var prior=W.__stage11NasAttempt;
+      var marker={word:overrideWord,engine:engine,voice:selected};
+      W.__stage11NasAttempt=marker;
+      try{return await baseSpeak.apply(W,arguments);}
+      finally{if(W.__stage11NasAttempt===marker){if(prior===undefined)delete W.__stage11NasAttempt;else W.__stage11NasAttempt=prior;}}
     }
   };
 
