@@ -36,11 +36,23 @@
       "size": 22256,
       "url": "./data/stage12e-s3-20261212/M2/b51c63d0a515e4e7.mp3",
       "wholeFile": true
+    },
+    "3": {
+      "members": {
+        "65bfce0f15e7d05d": [
+          0,
+          24764
+        ]
+      },
+      "sha256": "c3dcdbbc9a3dd244b1456b1c9d1bd141d6263e2d92c22172167ae4580002a1e5",
+      "size": 24764,
+      "url": "./data/stage12e-s3-20261212/M2/65bfce0f15e7d05d.mp3",
+      "wholeFile": true
     }
   },
   "engine": "supertonic3-stage12-delta",
-  "recordingCount": 3,
+  "recordingCount": 4,
   "version": 1,
   "voice": "M2",
-  "wordCount": 3
+  "wordCount": 4
 }
