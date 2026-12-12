@@ -1,8 +1,8 @@
 {
   "status": "verified-local-chromium-exact-key-and-level",
-  "previousAuditRows": 33769,
-  "previousCanonicalKeys": 33655,
-  "actualRuntimeRows": 33655,
+  "previousAuditRows": 33869,
+  "previousCanonicalKeys": 33755,
+  "actualRuntimeRows": 33755,
   "newAuditedRows": 0,
   "inlineAnnotationRows": 174,
   "normalizedDuplicateRowsRemoved": 114,
@@ -3485,6 +3485,6 @@
       "basis": "waller-lineage-exact"
     }
   ],
-  "overlayKeys": 1644,
+  "overlayKeys": 1744,
   "policy": "Existing strongest evidence retained; alternatives recorded; new supplements remain provisional grade D; no N1 estimates."
 }
