@@ -1,0 +1,79 @@
+{
+  "aiGenerated": true,
+  "coverageRule": "exact reading|written-form",
+  "engine": "supertonic3-stage12-delta",
+  "exactOnly": true,
+  "recordingCount": 30,
+  "shardCount": 3,
+  "status": "ready",
+  "storage": "github-pages-static-mp3",
+  "version": 1,
+  "voiceCount": 10,
+  "voices": {
+    "F1": {
+      "indexUrl": "./data/stage12e-s3-20261212/F1/index.json",
+      "label": "🌙 沉穩低柔女聲（F1）",
+      "wordCount": 3
+    },
+    "F2": {
+      "indexUrl": "./data/stage12e-s3-20261212/F2/index.json",
+      "label": "🌸 明亮活潑女聲（F2）",
+      "wordCount": 3
+    },
+    "F3": {
+      "indexUrl": "./data/stage12e-s3-20261212/F3/index.json",
+      "label": "🎙️ 專業播音女聲（F3）",
+      "wordCount": 3
+    },
+    "F4": {
+      "indexUrl": "./data/stage12e-s3-20261212/F4/index.json",
+      "label": "✨ 清晰自信女聲（F4）",
+      "wordCount": 3
+    },
+    "F5": {
+      "indexUrl": "./data/stage12e-s3-20261212/F5/index.json",
+      "label": "💕 溫柔療癒女聲（F5）",
+      "wordCount": 3
+    },
+    "M1": {
+      "indexUrl": "./data/stage12e-s3-20261212/M1/index.json",
+      "label": "⚡ 活力自信男聲（M1）",
+      "wordCount": 3
+    },
+    "M2": {
+      "indexUrl": "./data/stage12e-s3-20261212/M2/index.json",
+      "label": "🌑 低沉穩重男聲（M2）",
+      "wordCount": 3
+    },
+    "M3": {
+      "indexUrl": "./data/stage12e-s3-20261212/M3/index.json",
+      "label": "🧭 權威專業男聲（M3）",
+      "wordCount": 3
+    },
+    "M4": {
+      "indexUrl": "./data/stage12e-s3-20261212/M4/index.json",
+      "label": "🙂 柔和親切男聲（M4）",
+      "wordCount": 3
+    },
+    "M5": {
+      "indexUrl": "./data/stage12e-s3-20261212/M5/index.json",
+      "label": "📖 溫暖舒緩男聲（M5）",
+      "wordCount": 3
+    }
+  },
+  "wordCount": 3,
+  "words": {
+    "おすごし|お過ごし": [
+      "69d558ddb686b0e3",
+      0
+    ],
+    "ごうめ|合目": [
+      "0c5e252f343861ea",
+      1
+    ],
+    "しょうとつじこ|衝突事故": [
+      "b51c63d0a515e4e7",
+      2
+    ]
+  }
+}

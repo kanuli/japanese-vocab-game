@@ -1,0 +1,46 @@
+{
+  "aiGenerated": true,
+  "bundles": {
+    "0": {
+      "members": {
+        "69d558ddb686b0e3": [
+          0,
+          19749
+        ]
+      },
+      "sha256": "eb8e7b6d9c23a3920847c3601c0c203f52ba63e6e6a7f4efda15e088fcfb8346",
+      "size": 19749,
+      "url": "./data/stage12e-s3-20261212/F1/69d558ddb686b0e3.mp3",
+      "wholeFile": true
+    },
+    "1": {
+      "members": {
+        "0c5e252f343861ea": [
+          0,
+          18808
+        ]
+      },
+      "sha256": "879bccb040fa8930eaa12b6d470f2602dbbf6aab02e19f78af127ac9ace182b4",
+      "size": 18808,
+      "url": "./data/stage12e-s3-20261212/F1/0c5e252f343861ea.mp3",
+      "wholeFile": true
+    },
+    "2": {
+      "members": {
+        "b51c63d0a515e4e7": [
+          0,
+          22256
+        ]
+      },
+      "sha256": "ba88815bc21d7c97834226bdef64381f775de4fac477a5ed9a6f4f030efcddea",
+      "size": 22256,
+      "url": "./data/stage12e-s3-20261212/F1/b51c63d0a515e4e7.mp3",
+      "wholeFile": true
+    }
+  },
+  "engine": "supertonic3-stage12-delta",
+  "recordingCount": 3,
+  "version": 1,
+  "voice": "F1",
+  "wordCount": 3
+}
