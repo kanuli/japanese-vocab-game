@@ -29,11 +29,11 @@
     "stage1ConflictingExactKeysSkipped": 8,
     "stage2StratifiedReviewQueue": 36,
     "jlptCountsCoreAdvanced": {
-      "N1": 5165,
-      "N2": 12042,
-      "N3": 11241,
+      "N5": 2816,
       "N4": 2657,
-      "N5": 2816
+      "N3": 11241,
+      "N2": 12042,
+      "N1": 5165
     }
   },
   "coreAudit": {
@@ -13402,24 +13402,24 @@
       "Tomoshi/JMdict commonness and frequency for residual estimation only"
     ],
     "combinedCountsByLevel": {
-      "N1": 5165,
-      "N2": 12042,
-      "N3": 11241,
+      "N5": 2816,
       "N4": 2657,
-      "N5": 2816
+      "N3": 11241,
+      "N2": 12042,
+      "N1": 5165
     },
     "directCountsByLevel": {
-      "N1": 5165,
-      "N2": 3591,
-      "N3": 2495,
+      "N5": 1037,
       "N4": 982,
-      "N5": 1037
+      "N3": 2495,
+      "N2": 3591,
+      "N1": 5165
     },
     "estimatedCountsByLevel": {
-      "N2": 8451,
-      "N3": 8746,
+      "N5": 1779,
       "N4": 1675,
-      "N5": 1779
+      "N3": 8746,
+      "N2": 8451
     },
     "teacherGradeCounts": {
       "A": 5698,
