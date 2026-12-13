@@ -72,6 +72,8 @@ jobs:
             data/teacher_runtime_reconciliation.json
             data/vocab_audio_pending_20261203.json
           retention-days: 7
+      - name: Block editorial provenance regression
+        run: python tools/editorial_provenance_guard.py
       - name: Publish only independently validated ledger and gap report
         run: |
           git add data/jlpt_teacher_audit.tsv data/vocab_audit.json data/vocab_teacher_runtime_overlay.js data/jlpt_teacher_review_queue.tsv data/jlpt_teacher_review_queue.json data/teacher_runtime_reconciliation.json data/vocab_audio_pending_20261203.json

@@ -271,6 +271,8 @@ def write_full_audit(existing: list[dict], added: list[dict]):
     fields = ["reading", "display", "level", "grade", "status", "basis", "common",
               "frequency_rank", "entry_id", "evidence"]
     all_rows = existing + added
+    from editorial_provenance_guard import preserve_editorial_rows
+    preserve_editorial_rows(all_rows)
     all_rows.sort(key=lambda x: (IDX.get(x.get("level"), 99), x.get("reading", ""), x.get("display", "")))
     with TEACHER_TSV.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, delimiter="\t", lineterminator="\n", extrasaction="ignore")

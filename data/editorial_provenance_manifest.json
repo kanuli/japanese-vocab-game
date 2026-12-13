@@ -1,0 +1,2043 @@
+{
+  "version": 1,
+  "policy": "exact editorial provenance; not independent JLPT evidence; classification conflict blocks rebuild",
+  "items": [
+    {
+      "reading": "あつりょくせいぎょ",
+      "display": "圧力制御",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "いじょうけんち",
+      "display": "異常検知",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "いじょうていし",
+      "display": "異常停止",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "うけいれけんさ",
+      "display": "受入検査",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "うんてんしけん",
+      "display": "運転試験",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "うんてんじょうけん",
+      "display": "運転条件",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "えんかくかんし",
+      "display": "遠隔監視",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "えんかくそうさ",
+      "display": "遠隔操作",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "おすごし",
+      "display": "お過ごし",
+      "basis": "runtime-estimate:stage11f-editorial",
+      "evidence": {
+        "editorialSource": "https://www.ytv.co.jp/michiura_time/contents/202208/kirnust9fhsu5t90.html"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "おんどせいぎょ",
+      "display": "温度制御",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かいぜんかつどう",
+      "display": "改善活動",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かこうぎじゅつ",
+      "display": "加工技術",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かこうこうてい",
+      "display": "加工工程",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かでんりゅうほご",
+      "display": "過電流保護",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かどうじかん",
+      "display": "稼働時間",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かふかほご",
+      "display": "過負荷保護",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "かんでんぼうし",
+      "display": "感電防止",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "きょようごさ",
+      "display": "許容誤差",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "きょようはんい",
+      "display": "許容範囲",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "きんきゅうていし",
+      "display": "緊急停止",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "くみたてこうてい",
+      "display": "組立工程",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "けんさきじゅん",
+      "display": "検査基準",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "けんしゅうしょ",
+      "display": "検収書",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "げんいんきゅうめい",
+      "display": "原因究明",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "げんかかんり",
+      "display": "原価管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "げんばたいおう",
+      "display": "現場対応",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "こうていかいぜん",
+      "display": "工程改善",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "こうていかんり",
+      "display": "工程管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "こうていないけんさ",
+      "display": "工程内検査",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "こしょうたいおう",
+      "display": "故障対応",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "こすとさくげん",
+      "display": "コスト削減",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ごうめ",
+      "display": "合目",
+      "basis": "runtime-estimate:stage11f-editorial",
+      "evidence": {
+        "editorialSource": "https://kotobank.jp/word/%E5%90%88%E7%9B%AE-497577"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "さぎょうこうりつ",
+      "display": "作業効率",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "さぎょうしじしょ",
+      "display": "作業指示書",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "さぎょうてじゅんしょ",
+      "display": "作業手順書",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "さぎょうひょうじゅん",
+      "display": "作業標準",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ざいこかんり",
+      "display": "在庫管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ざいこぶそく",
+      "display": "在庫不足",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しざいちょうたつ",
+      "display": "資材調達",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しゅどうそうさ",
+      "display": "手動操作",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しょうえねたいさく",
+      "display": "省エネ対策",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しょうとつじこ",
+      "display": "衝突事故",
+      "basis": "runtime-estimate:stage11f-editorial",
+      "evidence": {
+        "editorialSource": "https://mmsrv.ninjal.ac.jp/kamus/data/item3129.html"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しょきふりょう",
+      "display": "初期不良",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しようかんきょう",
+      "display": "使用環境",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しようじょうけん",
+      "display": "使用条件",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "しようへんこう",
+      "display": "仕様変更",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "すんぽうこうさ",
+      "display": "寸法公差",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんかんり",
+      "display": "生産管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんぎじゅつ",
+      "display": "生産技術",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんこうてい",
+      "display": "生産工程",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんこうりつ",
+      "display": "生産効率",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんせつび",
+      "display": "生産設備",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいさんのうりょく",
+      "display": "生産能力",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいぞうぎじゅつ",
+      "display": "製造技術",
+      "basis": "runtime-estimate:stage13-editorial",
+      "evidence": {
+        "editorialSource": "https://www.mhlw.go.jp/content/001077998.pdf"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいぞうぎょう",
+      "display": "製造業",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいぞうこうてい",
+      "display": "製造工程",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せいのうしけん",
+      "display": "性能試験",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せこうずめん",
+      "display": "施工図面",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっけいしよう",
+      "display": "設計仕様",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっけいずめん",
+      "display": "設計図面",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっけいへんこう",
+      "display": "設計変更",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっちこうじ",
+      "display": "設置工事",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっちじょうけん",
+      "display": "設置条件",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せっちばしょ",
+      "display": "設置場所",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せつびかどう",
+      "display": "設備稼働",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せつびこうしん",
+      "display": "設備更新",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せつびとうし",
+      "display": "設備投資",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せつびどうにゅう",
+      "display": "設備導入",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "せつびほぜん",
+      "display": "設備保全",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ぜんすうけんさ",
+      "display": "全数検査",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "そうさてじゅん",
+      "display": "操作手順",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "そうさばん",
+      "display": "操作盤",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "そくていきき",
+      "display": "測定機器",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "そくていごさ",
+      "display": "測定誤差",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "たいきゅうしけん",
+      "display": "耐久試験",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ちゅうもんしょ",
+      "display": "注文書",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ちょうたつさき",
+      "display": "調達先",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ていかくでんあつ",
+      "display": "定格電圧",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ていかくでんりゅう",
+      "display": "定格電流",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ていしじかん",
+      "display": "停止時間",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "でんきこうじ",
+      "display": "電気工事",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "どうさふりょう",
+      "display": "動作不良",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "にちじょうてんけん",
+      "display": "日常点検",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ぬきとりけんさ",
+      "display": "抜取検査",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "のうきかんり",
+      "display": "納期管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "のうきちえん",
+      "display": "納期遅延",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "はいせんこうじ",
+      "display": "配線工事",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "はっちゅうさき",
+      "display": "発注先",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ひじょうていし",
+      "display": "非常停止",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ひんしつかいぜん",
+      "display": "品質改善",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ひんしつかんり",
+      "display": "品質管理",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ひんしつけんさ",
+      "display": "品質検査",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ひんしつほしょう",
+      "display": "品質保証",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ふぐあいたいおう",
+      "display": "不具合対応",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ふてきごうひん",
+      "display": "不適合品",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ぶひんこうかん",
+      "display": "部品交換",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ぶひんちょうたつ",
+      "display": "部品調達",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ぶひんひょう",
+      "display": "部品表",
+      "basis": "runtime-estimate:stage14-editorial",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/x/"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "ほごそうち",
+      "display": "保護装置",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "りゅうりょうせいぎょ",
+      "display": "流量制御",
+      "basis": "runtime-estimate:stage15-editorial",
+      "evidence": {
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html",
+          "https://www.fa.omron.co.jp/guide/glossary/meaning/36.html"
+        ],
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2"
+      },
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated"
+    },
+    {
+      "reading": "けんちくせつび",
+      "display": "建築設備",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "えいせいせつび",
+      "display": "衛生設備",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "しょうかせつび",
+      "display": "消火設備",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "きゅうすいかん",
+      "display": "給水管",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "はいすいかん",
+      "display": "排水管",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "れいぼうのうりょく",
+      "display": "冷房能力",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "だんぼうのうりょく",
+      "display": "暖房能力",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "れいばいはいかん",
+      "display": "冷媒配管",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "れいすいはいかん",
+      "display": "冷水配管",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "ふうりょうちょうせい",
+      "display": "風量調整",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "ひれいせいぎょ",
+      "display": "比例制御",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せいぎょしんごう",
+      "display": "制御信号",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せっていち",
+      "display": "設定値",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "そくていち",
+      "display": "測定値",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "にゅうりょくしんごう",
+      "display": "入力信号",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "しゅつりょくしんごう",
+      "display": "出力信号",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "でんげんようりょう",
+      "display": "電源容量",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "はいせんようしゃだんき",
+      "display": "配線用遮断器",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "じゅへんでんせつび",
+      "display": "受変電設備",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "でんじせっしょくき",
+      "display": "電磁接触器",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せっちていこう",
+      "display": "接地抵抗",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "じょうたいかんし",
+      "display": "状態監視",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "しうんてんちょうせい",
+      "display": "試運転調整",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "かんせいけんさ",
+      "display": "完成検査",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "そうごうしうんてん",
+      "display": "総合試運転",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "きみつしけん",
+      "display": "気密試験",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "すいあつしけん",
+      "display": "水圧試験",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "ぜつえんていこうそくてい",
+      "display": "絶縁抵抗測定",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "ひきわたしけんさ",
+      "display": "引渡し検査",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "ぎじゅつしようしょ",
+      "display": "技術仕様書",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せこうようりょうしょ",
+      "display": "施工要領書",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せっけいとしょ",
+      "display": "設計図書",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "けいとうず",
+      "display": "系統図",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "はいせんず",
+      "display": "配線図",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "けんさせいせきしょ",
+      "display": "検査成績書",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "かんせいとしょ",
+      "display": "完成図書",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "あんぜんかんり",
+      "display": "安全管理",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せこうかんり",
+      "display": "施工管理",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "さぎょうけいかく",
+      "display": "作業計画",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "せこうけいかく",
+      "display": "施工計画",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    },
+    {
+      "reading": "しんちょくかんり",
+      "display": "進捗管理",
+      "basis": "runtime-estimate:stage16-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+        "domainReferences": [
+          "https://www.tetras.uitec.jeed.go.jp/database/zaishokusha/model_reference/detail?cd=M501-105-2",
+          "https://www.fa.omron.co.jp/guide/technicalguide/9/281/index.html"
+        ],
+        "editorialLevelCandidate": "N1",
+        "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
+      }
+    }
+  ]
+}
