@@ -12,7 +12,7 @@
   "counts": {
     "core": 10531,
     "advanced": 22000,
-    "runtimeUnique": 33796,
+    "runtimeUnique": 33841,
     "tomoshiZhRowsTotal": 217506,
     "tomoshiZhUsable": 217502,
     "tomoshiJlptRows": 7777,
@@ -29,11 +29,11 @@
     "stage1ConflictingExactKeysSkipped": 8,
     "stage2StratifiedReviewQueue": 36,
     "jlptCountsCoreAdvanced": {
-      "N5": 2816,
+      "N1": 5165,
+      "N2": 11963,
+      "N3": 11240,
       "N4": 2657,
-      "N3": 11239,
-      "N2": 11919,
-      "N1": 5165
+      "N5": 2816
     }
   },
   "coreAudit": {
@@ -13393,7 +13393,7 @@
     "status": "complete",
     "version": "20260826-teacher-v5-source-lineage",
     "scope": "every core+advanced runtime word exact key",
-    "rowCount": 33796,
+    "rowCount": 33841,
     "policy": "Teacher audit per exact reading+display key. Independent teacher/manual anchors first; core deck and Waller/Tanos lineage are compared without double-counting OpenJLPT; unresolved disagreements remain grade C; only residual words are estimated; estimated N1 requires positive rarity evidence.",
     "sources": [
       "original 5mdld N1-N5 core deck",
@@ -13402,30 +13402,30 @@
       "Tomoshi/JMdict commonness and frequency for residual estimation only"
     ],
     "combinedCountsByLevel": {
-      "N5": 2816,
+      "N1": 5165,
+      "N2": 11963,
+      "N3": 11240,
       "N4": 2657,
-      "N3": 11239,
-      "N2": 11919,
-      "N1": 5165
+      "N5": 2816
     },
     "directCountsByLevel": {
-      "N5": 1037,
-      "N4": 982,
-      "N3": 2495,
+      "N1": 5165,
       "N2": 3591,
-      "N1": 5165
+      "N3": 2495,
+      "N4": 982,
+      "N5": 1037
     },
     "estimatedCountsByLevel": {
-      "N5": 1779,
+      "N2": 8372,
+      "N3": 8745,
       "N4": 1675,
-      "N3": 8744,
-      "N2": 8328
+      "N5": 1779
     },
     "teacherGradeCounts": {
       "A": 5698,
       "B": 7530,
       "C": 42,
-      "D": 20526
+      "D": 20571
     },
     "teacherBasisCounts": {
       "common-core-vs-internal-lineage-conflict-easier": 3,
@@ -13446,12 +13446,13 @@
       "runtime-estimate:stage14-editorial": 48,
       "runtime-estimate:stage15-editorial": 48,
       "runtime-estimate:stage16-editorial": 41,
+      "runtime-estimate:stage17-editorial": 45,
       "runtime-internal-legacy-lineage-conflict": 1,
       "runtime-legacy-lineage-exact": 23,
       "waller-lineage-exact": 2165
     },
     "directRows": 13270,
-    "estimatedRows": 20526,
+    "estimatedRows": 20571,
     "directConflictRows": 180,
     "directConflictSamples": [
       {
@@ -16363,8 +16364,8 @@
     "policyRevision": "v5-source-lineage",
     "sourceIndependence": "OpenJLPT and Japanese Language Data Waller/Tanos share one Waller/Tanos lineage; they are never counted as independent votes. Existing Tomoshi JLPT labels are also treated as legacy-lineage context unless independently validated.",
     "independentTeacherAnchors": 113,
-    "runtimeExtendedAuditRows": 33796,
-    "canonicalExactKeyCount": 33796,
+    "runtimeExtendedAuditRows": 33841,
+    "canonicalExactKeyCount": 33841,
     "metadataSyncedFrom": "data/jlpt_teacher_audit.tsv"
   },
   "reviewIssues": [
@@ -17335,14 +17336,14 @@
     "version": "20260826-teacher-runtime-v2-lineage",
     "scope": "all generated core+advanced keys plus every additive runtime vocabulary supplement loaded by advanced_words.js",
     "baseTeacherRows": 32531,
-    "supplementConfiguredUniqueKeys": 1674,
+    "supplementConfiguredUniqueKeys": 1719,
     "supplementUniqueKeysAlreadyAudited": 295,
-    "supplementUniqueKeysAddedToAudit": 1379,
-    "rowCount": 33796,
+    "supplementUniqueKeysAddedToAudit": 1424,
+    "rowCount": 33841,
     "countsByLevel": {
       "N1": 5165,
-      "N2": 11919,
-      "N3": 11239,
+      "N2": 11963,
+      "N3": 11240,
       "N4": 2657,
       "N5": 2816
     },
@@ -17350,11 +17351,11 @@
       "A": 5698,
       "B": 7530,
       "C": 42,
-      "D": 20526
+      "D": 20571
     },
     "directSupplementRowsAdded": 26,
     "conflictingDirectSupplementRowsAdded": 1,
-    "estimatedSupplementRowsAdded": 1353,
+    "estimatedSupplementRowsAdded": 1398,
     "estimatedN1": 0,
     "duplicateExactKeys": 0,
     "rankLogMediansUsed": {
@@ -17365,7 +17366,7 @@
     },
     "overlay": {
       "version": "20260826-teacher-runtime-v2-lineage",
-      "configuredKeys": 1785,
+      "configuredKeys": 1830,
       "rule": "evidence-first canonical exact reading+display; applied after all additive fixups"
     },
     "auditArtifact": "data/jlpt_teacher_audit.tsv",
@@ -17382,6 +17383,11 @@
       "actualBrowserRows": 33796,
       "supplementKeys": 1674,
       "overlayKeys": 1785
+    },
+    "stage17EditorialDelta": {
+      "newExactKeys": 45,
+      "runtimeCountExpected": 33841,
+      "previousCanonicalReconciliationIsHistorical": true
     }
   }
 }

@@ -2038,6 +2038,1017 @@
         "editorialLevelCandidate": "N1",
         "levelPolicy": "study estimate only; N1 estimates prohibited; domain references not individual lexical or direct JLPT evidence"
       }
+    },
+    {
+      "reading": "くうちょうき",
+      "display": "空調機",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": [
+          "空調器"
+        ]
+      }
+    },
+    {
+      "reading": "がいきしょり",
+      "display": "外気処理",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "がいきどうにゅう",
+      "display": "外気導入",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "はいきふぁん",
+      "display": "排気ファン",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きゅうきふぁん",
+      "display": "給気ファン",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふうそくそくてい",
+      "display": "風速測定",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふうりょうそくてい",
+      "display": "風量測定",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "かんきりょう",
+      "display": "換気量",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ねつふか",
+      "display": "熱負荷",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "おんすいはいかん",
+      "display": "温水配管",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きゅうすいぽんぷ",
+      "display": "給水ポンプ",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "はいすいぽんぷ",
+      "display": "排水ポンプ",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "はいかんせつぞく",
+      "display": "配管接続",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": [
+          "配管の接続"
+        ]
+      }
+    },
+    {
+      "reading": "はいかんしじ",
+      "display": "配管支持",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "あつりょくそんしつ",
+      "display": "圧力損失",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "げんあつべん",
+      "display": "減圧弁",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "でんどうべん",
+      "display": "電動弁",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "でんじべん",
+      "display": "電磁弁",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "あつりょくせんさー",
+      "display": "圧力センサー",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": [
+          "圧力センサ"
+        ]
+      }
+    },
+    {
+      "reading": "さあつせんさー",
+      "display": "差圧センサー",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": [
+          "差圧センサ"
+        ]
+      }
+    },
+    {
+      "reading": "せいぎょかいろ",
+      "display": "制御回路",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "せいぎょほうしき",
+      "display": "制御方式",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "けいほうしんごう",
+      "display": "警報信号",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "せってんしんごう",
+      "display": "接点信号",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "でんげんそうち",
+      "display": "電源装置",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "でんげんかいろ",
+      "display": "電源回路",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "たんしだい",
+      "display": "端子台",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": [
+          "端子臺"
+        ]
+      }
+    },
+    {
+      "reading": "せつぞくたんし",
+      "display": "接続端子",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "でんあつこうか",
+      "display": "電圧降下",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふかでんりゅう",
+      "display": "負荷電流",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "とつにゅうでんりゅう",
+      "display": "突入電流",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ぜつえんれっか",
+      "display": "絶縁劣化",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "つうでんしけん",
+      "display": "通電試験",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ほぜんけいかく",
+      "display": "保全計画",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふっきゅうさぎょう",
+      "display": "復旧作業",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "れっかしんだん",
+      "display": "劣化診断",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "げんちちょうさ",
+      "display": "現地調査",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "げんばかくにん",
+      "display": "現場確認",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞；～する（第3類）亦可；本詞條保留名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "せこうはんい",
+      "display": "施工範囲",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さぎょうはんい",
+      "display": "作業範囲",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さぎょうじかん",
+      "display": "作業時間",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "たちあいけんさ",
+      "display": "立会検査",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": [
+          "立会い検査",
+          "立ち会い検査"
+        ]
+      }
+    },
+    {
+      "reading": "けんさこうもく",
+      "display": "検査項目",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ぜせいそち",
+      "display": "是正措置",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "こうじかんりょう",
+      "display": "工事完了",
+      "basis": "runtime-estimate:stage17-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 17 editorial review 2026-12-13",
+        "domainReferences": [
+          "https://www.mlit.go.jp/gobuild/gobuild_tk6_000058.html",
+          "https://www.mlit.go.jp/gobuild/gobuild_tk2_000017.html"
+        ],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; contextual references are not individual lexical or direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；以名詞形收錄；不把任意「～をする」當作獨立動詞",
+        "testedVariants": []
+      }
     }
   ]
 }
