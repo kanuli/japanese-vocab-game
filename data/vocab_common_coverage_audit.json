@@ -1,6 +1,6 @@
 {
   "version": "20261003-common-dictionary-entryid-v1",
-  "generated": "2026-12-12T18:27:59.253691+00:00",
+  "generated": "2026-12-13T03:45:14.098942+00:00",
   "status": "complete",
   "scope": "Tomoshi/JMdict entries marked common, compared to complete runtime teacher audit at JMdict entry-ID level",
   "policy": {
@@ -10,7 +10,7 @@
     "meaning": "Traditional Chinese meaning must resolve through Tomoshi zh-TW for the same JMdict entry ID."
   },
   "counts": {
-    "runtimeRows": 33755,
+    "runtimeRows": 33796,
     "dictionaryEntries": 217506,
     "commonDictionaryEntries": 30162,
     "coveredCommonEntryIds": 30132,
@@ -25,10 +25,10 @@
     "P3": 0
   },
   "runtimeResolution": {
-    "runtimeRows": 33755,
-    "exactResolvedRows": 32499,
+    "runtimeRows": 33796,
+    "exactResolvedRows": 32509,
     "ambiguousRowsConservativelyCovered": 791,
-    "unresolvedRuntimeRows": 465
+    "unresolvedRuntimeRows": 496
   },
   "candidates": [],
   "candidateOutputLimit": 500,
