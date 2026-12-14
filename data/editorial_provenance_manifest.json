@@ -7398,6 +7398,331 @@
         "usageNote": "名詞；保留辭書形；複合語編輯審核",
         "testedVariants": []
       }
+    },
+    {
+      "reading": "みがきあげる",
+      "display": "磨き上げる",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第2類）"
+        ],
+        "usageNote": "動詞（第2類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "つりさげる",
+      "display": "吊り下げる",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第2類）"
+        ],
+        "usageNote": "動詞（第2類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "つり下げる"
+        ]
+      }
+    },
+    {
+      "reading": "けずりおとす",
+      "display": "削り落とす",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第1類）"
+        ],
+        "usageNote": "動詞（第1類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "あらいおとす",
+      "display": "洗い落とす",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第1類）"
+        ],
+        "usageNote": "動詞（第1類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふきおとす",
+      "display": "拭き落とす",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第1類）"
+        ],
+        "usageNote": "動詞（第1類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "ふき落とす"
+        ]
+      }
+    },
+    {
+      "reading": "ききおとす",
+      "display": "聞き落とす",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "動詞（第1類）"
+        ],
+        "usageNote": "動詞（第1類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "つめかえ",
+      "display": "詰め替え",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "詰替え"
+        ]
+      }
+    },
+    {
+      "reading": "かいかえ",
+      "display": "買い替え",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "買替え",
+          "買い換え"
+        ]
+      }
+    },
+    {
+      "reading": "はきかえ",
+      "display": "履き替え",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "履替え"
+        ]
+      }
+    },
+    {
+      "reading": "すりあわせ",
+      "display": "すり合わせ",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "擦り合わせ"
+        ]
+      }
+    },
+    {
+      "reading": "もりあわせ",
+      "display": "盛り合わせ",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "盛合せ"
+        ]
+      }
+    },
+    {
+      "reading": "はらいこみ",
+      "display": "払い込み",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "払込み",
+          "払込"
+        ]
+      }
+    },
+    {
+      "reading": "けたちがい",
+      "display": "桁違い",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "な形容詞"
+        ],
+        "usageNote": "名詞、な形容詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "あつくるしい",
+      "display": "暑苦しい",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "い形容詞"
+        ],
+        "usageNote": "い形容詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "うたがいっぽい",
+      "display": "疑いっぽい",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "い形容詞"
+        ],
+        "usageNote": "い形容詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ほこりっぽい",
+      "display": "ほこりっぽい",
+      "basis": "runtime-estimate:stage24-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 24 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "い形容詞"
+        ],
+        "usageNote": "い形容詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "埃っぽい"
+        ]
+      }
     }
   ]
 }
