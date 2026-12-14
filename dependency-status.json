@@ -1,11 +1,11 @@
 {
   "version": 1,
   "status": "ok",
-  "checkedAt": "2026-12-07T14:15:17Z",
+  "checkedAt": "2026-12-14T20:13:34Z",
   "playwright": {
-    "previous": "1.65.1",
-    "latest": "1.65.2",
-    "current": "1.65.2",
+    "previous": "1.65.2",
+    "latest": "1.66.0",
+    "current": "1.66.0",
     "candidateTest": "pass",
     "autoUpdated": true
   },
