@@ -1,6 +1,6 @@
 # AI-generated Japanese vocabulary audio
 
-All 2660 MP3 files in this directory are AI-generated synthetic speech (Supertonic 3), not human recordings.
+All 3090 MP3 files in this directory are AI-generated synthetic speech (Supertonic 3), not human recordings.
 
 Source model: https://huggingface.co/Supertone/supertonic-3
 
