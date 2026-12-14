@@ -29,11 +29,11 @@
     "stage1ConflictingExactKeysSkipped": 8,
     "stage2StratifiedReviewQueue": 36,
     "jlptCountsCoreAdvanced": {
-      "N1": 5165,
-      "N2": 12189,
-      "N3": 11253,
+      "N5": 2816,
       "N4": 2657,
-      "N5": 2816
+      "N3": 11253,
+      "N2": 12189,
+      "N1": 5165
     }
   },
   "coreAudit": {
@@ -13402,24 +13402,24 @@
       "Tomoshi/JMdict commonness and frequency for residual estimation only"
     ],
     "combinedCountsByLevel": {
-      "N1": 5165,
-      "N2": 12189,
-      "N3": 11253,
+      "N5": 2816,
       "N4": 2657,
-      "N5": 2816
+      "N3": 11253,
+      "N2": 12189,
+      "N1": 5165
     },
     "directCountsByLevel": {
-      "N1": 5165,
-      "N2": 3591,
-      "N3": 2495,
+      "N5": 1037,
       "N4": 982,
-      "N5": 1037
+      "N3": 2495,
+      "N2": 3591,
+      "N1": 5165
     },
     "estimatedCountsByLevel": {
-      "N2": 8598,
-      "N3": 8758,
+      "N5": 1779,
       "N4": 1675,
-      "N5": 1779
+      "N3": 8758,
+      "N2": 8598
     },
     "teacherGradeCounts": {
       "A": 5698,
@@ -13450,12 +13450,12 @@
       "runtime-estimate:stage18-editorial": 43,
       "runtime-estimate:stage19-editorial": 37,
       "runtime-estimate:stage20-editorial": 43,
-      "runtime-internal-legacy-lineage-conflict": 1,
-      "runtime-legacy-lineage-exact": 23,
-      "waller-lineage-exact": 2165,
       "runtime-estimate:stage22-editorial": 42,
       "runtime-estimate:stage23-editorial": 58,
-      "runtime-estimate:stage24-editorial": 16
+      "runtime-estimate:stage24-editorial": 16,
+      "runtime-internal-legacy-lineage-conflict": 1,
+      "runtime-legacy-lineage-exact": 23,
+      "waller-lineage-exact": 2165
     },
     "directRows": 13270,
     "estimatedRows": 20810,
