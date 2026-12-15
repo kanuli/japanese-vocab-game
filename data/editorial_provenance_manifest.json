@@ -12293,6 +12293,44 @@
         "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
         "testedVariants": []
       }
+    },
+    {
+      "reading": "しゅうりちゅう",
+      "display": "修理中",
+      "basis": "runtime-estimate:stage29-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 29 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "はっそうよてい",
+      "display": "発送予定",
+      "basis": "runtime-estimate:stage29-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 29 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
     }
   ]
 }
