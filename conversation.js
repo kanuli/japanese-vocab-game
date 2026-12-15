@@ -37,12 +37,14 @@ function modeUI(){
  render();
 }
 function render(){
- if(!S.scene||!S.item)return;
+ if(S.renderedItem!==S.item){stop();S.renderedItem=S.item;S.dictLine=0;resetReveal()}
+ if(!S.scene||!S.item){$('#lines').textContent='所選程度沒有內容';$('#dictPrompt').textContent='沒有可聽寫的句子';for(const id of ['playAll','playA','playB','dictListen','dictCheck','dictOther'])$('#'+id).disabled=true;return}
+ for(const id of ['playAll','playA','playB','dictListen','dictCheck','dictOther'])$('#'+id).disabled=false;
  $('#sceneName').textContent=`${S.scene.icon} ${S.scene.zh}｜${S.scene.jp}`;
  $('#situationName').textContent=S.item.situation;
  $('#meta').innerHTML=`<span class="tag">${esc(S.item.level)}</span><span class="tag">${esc(S.mode==='learn'?'學習':S.mode==='listen'?'聽力':S.mode==='shadow'?'跟讀':'聽寫')}</span>`;
  const hide=(S.mode==='listen'||S.mode==='dictation')&&!$('#reveal').dataset.shown;
- $('#lines').innerHTML=S.item.lines.map((l,i)=>`<div class="line line-${l.role.toLowerCase()}"><div class="role">Speaker ${esc(l.role)}</div><div class="jp ${hide?'hidden-text':''}">${hide?'聽完後按「顯示日文」':jpHtml(l.jp)}</div><div class="zh" style="${$('#showZh').checked?'':'display:none'}">${esc(l.zh)}</div><div class="line-actions"><button class="btn mini linePlay" data-i="${i}">🔊 只聽 ${esc(l.role)}</button></div></div>`).join('');
+ $('#lines').innerHTML=S.item.lines.map((l,i)=>`<div class="line line-${l.role.toLowerCase()}"><div class="role">Speaker ${esc(l.role)}</div><div class="jp ${hide?'hidden-text':''}">${hide?'聽完後按「顯示日文」':jpHtml(l.jp)}</div><div class="zh" style="${$('#showZh').checked&&!hide?'':'display:none'}">${esc(l.zh)}</div><div class="line-actions"><button class="btn mini linePlay" data-i="${i}">🔊 只聽 ${esc(l.role)}</button></div></div>`).join('');
  $$('.linePlay').forEach(b=>b.onclick=()=>playLine(Number(b.dataset.i)));
  if(S.mode==='dictation')updateDictPrompt();
 }
@@ -157,6 +159,10 @@ async function playLine(i){
  stop();const token=S.stopToken;const l=S.item.lines[i];st(`🔊 正在播放 Speaker ${l.role}…`,'loading');
  try{await speak(l.jp,l.role,token);if(token===S.stopToken)st(`✅ Speaker ${l.role} 播放完成。`,'ok')}catch(e){if(token===S.stopToken)st(`播放失敗：${e.message||e}`,'bad')}
 }
+async function playRole(role){
+ if(!S.item)return;stop();const token=S.stopToken,lines=S.item.lines.filter(l=>l.role===role);st(`▶ 正在播放 Speaker ${role} 的所有發話…`,'loading');
+ try{for(const l of lines){if(token!==S.stopToken)return;await speak(l.jp,l.role,token);if(token!==S.stopToken)return;await sleep(350)}if(token===S.stopToken)st(`✅ Speaker ${role} 播放完成。`,'ok')}catch(e){if(token===S.stopToken)st(`播放失敗：${e.message||e}`,'bad')}
+}
 async function playAll(){
  stop();const token=S.stopToken;st('▶ 正在播放完整會話…','loading');
  try{
@@ -167,7 +173,7 @@ async function playAll(){
  }catch(e){if(token===S.stopToken)st(`播放失敗：${e.message||e}`,'bad')}
 }
 function updateDictPrompt(){
- if(!S.item)return;const l=S.item.lines[S.dictLine];$('#dictPrompt').textContent=`聽 Speaker ${l.role}，把聽到的日文輸入下面。`;$('#dictInput').value='';$('#dictResult').textContent='';
+ if(!S.item)return;S.dictLine=Math.min(Math.max(0,S.dictLine),S.item.lines.length-1);const l=S.item.lines[S.dictLine];$('#dictPrompt').textContent=`第 ${S.dictLine+1} / ${S.item.lines.length} 句 · 聽 Speaker ${l.role}，把聽到的日文輸入下面。`;$('#dictInput').value='';$('#dictResult').textContent='';
 }
 function norm(s){return String(s||'').normalize('NFKC').replace(/[\s　、。！？!?「」『』（）()・,.]/g,'').trim()}
 function levenshtein(a,b){a=[...a];b=[...b];const m=Array(b.length+1).fill(0).map((_,j)=>j);for(let i=1;i<=a.length;i++){let prev=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const tmp=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=tmp}}return m[b.length]}
@@ -199,8 +205,8 @@ async function init(){
  $('#showZh').onchange=render;
  $('#reveal').onclick=()=>{const shown=$('#reveal').dataset.shown==='1';if(shown){delete $('#reveal').dataset.shown;$('#reveal').textContent='👁 顯示日文'}else{$('#reveal').dataset.shown='1';$('#reveal').textContent='🙈 隱藏日文'}render()};
  $('#randomScene').onclick=randomDialog;$('#prevDialog').onclick=()=>moveDialog(-1);$('#nextDialog').onclick=()=>moveDialog(1);
- $('#playAll').onclick=playAll;$('#playA').onclick=()=>playLine(0);$('#playB').onclick=()=>playLine(1);$('#stop').onclick=()=>{stop();st('已停止。')};
- $('#dictListen').onclick=()=>playLine(S.dictLine);$('#dictCheck').onclick=checkDict;$('#dictOther').onclick=()=>{S.dictLine=S.dictLine?0:1;updateDictPrompt()};
+ $('#playAll').onclick=playAll;$('#playA').onclick=()=>playRole('A');$('#playB').onclick=()=>playRole('B');$('#stop').onclick=()=>{stop();st('已停止。')};
+ $('#dictListen').onclick=()=>playLine(S.dictLine);$('#dictCheck').onclick=checkDict;$('#dictOther').onclick=()=>{if(!S.item)return;stop();S.dictLine=(S.dictLine+1)%S.item.lines.length;updateDictPrompt()};
  $('#engine').onchange=engineChanged;
  $('#speed').oninput=()=>$('#speedValue').textContent=Number($('#speed').value).toFixed(2)+'×';
  render();
