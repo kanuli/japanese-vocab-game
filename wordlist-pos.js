@@ -67,7 +67,7 @@ function reading(w){return String(w&&w.reading||'').trim();}
 function reviewed(w){
   // Explicitly reviewed supplementary rows preserve multiple grammatical classes.
   // Only trust this field on the versioned in-repository reviewed vocabulary.
-  if(!w||!/^(?:reviewed-common-(?:20261017|20261203|20261211|20261212)-[0-9]+|reviewed-practical-20261203-[0-9]{3}|reviewed-stage17-20261213-[0-9]{3}|reviewed-stage18-20261213-[0-9]{3}|reviewed-stage19-20261214-[0-9]{3}|reviewed-stage20-20261214-[0-9]{3}|reviewed-stage22-20261215-[0-9]{3}|reviewed-stage23-20261215-[0-9]{3}|reviewed-stage24-20261215-[0-9]{3}|reviewed-stage25-20261215-[0-9]{3}|reviewed-stage26-20261215-[0-9]{3})$/.test(String(w.id||''))||!Array.isArray(w.reviewedPOS))return null;
+  if(!w||!/^(?:reviewed-common-(?:20261017|20261203|20261211|20261212)-[0-9]+|reviewed-practical-20261203-[0-9]{3}|reviewed-stage17-20261213-[0-9]{3}|reviewed-stage18-20261213-[0-9]{3}|reviewed-stage19-20261214-[0-9]{3}|reviewed-stage20-20261214-[0-9]{3}|reviewed-stage22-20261215-[0-9]{3}|reviewed-stage23-20261215-[0-9]{3}|reviewed-stage24-20261215-[0-9]{3}|reviewed-stage25-20261215-[0-9]{3}|reviewed-stage26-20261215-[0-9]{3}|reviewed-stage27-20261215-[0-9]{3})$/.test(String(w.id||''))||!Array.isArray(w.reviewedPOS))return null;
   var allowed=new Set(['名詞','副詞','い形容詞','な形容詞','動詞（第1類）','動詞（第2類）','動詞（第3類）','助數詞','敬語表現']);
   var labels=w.reviewedPOS.filter(function(x){return allowed.has(x);});
   return labels.length&&labels.length===w.reviewedPOS.length?Array.from(new Set(labels)):null;
