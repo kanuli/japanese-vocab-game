@@ -10914,6 +10914,1385 @@
         "usageNote": "名詞、動詞（第3類）；複合語編輯審核；辭書形或名詞形",
         "testedVariants": []
       }
+    },
+    {
+      "reading": "ねんれいべつ",
+      "display": "年齢別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ちいきべつ",
+      "display": "地域別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ようとべつ",
+      "display": "用途別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "だんじょべつ",
+      "display": "男女別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "くにべつ",
+      "display": "国別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "もくてきべつ",
+      "display": "目的別",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ひごと",
+      "display": "日ごと",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "日毎"
+        ]
+      }
+    },
+    {
+      "reading": "せだいかん",
+      "display": "世代間",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きぎょうかん",
+      "display": "企業間",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ぶもんかん",
+      "display": "部門間",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "こっかかん",
+      "display": "国家間",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ちいきかん",
+      "display": "地域間",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きかんない",
+      "display": "期間内",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "えいぎょうじかんない",
+      "display": "営業時間内",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "よさんない",
+      "display": "予算内",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "かんかつない",
+      "display": "管轄内",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "じかんがい",
+      "display": "時間外",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ほしょうがい",
+      "display": "保証外",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "そうていがい",
+      "display": "想定外",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "けいやくがい",
+      "display": "契約外",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "てんけんちゅう",
+      "display": "点検中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ちょうせいちゅう",
+      "display": "調整中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "えいぎょうちゅう",
+      "display": "営業中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "しようちゅう",
+      "display": "使用中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "じゅんびちゅう",
+      "display": "準備中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "うんてんちゅう",
+      "display": "運転中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "じゅうでんちゅう",
+      "display": "充電中",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きんきゅうじ",
+      "display": "緊急時",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ていでんじ",
+      "display": "停電時",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "こしょうじ",
+      "display": "故障時",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さいがいじ",
+      "display": "災害時",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さんぎょうよう",
+      "display": "産業用",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "いりょうよう",
+      "display": "医療用",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "おくがいよう",
+      "display": "屋外用",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "よびよう",
+      "display": "予備用",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ふたつき",
+      "display": "蓋付き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "ふた付き",
+          "蓋付"
+        ]
+      }
+    },
+    {
+      "reading": "かぎつき",
+      "display": "鍵付き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "鍵付"
+        ]
+      }
+    },
+    {
+      "reading": "へんぴんふか",
+      "display": "返品不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "しようふか",
+      "display": "使用不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "へんこうふか",
+      "display": "変更不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さつえいふか",
+      "display": "撮影不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "にゅうじょうふか",
+      "display": "入場不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "よやくふか",
+      "display": "予約不可",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "よやくふよう",
+      "display": "予約不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "とうろくふよう",
+      "display": "登録不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "こうじふよう",
+      "display": "工事不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "てつづきふよう",
+      "display": "手続き不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "手続不要"
+        ]
+      }
+    },
+    {
+      "reading": "いんかんふよう",
+      "display": "印鑑不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "じゅうでんふよう",
+      "display": "充電不要",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きげんぎれ",
+      "display": "期限切れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ねんりょうぎれ",
+      "display": "燃料切れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きにゅうもれ",
+      "display": "記入漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "かくにんもれ",
+      "display": "確認漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "れんらくもれ",
+      "display": "連絡漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "ガスもれ",
+      "display": "ガス漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "きさいもれ",
+      "display": "記載漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "とうろくもれ",
+      "display": "登録漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "しはらいもれ",
+      "display": "支払い漏れ",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "支払漏れ"
+        ]
+      }
+    },
+    {
+      "reading": "さびどめ",
+      "display": "錆止め",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "さび止め",
+          "錆どめ"
+        ]
+      }
+    },
+    {
+      "reading": "まわりどめ",
+      "display": "回り止め",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "回りどめ"
+        ]
+      }
+    },
+    {
+      "reading": "せきどめ",
+      "display": "咳止め",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "せき止め"
+        ]
+      }
+    },
+    {
+      "reading": "ひよけ",
+      "display": "日除け",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "日よけ"
+        ]
+      }
+    },
+    {
+      "reading": "あまよけ",
+      "display": "雨除け",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "雨よけ"
+        ]
+      }
+    },
+    {
+      "reading": "かぜよけ",
+      "display": "風除け",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "風よけ"
+        ]
+      }
+    },
+    {
+      "reading": "やくよけ",
+      "display": "厄除け",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "厄よけ"
+        ]
+      }
+    },
+    {
+      "reading": "まよけ",
+      "display": "魔除け",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": [
+          "魔よけ"
+        ]
+      }
+    },
+    {
+      "reading": "さとういり",
+      "display": "砂糖入り",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "さとうぬき",
+      "display": "砂糖抜き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N3",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N3",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "しおぬき",
+      "display": "塩抜き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞、動詞（第3類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "みずぬき",
+      "display": "水抜き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞",
+          "動詞（第3類）"
+        ],
+        "usageNote": "名詞、動詞（第3類）；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
+    },
+    {
+      "reading": "くうきぬき",
+      "display": "空気抜き",
+      "basis": "runtime-estimate:stage28-editorial",
+      "level": "N2",
+      "grade": "D",
+      "status": "estimated",
+      "evidence": {
+        "editorialSource": "Stage 28 editorial review 2026-12-15",
+        "domainReferences": [],
+        "editorialLevelCandidate": "N2",
+        "levelPolicy": "study estimate only; no independent direct JLPT evidence",
+        "reviewedPOS": [
+          "名詞"
+        ],
+        "usageNote": "名詞；複合語編輯審核；辭書形或名詞形",
+        "testedVariants": []
+      }
     }
   ]
 }
