@@ -162,12 +162,12 @@ async function playLine(i){
 }
 async function playRole(role){
  if(!S.item)return;stop();const token=S.stopToken,lines=S.item.lines.filter(l=>l.role===role);st(`▶ 正在播放 Speaker ${role} 的所有發話…`,'loading');
- try{for(const l of lines){if(token!==S.stopToken)return;await speak(l.jp,l.role,token);if(token!==S.stopToken)return;await sleep(350)}if(token===S.stopToken)st(`✅ Speaker ${role} 播放完成。`,'ok')}catch(e){if(token===S.stopToken)st(`播放失敗：${e.message||e}`,'bad')}
+ try{for(let i=0;i<lines.length;i++){if(token!==S.stopToken)return;const l=lines[i];await speak(l.jp,l.role,token);if(token!==S.stopToken)return;if(i<lines.length-1)await sleep(150)}if(token===S.stopToken)st(`✅ Speaker ${role} 播放完成。`,'ok')}catch(e){if(token===S.stopToken)st(`播放失敗：${e.message||e}`,'bad')}
 }
 async function playAll(){
  stop();const token=S.stopToken;st('▶ 正在播放完整會話…','loading');
  try{
-  for(let i=0;i<S.item.lines.length;i++){if(token!==S.stopToken)return;const l=S.item.lines[i];await speak(l.jp,l.role,token);if(i<S.item.lines.length-1)await sleep(S.mode==='shadow'?2200:500)}
+  for(let i=0;i<S.item.lines.length;i++){if(token!==S.stopToken)return;const l=S.item.lines[i];await speak(l.jp,l.role,token);if(i<S.item.lines.length-1)await sleep(S.mode==='shadow'?2200:150)}
   if(token!==S.stopToken)return;
   st(S.mode==='shadow'?'✅ 跟讀完成。每句之間已預留跟讀時間。':'✅ 完整會話播放完成。','ok');
   if($('#autoNext').checked){await sleep(700);if(token===S.stopToken){randomDialog();playAll()}}

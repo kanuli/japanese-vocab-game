@@ -49,6 +49,18 @@ async function playBuffer(b,speed,label){
     var p=a.play();if(p&&p.catch)p.catch(function(x){fin(false,x);});
   });
 }
+const lookupCache=new Map(),lookupPending=new Map();
+async function cachedLookup(key,load){
+ const hit=lookupCache.get(key);
+ if(hit&&Date.now()-hit.time<60000){lookupCache.delete(key);lookupCache.set(key,hit);return hit.value;}
+ lookupCache.delete(key);
+ if(lookupPending.has(key))return lookupPending.get(key);
+ const task=Promise.resolve().then(load).then(value=>{
+ if(value&&Array.isArray(value.results)&&value.results.length){lookupCache.set(key,{time:Date.now(),value});while(lookupCache.size>128)lookupCache.delete(lookupCache.keys().next().value);}
+ return value;
+ }).finally(()=>lookupPending.delete(key));
+ lookupPending.set(key,task);return task;
+}
 async function nasJson(path){
   var controller=typeof AbortController!=='undefined'?new AbortController():null;
   var timer=controller?setTimeout(function(){controller.abort();},5000):null;
@@ -83,7 +95,7 @@ async function playNas(e,w){
   if(!v)return null;
   var term=nasTerm(w);if(!term)return null;
   var path='/api/v1/vocabulary/'+encodeURIComponent(term)+'?engine='+encodeURIComponent(e)+'&voice='+encodeURIComponent(v);
-  var d=await nasJson(path),row=selectNasResult(d,w);if(!row)return null;
+  var d=await cachedLookup(path,function(){return nasJson(path);}),row=selectNasResult(d,w);if(!row)return null;
   var audios=Array.isArray(row.audios)?row.audios:[],asset=null;
   for(var i=0;i<audios.length;i++)if(audios[i]&&audios[i].engine===e&&audios[i].voice===v){asset=audios[i];break;}
   if(!asset||!asset.audio_url)return null;

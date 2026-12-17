@@ -23,6 +23,18 @@ function track(rec){
   if(root.WordlistConjugation)root.WordlistConjugation.lastSpeak=rec;
 }
 function status(s){var x=el('voiceStatus');if(x)x.textContent=s;}
+const lookupCache=new Map(),lookupPending=new Map();
+async function cachedLookup(key,load){
+ const hit=lookupCache.get(key);
+ if(hit&&Date.now()-hit.time<60000){lookupCache.delete(key);lookupCache.set(key,hit);return hit.value;}
+ lookupCache.delete(key);
+ if(lookupPending.has(key))return lookupPending.get(key);
+ const task=Promise.resolve().then(load).then(value=>{
+ if(value&&Array.isArray(value.results)&&value.results.length){lookupCache.set(key,{time:Date.now(),value});while(lookupCache.size>128)lookupCache.delete(lookupCache.keys().next().value);}
+ return value;
+ }).finally(()=>lookupPending.delete(key));
+ lookupPending.set(key,task);return task;
+}
 async function request(url,binary,timeout){
   var controller=typeof AbortController!=='undefined'?new AbortController():null;
   var timer=controller?setTimeout(function(){controller.abort();},timeout||10000):null;
@@ -104,7 +116,8 @@ W.speak=async function(reading,overrideWord){
   try{
     if(!kana)throw new Error('Missing recording reading');
     var voice=await voiceOf(selected);
-    var lookup=await request(BASE+PATH+'/lookup/'+encodeURIComponent(kana)+'?voice='+encodeURIComponent(voice),false,7000);
+    var lookupUrl=BASE+PATH+'/lookup/'+encodeURIComponent(kana)+'?voice='+encodeURIComponent(voice);
+    var lookup=await cachedLookup(lookupUrl,function(){return request(lookupUrl,false,7000);});
     var result=pick(Array.isArray(lookup&&lookup.results)?lookup.results:[],kana,written);
     if(!result)throw new Error('No VOICEVOX production recording for '+kana);
     var url=assetUrl(result,voice);
