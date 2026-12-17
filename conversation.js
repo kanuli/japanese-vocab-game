@@ -56,7 +56,7 @@ function randomDialog(){
 function moveDialog(d){
  const a=allFiltered();if(!a.length)return;let idx=a.findIndex(([sc,it])=>sc===S.scene&&it===S.item);if(idx<0)idx=0;idx=(idx+d+a.length)%a.length;resetReveal();setSelection(a[idx][0],a[idx][1])
 }
-function stop(){
+function stop(){window.NasSentenceAudio.stop();S.nasRoleVoices=new Map();
  S.stopToken++;
  if(S.audio){try{S.audio.pause();S.audio.currentTime=0}catch(e){}S.audio=null}
  if(S.blobUrl){try{URL.revokeObjectURL(S.blobUrl)}catch(e){}S.blobUrl=''}
@@ -125,6 +125,7 @@ async function speakDevice(text,role,token){
 }
 async function speak(text,role,token){
  const eng=$('#engine').value;
+ const nas=window.NasSentenceAudio;if(eng!=='device'&&nas.conversation(S.item?.id)){const e=eng==='supertonic'?'supertonic3':'voicevox';const k=e+':'+role;const map=S.nasRoleVoices;if(!map.has(k)){const requested=(role==='B'?$('#voiceB'):$('#voiceA')).value;const used=new Set(map.values());map.set(k,nas.choose(e,requested,used).voice);}await nas.line(S.item.id,text,role,e,map.get(k),Number($('#speed').value));return;}
  if(eng==='supertonic'){
   let used=false;
   try{used=await window.ConversationHostedAudio?.speak?.(text,role,Number($('#speed').value))||false}catch(e){console.warn(e)}
