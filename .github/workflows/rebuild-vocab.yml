@@ -27,7 +27,6 @@ on:
       - data/coverage_deferred_manual.js
       - data/coverage_sourcecheck_manual.js
       - data/coverage_postreview_manual.js
-      - data/vocab_common_fixups.js
       - data/vocab_external_crosscheck.js
       - data/vocab_stage2_external_validation.json
       - data/jlpt_teacher_manual_review.tsv
@@ -35,7 +34,6 @@ on:
       - large_vocab_build.js
       - large_vocab_matchers.js
       - large_vocab_loader.js
-      - .github/workflows/rebuild-vocab.yml
 
 permissions:
   contents: write
