@@ -3,6 +3,20 @@
 (()=>{'use strict';
 const A=window.ADVANCED_WORDS=window.ADVANCED_WORDS||[];
 const FIXUPS=[
+{"id":"reviewed-stage45-20261219-001","level":"N1","reading":"ひきずりだす","kanji":"引きずり出す","displayWord":"引きずり出す","meaning":"拖出；強行拉出","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["引き摺り出す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-002","level":"N1","reading":"したてあげる","kanji":"仕立て上げる","displayWord":"仕立て上げる","meaning":"培養成；捏造成；栽贓；製作完成","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-003","level":"N2","reading":"つりあげる","kanji":"吊り上げる","displayWord":"吊り上げる","meaning":"吊起；人為抬高價格","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["つり上げる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-004","level":"N2","reading":"まきつける","kanji":"巻き付ける","displayWord":"巻き付ける","meaning":"纏繞；捲繞在物件上","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["巻きつける","巻付ける","巻つける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-005","level":"N1","reading":"ふきかける","kanji":"吹き掛ける","displayWord":"吹き掛ける","meaning":"吹向；噴灑；挑釁；漫天開價","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["吹きかける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-006","level":"N1","reading":"あびせかける","kanji":"浴びせ掛ける","displayWord":"浴びせ掛ける","meaning":"潑灑；連番質問、稱讚或辱罵","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["浴びせかける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-007","level":"N2","reading":"たてかける","kanji":"立て掛ける","displayWord":"立て掛ける","meaning":"斜靠；倚放","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["立てかける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-008","level":"N1","reading":"つきとおす","kanji":"突き通す","displayWord":"突き通す","meaning":"刺穿；貫穿","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-009","level":"N2","reading":"よみとおす","kanji":"読み通す","displayWord":"読み通す","meaning":"從頭讀到尾；通讀","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["読通す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-010","level":"N2","reading":"あるきとおす","kanji":"歩き通す","displayWord":"歩き通す","meaning":"步行到底；走完全程","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-011","level":"N1","reading":"いいとおす","kanji":"言い通す","displayWord":"言い通す","meaning":"堅持同一說法","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["言通す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-012","level":"N1","reading":"いいたてる","kanji":"言い立てる","displayWord":"言い立てる","meaning":"極力聲稱；逐一列舉；散播傳聞","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+{"id":"reviewed-stage45-20261219-013","level":"N1","reading":"せめたてる","kanji":"責め立てる","displayWord":"責め立てる","meaning":"嚴厲責備；連番質問；催逼","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["責めたてる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage45-editorial","source":"2026-12-19 Stage 45; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
+
 {"id":"reviewed-stage44-20261219-001","level":"N2","reading":"つみなおす","kanji":"積み直す","displayWord":"積み直す","meaning":"重新裝載；重新裝貨","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["積みなおす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage44-editorial","source":"2026-12-19 Stage 44; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
 {"id":"reviewed-stage44-20261219-002","level":"N1","reading":"ねりこむ","kanji":"練り込む","displayWord":"練り込む","meaning":"揉入；揉合混入","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["練りこむ","練込む"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage44-editorial","source":"2026-12-19 Stage 44; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
 {"id":"reviewed-stage44-20261219-003","level":"N2","reading":"はさみこむ","kanji":"挟み込む","displayWord":"挟み込む","meaning":"夾入；插入兩者之間","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage44-editorial","source":"2026-12-19 Stage 44; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification"},
@@ -1917,5 +1931,55 @@ function apply(words){
 const seen=new Set(A.map(key));
 for(const item of FIXUPS){if(!seen.has(key(item))){A.push(item);seen.add(key(item));}}
 window.VOCAB_COMMON_FIXUPS=FIXUPS.map(x=>({...x}));
-window.applyVocabCommonFixups=apply;
+
+/* Stage 45: existing lexical identity alias updates */
+const STAGE45_ALIAS_UPDATES = [{"id":"bundle-13013","word":"突きつける","reading":"つきつける","aliases":["突き付ける"]},{"id":"bundle-10212","word":"働きかける","reading":"はたらきかける","aliases":["働き掛ける"]},{"id":"c-0bfc3198-2ed7-11ef-a183-99ad05e145f0","word":"呼びかける","reading":"よびかける","aliases":["呼び掛ける"]},{"id":"c-0cbd72ea-2ed7-11ef-a183-99ad05e145f0","word":"語りかける","reading":"かたりかける","aliases":["語り掛ける"]}];
+
+function stage45ApplyAliases(result) {
+    if (!Array.isArray(result)) return result;
+
+    for (const patch of STAGE45_ALIAS_UPDATES) {
+        const matches = result.filter(w =>
+            String(w.id || "") === patch.id &&
+            String(w.kanji || w.displayWord ||
+                   w.word || "") === patch.word &&
+            String(w.reading || "") === patch.reading
+        );
+
+        if (matches.length !== 1) {
+            throw new Error(
+                "STAGE45_ALIAS_IDENTITY:" + patch.id
+            );
+        }
+
+        const target = matches[0];
+
+        target.aliases = Array.from(new Set([
+            ...(Array.isArray(target.aliases)
+                ? target.aliases : []),
+            ...patch.aliases
+        ]));
+    }
+
+    return result;
+}
+
+window.applyVocabCommonFixups = function(...args) {
+    const result = apply.apply(this, args);
+
+    if (result && typeof result.then === "function") {
+        return result.then(stage45ApplyAliases);
+    }
+
+    if (Array.isArray(result)) {
+        return stage45ApplyAliases(result);
+    }
+
+    if (Array.isArray(args[0])) {
+        stage45ApplyAliases(args[0]);
+    }
+
+    return result;
+};
+
 })();
