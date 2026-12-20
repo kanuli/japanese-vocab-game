@@ -3,6 +3,21 @@
 (()=>{'use strict';
 const A=window.ADVANCED_WORDS=window.ADVANCED_WORDS||[];
 const FIXUPS=[
+{"id":"reviewed-stage47-20261220-001","level":"N2","reading":"なげかえす","kanji":"投げ返す","displayWord":"投げ返す","meaning":"擲回；投回","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage47-20261220-002","level":"N1","reading":"そりかえる","kanji":"反り返る","displayWord":"反り返る","meaning":"向後彎曲；翹曲；挺胸仰身","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-003","level":"N2","reading":"うらがえる","kanji":"裏返る","displayWord":"裏返る","meaning":"裡外翻轉；倒戈；聲音突然變尖","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["裏反る"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-004","level":"N1","reading":"にえかえる","kanji":"煮え返る","displayWord":"煮え返る","meaning":"沸騰翻滾；怒火中燒","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-005","level":"N2","reading":"でんぐりかえる","kanji":"でんぐり返る","displayWord":"でんぐり返る","meaning":"翻筋斗；翻滾；顛倒","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-006","level":"N1","reading":"あきれかえる","kanji":"あきれ返る","displayWord":"あきれ返る","meaning":"極度驚愕；十分傻眼；厭惡至極","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["呆れ返る","呆れかえる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-007","level":"N2","reading":"うちぬく","kanji":"打ち抜く","displayWord":"打ち抜く","meaning":"打穿；沖壓成形；打通隔間；貫徹到底","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["打ち貫く"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage47-20261220-008","level":"N2","reading":"ふきぬける","kanji":"吹き抜ける","displayWord":"吹き抜ける","meaning":"風吹過；風吹穿","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["吹きぬける","吹抜ける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-009","level":"N2","reading":"はしりぬける","kanji":"走り抜ける","displayWord":"走り抜ける","meaning":"跑過；跑穿；奔跑而過","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["走りぬける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-010","level":"N1","reading":"つきとおる","kanji":"突き通る","displayWord":"突き通る","meaning":"穿透；貫穿","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["突通る"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-011","level":"N1","reading":"しみとおる","kanji":"染み通る","displayWord":"染み通る","meaning":"滲透；浸透；深深感動","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["染みとおる","染み透る","沁み透る"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-012","level":"N1","reading":"おしつまる","kanji":"押し詰まる","displayWord":"押し詰まる","meaning":"臨近年末；擠得密不透風","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["押しつまる","押し詰る"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage47-20261220-013","level":"N2","reading":"すしづめ","kanji":"すし詰め","displayWord":"すし詰め","meaning":"擠得水洩不通；擠得密密麻麻","pos":"名","reviewedPOS":["名詞"],"aliases":["寿司詰め","鮨詰め"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":""},
+{"id":"reviewed-stage47-20261220-014","level":"N1","reading":"さしずめ","kanji":"差し詰め","displayWord":"差し詰め","meaning":"說到底；歸根究柢；暫且；目前","pos":"副","reviewedPOS":["副詞"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":""},
+
 {"id":"reviewed-stage46-20261220-001","level":"N2","reading":"ならべなおす","kanji":"並べ直す","displayWord":"並べ直す","meaning":"重新排列；重新排序","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage46-editorial","source":"2026-12-20 Stage 46; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 {"id":"reviewed-stage46-20261220-002","level":"N1","reading":"ひきまわす","kanji":"引き回す","displayWord":"引き回す","meaning":"拉着到處走；帶領；任意使喚","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["引きまわす","引き廻す","引回す","引廻す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage46-editorial","source":"2026-12-20 Stage 46; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 {"id":"reviewed-stage46-20261220-003","level":"N2","reading":"つかいまわす","kanji":"使い回す","displayWord":"使い回す","meaning":"重複使用；一物多用；使喚","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["使いまわす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage46-editorial","source":"2026-12-20 Stage 46; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
@@ -2031,6 +2046,54 @@ window.applyVocabCommonFixups = function(...args) {
             if (matches.length !== 1) {
                 throw new Error(
                     "STAGE46_ALIAS_IDENTITY:" + update.id
+                );
+            }
+
+            const row = matches[0];
+
+            row.aliases = Array.from(new Set([
+                ...(Array.isArray(row.aliases)
+                    ? row.aliases : []),
+                ...update.aliases
+            ]));
+        }
+
+        return result;
+    };
+})();
+
+;(() => {
+    const previous = window.applyVocabCommonFixups;
+
+    if (typeof previous !== "function") {
+        throw new Error("STAGE47_FIXUP_EXPORT_MISSING");
+    }
+
+    const updates = [{"id": "c-890f19c0-4e79-11f1-beee-f9338ab5b368", "word": "擦り抜ける", "reading": "すりぬける", "aliases": ["すり抜ける", "摺り抜ける"]}, {"id": "c-0c33485e-2ed7-11ef-a183-99ad05e145f0", "word": "勝ち抜く", "reading": "かちぬく", "aliases": ["勝抜く"]}, {"id": "c-0cc5cbde-2ed7-11ef-a183-99ad05e145f0", "word": "思い詰める", "reading": "おもいつめる", "aliases": ["思いつめる"]}, {"id": "c-6cdb66b2-b061-11ef-b775-e7560ea47657", "word": "張り詰める", "reading": "はりつめる", "aliases": ["張りつめる"]}, {"id": "bundle-13973", "word": "切り詰める", "reading": "きりつめる", "aliases": ["切りつめる", "切詰める"]}];
+
+    window.applyVocabCommonFixups = function (...args) {
+        const result = previous.apply(this, args);
+
+        const rows = Array.isArray(result)
+            ? result
+            : args.find(Array.isArray);
+
+        if (!Array.isArray(rows)) {
+            throw new Error("STAGE47_RUNTIME_ARRAY_MISSING");
+        }
+
+        for (const update of updates) {
+            const matches = rows.filter(row =>
+                row.id === update.id &&
+                (row.word === update.word ||
+                 row.kanji === update.word ||
+                 row.displayWord === update.word) &&
+                row.reading === update.reading
+            );
+
+            if (matches.length !== 1) {
+                throw new Error(
+                    "STAGE47_ALIAS_IDENTITY:" + update.id
                 );
             }
 
