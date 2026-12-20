@@ -3,6 +3,28 @@
 (()=>{'use strict';
 const A=window.ADVANCED_WORDS=window.ADVANCED_WORDS||[];
 const FIXUPS=[
+{"id":"reviewed-stage48-20261220-001","level":"N2","reading":"わきあがる","kanji":"湧き上がる","displayWord":"湧き上がる","meaning":"湧起；沸騰；情緒高漲","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["わき上がる","沸き上がる","涌き上がる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-002","level":"N1","reading":"ちぢみあがる","kanji":"縮み上がる","displayWord":"縮み上がる","meaning":"嚇得縮成一團；萎縮","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["縮みあがる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-003","level":"N2","reading":"はれあがる","kanji":"晴れ上がる","displayWord":"晴れ上がる","meaning":"天空完全放晴","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-004","level":"N2","reading":"ふりおろす","kanji":"振り下ろす","displayWord":"振り下ろす","meaning":"揮下；向下揮動","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["振りおろす","振り降ろす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-005","level":"N2","reading":"ひきおろす","kanji":"引き下ろす","displayWord":"引き下ろす","meaning":"拉下；拖下；拉下台","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["引きおろす","引き降ろす","引下ろす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-006","level":"N1","reading":"きりおろす","kanji":"切り下ろす","displayWord":"切り下ろす","meaning":"向下切砍；向下劈斬","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["切りおろす","切下ろす","斬り下ろす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-007","level":"N2","reading":"つみおろす","kanji":"積み下ろす","displayWord":"積み下ろす","meaning":"卸貨；卸下貨物","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["積みおろす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-008","level":"N1","reading":"うちおろす","kanji":"打ち下ろす","displayWord":"打ち下ろす","meaning":"向下擊打","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-009","level":"N1","reading":"ふるいおとす","kanji":"振るい落とす","displayWord":"振るい落とす","meaning":"抖落；甩掉","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["ふるい落す","ふるい落とす","振るい落す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-010","level":"N2","reading":"こすりおとす","kanji":"こすり落とす","displayWord":"こすり落とす","meaning":"擦掉；刮除","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["擦り落とす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-011","level":"N2","reading":"はらいおとす","kanji":"払い落とす","displayWord":"払い落とす","meaning":"拂掉；拍掉","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-012","level":"N2","reading":"つぎあわせる","kanji":"継ぎ合わせる","displayWord":"継ぎ合わせる","meaning":"拼接；接合；拼補","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["つぎ合わせる","継ぎ合せる","継合せる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-013","level":"N2","reading":"まぜあわせる","kanji":"混ぜ合わせる","displayWord":"混ぜ合わせる","meaning":"混合；調和","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["交ぜ合せる","交ぜ合わせる","混ぜ合せる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-014","level":"N1","reading":"ねりあわせる","kanji":"練り合わせる","displayWord":"練り合わせる","meaning":"揉合；搓揉混合","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["煉り合わせる"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-015","level":"N2","reading":"ぬりつける","kanji":"塗り付ける","displayWord":"塗り付ける","meaning":"塗抹；嫁禍於人","pos":"動2","reviewedPOS":["動詞（第2類）"],"aliases":["塗りつける"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage48-20261220-016","level":"N1","reading":"もえたつ","kanji":"燃え立つ","displayWord":"燃え立つ","meaning":"熊熊燃燒","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["燃立つ"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-017","level":"N1","reading":"にえたつ","kanji":"煮え立つ","displayWord":"煮え立つ","meaning":"沸騰；怒火中燒","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["煮えたつ"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-018","level":"N1","reading":"わきたつ","kanji":"沸き立つ","displayWord":"沸き立つ","meaning":"劇烈沸騰；群情激昂","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-019","level":"N1","reading":"いろめきたつ","kanji":"色めき立つ","displayWord":"色めき立つ","meaning":"興奮起來；緊張騷動","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["色めきたつ"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-020","level":"N2","reading":"あわだつ","kanji":"泡立つ","displayWord":"泡立つ","meaning":"起泡；產生泡沫；起雞皮疙瘩","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+{"id":"reviewed-stage48-20261220-021","level":"N1","reading":"なみだつ","kanji":"波立つ","displayWord":"波立つ","meaning":"泛起波浪；心緒不寧；發生紛爭","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage48-editorial","source":"2026-12-20 Stage 48; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+
 {"id":"reviewed-stage47-20261220-001","level":"N2","reading":"なげかえす","kanji":"投げ返す","displayWord":"投げ返す","meaning":"擲回；投回","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 {"id":"reviewed-stage47-20261220-002","level":"N1","reading":"そりかえる","kanji":"反り返る","displayWord":"反り返る","meaning":"向後彎曲；翹曲；挺胸仰身","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
 {"id":"reviewed-stage47-20261220-003","level":"N2","reading":"うらがえる","kanji":"裏返る","displayWord":"裏返る","meaning":"裡外翻轉；倒戈；聲音突然變尖","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["裏反る"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage47-editorial","source":"2026-12-20 Stage 47; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
@@ -2094,6 +2116,54 @@ window.applyVocabCommonFixups = function(...args) {
             if (matches.length !== 1) {
                 throw new Error(
                     "STAGE47_ALIAS_IDENTITY:" + update.id
+                );
+            }
+
+            const row = matches[0];
+
+            row.aliases = Array.from(new Set([
+                ...(Array.isArray(row.aliases)
+                    ? row.aliases : []),
+                ...update.aliases
+            ]));
+        }
+
+        return result;
+    };
+})();
+
+;(() => {
+    const previous = window.applyVocabCommonFixups;
+
+    if (typeof previous !== "function") {
+        throw new Error("STAGE48_FIXUP_EXPORT_MISSING");
+    }
+
+    const updates = [{"id": "bundle-14410", "word": "張り合わせる", "reading": "はりあわせる", "aliases": ["貼り合わせる"]}, {"id": "c-f58e4ae8-4b5f-11f1-a630-0ddc817ad47e", "word": "締めつける", "reading": "しめつける", "aliases": ["締め付ける", "締付ける"]}];
+
+    window.applyVocabCommonFixups = function (...args) {
+        const result = previous.apply(this, args);
+
+        const rows = Array.isArray(result)
+            ? result
+            : args.find(Array.isArray);
+
+        if (!Array.isArray(rows)) {
+            throw new Error("STAGE48_RUNTIME_ARRAY_MISSING");
+        }
+
+        for (const update of updates) {
+            const matches = rows.filter(row =>
+                row.id === update.id &&
+                (row.word === update.word ||
+                 row.kanji === update.word ||
+                 row.displayWord === update.word) &&
+                row.reading === update.reading
+            );
+
+            if (matches.length !== 1) {
+                throw new Error(
+                    "STAGE48_ALIAS_IDENTITY:" + update.id
                 );
             }
 
