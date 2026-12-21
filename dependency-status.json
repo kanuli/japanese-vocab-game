@@ -1,19 +1,19 @@
 {
   "version": 1,
   "status": "ok",
-  "checkedAt": "2026-12-14T20:13:34Z",
+  "checkedAt": "2026-12-21T11:13:29Z",
   "playwright": {
-    "previous": "1.65.2",
-    "latest": "1.66.0",
+    "previous": "1.66.0",
+    "latest": "1.66.1",
     "current": "1.66.0",
-    "candidateTest": "pass",
-    "autoUpdated": true
+    "candidateTest": "fail",
+    "autoUpdated": false
   },
   "githubActions": {
     "checkout": "v7.0.1",
     "setupPython": "v7.1.0",
     "configurePages": "v6.0.0",
-    "uploadPagesArtifact": "v5.0.0",
+    "uploadPagesArtifact": "v5.0.1",
     "deployPages": "v5.0.1",
     "policy": "report-only; major workflow actions are not blindly replaced"
   },
