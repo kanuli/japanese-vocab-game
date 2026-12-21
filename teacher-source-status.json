@@ -1,19 +1,13 @@
 {
   "version": 1,
   "signatureVersion": 2,
-  "status": "error",
-  "checkedAt": "2026-12-14T17:59:24Z",
+  "status": "ok",
+  "checkedAt": "2026-12-21T09:41:39Z",
   "sourceCount": 10,
-  "reachableCount": 8,
-  "changedSources": [
-    "jlpt-levels",
-    "jlpt-samples"
-  ],
-  "errors": [
-    "jmdict-distribution",
-    "jmdict-ng"
-  ],
-  "teacherReviewRequired": true,
+  "reachableCount": 10,
+  "changedSources": [],
+  "errors": [],
+  "teacherReviewRequired": false,
   "policy": "TEACHER_ROBOT_MAINTENANCE.md",
   "sources": [
     {
@@ -33,7 +27,7 @@
       "semanticChars": 2043,
       "signatureVersion": 2,
       "sha256": "8cbdf49acd33d86b487e1a91b44dcc2795e0acad01a9fae6a88084f0fa4fb37f",
-      "changed": true,
+      "changed": false,
       "error": null
     },
     {
@@ -54,7 +48,7 @@
       "semanticChars": 2043,
       "signatureVersion": 2,
       "sha256": "8cbdf49acd33d86b487e1a91b44dcc2795e0acad01a9fae6a88084f0fa4fb37f",
-      "changed": true,
+      "changed": false,
       "error": null
     },
     {
@@ -149,13 +143,13 @@
         "pronunciation"
       ],
       "purpose": "Daily dictionary updates, spellings, readings, senses and JMdict NG availability",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 112866,
+      "semanticChars": 78356,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "b7c7974908715c8855fcb315865778fd1e4a212b8a94eca0e2cb3724184fc431",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30002 milliseconds"
+      "error": null
     },
     {
       "id": "jmdict-ng",
@@ -169,13 +163,13 @@
         "pronunciation"
       ],
       "purpose": "Track schema changes relevant to lexical import and future pitch-accent fields",
-      "reachable": false,
-      "bytes": 0,
-      "semanticChars": 0,
+      "reachable": true,
+      "bytes": 14343,
+      "semanticChars": 8799,
       "signatureVersion": 2,
-      "sha256": null,
+      "sha256": "1b73eb2a7201f9274b086426ddb2011e0baa1f3c82c4ed8a9fcbc459f6711bc6",
       "changed": false,
-      "error": "curl: (28) Connection timed out after 30002 milliseconds"
+      "error": null
     },
     {
       "id": "bccwj2",
