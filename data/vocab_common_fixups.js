@@ -3,6 +3,10 @@
 (()=>{'use strict';
 const A=window.ADVANCED_WORDS=window.ADVANCED_WORDS||[];
 const FIXUPS=[
+{"id":"reviewed-stage50-20261221-001","level":"N2","reading":"いぬく","kanji":"射抜く","displayWord":"射抜く","meaning":"射穿；射中；貫穿","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["射貫く"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage50-editorial","source":"2026-12-21 Stage 50; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage50-20261221-002","level":"N2","reading":"ほりぬく","kanji":"掘り抜く","displayWord":"掘り抜く","meaning":"挖穿；鑿通；鑽掘","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage50-editorial","source":"2026-12-21 Stage 50; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
+{"id":"reviewed-stage50-20261221-003","level":"N2","reading":"はたらきとおす","kanji":"働き通す","displayWord":"働き通す","meaning":"持續工作；不停地工作","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage50-editorial","source":"2026-12-21 Stage 50; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
+
 {"id":"reviewed-stage49-20261221-001","level":"N2","reading":"はこびこむ","kanji":"運び込む","displayWord":"運び込む","meaning":"搬入；運入","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["運びこむ"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage49-editorial","source":"2026-12-21 Stage 49; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 {"id":"reviewed-stage49-20261221-002","level":"N2","reading":"おぼえこむ","kanji":"覚え込む","displayWord":"覚え込む","meaning":"熟記；牢記；熟練掌握","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["覚えこむ","覚込む"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage49-editorial","source":"2026-12-21 Stage 49; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 {"id":"reviewed-stage49-20261221-003","level":"N2","reading":"しずみこむ","kanji":"沈み込む","displayWord":"沈み込む","meaning":"沉入；陷入；情緒低落","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage49-editorial","source":"2026-12-21 Stage 49; Jisho/JMdict","reviewBasis":"Dictionary identity and POS verified; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"自動詞"},
@@ -2176,6 +2180,54 @@ window.applyVocabCommonFixups = function(...args) {
             if (matches.length !== 1) {
                 throw new Error(
                     "STAGE48_ALIAS_IDENTITY:" + update.id
+                );
+            }
+
+            const row = matches[0];
+
+            row.aliases = Array.from(new Set([
+                ...(Array.isArray(row.aliases)
+                    ? row.aliases : []),
+                ...update.aliases
+            ]));
+        }
+
+        return result;
+    };
+})();
+
+;(() => {
+    const previous = window.applyVocabCommonFixups;
+
+    if (typeof previous !== "function") {
+        throw new Error("STAGE50_FIXUP_EXPORT_MISSING");
+    }
+
+    const updates = [{"id": "bundle-15962", "word": "読みきる", "reading": "よみきる", "aliases": ["読み切る"]}];
+
+    window.applyVocabCommonFixups = function (...args) {
+        const result = previous.apply(this, args);
+
+        const rows = Array.isArray(result)
+            ? result
+            : args.find(Array.isArray);
+
+        if (!Array.isArray(rows)) {
+            throw new Error("STAGE50_RUNTIME_ARRAY_MISSING");
+        }
+
+        for (const update of updates) {
+            const matches = rows.filter(row =>
+                row.id === update.id &&
+                (row.word === update.word ||
+                 row.kanji === update.word ||
+                 row.displayWord === update.word) &&
+                row.reading === update.reading
+            );
+
+            if (matches.length !== 1) {
+                throw new Error(
+                    "STAGE50_ALIAS_IDENTITY:" + update.id
                 );
             }
 
