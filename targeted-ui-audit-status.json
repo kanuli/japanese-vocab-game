@@ -3,9 +3,9 @@
   "policy": "v5-source-lineage",
   "runtimeOverlay": "20260826-teacher-runtime-v2-lineage",
   "status": "failure",
-  "checkedAt": "2026-12-21T08:06:12Z",
-  "runId": "50756860307",
-  "headSha": "3738405e687a799ac495f12ca9a6b1b328a81885",
+  "checkedAt": "2026-12-22T14:29:26Z",
+  "runId": "51082526061",
+  "headSha": "b3cf5dbe214b3a9d5405612b4be4e128367f6e3f",
   "checks": [
     "default-all-N1-N5-seven-pages",
     "conversation-pronunciation-range-presets",
