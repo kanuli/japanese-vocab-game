@@ -2059,7 +2059,16 @@ function stage45ApplyAliases(result) {
 
     for (const patch of STAGE45_ALIAS_UPDATES) {
         const matches = result.filter(w =>
-            String(w.id || "") === patch.id &&
+            (
+                String(w.id || "") === patch.id ||
+                (
+                    patch.id === "bundle-10212" &&
+                    patch.word === "働きかける" &&
+                    patch.reading === "はたらきかける" &&
+                    String(w.id || "") ===
+                        "c-0ce3fb54-2ed7-11ef-a183-99ad05e145f0"
+                )
+            ) &&
             String(w.kanji || w.displayWord ||
                    w.word || "") === patch.word &&
             String(w.reading || "") === patch.reading

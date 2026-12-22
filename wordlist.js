@@ -83,6 +83,17 @@ function smartMatch(w,q,variants){
   if(adverbialQueryMatch(w,q))return true;
   var aliasKey=String(w.reading||'')+'|'+String(w.kanji||w.displayWord||w.reading||'');
   var aliases=Object.prototype.hasOwnProperty.call(reviewedSpellingAliases,aliasKey)?reviewedSpellingAliases[aliasKey]:[];
+  // Include reviewed aliases carried by the vocabulary row.
+  aliases=Array.from(new Set(
+      aliases.concat(
+          Array.isArray(w.aliases)
+              ? w.aliases.filter(function(a){
+                    return typeof a==='string' && a.trim();
+                })
+              : []
+      )
+  ));
+
   if(q&&aliases.some(function(a){return normSearch(a)===q;}))return true;
   if(!q)return true;
   var jp=[w.kanji,w.displayWord,w.reading].map(normSearch).filter(Boolean),i,j,f,v;
