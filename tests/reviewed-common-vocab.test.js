@@ -11,6 +11,135 @@ const expectedIds=admission.items.map(x=>x.entryId);
 const expected=new Set(expectedIds);
 assert.equal(expected.size,50,'must have exactly 50 unique JMdict entry IDs');
 const ctx={window:{ADVANCED_WORDS:[]}};
+
+// Synthetic core identities required by Stage 45-50 alias validators.
+// These fixtures are test-only, not runtime vocabulary evidence.
+const aliasFixtures = [
+  {
+    "id": "bundle-13013",
+    "word": "突きつける",
+    "kanji": "突きつける",
+    "displayWord": "突きつける",
+    "reading": "つきつける",
+    "aliases": []
+  },
+  {
+    "id": "bundle-10212",
+    "word": "働きかける",
+    "kanji": "働きかける",
+    "displayWord": "働きかける",
+    "reading": "はたらきかける",
+    "aliases": []
+  },
+  {
+    "id": "c-0bfc3198-2ed7-11ef-a183-99ad05e145f0",
+    "word": "呼びかける",
+    "kanji": "呼びかける",
+    "displayWord": "呼びかける",
+    "reading": "よびかける",
+    "aliases": []
+  },
+  {
+    "id": "c-0cbd72ea-2ed7-11ef-a183-99ad05e145f0",
+    "word": "語りかける",
+    "kanji": "語りかける",
+    "displayWord": "語りかける",
+    "reading": "かたりかける",
+    "aliases": []
+  },
+  {
+    "id": "bundle-6800",
+    "word": "勝ち越す",
+    "kanji": "勝ち越す",
+    "displayWord": "勝ち越す",
+    "reading": "かちこす",
+    "aliases": []
+  },
+  {
+    "id": "bundle-3449",
+    "word": "受け渡し",
+    "kanji": "受け渡し",
+    "displayWord": "受け渡し",
+    "reading": "うけわたし",
+    "aliases": []
+  },
+  {
+    "id": "c-0bfb77bc-2ed7-11ef-a183-99ad05e145f0",
+    "word": "見回る",
+    "kanji": "見回る",
+    "displayWord": "見回る",
+    "reading": "みまわる",
+    "aliases": []
+  },
+  {
+    "id": "c-890f19c0-4e79-11f1-beee-f9338ab5b368",
+    "word": "擦り抜ける",
+    "kanji": "擦り抜ける",
+    "displayWord": "擦り抜ける",
+    "reading": "すりぬける",
+    "aliases": []
+  },
+  {
+    "id": "c-0c33485e-2ed7-11ef-a183-99ad05e145f0",
+    "word": "勝ち抜く",
+    "kanji": "勝ち抜く",
+    "displayWord": "勝ち抜く",
+    "reading": "かちぬく",
+    "aliases": []
+  },
+  {
+    "id": "c-0cc5cbde-2ed7-11ef-a183-99ad05e145f0",
+    "word": "思い詰める",
+    "kanji": "思い詰める",
+    "displayWord": "思い詰める",
+    "reading": "おもいつめる",
+    "aliases": []
+  },
+  {
+    "id": "c-6cdb66b2-b061-11ef-b775-e7560ea47657",
+    "word": "張り詰める",
+    "kanji": "張り詰める",
+    "displayWord": "張り詰める",
+    "reading": "はりつめる",
+    "aliases": []
+  },
+  {
+    "id": "bundle-13973",
+    "word": "切り詰める",
+    "kanji": "切り詰める",
+    "displayWord": "切り詰める",
+    "reading": "きりつめる",
+    "aliases": []
+  },
+  {
+    "id": "bundle-14410",
+    "word": "張り合わせる",
+    "kanji": "張り合わせる",
+    "displayWord": "張り合わせる",
+    "reading": "はりあわせる",
+    "aliases": []
+  },
+  {
+    "id": "c-f58e4ae8-4b5f-11f1-a630-0ddc817ad47e",
+    "word": "締めつける",
+    "kanji": "締めつける",
+    "displayWord": "締めつける",
+    "reading": "しめつける",
+    "aliases": []
+  },
+  {
+    "id": "bundle-15962",
+    "word": "読みきる",
+    "kanji": "読みきる",
+    "displayWord": "読みきる",
+    "reading": "よみきる",
+    "aliases": []
+  }
+];
+function withAliasFixtures(rows) {
+  return [...rows, ...aliasFixtures.map(w=>({...w,aliases:[]}))];
+}
+
 vm.runInNewContext(fs.readFileSync('data/vocab_common_fixups.js','utf8'),ctx);
 const words=ctx.window.VOCAB_COMMON_FIXUPS;
 const reviewed=words.filter(w=>String(w.id).startsWith('reviewed-common-20261017-'));
@@ -40,14 +169,14 @@ for(const v of ['ダサい','しょっぱい','キモい','えぐい','うざい
 assert.deepEqual(POS.labels(find('めっちゃ')),['副詞']);
 assert.deepEqual(POS.labels(find('めちゃ')),['名詞','な形容詞','副詞']);
 const baseline=[{reading:'てんじんさま',kanji:'天神様',displayWord:'天神様',meaning:'OLD',level:'N1'},...reviewed.slice(0,2)];
-const merged=ctx.window.applyVocabCommonFixups(baseline);
+const merged=ctx.window.applyVocabCommonFixups(withAliasFixtures(baseline));
 assert.equal(merged.filter(w=>w.reading==='てんじんさま'&&w.kanji==='天神様').length,1);
 assert.equal(merged.find(w=>w.reading==='てんじんさま').level,'N3');
 assert.equal(new Set(merged.map(w=>w.reading+'|'+(w.kanji||w.displayWord||w.reading))).size,merged.length);
 console.log('REVIEWED COMMON VOCAB PASS: 50 exact source IDs, reviewed POS, estimated JLPT, merge dedup');
 
 // 得る dual-reading correction: retain identity/evidence, exact readings and modern conjugation.
-const eruRows=ctx.window.applyVocabCommonFixups([{id:'existing-uru',reading:'うる',kanji:'得る',level:'N1',estimated:false,pos:'動1',meaning:'OLD',audio:'preserve'}]).filter(w=>w.kanji==='得る');
+const eruRows=ctx.window.applyVocabCommonFixups(withAliasFixtures([{id:'existing-uru',reading:'うる',kanji:'得る',level:'N1',estimated:false,pos:'動1',meaning:'OLD',audio:'preserve'}])).filter(w=>w.kanji==='得る');
 assert.equal(eruRows.length,2);
 assert.deepEqual(new Set(eruRows.map(w=>w.reading)),new Set(['える','うる']));
 const oldUru=eruRows.find(w=>w.reading==='うる');
@@ -76,3 +205,176 @@ assert.equal(new Set(words.map(w=>w.reading+'|'+(w.kanji||w.displayWord))).size,
 assert.ok(p3rows.find(w=>w.displayWord==='パー').meaning.includes('標準桿'));
 assert.ok(p3rows.find(w=>w.displayWord==='ラム').meaning.includes('蘭姆酒'));
 console.log('P3 119 candidate adjudication PASS');
+
+
+// Verify alias updates and strict identity rejection.
+const expectedAliasUpdates = [
+  {
+    "id": "bundle-13013",
+    "word": "突きつける",
+    "reading": "つきつける",
+    "aliases": [
+      "突き付ける"
+    ]
+  },
+  {
+    "id": "bundle-10212",
+    "word": "働きかける",
+    "reading": "はたらきかける",
+    "aliases": [
+      "働き掛ける"
+    ]
+  },
+  {
+    "id": "c-0bfc3198-2ed7-11ef-a183-99ad05e145f0",
+    "word": "呼びかける",
+    "reading": "よびかける",
+    "aliases": [
+      "呼び掛ける"
+    ]
+  },
+  {
+    "id": "c-0cbd72ea-2ed7-11ef-a183-99ad05e145f0",
+    "word": "語りかける",
+    "reading": "かたりかける",
+    "aliases": [
+      "語り掛ける"
+    ]
+  },
+  {
+    "id": "bundle-6800",
+    "word": "勝ち越す",
+    "reading": "かちこす",
+    "aliases": [
+      "勝越す"
+    ]
+  },
+  {
+    "id": "bundle-3449",
+    "word": "受け渡し",
+    "reading": "うけわたし",
+    "aliases": [
+      "受渡し",
+      "受渡"
+    ]
+  },
+  {
+    "id": "c-0bfb77bc-2ed7-11ef-a183-99ad05e145f0",
+    "word": "見回る",
+    "reading": "みまわる",
+    "aliases": [
+      "見廻る"
+    ]
+  },
+  {
+    "id": "c-890f19c0-4e79-11f1-beee-f9338ab5b368",
+    "word": "擦り抜ける",
+    "reading": "すりぬける",
+    "aliases": [
+      "すり抜ける",
+      "摺り抜ける"
+    ]
+  },
+  {
+    "id": "c-0c33485e-2ed7-11ef-a183-99ad05e145f0",
+    "word": "勝ち抜く",
+    "reading": "かちぬく",
+    "aliases": [
+      "勝抜く"
+    ]
+  },
+  {
+    "id": "c-0cc5cbde-2ed7-11ef-a183-99ad05e145f0",
+    "word": "思い詰める",
+    "reading": "おもいつめる",
+    "aliases": [
+      "思いつめる"
+    ]
+  },
+  {
+    "id": "c-6cdb66b2-b061-11ef-b775-e7560ea47657",
+    "word": "張り詰める",
+    "reading": "はりつめる",
+    "aliases": [
+      "張りつめる"
+    ]
+  },
+  {
+    "id": "bundle-13973",
+    "word": "切り詰める",
+    "reading": "きりつめる",
+    "aliases": [
+      "切りつめる",
+      "切詰める"
+    ]
+  },
+  {
+    "id": "bundle-14410",
+    "word": "張り合わせる",
+    "reading": "はりあわせる",
+    "aliases": [
+      "貼り合わせる"
+    ]
+  },
+  {
+    "id": "c-f58e4ae8-4b5f-11f1-a630-0ddc817ad47e",
+    "word": "締めつける",
+    "reading": "しめつける",
+    "aliases": [
+      "締め付ける",
+      "締付ける"
+    ]
+  },
+  {
+    "id": "bundle-15962",
+    "word": "読みきる",
+    "reading": "よみきる",
+    "aliases": [
+      "読み切る"
+    ]
+  }
+];
+
+const aliasResult = ctx.window.applyVocabCommonFixups(
+  withAliasFixtures([])
+);
+
+for (const patch of expectedAliasUpdates) {
+  const matches = aliasResult.filter(w =>
+    w.id === patch.id &&
+    w.reading === patch.reading &&
+    (w.kanji || w.displayWord || w.word) === patch.word
+  );
+  assert.equal(matches.length, 1, patch.id);
+  for (const alias of patch.aliases) {
+    assert.ok(matches[0].aliases.includes(alias), patch.id);
+  }
+}
+console.log('ALIAS_FIXTURE_POSITIVE=PASS');
+
+for (const fixture of aliasFixtures) {
+  const missing = withAliasFixtures([]).filter(
+    w => w.id !== fixture.id
+  );
+  assert.throws(
+    () => ctx.window.applyVocabCommonFixups(missing),
+    /ALIAS_IDENTITY/
+  );
+}
+console.log('ALIAS_MISSING_ID_REJECTED=15/15 PASS');
+
+const wrongIdentity = withAliasFixtures([]);
+wrongIdentity[0].id = 'invalid-test-identity';
+assert.throws(
+  () => ctx.window.applyVocabCommonFixups(wrongIdentity),
+  /ALIAS_IDENTITY/
+);
+console.log('ALIAS_WRONG_ID_REJECTED=PASS');
+
+const duplicateIdentity = withAliasFixtures([]);
+duplicateIdentity.push({...duplicateIdentity[0]});
+assert.throws(
+  () => ctx.window.applyVocabCommonFixups(duplicateIdentity),
+  /ALIAS_IDENTITY/
+);
+console.log('ALIAS_DUPLICATE_ID_REJECTED=PASS');
