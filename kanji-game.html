@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本語漢字挑戰</title>
+<link rel="stylesheet" href="./kanji-game.css">
+<script src="./kanji-game-aliases.js" defer></script>
+<script src="./kanji-game.js" defer></script>
+<script src="./kanji-game-voice.js" defer></script>
+</head>
+<body>
+<main>
+<nav>
+<a href="./index.html">📚 單字挑戰</a>
+<a href="./wordlist.html">📋 單字清單</a>
+<a href="./kanji-game.html" aria-current="page">漢字挑戰</a>
+</nav>
+
+<h1>日本語漢字挑戰</h1>
+<p class="muted">平假名・漢字雙向練習</p>
+<p id="status" role="status">正在載入正式詞庫…</p>
+
+<section id="setup">
+<h2>練習設定</h2>
+
+<label for="direction">出題模式</label>
+<select id="direction">
+<option value="rk">平假名 → 漢字</option>
+<option value="kr">漢字 → 平假名</option>
+<option value="mixed">混合模式</option>
+</select>
+
+<fieldset>
+<legend>JLPT 等級</legend>
+<div class="levels">
+<label><input type="checkbox" value="N5" checked>N5</label>
+<label><input type="checkbox" value="N4" checked>N4</label>
+<label><input type="checkbox" value="N3" checked>N3</label>
+<label><input type="checkbox" value="N2" checked>N2</label>
+<label><input type="checkbox" value="N1" checked>N1</label>
+</div>
+</fieldset>
+
+<label for="count">練習題數</label>
+<select id="count">
+<option value="10">10 題</option>
+<option value="20" selected>20 題</option>
+<option value="50">50 題</option>
+<option value="100">100 題</option>
+<option value="0">無限練習</option>
+</select>
+
+<label for="practice">練習範圍</label>
+<select id="practice">
+<option value="all">全部單字</option>
+<option value="wrong">歷史錯題</option>
+</select>
+
+<fieldset id="voiceSettings">
+<legend>語音設定</legend>
+
+<label for="audioEngine">語音引擎</label>
+<select id="audioEngine" disabled>
+<option value="supertonic3">Supertonic 3</option>
+<option value="voicevox">VOICEVOX</option>
+</select>
+
+<label for="audioVoice">聲線</label>
+<select id="audioVoice" disabled>
+<option value="random">隨機聲線</option>
+</select>
+
+<label for="audioSpeed">播放速度</label>
+<select id="audioSpeed">
+<option value="0.75">0.75x</option>
+<option value="0.85">0.85x</option>
+<option value="1" selected>1.0x</option>
+<option value="1.15">1.15x</option>
+<option value="1.25">1.25x</option>
+</select>
+
+<label>
+<input type="checkbox" id="autoSpeak">
+回答後自動播放語音
+</label>
+
+<p id="voiceStatus" role="status">
+正在準備正式語音介面…
+</p>
+</fieldset>
+
+<p id="availability"></p>
+<button id="start" class="primary" disabled>開始挑戰</button>
+</section>
+
+<section id="quiz" hidden>
+<div class="stats">
+<span id="progress"></span>
+<span id="score"></span>
+<span id="streak"></span>
+</div>
+<p id="prompt" class="muted"></p>
+<div id="question" lang="ja"></div>
+<p id="hint"></p>
+<div id="choices"></div>
+
+<div id="feedback" hidden aria-live="polite">
+<h2 id="result"></h2>
+<div id="answerWord" lang="ja"></div>
+<div id="answerReading" lang="ja"></div>
+<p id="answerMeaning"></p>
+<p id="answerLevel" class="muted"></p>
+<button id="playAnswer" type="button" disabled>
+🔊 播放單字語音
+</button>
+<p id="playStatus" role="status"></p>
+<button id="next" class="primary">下一題 →</button>
+</div>
+
+<button id="quit">結束練習</button>
+</section>
+
+<section id="summary" hidden>
+<h2>練習結果</h2>
+<div id="finalScore"></div>
+<div id="review"></div>
+<button id="retry">重練本回合錯題</button>
+<button id="again" class="primary">返回設定</button>
+</section>
+
+<iframe id="officialVocabRuntime"
+title="正式詞庫 Runtime"
+src="./wordlist.html"
+hidden aria-hidden="true"></iframe>
+</main>
+</body>
+</html>

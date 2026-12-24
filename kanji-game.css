@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+ margin:0;background:#f4f6fa;color:#182033;
+ font-family:system-ui,"Noto Sans JP",sans-serif;
+ line-height:1.6
+}
+main{max-width:820px;margin:auto;padding:18px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{
+ text-decoration:none;color:#182033;background:white;
+ border:1px solid #dfe4ec;border-radius:999px;
+ padding:8px 12px;font-size:13px;font-weight:700
+}
+nav a[aria-current]{color:#3568dd;background:#eef3ff}
+h1{font-size:26px;margin-bottom:0}
+h2{font-size:20px}
+.muted{color:#687386}
+section{
+ background:white;border:1px solid #dfe4ec;
+ border-radius:16px;padding:20px;margin:16px 0
+}
+select,button{
+ font:inherit;border:1px solid #dfe4ec;
+ border-radius:10px;padding:12px;background:white;color:inherit
+}
+select{display:block;width:100%;margin:6px 0 18px}
+button{cursor:pointer;font-weight:700}
+button:disabled{cursor:default;opacity:.65}
+button:focus-visible,a:focus-visible,select:focus-visible{
+ outline:3px solid #3568dd;outline-offset:3px
+}
+.primary{background:#3568dd;color:white;width:100%}
+fieldset{border:1px solid #dfe4ec;border-radius:10px;margin:12px 0}
+.levels{display:flex;gap:15px;flex-wrap:wrap}
+.stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#prompt,#hint{text-align:center}
+#question{
+ text-align:center;font-size:clamp(30px,7vw,52px);
+ font-weight:700;padding:24px 0;overflow-wrap:anywhere
+}
+#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.choice{min-height:75px;font-size:22px;overflow-wrap:anywhere}
+.choice.correct{background:#e6f5eb;border-color:#27834b;color:#176b37;opacity:1}
+.choice.wrong{background:#fce8e8;border-color:#c33;color:#a22;opacity:1}
+#feedback{margin:20px 0;padding:16px;background:#f4f6fa;border-radius:12px}
+#answerWord{font-size:30px;font-weight:700}
+#answerReading{font-size:23px}
+#quit,#retry,#again{margin-top:12px;width:100%}
+.review-item{border-bottom:1px solid #dfe4ec;padding:12px 0}
+#finalScore{font-size:30px;font-weight:700}
+@media(max-width:480px){
+ main{padding:12px}
+ section{padding:14px}
+ .choice{font-size:19px;min-height:68px}
+ #choices{gap:8px}
+}
+#voiceSettings select{
+ margin-bottom:12px
+}
+#playAnswer{
+ width:100%;
+ margin:10px 0;
+ background:#eef3ff;
+ color:#3568dd;
+}
+#playStatus,#voiceStatus{
+ font-size:14px;
+ color:#687386;
+ overflow-wrap:anywhere;
+}
