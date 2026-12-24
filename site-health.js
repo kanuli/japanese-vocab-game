@@ -32,9 +32,9 @@ function loadPageVoiceAudition(){
 }
 function loadGenericVoiceTest(){
   const page=pageName();
-  const allowed=new Set(['index.html','grammar.html','wordaudio.html','vocab-plus-game.html','vocabulary-plus.html']);
+  const allowed=new Set(['index.html','grammar.html','wordaudio.html','vocab-plus-game.html','vocabulary-plus.html','kanji-game.html']);
   if(!allowed.has(page)||document.querySelector('script[data-generic-voice-test]'))return;
-  const s=document.createElement('script');s.src=BASE+'generic-voice-test.js?v=20260820v1';s.defer=true;s.dataset.genericVoiceTest='1';(document.head||document.documentElement).appendChild(s);
+  const s=document.createElement('script');s.src=BASE+'generic-voice-test.js?v=20261224g7r2';s.defer=true;s.dataset.genericVoiceTest='1';(document.head||document.documentElement).appendChild(s);
 }
 function loadResultHistory(){
   const page=pageName();

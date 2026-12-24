@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const PAGE=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-const PAGES=new Set(['index.html','grammar.html','wordaudio.html','vocab-plus-game.html','vocabulary-plus.html']);
+const PAGES=new Set(['index.html','grammar.html','wordaudio.html','vocab-plus-game.html','vocabulary-plus.html','kanji-game.html']);
 if(!PAGES.has(PAGE)||document.getElementById('genericVoiceTest'))return;
 const $=s=>document.querySelector(s);
 const guard=()=>window.MobileSupertonicGuard||{};

@@ -84,7 +84,7 @@ function eligible(w,mode,db){
  const set=mode==="rk"
   ?db.byReading.get(w.reading)
   :db.byWritten.get(w.written);
- return !!set&&set.size===1;
+ return !!set&&set.size>=1;
 }
 
 function makeChoices(w,mode,pool,db){
@@ -249,7 +249,13 @@ document.dispatchEvent(
  $("question").textContent=current.mode==="rk"
   ?current.w.reading:current.w.written;
 
- $("hint").textContent="";
+ const alternatives=current.mode==="rk"
+  ?db.byReading.get(current.w.reading)
+  :db.byWritten.get(current.w.written);
+
+ $("hint").textContent=alternatives?.size>1
+  ?"詞義："+current.w.meaning
+  :"";
  $("choices").replaceChildren();
 
  current.choices.forEach((value,i)=>{
