@@ -1,61 +1,143 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
+<!doctype html><html lang="zh-Hant"><head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>日本語漢字挑戰</title>
 <link rel="stylesheet" href="./kanji-game.css">
 <script src="./kanji-game-aliases.js" defer></script>
 <script src="./kanji-game.js" defer></script>
 <script src="./kanji-game-voice.js" defer></script>
-</head>
-<body>
-<main>
-<nav>
-<a href="./index.html">📚 單字挑戰</a>
-<a href="./wordlist.html">📋 單字清單</a>
-<a href="./kanji-game.html" aria-current="page">漢字挑戰</a>
-</nav>
+</head><body><main class="wrap"><div class="site-nav"><a class="navlink" href="./index.html">📚 單字</a><a class="navlink active" href="./kanji-game.html" aria-current="page">漢字挑戰</a><a class="navlink" href="./wordaudio.html">🔊 單字聽力</a><a class="navlink" href="./wordlist.html">📋 單字清單</a><a class="navlink" href="./grammar.html">📝 文法</a><a class="navlink" href="./listening.html">🎧 聽解</a><a class="navlink" href="./conversation.html">💬 場景會話</a><a class="navlink" href="./pronunciation.html">🎙️ 發音</a><a class="navlink" href="./mocktest.html">🧪 模擬試驗</a><a class="navlink" href="./translator.html">🌐 語音・翻譯</a></div><div class="top">
+<div>
+<h1>🇯🇵 日本語漢字挑戰</h1>
+<div class="sub">
+平假名／漢字雙向練習 → 4 個答案 → 回答後顯示讀音及繁體中文
+</div>
+</div>
+<div id="status" class="pill" role="status">
+正在載入正式詞庫…
+</div>
+</div><div id="setup" class="grid">
 
-<h1>日本語漢字挑戰</h1>
-<p class="muted">平假名・漢字雙向練習</p>
-<p id="status" role="status">正在載入正式詞庫…</p>
+<section class="card">
 
-<section id="setup">
-<h2>練習設定</h2>
+<h2>1. 選擇 JLPT 等級</h2>
 
-<label for="direction">出題模式</label>
-<select id="direction">
+<div class="levels">
+<div class="level">
+<input id="kn1" type="checkbox" value="N1" checked>
+<label for="kn1">N1</label>
+</div>
+<div class="level">
+<input id="kn2" type="checkbox" value="N2" checked>
+<label for="kn2">N2</label>
+</div>
+<div class="level">
+<input id="kn3" type="checkbox" value="N3" checked>
+<label for="kn3">N3</label>
+</div>
+<div class="level">
+<input id="kn4" type="checkbox" value="N4" checked>
+<label for="kn4">N4</label>
+</div>
+<div class="level">
+<input id="kn5" type="checkbox" value="N5" checked>
+<label for="kn5">N5</label>
+</div>
+</div>
+
+<div class="row presets">
+<button type="button" class="btn preset" data-levels="N1,N2,N3,N4,N5">全部</button>
+<button type="button" class="btn preset" data-levels="N2,N3,N4,N5">N2–N5</button>
+<button type="button" class="btn preset" data-levels="N3,N4,N5">N3–N5</button>
+<button type="button" class="btn preset" data-levels="N4,N5">N4–N5</button>
+<button type="button" class="btn preset" data-levels="N4">只 N4</button>
+</div>
+
+<h2>2. 出題模式</h2>
+
+<div class="radios direction-options">
+<div class="radio">
+<input id="mode-rk" type="radio" name="ui-direction" value="rk" data-control="direction" checked>
+<label for="mode-rk">平假名 → 漢字</label>
+</div>
+<div class="radio">
+<input id="mode-kr" type="radio" name="ui-direction" value="kr" data-control="direction">
+<label for="mode-kr">漢字 → 平假名</label>
+</div>
+<div class="radio">
+<input id="mode-mixed" type="radio" name="ui-direction" value="mixed" data-control="direction">
+<label for="mode-mixed">混合模式</label>
+</div>
+</div>
+
+<div hidden><select id="direction">
 <option value="rk">平假名 → 漢字</option>
 <option value="kr">漢字 → 平假名</option>
 <option value="mixed">混合模式</option>
-</select>
+</select></div>
 
-<fieldset>
-<legend>JLPT 等級</legend>
-<div class="levels">
-<label><input type="checkbox" value="N5" checked>N5</label>
-<label><input type="checkbox" value="N4" checked>N4</label>
-<label><input type="checkbox" value="N3" checked>N3</label>
-<label><input type="checkbox" value="N2" checked>N2</label>
-<label><input type="checkbox" value="N1" checked>N1</label>
+<h2>3. 題數</h2>
+
+<div class="radios count-options">
+<div class="radio">
+<input id="count10" type="radio" name="ui-count" value="10" data-control="count">
+<label for="count10">10</label>
 </div>
-</fieldset>
+<div class="radio">
+<input id="count20" type="radio" name="ui-count" value="20" data-control="count" checked>
+<label for="count20">20</label>
+</div>
+<div class="radio">
+<input id="count50" type="radio" name="ui-count" value="50" data-control="count">
+<label for="count50">50</label>
+</div>
+<div class="radio">
+<input id="count100" type="radio" name="ui-count" value="100" data-control="count">
+<label for="count100">100</label>
+</div>
+<div class="radio">
+<input id="count0" type="radio" name="ui-count" value="0" data-control="count">
+<label for="count0">無限</label>
+</div>
+</div>
 
-<label for="count">練習題數</label>
-<select id="count">
+<div hidden><select id="count">
 <option value="10">10 題</option>
 <option value="20" selected>20 題</option>
 <option value="50">50 題</option>
 <option value="100">100 題</option>
 <option value="0">無限練習</option>
-</select>
+</select></div>
 
-<label for="practice">練習範圍</label>
-<select id="practice">
+<h2>4. 練習範圍</h2>
+
+<div class="radios two">
+<div class="radio">
+<input id="practice-all" type="radio" name="ui-practice" value="all" data-control="practice" checked>
+<label for="practice-all">全部單字</label>
+</div>
+<div class="radio">
+<input id="practice-wrong" type="radio" name="ui-practice" value="wrong" data-control="practice">
+<label for="practice-wrong">只練錯題</label>
+</div>
+</div>
+
+<div hidden><select id="practice">
 <option value="all">全部單字</option>
 <option value="wrong">歷史錯題</option>
-</select>
+</select></div>
+
+<div id="availability" class="notice"></div>
+
+<button id="start" class="btn primary start" disabled>
+開始 START
+</button>
+
+</section>
+
+<aside class="card">
+
+<h2>語音設定</h2>
 
 <fieldset id="voiceSettings">
 <legend>語音設定</legend>
@@ -90,20 +172,41 @@
 </p>
 </fieldset>
 
-<p id="availability"></p>
-<button id="start" class="primary" disabled>開始挑戰</button>
-</section>
+<h2>練習說明</h2>
 
-<section id="quiz" hidden>
-<div class="stats">
-<span id="progress"></span>
-<span id="score"></span>
-<span id="streak"></span>
+<div class="source">
+<strong>平假名 → 漢字</strong>
+<div class="muted">根據日文讀音選擇正確漢字。</div>
+</div>
+
+<div class="source">
+<strong>漢字 → 平假名</strong>
+<div class="muted">根據漢字選擇正確讀音。</div>
+</div>
+
+<div class="source">
+<strong>混合模式</strong>
+<div class="muted">隨機切換兩種出題方向。</div>
+</div>
+
+<div class="source">
+<strong>正式詞庫</strong>
+<div class="muted">
+使用單字清單的正式詞庫，排除存在多個正確答案的題目。
+</div>
+</div>
+
+</aside>
+</div><section id="quiz" class="card kanji-quiz" hidden>
+<div class="stats kanji-stats">
+<span class="pill" id="progress"></span>
+<span class="pill" id="score"></span>
+<span class="pill" id="streak"></span>
 </div>
 <p id="prompt" class="muted"></p>
-<div id="question" lang="ja"></div>
+<div id="question" class="question" lang="ja"></div>
 <p id="hint"></p>
-<div id="choices"></div>
+<div id="choices" class="choices"></div>
 
 <div id="feedback" hidden aria-live="polite">
 <h2 id="result"></h2>
@@ -115,24 +218,63 @@
 🔊 播放單字語音
 </button>
 <p id="playStatus" role="status"></p>
-<button id="next" class="primary">下一題 →</button>
+<button id="next" class="btn primary">下一題 →</button>
 </div>
 
-<button id="quit">結束練習</button>
-</section>
-
-<section id="summary" hidden>
+<button id="quit" class="btn">結束練習</button>
+</section><section id="summary" class="card kanji-summary" hidden>
 <h2>練習結果</h2>
 <div id="finalScore"></div>
 <div id="review"></div>
-<button id="retry">重練本回合錯題</button>
-<button id="again" class="primary">返回設定</button>
-</section>
-
-<iframe id="officialVocabRuntime"
+<button id="retry" class="btn">重練本回合錯題</button>
+<button id="again" class="btn primary">返回設定</button>
+</section><iframe id="officialVocabRuntime"
 title="正式詞庫 Runtime"
 src="./wordlist.html"
-hidden aria-hidden="true"></iframe>
-</main>
-</body>
-</html>
+hidden aria-hidden="true"></iframe></main><script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const setup = document.getElementById("setup");
+
+    function notify(element) {
+        element.dispatchEvent(
+            new Event("change", { bubbles: true })
+        );
+    }
+
+    setup.querySelectorAll("[data-control]").forEach(function (input) {
+
+        const control = document.getElementById(
+            input.dataset.control
+        );
+
+        input.checked = control.value === input.value;
+
+        input.addEventListener("change", function () {
+            if (!input.checked) return;
+            control.value = input.value;
+            notify(control);
+        });
+
+        control.addEventListener("change", function () {
+            input.checked = control.value === input.value;
+        });
+    });
+
+    setup.querySelectorAll("[data-levels]").forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const selected = new Set(
+                button.dataset.levels.split(",")
+            );
+
+            setup.querySelectorAll(".levels input").forEach(function (input) {
+                input.checked = selected.has(input.value);
+            });
+
+            notify(setup);
+        });
+    });
+});
+</script></body></html>
