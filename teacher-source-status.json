@@ -1,13 +1,18 @@
 {
   "version": 1,
   "signatureVersion": 2,
-  "status": "ok",
-  "checkedAt": "2026-12-21T09:41:39Z",
+  "status": "review_required",
+  "checkedAt": "2026-12-28T10:23:42Z",
   "sourceCount": 10,
   "reachableCount": 10,
-  "changedSources": [],
+  "changedSources": [
+    "jlpt-levels",
+    "jlpt-samples",
+    "jf-standard",
+    "jf-cando"
+  ],
   "errors": [],
-  "teacherReviewRequired": false,
+  "teacherReviewRequired": true,
   "policy": "TEACHER_ROBOT_MAINTENANCE.md",
   "sources": [
     {
@@ -23,11 +28,11 @@
       ],
       "purpose": "Official competence descriptions and level framing",
       "reachable": true,
-      "bytes": 9690,
-      "semanticChars": 2043,
+      "bytes": 9801,
+      "semanticChars": 1707,
       "signatureVersion": 2,
-      "sha256": "8cbdf49acd33d86b487e1a91b44dcc2795e0acad01a9fae6a88084f0fa4fb37f",
-      "changed": false,
+      "sha256": "0ab9529c86cada52e695288a141b01a8baaf89c26787c9b0d7c661f569dd29e0",
+      "changed": true,
       "error": null
     },
     {
@@ -44,11 +49,11 @@
       ],
       "purpose": "Official item types and sample-test structure",
       "reachable": true,
-      "bytes": 9690,
-      "semanticChars": 2043,
+      "bytes": 9801,
+      "semanticChars": 1707,
       "signatureVersion": 2,
-      "sha256": "8cbdf49acd33d86b487e1a91b44dcc2795e0acad01a9fae6a88084f0fa4fb37f",
-      "changed": false,
+      "sha256": "0ab9529c86cada52e695288a141b01a8baaf89c26787c9b0d7c661f569dd29e0",
+      "changed": true,
       "error": null
     },
     {
@@ -64,11 +69,11 @@
       ],
       "purpose": "Can-do and CEFR-aligned communicative competence",
       "reachable": true,
-      "bytes": 20008,
-      "semanticChars": 3925,
+      "bytes": 2269,
+      "semanticChars": 589,
       "signatureVersion": 2,
-      "sha256": "555d0a81d923a337c541a3988543b1666ab955225019527160550045edd572ed",
-      "changed": false,
+      "sha256": "5e2fb9e6934d6dbee5c364eddc9de1b7b177cbbbacc99ca6a28ecd3090d2ac0b",
+      "changed": true,
       "error": null
     },
     {
@@ -83,11 +88,11 @@
       ],
       "purpose": "Communicative activity and learning-objective review",
       "reachable": true,
-      "bytes": 52606,
-      "semanticChars": 9953,
+      "bytes": 2249,
+      "semanticChars": 593,
       "signatureVersion": 2,
-      "sha256": "449aa5ce748da52ce71c38b56c7923607bfb9bd66f84f82c5537126616abebf4",
-      "changed": false,
+      "sha256": "3709f3ee31453bc836c397d01fff821ff90104940a66b498aede6a191268b5a7",
+      "changed": true,
       "error": null
     },
     {
@@ -124,7 +129,7 @@
       ],
       "purpose": "Scenario, key-phrase, onomatopoeia and Traditional Chinese teaching material cross-check",
       "reachable": true,
-      "bytes": 57352,
+      "bytes": 57332,
       "semanticChars": 8595,
       "signatureVersion": 2,
       "sha256": "673310731a73f823c86f62970e7aeecca343c0a2b9b2bc04deb36cf0efa4b0dc",
