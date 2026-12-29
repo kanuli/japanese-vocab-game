@@ -1,9 +1,9 @@
 (()=>{'use strict';
 const PAGE=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-const SUPPORTED=new Set(['index.html','grammar.html','listening.html','mocktest.html']);
+const SUPPORTED=new Set(['index.html','grammar.html','listening.html','mocktest.html','kanji-game.html']);
 if(!SUPPORTED.has(PAGE)||window.JapaneseResultHistory)return;
 
-const PAGE_ID=PAGE==='index.html'?'vocab':PAGE==='grammar.html'?'grammar':PAGE==='listening.html'?'listening':'mocktest';
+const PAGE_ID=PAGE==='kanji-game.html'?'kanji':PAGE==='index.html'?'vocab':PAGE==='grammar.html'?'grammar':PAGE==='listening.html'?'listening':'mocktest';
 const PRACTICE=PAGE_ID!=='mocktest';
 const DB_NAME='JapaneseLearningHistory';
 const DB_VERSION=1;
@@ -69,7 +69,7 @@ function injectCSS(){
   `;(document.head||document.documentElement).appendChild(s);
 }
 
-function panelTitle(){return PAGE_ID==='vocab'?'📚 單字挑戰成績排行榜':PAGE_ID==='grammar'?'📝 文法挑戰成績排行榜':PAGE_ID==='listening'?'🎧 聽解挑戰成績排行榜':'🧪 N1–N5 模擬試驗記錄';}
+function panelTitle(){return PAGE_ID==='kanji'?'漢字挑戰成績排行榜':PAGE_ID==='vocab'?'📚 單字挑戰成績排行榜':PAGE_ID==='grammar'?'📝 文法挑戰成績排行榜':PAGE_ID==='listening'?'🎧 聽解挑戰成績排行榜':'🧪 N1–N5 模擬試驗記錄';}
 function mountPanel(){
   if($('#resultHistoryPanel'))return;
   injectCSS();
@@ -88,7 +88,7 @@ function mountPanel(){
 function fmtDate(x){try{return new Intl.DateTimeFormat('zh-Hant',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(x))}catch{return x||''}}
 function fmtLevels(run){const a=Array.isArray(run.levels)?run.levels:[];return a.length?a.join('、'):(run.level||'—')}
 function pct(run){return Number.isFinite(run.percent)?run.percent:(run.total?Math.round((run.score||0)/run.total*100):0)}
-function modeText(v){const m={all:'全部',wrong:'錯題',full:'標準',quick:'快速',hide:'先聽後顯示',show:'立即顯示'};return m[v]||v||'—'}
+function modeText(v){const m={rk:'平假名 → 漢字',kr:'漢字 → 平假名',mixed:'混合模式',all:'全部',wrong:'錯題',full:'標準',quick:'快速',hide:'先聽後顯示',show:'立即顯示'};return m[v]||v||'—'}
 
 async function renderPanel(){
   clearTimeout(renderTimer);
@@ -211,7 +211,55 @@ function installMock(){
   new MutationObserver(check).observe(result,{attributes:true,childList:true,subtree:true,attributeFilter:['style','class']});check();
 }
 
-function init(){mountPanel();PRACTICE?installPractice():installMock();}
+function installKanji(){
+  document.addEventListener('kanji-game-history',async e=>{
+    const x=e.detail;
+    if(!x||typeof x.id!=='string'||!x.id.startsWith('kanji-'))return;
+    if(!Array.isArray(x.details)||!x.details.length)return;
+    if(!['rk','kr','mixed'].includes(x.direction))return;
+
+    const details=x.details.map(d=>({
+      question:clip(d.question,600),
+      selected:clip(d.selected,600),
+      correct:clip(d.correct,600),
+      ok:d.ok===true,
+      level:/^N[1-5]$/.test(d.level)?d.level:'',
+      meta:{
+        '漢字':clip(d.written,300),
+        '讀音':clip(d.reading,300),
+        '繁體中文':clip(d.meaning,600),
+        'JLPT':clip(d.level,20),
+        '出題方向':modeText(d.direction),
+        '練習範圍':modeText(x.practice)
+      }
+    }));
+
+    const total=details.length;
+    const score=details.filter(d=>d.ok).length;
+
+    const run={
+      id:x.id,
+      page:'kanji',
+      createdAt:x.createdAt,
+      levels:[...new Set(
+        (x.levels||[]).filter(v=>/^N[1-5]$/.test(v))
+      )],
+      mode:x.direction,
+      practice:x.practice,
+      total,
+      score,
+      wrong:total-score,
+      percent:Math.round(score/total*100),
+      incomplete:!!x.incomplete,
+      durationSec:Math.max(0,Math.round(x.durationSec||0)),
+      details
+    };
+
+    await putRun(run);
+    await renderPanel();
+  });
+}
+function init(){mountPanel();if(PAGE_ID==='kanji')installKanji();else PRACTICE?installPractice():installMock();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 window.JapaneseResultHistory={render:renderPanel,getRuns,clear:clearRuns};
 })();

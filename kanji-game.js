@@ -191,7 +191,13 @@ function start(retry){
  game={
   pool,questions,order:shuffle(questions),
   limit,history:[],score:0,streak:0,
-  direction:$("direction").value,
+  historyId:"kanji-"+Date.now()+"-"+Math.random().toString(36).slice(2,10),
+   historyCreatedAt:new Date().toISOString(),
+   historyStartedAt:Date.now(),
+   historyLevels:[...document.querySelectorAll(".levels input:checked")].map(x=>x.value),
+   historyPractice:retry?"wrong":$("practice").value,
+   historyPublished:false,
+   direction:$("direction").value,
   current:null,answered:false
  };
  show("quiz");
@@ -310,6 +316,40 @@ document.dispatchEvent(
 );
 }
 
+function publishHistory(){
+ if(!game||game.historyPublished||!game.history.length)return;
+
+ const details=game.history.map(h=>({
+  question:h.mode==="rk"?h.w.reading:h.w.written,
+  selected:h.value,
+  correct:h.correct,
+  ok:h.ok,
+  level:h.w.level,
+  written:h.w.written,
+  reading:h.w.reading,
+  meaning:h.w.meaning,
+  direction:h.mode
+ }));
+
+ const result={
+  id:game.historyId,
+  createdAt:game.historyCreatedAt,
+  levels:[...game.historyLevels],
+  direction:game.direction,
+  practice:game.historyPractice,
+  incomplete:game.limit===0||details.length<game.limit,
+  durationSec:Math.max(0,Math.round(
+   (Date.now()-game.historyStartedAt)/1000
+  )),
+  details
+ };
+
+ game.historyPublished=true;
+
+ document.dispatchEvent(
+  new CustomEvent("kanji-game-history",{detail:result})
+ );
+}
 function finish(){
  if(!game)return;
  show("summary");
@@ -334,6 +374,7 @@ function finish(){
  }
 
  $("retry").disabled=!game.history.some(h=>!h.ok);
+ publishHistory();
 }
 
 $("start").onclick=()=>start();
