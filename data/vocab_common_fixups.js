@@ -3,6 +3,8 @@
 (()=>{'use strict';
 const A=window.ADVANCED_WORDS=window.ADVANCED_WORDS||[];
 const FIXUPS=[
+{"id":"reviewed-stage56-20270102-001","level":"N2","reading":"せいさんりょう","kanji":"生産量","displayWord":"生産量","meaning":"生產量；產量","pos":"名","reviewedPOS":["名詞"],"aliases":[],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage56-editorial","source":"2027-01-02 Stage 56; editorial noun review","reviewBasis":"Editorial vocabulary review","audioStatus":"pending_audio_verification"},
+
 {"id":"reviewed-stage55-20261223-001","level":"N3","reading":"のみのこす","kanji":"飲み残す","displayWord":"飲み残す","meaning":"喝剩；未喝完","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["飲みのこす"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage55-editorial","source":"2026-12-23 Stage 55; editorial compound-verb review","reviewBasis":"Compound-verb identity and POS reviewed; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
 
 {"id":"reviewed-stage54-20261222-001","level":"N2","reading":"かきおとす","kanji":"書き落とす","displayWord":"書き落とす","meaning":"漏寫；遺漏記載","pos":"動1","reviewedPOS":["動詞（第1類）"],"aliases":["書き落す"],"estimated":true,"levelSource":"supplement-estimate-not-official","teacherGrade":"D","teacherBasis":"runtime-estimate:stage54-editorial","source":"2026-12-22 Stage 54; editorial compound-verb review","reviewBasis":"Compound-verb identity and POS reviewed; Traditional Chinese editorial review; JLPT estimate, not official","audioStatus":"pending_audio_verification","transitivity":"他動詞"},
